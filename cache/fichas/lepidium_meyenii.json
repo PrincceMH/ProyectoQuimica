@@ -1,0 +1,3321 @@
+{
+ "nombre_cientifico": "Lepidium meyenii",
+ "nombre_consultado": "Lepidium meyenii",
+ "parametros": {
+  "n_papers": 8,
+  "anios_recientes": 10
+ },
+ "generado": "2026-12-10T19:44",
+ "catalogo": {
+  "nombre_comun": "Maca",
+  "nombre_cientifico": "Lepidium meyenii",
+  "familia": "Brassicaceae",
+  "region_peru": "Sierra (puna)",
+  "origen": "Nativa",
+  "enfermedades": "menopausia|impotencia|stress|memoria",
+  "uso_tradicional": "Raíz energizante y para fertilidad",
+  "cita_libro": "",
+  "terminos_pubmed": "",
+  "foto_principal": "68268627",
+  "lista_enfermedades": [
+   "menopausia",
+   "impotencia",
+   "stress",
+   "memoria"
+  ]
+ },
+ "errores": {},
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen_ejecutivo": "Lepidium meyenii, conocida comúnmente como maca, es una planta herbácea de la familia Brassicaceae nativa de los Andes peruanos. En el Perú se distribuye en la región andina de alta montaña, registrándose principalmente en departamentos como Junín y Lima a altitudes medianas de 4100 msnm. La evidencia científica abarca desde nivel alto (metaanálisis) hasta bajo (estudios animales), mostrando actividad preclínica prometedora en espermatogénesis y neuroprotección, aunque los ensayos clínicos sobre calidad seminal y testosterona muestran resultados mixtos o neutros.",
+  "evaluacion_evidencia": "Existe una notable cantidad de literatura científica en PubMed (341 publicaciones), compuesta por revisiones sistemáticas, metaanálisis, revisiones narrativas y ensayos preclínicos. La evidencia clínica rigurosa en humanos muestra resultados no concluyentes respecto a la calidad seminal y no respalda un incremento de testosterona, mientras que los modelos animales demuestran bioactividad antidepresiva y espermatogénica.",
+  "habitat": "Lepidium meyenii es una especie característica de los ecosistemas altoandinos de la sierra peruana, acumulando 355 registros en el Perú. Presenta un rango altitudinal que va desde los 107 hasta los 4670 msnm, con una mediana de 4100 msnm propia de las zonas de puna. Los departamentos peruanos con mayor número de observaciones son Junín (65) y Lima (18), seguidos por Moquegua (16), Ucayali (9), Puno (2), Cusco (2) y Áncash (1), encabezando Perú la lista de registros a nivel mundial.",
+  "grupos_quimicos": [
+   {
+    "grupo": "Alcaloides y amidas lipídicas",
+    "compuestos": [
+     "macamida 1",
+     "N-benzyl-linoleamide",
+     "isotiocianato de bencilo",
+     "glucotropeolina",
+     "indol"
+    ],
+    "comentario": "Incluye amidas secundarias específicas (macamidas) y glucosinolatos característicos del género.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Ácidos grasos y lípidos",
+    "compuestos": [
+     "ácido α-linolénico",
+     "ácido linoleico",
+     "ácido esteárico",
+     "ácido palmítico"
+    ],
+    "comentario": "Lípidos y ácidos grasos insaturados precursores de macamidas y macaenos.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Esteroides y fitoesteroles",
+    "compuestos": [
+     "campesterol",
+     "β-sitosterol",
+     "estigmasterol"
+    ],
+    "comentario": "Fitoesteroles estructurales identificados en los extractos de la raíz.",
+    "fuente": "LOTUS/Wikidata"
+   }
+  ],
+  "principio_prioritario": {
+   "nombre": "macamida 1",
+   "nombre_ingles": "macamide 1",
+   "motivo": "Es una amida lipídica única y característica de *Lepidium meyenii*, identificada en múltiples revisiones como uno de los metabolitos secundarios clave responsables de sus propiedades biológicas.",
+   "pmids": [
+    "38440178",
+    "30902313",
+    "30151716"
+   ]
+  },
+  "propiedades": [
+   {
+    "propiedad": "Mitigación de la azoospermia no obstructiva",
+    "descripcion": "La administración del extracto de *Lepidium meyenii* y de su fracción de polisacáridos redujo la vacuolización de los túbulos espermatogénicos y promovió la recuperación del epitelio germinal en ratones con daño testicular inducido.",
+    "tipo_estudio": "animales",
+    "pmids": [
+     "36758913"
+    ]
+   },
+   {
+    "propiedad": "Modulación de depresión vía eje intestino-cerebro",
+    "descripcion": "Las vesículas extracelulares derivadas de *Lepidium meyenii* cruzaron la barrera hematoencefálica, modificaron favorablemente la microbiota intestinal y promovieron la síntesis de serotonina (5-HT), reduciendo conductas de tipo depresivo en ratones.",
+    "tipo_estudio": "animales",
+    "pmids": [
+     "38867934"
+    ]
+   },
+   {
+    "propiedad": "Evaluación de la calidad del semen humano",
+    "descripcion": "El análisis metaanalítico de ensayos clínicos controlados indicó que el tratamiento con *Lepidium meyenii* muestra resultados heterogéneos y no evidencia un beneficio estadísticamente significativo sobre la concentración o motilidad espermática comparado con el placebo.",
+    "tipo_estudio": "revisión",
+    "pmids": [
+     "36110519"
+    ]
+   },
+   {
+    "propiedad": "Ausencia de efecto en el aumento de testosterona sérica",
+    "descripcion": "Una revisión sistemática determinó que los ensayos en humanos con *Lepidium meyenii* no demuestran un incremento en los niveles de testosterona sérica total frente al placebo.",
+    "tipo_estudio": "revisión",
+    "pmids": [
+     "37697053"
+    ]
+   }
+  ],
+  "resumenes": [
+   {
+    "pmid": "37697053",
+    "resumen_es": "Revisión sistemática que evaluó la eficacia de 27 productos propuestos como potenciadores de testosterona. Los resultados indicaron que la gran mayoría de los suplementos evaluados, incluyendo *Lepidium meyenii*, no aumentan la testosterona sérica total en humanos en comparación con el placebo."
+   },
+   {
+    "pmid": "38440178",
+    "resumen_es": "Revisión narrativa sobre la variabilidad química y farmacológica de *Lepidium meyenii*. Revisa la literatura preclínica y clínica destacando efectos neuroprotectores, antioxidantes, antiinflamatorios y de mejora subjetiva del deseo sexual, señalando una baja toxicidad y buena tolerancia."
+   },
+   {
+    "pmid": "36758913",
+    "resumen_es": "Estudio in vivo en ratones con azoospermia no obstructiva inducida por busulfano. La administración del extracto de *Lepidium meyenii* y su fracción de polisacáridos atenuó las lesiones testiculares, promovió la recuperación del epitelio espermatogénico e incrementó el conteo espermático."
+   },
+   {
+    "pmid": "38867934",
+    "resumen_es": "Estudio experimental que aisló vesículas extracelulares de *Lepidium meyenii* para evaluar su efecto en un modelo murino de depresión. Las vesículas atravesaron la barrera hematoencefálica, restauraron la microbiota intestinal alterada e incrementaron la producción de serotonina."
+   },
+   {
+    "pmid": "36110519",
+    "resumen_es": "Revisión sistemática y metaanálisis de cinco ensayos controlados aleatorizados sobre la calidad del semen tras la ingesta de *Lepidium meyenii*. El metaanálisis no encontró diferencias significativas en la concentración ni en la motilidad espermática al comparar la maca con el placebo."
+   },
+   {
+    "pmid": "31951246",
+    "resumen_es": "Revisión de la composición nutricional y bioactiva de *Lepidium meyenii*. Resume las investigaciones recientes sobre sus aplicaciones reportadas en disfunción sexual, neuroprotección, memoria, actividad antidepresiva, antioxidante y fotoprotectora."
+   },
+   {
+    "pmid": "30902313",
+    "resumen_es": "Revisión narrativa sobre los componentes mayores y menores de la raíz y partes aéreas de *Lepidium meyenii*. Describe sus propiedades biológicas potenciales como inmunomodulación, antifatiga y salud reproductiva, remarcando la necesidad de más evidencia clínica."
+   },
+   {
+    "pmid": "30151716",
+    "resumen_es": "Revisión enfocada en los metabolitos derivados de glucosinolatos, macamidas y tiohidantoínas aisladas de *Lepidium meyenii*. Describe sus rutas biosintéticas y resalta a las tiohidantoínas como compuestos naturales novedosos con potencial bioactivo."
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "Estudios preclínicos y clínicos indican que *Lepidium meyenii* presenta una baja toxicidad y buena tolerancia general en humanos, siendo raros los efectos adversos reportados.",
+    "pmids": [
+     "38440178"
+    ]
+   }
+  ]
+ },
+ "ia_descartadas": [],
+ "taxonomia": {
+  "clave_gbif": 5377042,
+  "clave_coincidencia": 5377042,
+  "nombre_cientifico": "Lepidium meyenii",
+  "nombre_con_autor": "Lepidium meyenii Walp.",
+  "autor": "Walp.",
+  "estado": "ACCEPTED",
+  "nombre_aceptado": "Lepidium meyenii",
+  "rango": "SPECIES",
+  "tipo_coincidencia": "EXACT",
+  "confianza": 100,
+  "reino": "Plantae",
+  "filo": "Tracheophyta",
+  "clase": "Magnoliopsida",
+  "orden": "Brassicales",
+  "familia": "Brassicaceae",
+  "genero": "Lepidium",
+  "especie": "Lepidium meyenii",
+  "basionimo": "",
+  "url": "https://www.gbif.org/species/5377042"
+ },
+ "nombres_comunes": {
+  "Portugués": [
+   "Jinsém-peruano",
+   "Maca-peruana",
+   "Macoa"
+  ],
+  "Inglés": [
+   "Maca",
+   "Peruvian-ginseng"
+  ],
+  "Español": [
+   "Maca"
+  ],
+  "Quechua": [
+   "Maka"
+  ]
+ },
+ "imagenes": {
+  "taxon_id": 372676,
+  "nombre_inat": "Lepidium meyenii",
+  "nombre_comun_es": "maca",
+  "url_taxon": "https://www.inaturalist.org/taxa/372676",
+  "observaciones": 29,
+  "foto_principal": 68268627,
+  "fotos": [
+   {
+    "id": 68268627,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68268627/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/68268627/medium.jpg",
+    "autor": "(c) \nVahe Martirosyan, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/68268627",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 175643240,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175643240/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/175643240/medium.jpg",
+    "autor": "(c) Humber Alberto, some rights reserved (CC BY), uploaded by Humber Alberto",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/175643240",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 68268626,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68268626/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/68268626/medium.jpg",
+    "autor": "(c) vahemart, some rights reserved (CC BY-SA)",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/photos/68268626",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 68268628,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/68268628/large.gif",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/68268628/medium.gif",
+    "autor": "Gust4vo~commonswiki, no known copyright restrictions (public domain)",
+    "licencia": "Dominio público",
+    "enlace": "https://www.inaturalist.org/photos/68268628",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 618649486,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618649486/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/618649486/medium.jpg",
+    "autor": "(c) Markus Ackermann, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/618649486",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 618649501,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618649501/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/618649501/medium.jpg",
+    "autor": "(c) Markus Ackermann, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/618649501",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 618649520,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/618649520/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/618649520/medium.jpg",
+    "autor": "(c) Markus Ackermann, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/618649520",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 176134711,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/176134711/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/176134711/medium.jpeg",
+    "autor": "(c) danplant, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/176134711",
+    "fuente": "iNaturalist"
+   }
+  ]
+ },
+ "habitat": {
+  "total_peru": 355,
+  "total_mundo": 651,
+  "departamentos": {
+   "Junín": 65,
+   "Lima": 18,
+   "Moquegua": 16,
+   "Ucayali": 9,
+   "Puno": 2,
+   "Cusco": 2,
+   "Áncash": 1
+  },
+  "puntos": [
+   {
+    "lat": -11.340646,
+    "lon": -76.41227,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -16.402842,
+    "lon": -70.401463,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.161666,
+    "lon": -70.828114,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -13.516947,
+    "lon": -71.976109,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -16.18333,
+    "lon": -70.71667,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.18083,
+    "lon": -70.69389,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.138611,
+    "lon": -70.721389,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.111944,
+    "lon": -70.745833,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.13861,
+    "lon": -70.72139,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.11194,
+    "lon": -70.74583,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.111944,
+    "lon": -70.745833,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.138611,
+    "lon": -70.721389,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.138611,
+    "lon": -70.721389,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.138611,
+    "lon": -70.721389,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.138611,
+    "lon": -70.721389,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.111944,
+    "lon": -70.745833,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.111944,
+    "lon": -70.745833,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.111944,
+    "lon": -70.745833,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -16.8,
+    "lon": -70.016667,
+    "departamento": "Puno"
+   },
+   {
+    "lat": -11.15,
+    "lon": -75.95,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -9.96666,
+    "lon": -77.21666,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -11.433056,
+    "lon": -75.800833,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.433056,
+    "lon": -75.800833,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.433056,
+    "lon": -75.800833,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.366389,
+    "lon": -75.889722,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.167146,
+    "lon": -76.036438,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.433056,
+    "lon": -75.800833,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -16.90611,
+    "lon": -69.3675,
+    "departamento": "Puno"
+   },
+   {
+    "lat": -10.9,
+    "lon": -76.05,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.9667,
+    "lon": -76.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -11.9667,
+    "lon": -76.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -11.9667,
+    "lon": -76.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -11.9667,
+    "lon": -76.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -11.05,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.05,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.05,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.05,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0667,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0167,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0167,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0167,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0167,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0167,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0167,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0167,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0167,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9667,
+    "lon": -76.0333,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9667,
+    "lon": -76.0333,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9167,
+    "lon": -76.0667,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9167,
+    "lon": -76.0667,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9167,
+    "lon": -76.0667,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.1667,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.1667,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.1667,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.1833,
+    "lon": -75.35,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.1833,
+    "lon": -75.35,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.1833,
+    "lon": -75.35,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.0167,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.9667,
+    "lon": -76.033302,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -11.9667,
+    "lon": -76.033302,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -11.9667,
+    "lon": -76.033302,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -11.9667,
+    "lon": -76.033302,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -11.05,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.05,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.05,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.05,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.066704,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.016701,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.016701,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.016701,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.016701,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.016701,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.016701,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.016701,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.016701,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9667,
+    "lon": -76.033302,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9667,
+    "lon": -76.033302,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9167,
+    "lon": -76.066704,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9167,
+    "lon": -76.066704,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.9167,
+    "lon": -76.066704,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.1667,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.1667,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.1667,
+    "lon": -76.0,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.1833,
+    "lon": -75.349998,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.1833,
+    "lon": -75.349998,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.1833,
+    "lon": -75.349998,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.0,
+    "lon": -76.016701,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.0333,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -11.16,
+    "lon": -76.03,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.43,
+    "lon": -75.8,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.36,
+    "lon": -75.88,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.43,
+    "lon": -75.8,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.43,
+    "lon": -75.8,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.43,
+    "lon": -75.8,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.5,
+    "lon": -72.5,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -8.522718,
+    "lon": -74.11416,
+    "departamento": "Ucayali"
+   }
+  ],
+  "altitud": {
+   "min": 107,
+   "max": 4670,
+   "mediana": 4100,
+   "n": 54
+  },
+  "paises": [
+   {
+    "pais": "PE",
+    "registros": 355
+   },
+   {
+    "pais": "BO",
+    "registros": 132
+   },
+   {
+    "pais": "AR",
+    "registros": 101
+   },
+   {
+    "pais": "CN",
+    "registros": 11
+   },
+   {
+    "pais": "CL",
+    "registros": 3
+   },
+   {
+    "pais": "ES",
+    "registros": 3
+   },
+   {
+    "pais": "NO",
+    "registros": 2
+   },
+   {
+    "pais": "RU",
+    "registros": 2
+   }
+  ],
+  "url": "https://www.gbif.org/occurrence/search?taxon_key=5377042&country=PE"
+ },
+ "compuestos": [
+  {
+   "qid": "Q105176458",
+   "nombre": "(12Z)-N-benzyl-9-oxooctadec-12-enimidic acid",
+   "nombre_en": "(12Z)-N-benzyl-9-oxooctadec-12-enimidic acid",
+   "formula": "C25H39NO2",
+   "cid": 21579710,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105176458",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21579710",
+   "sinonimos": [
+    "N-Benzyl-9-oxooctadec-12-enamide",
+    "12-Octadecenamide, 9-oxo-N-(phenylmethyl)-, (12Z)-",
+    "n-benzyl-9-oxo-12z-octadecenamide",
+    "NA 25:6;O",
+    "N-9-oxo-12Z-octadecenoyl-benzylamine"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105193681",
+   "nombre": "(12Z,15Z)-N-Benzyl-9-oxo-12,15-octadecadienamide",
+   "nombre_en": "(12Z,15Z)-N-Benzyl-9-oxo-12,15-octadecadienamide",
+   "formula": "C25H37NO2",
+   "cid": 21579711,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105193681",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21579711",
+   "sinonimos": [
+    "n-benzyl-9-oxo-12z,15z-octadecadienamide",
+    "N-9-oxo-12Z,15Z-octadecadienoyl-benzylamine"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105155576",
+   "nombre": "(15Z)-N-benzyltetracos-15-enimidic acid",
+   "nombre_en": "(15Z)-N-benzyltetracos-15-enimidic acid",
+   "formula": "C31H53NO",
+   "cid": 73347575,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105155576",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73347575",
+   "sinonimos": [
+    "n-benzyl-15z-tetracosenamide",
+    "N-15Z-tetracosenoyl-benzylamine",
+    "NA 31:5"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82244215",
+   "nombre": "(1E)-Sinalbin",
+   "nombre_en": "(1E)-Sinalbin",
+   "formula": "C14H19NO10S2",
+   "cid": 9601115,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q82244215",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9601115",
+   "sinonimos": [
+    "Glucosinalbate",
+    "Glucosinalbin",
+    "Glucosinalbin-",
+    "MZ3RB28MCY",
+    "4-Hydroxybenzyl glucosinolate",
+    "p-Hydroxybenzylglucosinolate",
+    "4-hydroxybenzylglucosinolate",
+    "C14H19NO10S2"
+   ],
+   "pmids_confirmacion": [
+    "33410238",
+    "33862504"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105252547",
+   "nombre": "(2E,4E)-N-(2-methylpropyl)hexadeca-2,4,9-trien-12,14-diynimidic acid",
+   "nombre_en": "(2E,4E)-N-(2-methylpropyl)hexadeca-2,4,9-trien-12,14-diynimidic acid",
+   "formula": "C20H27NO",
+   "cid": null,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105252547",
+   "pubchem": null,
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105282093",
+   "nombre": "(2E,4E)-N-(2-methylpropyl)octadeca-2,4,8,10,14-pentaen-12-ynimidic acid",
+   "nombre_en": "(2E,4E)-N-(2-methylpropyl)octadeca-2,4,8,10,14-pentaen-12-ynimidic acid",
+   "formula": "C22H31NO",
+   "cid": null,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105282093",
+   "pubchem": null,
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105028077",
+   "nombre": "(2E,4E,9E,12E)-N-(2-methylbutyl)hexadeca-2,4,9,12-tetraenamide",
+   "nombre_en": "(2E,4E,9E,12E)-N-(2-methylbutyl)hexadeca-2,4,9,12-tetraenamide",
+   "formula": "C21H35NO",
+   "cid": 118707907,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105028077",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/118707907",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q72517477",
+   "nombre": "(3-Methoxyphenyl)acetonitrile",
+   "nombre_en": "(3-Methoxyphenyl)acetonitrile",
+   "formula": "C9H9NO",
+   "cid": 88310,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q72517477",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/88310",
+   "sinonimos": [
+    "(3-Methoxyphenyl)acetonitrile",
+    "3-Methoxyphenylacetonitrile",
+    "Benzeneacetonitrile, 3-methoxy-",
+    "(m-Methoxyphenyl)acetonitrile",
+    "m-Methoxy benzyl cyanide",
+    "LXKNAUOWEJWGTE-UHFFFAOYSA-N",
+    "2-(3-methoxyphenyl)acetonitrile",
+    "3-Methoxybenzyl cyanide"
+   ],
+   "pmids_confirmacion": [
+    "34513111",
+    "12130863",
+    "12169308"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q76792564",
+   "nombre": "(6E,8E)-N-benzyl-5-oxooctadeca-6,8-dienamide",
+   "nombre_en": "(6E,8E)-N-benzyl-5-oxooctadeca-6,8-dienamide",
+   "formula": "C25H37NO2",
+   "cid": 71770342,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q76792564",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/71770342",
+   "sinonimos": [
+    "Macamide 2",
+    "N-benzyl-5-oxo-6E,8E-octadecadienamide",
+    "N-(5-oxo-6E,8E-octadecadienoyl) benzylamine",
+    "Macamide impurity 11",
+    "6,8-Octadecadienamide, 5-oxo-N-(phenylmethyl)-, (6E,8E)-"
+   ],
+   "pmids_confirmacion": [
+    "11754952"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104937158",
+   "nombre": "(9E,11E)-N-Benzyl-13-oxo-9,11-octadecadienamide",
+   "nombre_en": "(9E,11E)-N-Benzyl-13-oxo-9,11-octadecadienamide",
+   "formula": "C25H37NO2",
+   "cid": 21579712,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104937158",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21579712",
+   "sinonimos": [
+    "n-benzyl-13-oxo-9e,11e-octadecadienamide",
+    "N-13-oxo-9E,11E-octadecadienoyl-benzylamine"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105379500",
+   "nombre": "(9Z)-N-[(3-Methoxyphenyl)methyl]-9-octadecenamide",
+   "nombre_en": "(9Z)-N-[(3-Methoxyphenyl)methyl]-9-octadecenamide",
+   "formula": "C26H43NO2",
+   "cid": 73346080,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105379500",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73346080",
+   "sinonimos": [
+    "N-(3-Methoxybenzyl)oleamide",
+    "(9Z)-N-[(3-Methoxyphenyl)methyl]-9-octadecenamide",
+    "N-benzyl-9Z-octadecenamide",
+    "MAC 18:1",
+    "(Z)-N-[(3-Methoxyphenyl)methyl]octadec-9-enamide",
+    "N-(3-methoxybenzyl) oleamide",
+    "(9Z)-N-[(3-methoxyphenyl)methyl]octadec-9-enamide"
+   ],
+   "pmids_confirmacion": [
+    "30481640",
+    "29288688"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105100874",
+   "nombre": "(9Z,12Z)-N-(3-Methoxybenzyl)octadeca-9,12-dienamide",
+   "nombre_en": "(9Z,12Z)-N-(3-Methoxybenzyl)octadeca-9,12-dienamide",
+   "formula": "C26H41NO2",
+   "cid": 73346043,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105100874",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73346043",
+   "sinonimos": [
+    "(9Z,12Z)-N-(3-Methoxybenzyl)octadeca-9,12-dienamide",
+    "(9Z,12Z)-N-[(3-methoxyphenyl)methyl]octadeca-9,12-dienamide",
+    "(9Z,12Z)-N-((3-methoxyphenyl)methyl)octadeca-9,12-dienamide",
+    "N-(3-METHOXYBENZYL-(9Z,12Z)-OCTADECADIENAMIDE",
+    "Macamide Impurity 5",
+    "N-(3-Methoxy)Benzyllinoleamide",
+    "(9Z,12Z)-N-[(3-Methoxyphenyl)methyl]-9,12-octadecadienamide",
+    "N-3-methoxybenzyl-linoleamide"
+   ],
+   "pmids_confirmacion": [
+    "40137459",
+    "23853040"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q76617089",
+   "nombre": "(Z)-N-benzyloctadec-9-enamide",
+   "nombre_en": "(Z)-N-benzyloctadec-9-enamide",
+   "formula": "C25H41NO",
+   "cid": 49865534,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q76617089",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/49865534",
+   "sinonimos": [
+    "N-benzyloleamide",
+    "N-Benzyloctadecenamide",
+    "Oleamide, N-benzyl-",
+    "(Z)-N-benzyloctadec-9-enamide",
+    "9-Octadecenamide, N-(phenylmethyl)-, (9Z)-",
+    "QHXGFOCPQQADIF-KTKRTIGZSA-N",
+    "N-(9Z-octadecenoyl) benzylamine",
+    "(9Z)-N-(Phenylmethyl)-9-octadecenamide"
+   ],
+   "pmids_confirmacion": [
+    "29926378",
+    "16315492"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105179233",
+   "nombre": "1,3-dibenzyl-2,4,5-trimethyl-2H-imidazol-2-yl",
+   "nombre_en": "1,3-dibenzyl-2,4,5-trimethyl-2H-imidazol-2-yl",
+   "formula": "C20H23N2",
+   "cid": null,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105179233",
+   "pubchem": null,
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q110202811",
+   "nombre": "1,3-dibenzyl-2,4,5-trimethyl-2H-imidazole",
+   "nombre_en": "1,3-dibenzyl-2,4,5-trimethyl-2H-imidazole",
+   "formula": "C20H24N2",
+   "cid": 20774441,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q110202811",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/20774441",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105201918",
+   "nombre": "1,3-dibenzyl-2,4,5-trimethylimidazol-1-ium",
+   "nombre_en": "1,3-dibenzyl-2,4,5-trimethylimidazol-1-ium",
+   "formula": "C20H23N2⁺",
+   "cid": 9862175,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105201918",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9862175",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105204691",
+   "nombre": "1,3-dibenzyl-4,5-dimethyl-2H-imidazol-2-yl",
+   "nombre_en": "1,3-dibenzyl-4,5-dimethyl-2H-imidazol-2-yl",
+   "formula": "C19H21N2",
+   "cid": null,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105204691",
+   "pubchem": null,
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q110203123",
+   "nombre": "1,3-dibenzyl-4,5-dimethyl-2H-imidazole",
+   "nombre_en": "1,3-dibenzyl-4,5-dimethyl-2H-imidazole",
+   "formula": "C19H22N2",
+   "cid": 20774442,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q110203123",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/20774442",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104959969",
+   "nombre": "1,3-dibenzyl-4,5-dimethylimidazol-1-ium",
+   "nombre_en": "1,3-dibenzyl-4,5-dimethylimidazol-1-ium",
+   "formula": "C19H21N2⁺",
+   "cid": 404703,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104959969",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/404703",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82944181",
+   "nombre": "2,3,4,9-Tetrahydro-1-methyl-1H-pyrido(3,4-b)indole-3-carboxylic acid, (1R,3S)-",
+   "nombre_en": "2,3,4,9-Tetrahydro-1-methyl-1H-pyrido(3,4-b)indole-3-carboxylic acid, (1R,3S)-",
+   "formula": "C13H14N2O2",
+   "cid": 148447,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q82944181",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/148447",
+   "sinonimos": [
+    "(1r,3s)-1-methyltetrahydro-beta-carboline-3-carboxylic acid",
+    "0QGP5V5JAT"
+   ],
+   "pmids_confirmacion": [
+    "12236688"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105209184",
+   "nombre": "3-benzyl-1-hydroxy-2H-pyridine-4-carbaldehyde",
+   "nombre_en": "3-benzyl-1-hydroxy-2H-pyridine-4-carbaldehyde",
+   "formula": "C13H13NO2",
+   "cid": 636583,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105209184",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/636583",
+   "sinonimos": [
+    "Macaridine",
+    "W43Q2OVD5W",
+    "3-benzyl-1-hydroxy-2H-pyridine-4-carbaldehyde",
+    "3-benzyl-1-hydroxy-1,2-dihydropyridine-4-carbaldehyde",
+    "3-benzyl-1,2-dihydro-N-hydroxypyridine",
+    "3-Benzyl-1,2-dihydro-N-hydroxypyridine-4-carbaldehyde",
+    "3-Benzyl-1-hydroxy-1,2-dihydro-pyridine-4-carbaldehyde",
+    "3-Benzyl-4-formyl-1,2-dihydro-1-hydroxypyridine"
+   ],
+   "pmids_confirmacion": [
+    "34242970",
+    "31805775",
+    "11754952"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104392850",
+   "nombre": "4-methoxyglucobrassicin",
+   "nombre_en": "4-methoxyglucobrassicin",
+   "formula": "C17H22N2O10S2",
+   "cid": 9576738,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104392850",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9576738",
+   "sinonimos": [
+    "4-Moimg",
+    "4-methoxyindol-3-ylmethylglucosinolate",
+    "4-Methoxy-3-indolylmethyl glucosinolate",
+    "4-methoxyindol-3-ylmethyl glucosinolate",
+    "4-methoxy-3-indolylmethylglucosinolate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q76403354",
+   "nombre": "4-Pentenylglucosinolate",
+   "nombre_en": "4-Pentenylglucosinolate",
+   "formula": "C12H21NO9S2",
+   "cid": 9548628,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q76403354",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9548628",
+   "sinonimos": [
+    "4-Pentenylglucosinolate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q63399038",
+   "nombre": "[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl] (1E)-2-phenyl-N-sulfooxyethanimidothioate",
+   "nombre_en": "[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl] (1E)-2-phenyl-N-sulfooxyethanimidothioate",
+   "formula": "C14H19NO9S2",
+   "cid": 9548605,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q63399038",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9548605",
+   "sinonimos": [
+    "Glucotropaeolin",
+    "benzylglucosinolate",
+    "Phenylmethyl glucosinolate"
+   ],
+   "pmids_confirmacion": [
+    "39409148",
+    "35647470",
+    "33410238",
+    "26508907",
+    "34282687",
+    "27127450",
+    "35563248",
+    "33862504",
+    "25667964",
+    "12236688",
+    "17289361"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105110517",
+   "nombre": "[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl] (1E)-6-methylsulfinyl-N-sulfooxyhexanimidothioate",
+   "nombre_en": "[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl] (1E)-6-methylsulfinyl-N-sulfooxyhexanimidothioate",
+   "formula": "C13H25NO10S3",
+   "cid": 5748529,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105110517",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5748529",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q18341725",
+   "nombre": "benzyl isothiocyanate",
+   "nombre_en": "benzyl isothiocyanate",
+   "formula": "C8H7NS",
+   "cid": 2346,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q18341725",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/2346",
+   "sinonimos": [
+    "benzyl isothiocyanate",
+    "Benzylisothiocyanate",
+    "(Isothiocyanatomethyl)benzene",
+    "Tromacaps",
+    "Benzylsenfoel",
+    "Tromalyt",
+    "Urogran",
+    "Benzene, (isothiocyanatomethyl)-"
+   ],
+   "pmids_confirmacion": [
+    "36499083",
+    "35158642",
+    "29878016",
+    "12236688"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q18341008",
+   "nombre": "benzyl thiocyanate",
+   "nombre_en": "benzyl thiocyanate",
+   "formula": "C8H7NS",
+   "cid": 18170,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q18341008",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/18170",
+   "sinonimos": [
+    "Benzyl thiocyanate",
+    "Tropeolin",
+    "Thiocyanic acid, phenylmethyl ester",
+    "BENZYLTHIOCYANATE",
+    "Solvat 14",
+    "(benzylsulfanyl)carbonitrile",
+    "alpha-Thiocyanatotoluene",
+    "YX8TAO9O90"
+   ],
+   "pmids_confirmacion": [
+    "12169308"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q425620",
+   "nombre": "Cianuro de bencilo",
+   "nombre_en": "phenylacetonitrile",
+   "formula": "C8H7N",
+   "cid": 8794,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q425620",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/8794",
+   "sinonimos": [
+    "Phenylacetonitrile",
+    "Benzeneacetonitrile",
+    "BENZYL CYANIDE",
+    "2-Phenylacetonitrile",
+    "Benzyl nitrile",
+    "alpha-Tolunitrile",
+    "alpha-Cyanotoluene",
+    "(Cyanomethyl)benzene"
+   ],
+   "pmids_confirmacion": [
+    "30241071"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27106748",
+   "nombre": "glucoalyssin",
+   "nombre_en": "glucoalyssin",
+   "formula": "C13H25NO10S3",
+   "cid": 9589398,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27106748",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9589398",
+   "sinonimos": [
+    "Glucoalyssin",
+    "5-Methylsulphinylpentyl glucosinolate",
+    "5-Methylsulfinylpentyl glucosinolic acid",
+    "5-Methylsulphinylpentyl glucosinolic acid",
+    "Glucoalyssin (Standard)"
+   ],
+   "pmids_confirmacion": [
+    "39409148"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105331143",
+   "nombre": "Glucobrassicanapin",
+   "nombre_en": "Glucobrassicanapin",
+   "formula": "C12H21NO9S2",
+   "cid": 5485207,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105331143",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5485207",
+   "sinonimos": [
+    "Glucobrassicanapin",
+    "4-Pentenyl glucosinolate",
+    "Glucobrassicanapin , HPLC Grade"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q906037",
+   "nombre": "glucobrassicin",
+   "nombre_en": "glucobrassicin",
+   "formula": "C16H20N2O9S2",
+   "cid": 656506,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q906037",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/656506",
+   "sinonimos": [
+    "Glucobrassicin",
+    "3-Indolylmethylglucosinolate",
+    "3-IMG",
+    "indol-3-ylmethyl glucosinolate",
+    "EA6EH0IU89",
+    "indolylmethyl glucosinolate",
+    "indol-3-ylmethylglucosinolate",
+    "Glucobrassicin (3-Indolmethyl-GS)"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104985499",
+   "nombre": "glucobrassicin",
+   "nombre_en": "glucobrassicin",
+   "formula": "C16H20N2O9S2",
+   "cid": 6602378,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104985499",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6602378",
+   "sinonimos": [
+    "3-Indolylmethyl glucosinolate",
+    "indolylmethyl glucosinolate",
+    "Glucobrassicine",
+    "indol-3-ylmethylglucosinolate",
+    "3-indolmethyl glucosinolate",
+    "3-INDOLEGLUCOBRASSICIN"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27102224",
+   "nombre": "glucotropeolin",
+   "nombre_en": "glucotropeolin",
+   "formula": "C14H19NO9S2",
+   "cid": 6537197,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27102224",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6537197",
+   "sinonimos": [
+    "Benzyl glucosinolate"
+   ],
+   "pmids_confirmacion": [
+    "28635053",
+    "15661081",
+    "17289361"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q319541",
+   "nombre": "Indol",
+   "nombre_en": "1H-indole",
+   "formula": "C8H7N",
+   "cid": 798,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q319541",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/798",
+   "sinonimos": [
+    "indole",
+    "1H-Indole",
+    "2,3-Benzopyrrole",
+    "Indol",
+    "Benzopyrrole",
+    "1-Azaindene",
+    "1-Benzazole",
+    "Ketole"
+   ],
+   "pmids_confirmacion": [
+    "33410238",
+    "35563248",
+    "16042502"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105247497",
+   "nombre": "m-Methoxybenzyl glucosinolate",
+   "nombre_en": "m-Methoxybenzyl glucosinolate",
+   "formula": "C15H21NO10S2",
+   "cid": 9548725,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105247497",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9548725",
+   "sinonimos": [
+    "m-Methoxybenzyl glucosinolate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27281283",
+   "nombre": "m-methoxybenzylisothiocyanate",
+   "nombre_en": "m-methoxybenzylisothiocyanate",
+   "formula": "C9H9NOS",
+   "cid": 126512,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27281283",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/126512",
+   "sinonimos": [
+    "3-Methoxybenzyl isothiocyanate",
+    "1-(isothiocyanatomethyl)-3-methoxybenzene",
+    "m-Methoxybenzylisothiocyanate",
+    "Benzene, 1-(isothiocyanatomethyl)-3-methoxy-",
+    "3-Methoxybenzylisothiocyanate",
+    "Limnanthin",
+    "Isothiocyanic acid, m-methoxybenzyl ester",
+    "Benzene,1-(isothiocyanatomethyl)-3-methoxy-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27252600",
+   "nombre": "macamide 1",
+   "nombre_en": "macamide 1",
+   "formula": "C23H39NO",
+   "cid": 11198769,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27252600",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11198769",
+   "sinonimos": [
+    "N-benzylhexadecanamide",
+    "Macamide 1",
+    "Hexadecanamide, N-benzyl-",
+    "N-(Phenylmethyl)-hexadecanamide",
+    "1M5UVS8JUU",
+    "N-(Phenylmethyl)hexadecanamide",
+    "N-benzylpalmitamide",
+    "Macamide B"
+   ],
+   "pmids_confirmacion": [
+    "36844627",
+    "30481640",
+    "39144202",
+    "11754952",
+    "30424008",
+    "37241805",
+    "16315492",
+    "31163647"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105329474",
+   "nombre": "N-(3-Methoxybenzyl)-(9Z,12Z,15Z)-octadecatrienamide",
+   "nombre_en": "N-(3-Methoxybenzyl)-(9Z,12Z,15Z)-octadecatrienamide",
+   "formula": "C26H39NO2",
+   "cid": 73353637,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105329474",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73353637",
+   "sinonimos": [
+    "N-(3-Methoxybenzyl)-(9Z,12Z,15Z)-octadecatrienamide",
+    "FZ9FWW7N2Q",
+    "Macamide Impurity 1",
+    "(9Z,12Z,15Z)-N-(3-Methoxybenzyl)octadeca-9,12,15-trienamide",
+    "N-3-methoxylBenzyllinolenicamide",
+    "N-(3-methoxybenzyl) linolenamide"
+   ],
+   "pmids_confirmacion": [
+    "30768733",
+    "24972328",
+    "34606547"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105329473",
+   "nombre": "N-3-Methoxybenzyl9Z,12Z,15Z-octadeca-9,12,15-trienamide",
+   "nombre_en": "N-3-Methoxybenzyl9Z,12Z,15Z-octadeca-9,12,15-trienamide",
+   "formula": "C26H39NO2",
+   "cid": 146158776,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105329473",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/146158776",
+   "sinonimos": [
+    "N-3-Methoxybenzyl9Z,12Z,15Z-octadeca-9,12,15-trienamide",
+    "N-[(3-methoxyphenyl)methyl]octadeca-9,12,15-trienamide",
+    "N-(3-methoxybenzyl)-9,12,15-octadecatrienamide"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104995823",
+   "nombre": "N-[(3-methoxyphenyl)methyl]hexadecanimidic acid",
+   "nombre_en": "N-[(3-methoxyphenyl)methyl]hexadecanimidic acid",
+   "formula": "C24H41NO2",
+   "cid": 71765531,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104995823",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/71765531",
+   "sinonimos": [
+    "N-(3-Methoxybenzyl)palmitamide",
+    "N-[(3-methoxyphenyl)methyl]hexadecanamide",
+    "Hexadecanamide, N-[(3-methoxyphenyl)methyl]-",
+    "N-((3-methoxyphenyl)methyl)hexadecanamide",
+    "N-((3-Methoxyphenyl)methyl)hexadecanimidate",
+    "N-[(3-Methoxyphenyl)methyl]hexadecanimidate",
+    "Hexadecanamide, N-((3-methoxyphenyl)methyl)-",
+    "FIQGQTITXPTKIY-UHFFFAOYSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27263220",
+   "nombre": "N-benzyl-(9Z,12Z,15Z)-octadecatrienamide",
+   "nombre_en": "N-benzyl-(9Z,12Z,15Z)-octadecatrienamide",
+   "formula": "C25H37NO",
+   "cid": 68741582,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27263220",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/68741582",
+   "sinonimos": [
+    "n-benzyl-(9z,12z,15z)-octadecatrienamide",
+    "60D4QDV5QG",
+    "9,12,15-Octadecatrienamide, N-(phenylmethyl)-, (9Z,12Z,15Z)-",
+    "N-benzyllinolenamide",
+    "N-benzyl-9Z,12Z,15Z-octadecatrienamide",
+    "(9Z,12Z,15Z)-N-benzyloctadeca-9,12,15-trienamide",
+    "MacaMide IMpurity 2",
+    "N-?Benzyllinolenamide"
+   ],
+   "pmids_confirmacion": [
+    "29926378",
+    "24972328",
+    "31163647"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104937159",
+   "nombre": "N-benzyl-13-oxooctadeca-9,11-dienimidic acid",
+   "nombre_en": "N-benzyl-13-oxooctadeca-9,11-dienimidic acid",
+   "formula": "C25H37NO2",
+   "cid": 73804200,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104937159",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73804200",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104983467",
+   "nombre": "N-benzyl-5-oxooctadeca-6,8-dienimidic acid",
+   "nombre_en": "N-benzyl-5-oxooctadeca-6,8-dienimidic acid",
+   "formula": "C25H37NO2",
+   "cid": 85815809,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104983467",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/85815809",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82811909",
+   "nombre": "N-Benzyl-9-oxooctadec-12-enamide",
+   "nombre_en": "N-Benzyl-9-oxooctadec-12-enamide",
+   "formula": "C25H39NO2",
+   "cid": 71406899,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q82811909",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/71406899",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105193680",
+   "nombre": "N-benzyl-9-oxooctadeca-12,15-dienimidic acid",
+   "nombre_en": "N-benzyl-9-oxooctadeca-12,15-dienimidic acid",
+   "formula": "C25H37NO2",
+   "cid": 73804199,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105193680",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73804199",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27262675",
+   "nombre": "N-benzyl-linoleamide",
+   "nombre_en": "N-benzyl-linoleamide",
+   "formula": "C25H39NO",
+   "cid": 68742556,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27262675",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/68742556",
+   "sinonimos": [
+    "n-benzyl-(9z,12z)-octadecadienamide",
+    "N-Benzyl-linoleamide",
+    "9,12-Octadecadienamide, N-(phenylmethyl)-, (9Z,12Z)-",
+    "5P4OF5ZU43",
+    "N-benzyllinoleamide",
+    "(9Z,12Z)-N-benzyloctadeca-9,12-dienamide",
+    "Linoleamide, N-benzyl-",
+    "Macamide Impurity 3"
+   ],
+   "pmids_confirmacion": [
+    "29926378",
+    "35026191",
+    "24972328",
+    "33320645",
+    "31163647"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105160425",
+   "nombre": "N-benzylheptadecanimidic acid",
+   "nombre_en": "N-benzylheptadecanimidic acid",
+   "formula": "C24H41NO",
+   "cid": 86237120,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105160425",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/86237120",
+   "sinonimos": [
+    "N-Benzylheptadecanamide",
+    "N-benzyl-heptadecanamide"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105283805",
+   "nombre": "N-benzyloctadeca-9,12,15-trienimidic acid",
+   "nombre_en": "N-benzyloctadeca-9,12,15-trienimidic acid",
+   "formula": "C25H37NO",
+   "cid": 77547517,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105283805",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/77547517",
+   "sinonimos": [
+    "N-benzyloctadeca-9,12,15-trienamide",
+    "N-benzyl9Z,12Z,15Z)-octadeca-9,12,15-trienamide"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105349514",
+   "nombre": "N-benzyloctadeca-9,12-dienimidic acid",
+   "nombre_en": "N-benzyloctadeca-9,12-dienimidic acid",
+   "formula": "C25H39NO",
+   "cid": 77547621,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105349514",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/77547621",
+   "sinonimos": [
+    "N-Benzyl Linoleamide"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82008953",
+   "nombre": "n-benzyloctadecanamide",
+   "nombre_en": "n-benzyloctadecanamide",
+   "formula": "C25H43NO",
+   "cid": 220495,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q82008953",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/220495",
+   "sinonimos": [
+    "n-benzyloctadecanamide",
+    "N-benzylstearamide",
+    "Octadecanamide, N-(phenylmethyl)-",
+    "N-(Phenylmethyl)octadecanamide",
+    "Octadecanamide, N-benzyl-",
+    "Stearamide, N-benzyl-",
+    "IXODJGLAVBPVSW-UHFFFAOYSA-N",
+    "N-octadecanoyl benzylamine"
+   ],
+   "pmids_confirmacion": [
+    "29926378",
+    "16315492"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q82980530",
+   "nombre": "N-Benzyloctanimidic acid",
+   "nombre_en": "N-Benzyloctanimidic acid",
+   "formula": "C15H23NO",
+   "cid": 245677,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q82980530",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/245677",
+   "sinonimos": [
+    "N-Benzyloctanimidic acid",
+    "N-benzyloctanamide",
+    "n-benzyl octanamide",
+    "N-benzyl-octanoic acid amide",
+    "Octanamide, N-(phenylmethyl)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105102190",
+   "nombre": "N-benzylpentadecanimidic acid",
+   "nombre_en": "N-benzylpentadecanimidic acid",
+   "formula": "C22H37NO",
+   "cid": 102326455,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105102190",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/102326455",
+   "sinonimos": [
+    "N-Benzylpentadecanamide",
+    "N-(Phenylmethyl)pentadecanamide"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105155577",
+   "nombre": "N-benzyltetracos-15-enimidic acid",
+   "nombre_en": "N-benzyltetracos-15-enimidic acid",
+   "formula": "C31H53NO",
+   "cid": 86035032,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105155577",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/86035032",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q422573",
+   "nombre": "uridina",
+   "nombre_en": "uridine",
+   "formula": "C9H12N2O6",
+   "cid": 6029,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q422573",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6029",
+   "sinonimos": [
+    "uridine",
+    "Uridin",
+    "Uracil riboside",
+    "1-beta-D-Ribofuranosyluracil",
+    "WHI7HQ7H85",
+    "Allo Uridine",
+    "1-beta-D-ribofuranosylpyrimidine-2,4(1H,3H)-dione",
+    "Allo-Uridine"
+   ],
+   "pmids_confirmacion": [
+    "12236688"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104253439",
+   "nombre": "{[(E)-(2-phenyl-1-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]sulfanyl}ethylidene)amino]oxy}sulfonic acid",
+   "nombre_en": "{[(E)-(2-phenyl-1-{[3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]sulfanyl}ethylidene)amino]oxy}sulfonic acid",
+   "formula": "C14H19NO9S2",
+   "cid": 9573945,
+   "familia": "Aminoácidos y péptidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104253439",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9573945",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q26914016",
+   "nombre": "α-maltose",
+   "nombre_en": "α-maltose",
+   "formula": "C12H22O11",
+   "cid": 439341,
+   "familia": "Carbohidratos",
+   "wikidata": "https://www.wikidata.org/wiki/Q26914016",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/439341",
+   "sinonimos": [
+    "Amylodextrin",
+    "aAmylodextrin",
+    "Amylogen",
+    "alpha-Maltose",
+    "Thyodene",
+    "Glcalpha1-4Glca",
+    "Glcalpha1-4Glcalpha",
+    "15SUG9AD26"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105186350",
+   "nombre": "(2R)-2-(benzoyloxy)butanedioic acid",
+   "nombre_en": "(2R)-2-(benzoyloxy)butanedioic acid",
+   "formula": "C11H10O6",
+   "cid": 71011646,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105186350",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/71011646",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q4596898",
+   "nombre": "2-methoxy-4-vinylphenol",
+   "nombre_en": "2-methoxy-4-vinylphenol",
+   "formula": "C9H10O2",
+   "cid": 332,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q4596898",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/332",
+   "sinonimos": [
+    "2-Methoxy-4-vinylphenol",
+    "4-vinylguaiacol",
+    "p-Vinylguaiacol",
+    "4-Hydroxy-3-methoxystyrene",
+    "4-ETHENYL-2-METHOXYPHENOL",
+    "Phenol, 4-ethenyl-2-methoxy-",
+    "o-methoxy-p-vinylphenol",
+    "4-vinyl-2-methoxyphenol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q417328",
+   "nombre": "methyl benzoate",
+   "nombre_en": "methyl benzoate",
+   "formula": "C8H8O2",
+   "cid": 7150,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q417328",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7150",
+   "sinonimos": [
+    "METHYL BENZOATE",
+    "benzoic acid methyl ester",
+    "Methylbenzoate",
+    "Clorius",
+    "Benzoic acid, methyl ester",
+    "Methyl benzenecarboxylate",
+    "Essence of niobe",
+    "Methylester kyseliny benzoove"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q72492488",
+   "nombre": "Methyl DL-mandelate",
+   "nombre_en": "Methyl DL-mandelate",
+   "formula": "C9H10O3",
+   "cid": 78066,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q72492488",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/78066",
+   "sinonimos": [
+    "Methyl mandelate",
+    "methyl 2-hydroxy-2-phenylacetate",
+    "Methyl mandelic acid",
+    "Benzeneacetic acid, alpha-hydroxy-, methyl ester",
+    "(+-)-Methyl mandelate",
+    "Methyl dl-mandelate",
+    "Mandelic acid, methyl ester",
+    "(+/-)-methyl mandelate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q121802",
+   "nombre": "Beta-sitosterol",
+   "nombre_en": "beta-sitosterol",
+   "formula": "C29H50O",
+   "cid": 222284,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q121802",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/222284",
+   "sinonimos": [
+    "BETA-SITOSTEROL",
+    "Sitosterol",
+    "Azuprostat",
+    "beta-Sitosterin",
+    "Quebrachol",
+    "Cinchol",
+    "Rhamnol",
+    "22,23-Dihydrostigmasterol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q2700587",
+   "nombre": "brassicasterol",
+   "nombre_en": "brassicasterol",
+   "formula": "C28H46O",
+   "cid": 5281327,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q2700587",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281327",
+   "sinonimos": [
+    "BRASSICASTEROL",
+    "Ergosta-5,22(E)-dien-3beta-ol",
+    "Ergosta-5,22E-dien-3beta-ol",
+    "2B0KG2XFOF",
+    "(3beta,22E)-ergosta-5,22-dien-3-ol",
+    "24-methyl cholest-5,22-dien-3beta-ol",
+    "Ergosta-5,22-dien-3-ol, (3beta,22E)-",
+    "ergosta-5,22-dien-3 beta-ol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q2756479",
+   "nombre": "Campesterol",
+   "nombre_en": "campesterol",
+   "formula": "C28H48O",
+   "cid": 173183,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q2756479",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/173183",
+   "sinonimos": [
+    "CAMPESTEROL",
+    "Campesterin",
+    "24(R)-methylcholesterol",
+    "Ergost-5-en-3-ol, (3beta,24R)-",
+    "24alpha-Methylcholesterol",
+    "Ergost-5-en-3beta-ol, (24R)-",
+    "delta5-24-Isoergosten-3beta-ol",
+    "(3beta,24R)-ergost-5-en-3-ol"
+   ],
+   "pmids_confirmacion": [
+    "41154523"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105252414",
+   "nombre": "Ergost-5-en-3-ol",
+   "nombre_en": "Ergost-5-en-3-ol",
+   "formula": "C28H48O",
+   "cid": 18660356,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q105252414",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/18660356",
+   "sinonimos": [
+    "Ergost-5-en-3-ol",
+    "5-Cholestene-3-ol, 24-methyl-",
+    "SGNBVLSWZMBQTH-UHFFFAOYSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q425004",
+   "nombre": "estigmasterol",
+   "nombre_en": "stigmasterol",
+   "formula": "C29H48O",
+   "cid": 5280794,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q425004",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5280794",
+   "sinonimos": [
+    "STIGMASTEROL",
+    "Stigmasterin",
+    "beta-Stigmasterol",
+    "(24S)-5,22-Stigmastadien-3beta-ol",
+    "Stigmasta-5,22-dien-3beta-ol",
+    "99WUK5D0Y8",
+    "(3beta,22E)-Stigmasta-5,22-dien-3-ol",
+    "Stigmasta-5,22-dien-3-ol, (3beta,22E)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27288596",
+   "nombre": "isofucosterol",
+   "nombre_en": "isofucosterol",
+   "formula": "C29H48O",
+   "cid": 5281326,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q27288596",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281326",
+   "sinonimos": [
+    "Isofucosterol",
+    "delta5-Avenasterol",
+    "Delta 5-avenasterol",
+    "(24Z)-Ethylidenecholesterol",
+    "delta5-Avenosterol",
+    "24Z-ethylidene-cholest-5-en-3beta-ol",
+    "S4UL5AI3R2",
+    "(Z)-24-Ethylidenecholesterol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105010876",
+   "nombre": "2-oxononadecanoic acid",
+   "nombre_en": "2-oxononadecanoic acid",
+   "formula": "C19H36O3",
+   "cid": 5312918,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105010876",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5312918",
+   "sinonimos": [
+    "2-oxononadecanoic acid",
+    "2-oxo-nonadecanoic acid",
+    "2-oxo-Nonadecanoate",
+    "nonadeconoic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105366215",
+   "nombre": "5-oxooctadeca-6,8-dienoic acid",
+   "nombre_en": "5-oxooctadeca-6,8-dienoic acid",
+   "formula": "C18H30O3",
+   "cid": 85815814,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105366215",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/85815814",
+   "sinonimos": [
+    "(6E,8Z)-5-Oxo-6,8-octadecadienoic Acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q372524",
+   "nombre": "benzaldehído",
+   "nombre_en": "benzaldehyde",
+   "formula": "C7H6O",
+   "cid": 240,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q372524",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/240",
+   "sinonimos": [
+    "benzaldehyde",
+    "Benzoic aldehyde",
+    "Phenylmethanal",
+    "Benzenecarbonal",
+    "Benzenecarboxaldehyde",
+    "Benzenemethylal",
+    "Benzaldehyde FFC",
+    "Benzene carbaldehyde"
+   ],
+   "pmids_confirmacion": [
+    "12169308"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q425668",
+   "nombre": "Isopropiliden acetona",
+   "nombre_en": "mesityl oxide",
+   "formula": "C6H10O",
+   "cid": 8858,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q425668",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/8858",
+   "sinonimos": [
+    "MESITYL OXIDE",
+    "4-Methylpent-3-en-2-one",
+    "4-Methyl-3-penten-2-one",
+    "Isopropylideneacetone",
+    "Methyl isobutenyl ketone",
+    "3-Penten-2-one, 4-methyl-",
+    "Isobutenyl methyl ketone",
+    "Mesityloxyde"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27104150",
+   "nombre": "L-malic acid",
+   "nombre_en": "L-malic acid",
+   "formula": "C4H6O5",
+   "cid": 222656,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q27104150",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/222656",
+   "sinonimos": [
+    "L-Malic acid",
+    "(2S)-2-Hydroxybutanedioic acid",
+    "(-)-Malic acid",
+    "Malic acid, L-",
+    "(-)-Hydroxysuccinic acid",
+    "S-(-)-Malic acid",
+    "Malic acid L-(-)-form",
+    "Hydroxysuccinnic acid (-)"
+   ],
+   "pmids_confirmacion": [
+    "25667964",
+    "12236688"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27254281",
+   "nombre": "macaene",
+   "nombre_en": "macaene",
+   "formula": "C18H30O3",
+   "cid": 90478988,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q27254281",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/90478988",
+   "sinonimos": [
+    "Macaene",
+    "5-Oxo-6E,8E-octadecadienoic acid",
+    "6,8-Octadecadienoic acid, 5-oxo-, (6E,8E)-",
+    "(6E,8E)-5-oxooctadeca-6,8-dienoic acid",
+    "(6E,8Z)-5-Oxo-6,8-octadecadienoic Acid",
+    "(6E,8E)-5-Oxo-6,8-octadecadienoic acid",
+    "Rabdosia Acid B; Macaene",
+    "5-keto-6E,8E-octadecadienoic acid"
+   ],
+   "pmids_confirmacion": [
+    "33076155",
+    "11754952"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q425161",
+   "nombre": "mesitileno",
+   "nombre_en": "mesitylene",
+   "formula": "C9H12",
+   "cid": 7947,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q425161",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7947",
+   "sinonimos": [
+    "MESITYLENE",
+    "1,3,5-Trimethylbenzene",
+    "sym-Trimethylbenzene",
+    "Trimethylbenzol",
+    "Fleet-X",
+    "3,5-Dimethyltoluene",
+    "Benzene, 1,3,5-trimethyl-",
+    "Symmetrical trimethylbenzene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q3314420",
+   "nombre": "para-xileno",
+   "nombre_en": "p-xylene",
+   "formula": "C8H10",
+   "cid": 7809,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q3314420",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7809",
+   "sinonimos": [
+    "P-XYLENE",
+    "1,4-Dimethylbenzene",
+    "Para-Xylene",
+    "1,4-Xylene",
+    "p-Methyltoluene",
+    "p-Dimethylbenzene",
+    "p-Xylol",
+    "4-Methyltoluene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27114873",
+   "nombre": "trans-β-ionone",
+   "nombre_en": "trans-β-ionone",
+   "formula": "C13H20O",
+   "cid": 638014,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q27114873",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/638014",
+   "sinonimos": [
+    "BETA-IONONE",
+    "(E)-beta-Ionone",
+    "trans-beta-Ionone",
+    "(3E)-4-(2,6,6-trimethylcyclohex-1-en-1-yl)but-3-en-2-one",
+    "(E)-4-(2,6,6-trimethylcyclohexen-1-yl)but-3-en-2-one",
+    "4-(2,6,6-Trimethyl-1-cyclohexenyl)-3-buten-2-one",
+    "A7NRR1HLH6",
+    "(E)-4-(2,6,6-Trimethyl-1-cyclohexen-1-yl)-3-buten-2-one"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q409564",
+   "nombre": "Ácido caprílico",
+   "nombre_en": "caprylic acid",
+   "formula": "C8H16O2",
+   "cid": 379,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q409564",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/379",
+   "sinonimos": [
+    "octanoic acid",
+    "caprylic acid",
+    "n-octanoic acid",
+    "n-caprylic acid",
+    "Octylic acid",
+    "octoic acid",
+    "n-octylic acid",
+    "1-heptanecarboxylic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q190143",
+   "nombre": "ácido málico",
+   "nombre_en": "DL-malic acid",
+   "formula": "C4H6O5",
+   "cid": 20130941,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q190143",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/20130941",
+   "sinonimos": [],
+   "pmids_confirmacion": [
+    "25667964",
+    "12236688"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q415945",
+   "nombre": "Fitol",
+   "nombre_en": "phytol",
+   "formula": "C20H40O",
+   "cid": 5280435,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q415945",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5280435",
+   "sinonimos": [
+    "Phytol",
+    "trans-Phytol",
+    "(E,7R,11R)-3,7,11,15-tetramethylhexadec-2-en-1-ol",
+    "(2E,7R,11R)-3,7,11,15-tetramethyl-2-hexadecen-1-ol",
+    "MZQ4XE15TP",
+    "PHYTOL, (E)-",
+    "3R,7R,11R,15-tetramethyl-2E-hexadecen-1-ol",
+    "2-Hexadecen-1-ol, 3,7,11,15-tetramethyl-, (7R,11R)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q24762827",
+   "nombre": "methyl tetracosanoate",
+   "nombre_en": "methyl tetracosanoate",
+   "formula": "C25H50O2",
+   "cid": 75546,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q24762827",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/75546",
+   "sinonimos": [
+    "Methyl tetracosanoate",
+    "Tetracosanoic acid, methyl ester",
+    "Methyl tetracosanoic acid",
+    "Tetracosanoic Acid Methyl Ester",
+    "Methyl lignocerate",
+    "Lignoceric acid methyl ester",
+    "LIGNOCERICACIDMETHYLESTER",
+    "Tetracosanoic acid-methyl ester"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104253270",
+   "nombre": "myrtenal",
+   "nombre_en": "myrtenal",
+   "formula": "C10H14O",
+   "cid": 61130,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104253270",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/61130",
+   "sinonimos": [
+    "Myrtenal",
+    "(1R)-(-)-Myrtenal",
+    "6,6-Dimethylbicyclo[3.1.1]hept-2-ene-2-carbaldehyde",
+    "Bicyclo[3.1.1]hept-2-ene-2-carboxaldehyde, 6,6-dimethyl-",
+    "D-myrtenal",
+    "(+/-)-MYRTENAL",
+    "(+)-Myrtenal",
+    "(1S)-Myrtenal"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q422613",
+   "nombre": "ácido cáprico",
+   "nombre_en": "capric acid",
+   "formula": "C10H20O2",
+   "cid": 135373094,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q422613",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/135373094",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27285202",
+   "nombre": "(9E,12Z)-linoleic acid",
+   "nombre_en": "(9E,12Z)-linoleic acid",
+   "formula": "C18H32O2",
+   "cid": 5282798,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27285202",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5282798",
+   "sinonimos": [
+    "O1EFF5CCC2",
+    "Linoleic acid, (9E,12Z)-",
+    "TRANS-9-CIS-12-OCTADECADIENOIC ACID",
+    "(9E,12Z)-octadeca-9,12-dienoic acid",
+    "9E,12Z-octadecadienoic acid",
+    "9,12-Octadecadienoic acid, (E,Z)-",
+    "9(Z)?,?12(E)?-?Octadecadienoic Acid",
+    "9,12-Octadecadienoicacid, (9E,12Z)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27286664",
+   "nombre": "elaidolinolenic acid",
+   "nombre_en": "elaidolinolenic acid",
+   "formula": "C18H30O2",
+   "cid": 5282822,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27286664",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5282822",
+   "sinonimos": [
+    "Elaidolinolenic acid",
+    "linolenelaidic acid",
+    "PO45E3L8YU",
+    "9E,12E,15E-octadecatrienoic acid",
+    "(9E,12E,15E)-9,12,15-Octadecatrienoic acid",
+    "(E,E,E)-9,12,15-Octadecatrienoic acid",
+    "9,12,15-Octadecatrienoic acid, (E,E,E)-",
+    "C18:3n-3,6,9"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q63398929",
+   "nombre": "methyl arachidate",
+   "nombre_en": "methyl arachidate",
+   "formula": "C21H42O2",
+   "cid": 14259,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q63398929",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14259",
+   "sinonimos": [
+    "Methyl arachidate",
+    "Methyl icosanoate",
+    "Arachidic acid methyl ester",
+    "Eicosanoic acid, methyl ester",
+    "METHYL EICOSANOATE",
+    "methyl arachate",
+    "arachic acid methyl ester",
+    "N-EICOSANOIC ACID METHYL ESTER"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27282361",
+   "nombre": "methyl elaidolinolenate",
+   "nombre_en": "methyl elaidolinolenate",
+   "formula": "C19H32O2",
+   "cid": 5367462,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27282361",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5367462",
+   "sinonimos": [
+    "Methyl elaidolinolenate",
+    "KP5Q9IL45P",
+    "Elaidolinolenic acid, methyl ester",
+    "Methyl all-trans-9,12,15-octadecatrienoate",
+    "Methyl 9E,12E,15E-octadecatrienoate",
+    "9,12,15-Octadecatrienoic acid, methyl ester, (9E,12E,15E)-",
+    "methyl (9E,12E,15E)-octadeca-9,12,15-trienoate",
+    "Methyl 9,12,15-octadecatrienoate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27137420",
+   "nombre": "methyl linoleate",
+   "nombre_en": "methyl linoleate",
+   "formula": "C19H34O2",
+   "cid": 5284421,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27137420",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5284421",
+   "sinonimos": [
+    "METHYL LINOLEATE",
+    "Linoleic acid methyl ester",
+    "methyl (9Z,12Z)-octadeca-9,12-dienoate",
+    "Methyl octadecadienoate",
+    "Linoleic acid, methyl ester",
+    "Methyl 9-cis,12-cis-octadecadienoate",
+    "9,12-Octadecadienoic acid (Z,Z)-, methyl ester",
+    "Linoleic acid,methyl ester"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27237155",
+   "nombre": "methyl linolenate",
+   "nombre_en": "methyl linolenate",
+   "formula": "C19H32O2",
+   "cid": 5319706,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27237155",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5319706",
+   "sinonimos": [
+    "METHYL LINOLENATE",
+    "methyl (9Z,12Z,15Z)-octadeca-9,12,15-trienoate",
+    "Methyl alpha-linolenate",
+    "Linolenic acid, methyl ester",
+    "alpha-Linolenic acid methyl ester",
+    "Methyl all-cis-9,12,15-octadecatrienoate",
+    "9,12,15-Octadecatrienoic acid, methyl ester, (Z,Z,Z)-",
+    "Methyl cis,cis,cis-octadec-9,12,15-trienoate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27103186",
+   "nombre": "methyl oleate",
+   "nombre_en": "methyl oleate",
+   "formula": "C19H36O2",
+   "cid": 5364509,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27103186",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5364509",
+   "sinonimos": [
+    "METHYL OLEATE",
+    "Oleic acid methyl ester",
+    "Methyl cis-9-octadecenoate",
+    "methyl (Z)-octadec-9-enoate",
+    "Oleic acid, methyl ester",
+    "Methyl (Z)-9-octadecenoate",
+    "Edenor MeTiO5",
+    "Methyl (9Z)-octadec-9-enoate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q16676086",
+   "nombre": "methyl palmitate",
+   "nombre_en": "methyl palmitate",
+   "formula": "C17H34O2",
+   "cid": 8181,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q16676086",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/8181",
+   "sinonimos": [
+    "METHYL PALMITATE",
+    "Methyl hexadecanoate",
+    "Palmitic acid methyl ester",
+    "Hexadecanoic acid, methyl ester",
+    "Methyl n-hexadecanoate",
+    "Palmitic acid, methyl ester",
+    "Uniphat A60",
+    "n-Hexadecanoic acid methyl ester"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27137527",
+   "nombre": "methyl stearate",
+   "nombre_en": "methyl stearate",
+   "formula": "C19H38O2",
+   "cid": 8201,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27137527",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/8201",
+   "sinonimos": [
+    "METHYL STEARATE",
+    "Methyl octadecanoate",
+    "Stearic acid methyl ester",
+    "Methyl n-octadecanoate",
+    "Stearic acid, methyl ester",
+    "n-Octadecanoic acid methyl ester",
+    "8D4NXF3ZH7",
+    "METHYL STEARATE (II)"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27164304",
+   "nombre": "octadeca-9,12,15-trienoic acid",
+   "nombre_en": "octadeca-9,12,15-trienoic acid",
+   "formula": "C18H30O2",
+   "cid": 860,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27164304",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/860",
+   "sinonimos": [
+    "Octadeca-9,12,15-trienoic acid",
+    "Linseed acid",
+    "9,12,15-Octadecatrienoic acid",
+    "alpha-Lnn",
+    "A-Linolenic",
+    "?-Linolenic acid-d5",
+    "|A-Lnn",
+    "A-Linolenic Acid-D5 (solution in methyl acetate)"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27163939",
+   "nombre": "octadeca-9,12-dienoic acid",
+   "nombre_en": "octadeca-9,12-dienoic acid",
+   "formula": "C18H32O2",
+   "cid": 3931,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27163939",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3931",
+   "sinonimos": [
+    "9,12-Octadecadienoic acid",
+    "9,12-Octadecadienoic acid (VAN)",
+    "octadeca-9,12-dienoic acid",
+    "cis-9-cis-12-Octadecadienoic acid",
+    "Cis-octadecyl-2,9-diene",
+    "trans-9,trans-12-Octadecadienoic acid",
+    "Linoleic acid-13C18",
+    "Linoleic acid- 99%"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q256502",
+   "nombre": "Ácido alfa-linolénico",
+   "nombre_en": "alpha-linolenic acid",
+   "formula": "C18H30O2",
+   "cid": 5280934,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q256502",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5280934",
+   "sinonimos": [
+    "linolenic acid",
+    "alpha-Linolenic acid",
+    "(9Z,12Z,15Z)-octadeca-9,12,15-trienoic acid",
+    "(Z,Z,Z)-9,12,15-Octadecatrienoic acid",
+    "cis,cis,cis-9,12,15-Octadecatrienoic acid",
+    "all-cis-9,12,15-Octadecatrienoic acid",
+    "(9,12,15)-linolenic acid",
+    "alpha Linolenic Acid"
+   ],
+   "pmids_confirmacion": [
+    "14656398"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q209685",
+   "nombre": "Ácido esteárico",
+   "nombre_en": "stearic acid",
+   "formula": "C18H36O2",
+   "cid": 139057051,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q209685",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/139057051",
+   "sinonimos": [],
+   "pmids_confirmacion": [
+    "39852155"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q407426",
+   "nombre": "Ácido linoleico",
+   "nombre_en": "linoleic acid",
+   "formula": "C18H32O2",
+   "cid": 5280450,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q407426",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5280450",
+   "sinonimos": [
+    "linoleic acid",
+    "Linolic acid",
+    "(9Z,12Z)-octadeca-9,12-dienoic acid",
+    "Telfairic acid",
+    "cis,cis-Linoleic acid",
+    "9,12-Linoleic acid",
+    "alpha-Linoleic acid",
+    "cis-9,cis-12-Octadecadienoic acid"
+   ],
+   "pmids_confirmacion": [
+    "11754952"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q422627",
+   "nombre": "Ácido láurico",
+   "nombre_en": "lauric acid",
+   "formula": "C12H24O2",
+   "cid": 3893,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q422627",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3893",
+   "sinonimos": [
+    "lauric acid",
+    "DODECANOIC ACID",
+    "n-Dodecanoic acid",
+    "Dodecylic acid",
+    "Vulvic acid",
+    "Laurostearic acid",
+    "Dodecoic acid",
+    "Duodecylic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q422658",
+   "nombre": "Ácido mirístico",
+   "nombre_en": "myristic acid",
+   "formula": "C14H28O2",
+   "cid": 11005,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q422658",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11005",
+   "sinonimos": [
+    "Tetradecanoic acid",
+    "MYRISTIC ACID",
+    "n-Tetradecanoic acid",
+    "n-Tetradecoic acid",
+    "n-Tetradecan-1-oic acid",
+    "Crodacid",
+    "1-Tridecanecarboxylic acid",
+    "Myristinsaeure"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q412366",
+   "nombre": "ácido palmitoleico",
+   "nombre_en": "palmitoleic acid",
+   "formula": "C16H30O2",
+   "cid": 445638,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q412366",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/445638",
+   "sinonimos": [
+    "palmitoleic acid",
+    "(Z)-Hexadec-9-enoic acid",
+    "cis-9-Hexadecenoic acid",
+    "9-cis-Hexadecenoic acid",
+    "zoomaric acid",
+    "Zoomeric acid",
+    "(9Z)-hexadec-9-enoic acid",
+    "cis-Palmitoleic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q209727",
+   "nombre": "ácido palmítico",
+   "nombre_en": "palmitic acid",
+   "formula": "C16H32O2",
+   "cid": 985,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q209727",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/985",
+   "sinonimos": [
+    "palmitic acid",
+    "Hexadecanoic acid",
+    "Cetylic acid",
+    "n-Hexadecanoic acid",
+    "Hexadecylic acid",
+    "Hydrofol",
+    "1-Pentadecanecarboxylic acid",
+    "n-Hexadecoic acid"
+   ],
+   "pmids_confirmacion": [
+    "34136157"
+   ],
+   "verificacion": "Confirmado en papers"
+  }
+ ],
+ "terminos_alternativos": [
+  "Lepidium affine",
+  "Lepidium gelidum",
+  "Lepidium orbignyanum",
+  "Lepidium peruvianum",
+  "Lepidium weddellii"
+ ],
+ "papers": {
+  "total": 341,
+  "consulta": "(\"Lepidium meyenii\"[tiab] OR \"Lepidium meyenii\"[mh] OR \"Lepidium affine\"[tiab] OR \"Lepidium gelidum\"[tiab] OR \"Lepidium orbignyanum\"[tiab] OR \"Lepidium peruvianum\"[tiab] OR \"Lepidium weddellii\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [
+   {
+    "pmid": "37697053",
+    "titulo": "Do \"testosterone boosters\" really increase serum total testosterone? A systematic review.",
+    "autores": [
+     "Morgado A",
+     "Tsampoukas G",
+     "Sokolakis I",
+     "Schoentgen N",
+     "Urkmez A",
+     "Sarikaya S"
+    ],
+    "revista": "International journal of impotence research",
+    "revista_abrev": "Int J Impot Res",
+    "volumen": "36",
+    "numero": "4",
+    "paginas": "348-364",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Systematic Review"
+    ],
+    "mesh": [
+     "Humans",
+     "Male",
+     "Athletes",
+     "Creatine",
+     "Dietary Supplements",
+     "Hypogonadism",
+     "Infertility, Male",
+     "Plant Extracts",
+     "Testosterone",
+     "Tribulus"
+    ],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "Testosterone boosters are heavily marketed on social media and marketplaces to men with claims to significantly increase testosterone. Lax industry regulation has allowed sales of supplements to thrive in the absence of verification of their purported benefits. Our primary objective was to systematically review all data published in the last two decades on testosterone boosters and determine their efficacy. Our outcome of interest was total testosterone increase versus placebo in four different populations: male athletes, men with late-onset hypogonadism infertile men and healthy men. Following search and screening, 52 studies were included in our review, relating to 27 proposed testosterone boosters: 10 studies of cholecalciferol; 5 zinc/magnesium; 4 Tribulus terrestris and creatine; 3 Eurycoma longifolia and Withania somnifera; 2 betaine, D-aspartic acid, Lepidium meyenii and isoflavones; while the remainder were single reports. Our findings indicate that most fail to increase total testosterone. The exceptions were β-hydroxy β-methylbutyrate and betaine, which can be considered effective for male athletes. Eurycoma longifolia, a blend of Punica granatum fruit rind and Theobroma cacao seed extracts (Tesnor™) and purified Shilajit extract (PrimaVie™) can be considered possibly effective for men with late-onset hypogonadism; Eurycoma longifolia and Withania somnifera possibly effective for healthy men; and a non-hormonal aromatase inhibitor (Novadex XT™) possibly effective for male athletes.",
+    "doi": "10.1038/s41443-023-00763-9",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37697053/",
+    "url_doi": "https://doi.org/10.1038/s41443-023-00763-9",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "38440178",
+    "titulo": "Exploring the chemical and pharmacological variability of Lepidium meyenii: a comprehensive review of the effects of maca.",
+    "autores": [
+     "Ulloa Del Carpio N",
+     "Alvarado-Corella D",
+     "Quiñones-Laveriano DM",
+     "Araya-Sibaja A",
+     "Vega-Baudrit J",
+     "Monagas-Juan M",
+     "Navarro-Hoyos M",
+     "Villar-López M"
+    ],
+    "revista": "Frontiers in pharmacology",
+    "revista_abrev": "Front Pharmacol",
+    "volumen": "15",
+    "numero": "",
+    "paginas": "1360422",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Maca (Lepidium meyenii), a biennial herbaceous plant indigenous to the Andes Mountains, has a rich history of traditional use for its purported health benefits. Maca's chemical composition varies due to ecotypes, growth conditions, and post-harvest processing, contributing to its intricate phytochemical profile, including, macamides, macaenes, and glucosinolates, among other components. This review provides an in-depth revision and analysis of Maca's diverse bioactive metabolites, focusing on the pharmacological properties registered in pre-clinical and clinical studies. Maca is generally safe, with rare adverse effects, supported by preclinical studies revealing low toxicity and good human tolerance. Preclinical investigations highlight the benefits attributed to Maca compounds, including neuroprotection, anti-inflammatory properties, immunoregulation, and antioxidant effects. Maca has also shown potential for enhancing fertility, combating fatigue, and exhibiting potential antitumor properties. Maca's versatility extends to metabolic regulation, gastrointestinal health, cardio protection, antihypertensive activity, photoprotection, muscle growth, hepatoprotection, proangiogenic effects, antithrombotic properties, and antiallergic activity. Clinical studies, primarily focused on sexual health, indicate improved sexual desire, erectile function, and subjective wellbeing in men. Maca also shows promise in alleviating menopausal symptoms in women and enhancing physical performance. Further research is essential to uncover the mechanisms and clinical applications of Maca's unique bioactive metabolites, solidifying its place as a subject of growing scientific interest.",
+    "doi": "10.3389/fphar.2024.1360422",
+    "pmcid": "PMC10910417",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38440178/",
+    "url_doi": "https://doi.org/10.3389/fphar.2024.1360422",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910417/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "36758913",
+    "titulo": "Effect of maca (Lepidium meyenii) extract on non-obstructive azoospermia in male mice.",
+    "autores": [
+     "Zhou B",
+     "Chen Y",
+     "Luo H",
+     "Qi J",
+     "Yu B"
+    ],
+    "revista": "Journal of ethnopharmacology",
+    "revista_abrev": "J Ethnopharmacol",
+    "volumen": "307",
+    "numero": "",
+    "paginas": "116228",
+    "anio": 2023,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Mice",
+     "Male",
+     "Animals",
+     "Humans",
+     "Azoospermia",
+     "Plant Extracts",
+     "Lepidium",
+     "Sperm Count",
+     "Seeds"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Maca (Lepidium meyenii) is a medicinal and edible plant that has a long history attention because of its potential to improve fertility and sexual function.\nAIM OF STUDY: In this study, effects of maca on azoospermia were investigated. The effective components of maca were screened.\nMATERIALS AND METHODS: The therapeutic action of maca were evaluated in a busulfan-induced azoospermic model.\nRESULTS: It was found that maca could alleviate the vacuolation of spermatogenic tubules and testicular lesions, promote the recovery of spermatogenic epithelium, inhibit the proliferation of stromal cells, significantly increase the serum testosterone content, and improve the number and quality of sperm. Maca extract was then divided into polysaccharides, oligosaccharides and small molecules fractions for preliminary screening of efficacy. These results showed that there was no significant difference between the maca polysaccharide fraction and maca extract.\nCONCLUSIONS: The results were shown that maca can improve non-obstructive azoospermia, the polysaccharide fraction was the active components.",
+    "doi": "10.1016/j.jep.2023.116228",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36758913/",
+    "url_doi": "https://doi.org/10.1016/j.jep.2023.116228",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "38867934",
+    "titulo": "Lepidium meyenii Walp (Maca)-derived extracellular vesicles ameliorate depression by promoting 5-HT synthesis via the modulation of gut-brain axis.",
+    "autores": [
+     "Hong R",
+     "Luo L",
+     "Wang L",
+     "Hu ZL",
+     "Yin QR",
+     "Li M",
+     "Gu B",
+     "Wang B",
+     "Zhuang T",
+     "Zhang XY",
+     "Zhou Y",
+     "Wang W",
+     "Huang LY",
+     "Gu B",
+     "Qi SH"
+    ],
+    "revista": "iMeta",
+    "revista_abrev": "Imeta",
+    "volumen": "2",
+    "numero": "3",
+    "paginas": "e116",
+    "anio": 2023,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "Depression is a common and debilitating condition for which effective treatments are needed. Lepidium meyenii Walp (Maca) is a plant with potential medicinal effects in treating depression. Recently, there has been growing interest in plant-derived extracellular vesicles (EVs) due to their low toxicity and ability to transport to human cells. Targeting the gut-brain axis, a novel strategy for depression management, may be achieved through the use of Maca-derived EVs (Maca-EVs). In this study, we successfully isolated Maca-EVs using gradient ultracentrifugation and characterized their shape, size, and markers (CD63 and TSG101). The in vivo imaging showed that the Dil-labeled Maca-EVs crossed the brain-blood barrier and accumulated in the brain. The behavioral tests revealed that Maca-EVs dramatically recovered the depression-like behaviors of unpredictable chronic mild stress (UCMS) mice. UCMS mice fecal were characterized by an elevated abundance of g_Enterococcus, g_Lactobacillus, and g_Escherichia_Shigella, which were significantly restored by administration of Maca-EVs. The effects of Maca-EVs on the altered microbial and fecal metabolites in UCMS mice were mapped to biotin, pyrimidine, and amino acid (tyrosine, alanine, aspartate, and glutamate) metabolisms, which were closely associated with the serotonin (5-HT) production. Maca-EVs were able to increase serum monoamine neurotransmitter levels in UCMS mice, with 5-HT showing the most significant changes. We further demonstrated that 5-HT improved the expression of brain-derived neurotrophic factor, a key regulator of neuronal plasticity, and its subsequent activation of TrkB/p-AKT signaling by regulating the GTP-Cdc42/ERK pathway. These findings suggest that Maca-EVs enhance 5-HT release, possibly by modulating the gut-brain axis, to improve depression behavior. Our study sheds light on a novel approach to depression treatment using plant-derived EVs.",
+    "doi": "10.1002/imt2.116",
+    "pmcid": "PMC10989901",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38867934/",
+    "url_doi": "https://doi.org/10.1002/imt2.116",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989901/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "36110519",
+    "titulo": "Maca (Lepidium meyenii Walp.) on semen quality parameters: A systematic review and meta-analysis.",
+    "autores": [
+     "Lee HW",
+     "Lee MS",
+     "Qu F",
+     "Lee JW",
+     "Kim E"
+    ],
+    "revista": "Frontiers in pharmacology",
+    "revista_abrev": "Front Pharmacol",
+    "volumen": "13",
+    "numero": "",
+    "paginas": "934740",
+    "anio": 2022,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Systematic Review",
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "Background: This study aimed to examine the evidence for the effect of Lepidium meyenii Walp. [Brassicaceae] (L. meyenii W.), known as maca, on improving semen quality. Methods: Nine databases were searched for randomized controlled trials (RCTs) that examined the parameters for improvements in semen quality, regardless of the type of L. meyenii W. The risk of bias (ROB) among the studies was evaluated according to the Cochrane ROB tool. Results: Five RCTs met all of the inclusion criteria. Three RCTs showed mixed efficacy of maca in improving semen quality parameters, including sperm concentration and sperm motility, in men experiencing infertility. The meta-analysis also failed to show the efficacy of maca in increasing the sperm concentration compared to the placebo (weighted mean difference, 2.22, 95% confidence interval -2.94 to 7.37, p = 0.4). Two other RCTs also showed mixed effects of maca on several semen quality parameters in healthy men. Conclusion: The evidence from the included studies suggests unclear effects of maca on semen quality parameters in both men experiencing infertility and healthy men. However, the total number of RCTs and the total sample size were too small to draw firm conclusions.",
+    "doi": "10.3389/fphar.2022.934740",
+    "pmcid": "PMC9468664",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36110519/",
+    "url_doi": "https://doi.org/10.3389/fphar.2022.934740",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468664/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "31951246",
+    "titulo": "Medicinal effects of Peruvian maca (Lepidium meyenii): a review.",
+    "autores": [
+     "da Silva Leitão Peres N",
+     "Cabrera Parra Bortoluzzi L",
+     "Medeiros Marques LL",
+     "Formigoni M",
+     "Fuchs RHB",
+     "Droval AA",
+     "Reitz Cardoso FA"
+    ],
+    "revista": "Food & function",
+    "revista_abrev": "Food Funct",
+    "volumen": "11",
+    "numero": "1",
+    "paginas": "83-92",
+    "anio": 2020,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Animals",
+     "Antioxidants",
+     "Humans",
+     "Hypoglycemia",
+     "Lepidium",
+     "Memory",
+     "Plant Extracts",
+     "Plant Roots",
+     "Polysaccharides"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Peruvian maca (Lepidium meyenii) is a root native to the Andean region, cultivated for at least 2000 years. Maca is rich in fiber, a large number of essential amino acids, fatty acids, and other nutrients, including vitamin C, copper, iron, and calcium. Besides these essential nutrients, this root contains bioactive compounds responsible for benefits to the human body, which has caused a considerable increase in its consumption in the last 20 years worldwide. This review documents the Peruvian maca composition and the recent findings regarding the medicinal effects of this root in sexual dysfunction regulation, neuroprotective effects, action in memory enhancement, antidepressant, antioxidant, anti-cancer, and anti-inflammatory activities, and skin protection.",
+    "doi": "10.1039/c9fo02732g",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/31951246/",
+    "url_doi": "https://doi.org/10.1039/c9fo02732g",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "30902313",
+    "titulo": "Chemical composition and health effects of maca (Lepidium meyenii).",
+    "autores": [
+     "Wang S",
+     "Zhu F"
+    ],
+    "revista": "Food chemistry",
+    "revista_abrev": "Food Chem",
+    "volumen": "288",
+    "numero": "",
+    "paginas": "422-443",
+    "anio": 2019,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Animals",
+     "Antioxidants",
+     "Humans",
+     "Lepidium",
+     "Plant Components, Aerial",
+     "Plant Extracts",
+     "Plant Proteins",
+     "Plant Roots",
+     "Protective Agents",
+     "Reproduction"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Maca (Lepidium meyenii Walpers) has emerged as a popular functional plant food due to various claimed health effects. This review details the major (i.e., starch, dietary fiber, and protein) and minor constituents (i.e., minerals, non-starch polysaccharides, polyphenols (flavonolignans), macaenes, macamides, glucosinolates, and alkaloids) of maca (root and aerial parts). Diverse health effects of maca are also summarized. Various bioactivities of maca include enhanced reproductive health, antifatigue, antioxidation, neuroprotection, antimicrobial activity, anticancer, hepatoprotection, immunomodulation, and improving skin health and digestive system's function. Plant genetics, botanical parts, processing, extraction, and experimental protocols represent the major factors affecting the chemical composition, physicochemical attributes, and health effects of maca-based products. However, clinical studies to support the claimed health effects of maca and related mechanisms appear to be lacking. Product innovation and diversification in food and non-food utilization of different parts of maca to maximize the value perceptions are suggested.",
+    "doi": "10.1016/j.foodchem.2019.02.071",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30902313/",
+    "url_doi": "https://doi.org/10.1016/j.foodchem.2019.02.071",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "30151716",
+    "titulo": "Progress on the Chemical Constituents Derived from Glucosinolates in Maca (Lepidium meyenii).",
+    "autores": [
+     "Huang YJ",
+     "Peng XR",
+     "Qiu MH"
+    ],
+    "revista": "Natural products and bioprospecting",
+    "revista_abrev": "Nat Prod Bioprospect",
+    "volumen": "8",
+    "numero": "6",
+    "paginas": "405-412",
+    "anio": 2018,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Maca (Lepidium meyenii Walp.), a famous food supplement, has drawn an unprecedented international interest over the last two decades. It was assumed that glucosinolates, macamides, macaenes, and alkaloids are the main bioactive components of Maca before. Recently, a series of novel thiohydantoins which generally exhibit a variety of activities have been isolated from Maca. This review focuses on the progress on the main bioactive components of Maca and their biosynthetic pathway, which indicates that macamides, thiohydantoins, and some alkaloids may originate from glucosinolates. Interestingly, thiohydantoins from Maca are the first type of thiohydantoin derivatives to be found from a natural source and may contribute to some significant effects of Maca.",
+    "doi": "10.1007/s13659-018-0185-7",
+    "pmcid": "PMC6224809",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30151716/",
+    "url_doi": "https://doi.org/10.1007/s13659-018-0185-7",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6224809/",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Lepidium+meyenii%22%5Btiab%5D+OR+%22Lepidium+meyenii%22%5Bmh%5D+OR+%22Lepidium+affine%22%5Btiab%5D+OR+%22Lepidium+gelidum%22%5Btiab%5D+OR+%22Lepidium+orbignyanum%22%5Btiab%5D+OR+%22Lepidium+peruvianum%22%5Btiab%5D+OR+%22Lepidium+weddellii%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "papers_recientes": 231,
+ "corpus_total": 299,
+ "papers_por_anio": {
+  "2001": 3,
+  "2002": 5,
+  "2003": 5,
+  "2004": 2,
+  "2005": 6,
+  "2006": 10,
+  "2007": 5,
+  "2008": 3,
+  "2009": 3,
+  "2010": 3,
+  "2011": 5,
+  "2012": 4,
+  "2013": 4,
+  "2014": 6,
+  "2015": 9,
+  "2016": 13,
+  "2017": 19,
+  "2018": 23,
+  "2019": 19,
+  "2020": 18,
+  "2021": 36,
+  "2022": 24,
+  "2023": 19,
+  "2024": 26,
+  "2025": 18,
+  "2026": 11
+ },
+ "ia_modelo_real": "gemini-3.6-flash",
+ "ia_avisos": [],
+ "sin_evidencia": false,
+ "principio": {
+  "nombre": "macamida 1",
+  "nombre_ingles": "macamide 1",
+  "motivo": "Es una amida lipídica única y característica de *Lepidium meyenii*, identificada en múltiples revisiones como uno de los metabolitos secundarios clave responsables de sus propiedades biológicas.",
+  "pmids": [
+   "36844627",
+   "30481640",
+   "39144202",
+   "11754952",
+   "30424008",
+   "37241805",
+   "16315492",
+   "31163647"
+  ],
+  "cid": 11198769,
+  "en_lotus": true,
+  "verificacion": "Confirmado en papers",
+  "pubchem": {
+   "cid": 11198769,
+   "nombre": "N-(Phenylmethyl)hexadecanamide",
+   "formula": "C23H39NO",
+   "peso_molecular": 345.6,
+   "masa_exacta": 345.303164868,
+   "xlogp": 8.4,
+   "tpsa": 29.1,
+   "donadores_h": 1,
+   "aceptores_h": 1,
+   "enlaces_rotables": 16,
+   "iupac": "N-benzylhexadecanamide",
+   "smiles": "CCCCCCCCCCCCCCCC(=O)NCC1=CC=CC=C1",
+   "smiles_conectividad": "CCCCCCCCCCCCCCCC(=O)NCC1=CC=CC=C1",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/11198769",
+   "imagen_2d": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/11198769/PNG?image_size=500x500",
+   "lipinski": {
+    "cumple": true,
+    "violaciones": 1,
+    "detalle": [
+     {
+      "regla": "Peso molecular ≤ 500 g/mol",
+      "valor": 345.6,
+      "cumple": true
+     },
+     {
+      "regla": "XLogP ≤ 5",
+      "valor": 8.4,
+      "cumple": false
+     },
+     {
+      "regla": "Donadores de H ≤ 5",
+      "valor": 1,
+      "cumple": true
+     },
+     {
+      "regla": "Aceptores de H ≤ 10",
+      "valor": 1,
+      "cumple": true
+     }
+    ]
+   }
+  },
+  "sdf_3d": null
+ },
+ "resumenes_es": {
+  "37697053": "Revisión sistemática que evaluó la eficacia de 27 productos propuestos como potenciadores de testosterona. Los resultados indicaron que la gran mayoría de los suplementos evaluados, incluyendo *Lepidium meyenii*, no aumentan la testosterona sérica total en humanos en comparación con el placebo.",
+  "38440178": "Revisión narrativa sobre la variabilidad química y farmacológica de *Lepidium meyenii*. Revisa la literatura preclínica y clínica destacando efectos neuroprotectores, antioxidantes, antiinflamatorios y de mejora subjetiva del deseo sexual, señalando una baja toxicidad y buena tolerancia.",
+  "36758913": "Estudio in vivo en ratones con azoospermia no obstructiva inducida por busulfano. La administración del extracto de *Lepidium meyenii* y su fracción de polisacáridos atenuó las lesiones testiculares, promovió la recuperación del epitelio espermatogénico e incrementó el conteo espermático.",
+  "38867934": "Estudio experimental que aisló vesículas extracelulares de *Lepidium meyenii* para evaluar su efecto en un modelo murino de depresión. Las vesículas atravesaron la barrera hematoencefálica, restauraron la microbiota intestinal alterada e incrementaron la producción de serotonina.",
+  "36110519": "Revisión sistemática y metaanálisis de cinco ensayos controlados aleatorizados sobre la calidad del semen tras la ingesta de *Lepidium meyenii*. El metaanálisis no encontró diferencias significativas en la concentración ni en la motilidad espermática al comparar la maca con el placebo.",
+  "31951246": "Revisión de la composición nutricional y bioactiva de *Lepidium meyenii*. Resume las investigaciones recientes sobre sus aplicaciones reportadas en disfunción sexual, neuroprotección, memoria, actividad antidepresiva, antioxidante y fotoprotectora.",
+  "30902313": "Revisión narrativa sobre los componentes mayores y menores de la raíz y partes aéreas de *Lepidium meyenii*. Describe sus propiedades biológicas potenciales como inmunomodulación, antifatiga y salud reproductiva, remarcando la necesidad de más evidencia clínica.",
+  "30151716": "Revisión enfocada en los metabolitos derivados de glucosinolatos, macamidas y tiohidantoínas aisladas de *Lepidium meyenii*. Describe sus rutas biosintéticas y resalta a las tiohidantoínas como compuestos naturales novedosos con potencial bioactivo."
+ },
+ "kpi": {
+  "papers": 341,
+  "mejor_nivel": "Alta",
+  "compuestos": 99,
+  "compuestos_confirmados": 30,
+  "registros_peru": 355,
+  "altitud": "107–4 670 m"
+ },
+ "enlaces_extra": {
+  "google_academico": "https://scholar.google.com/scholar?q=%22Lepidium+meyenii%22",
+  "scielo": "https://search.scielo.org/?q=Lepidium+meyenii&lang=es",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Lepidium+meyenii%22%5Btiab%5D+OR+%22Lepidium+meyenii%22%5Bmh%5D+OR+%22Lepidium+affine%22%5Btiab%5D+OR+%22Lepidium+gelidum%22%5Btiab%5D+OR+%22Lepidium+orbignyanum%22%5Btiab%5D+OR+%22Lepidium+peruvianum%22%5Btiab%5D+OR+%22Lepidium+weddellii%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "en_cache": true
+}

@@ -1,0 +1,335 @@
+{
+ "enfermedad": {
+  "codigo": "13.2",
+  "nombre": "Ácido úrico",
+  "clave": "acido_urico",
+  "consulta_pubmed": "(hyperuricemia[tiab] OR gout[tiab] OR \"uric acid\"[tiab] OR \"xanthine oxidase\"[tiab])",
+  "senales_alarma": []
+ },
+ "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
+ "errores": {},
+ "generado": "2026-12-10T21:50",
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen": "A partir de la literatura científica disponible sobre plantas peruanas y su relación con biomarcadores como el ácido úrico, existen investigaciones preliminares que abordan extractos botánicos de la región amazónica y andina. Entre los estudios registrados, destacan los trabajos sobre *Solanum sessiliflorum* (cubiu) en modelos animales que han evaluado parámetros plasmáticos incluyendo el ácido úrico, y *Tynanthus panurensis*, cuya corteza ha mostrado capacidad para reducir la síntesis de ácido úrico y la peroxidación lipídica en ensayos *in vitro*, además de propiedades antiinflamatorias en roedores.",
+  "ranking": [
+   {
+    "planta": "Tynanthus panurensis",
+    "justificacion": "Demuestra efectos en la reducción de la síntesis de ácido úrico mediante ensayos *in vitro*, respaldado por un estudio en modelo animal que evalúa su actividad antioxidante y antiinflamatoria.",
+    "pmids": [
+     "21488753"
+    ]
+   },
+   {
+    "planta": "Solanum sessiliflorum",
+    "justificacion": "Cuenta con evaluación toxicológica y análisis bioquímico en plasma de roedores que incluye la medición de niveles de ácido úrico tras la administración oral del extracto.",
+    "pmids": [
+     "35310021"
+    ]
+   }
+  ],
+  "plan_accion": [
+   {
+    "paso": 1,
+    "accion": "Evaluación médica: acudir a un profesional de salud para el diagnóstico.",
+    "pmids": []
+   },
+   {
+    "paso": 2,
+    "accion": "Revisar los factores dietéticos y metabólicos asociados con la elevación del ácido úrico bajo supervisión clínica.",
+    "pmids": [
+     "35310021"
+    ]
+   },
+   {
+    "paso": 3,
+    "accion": "Considerar el conocimiento etnobotánico actual únicamente como objeto de investigación farmacológica en desarrollo, sin reemplazar los tratamientos convencionales.",
+    "pmids": [
+     "21488753"
+    ]
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "Los estudios actuales sobre los extractos de plantas amazónicas en relación con el metabolismo del ácido úrico se han realizado principalmente en modelos animales (*Solanum sessiliflorum*, *Tynanthus panurensis*), por lo que faltan ensayos clínicos en humanos que confirmen eficacia y seguridad.",
+    "pmids": [
+     "35310021",
+     "21488753"
+    ]
+   }
+  ]
+ },
+ "ia_descartadas": [],
+ "ranking": [],
+ "otras": {
+  "total": 6,
+  "consulta": "(hyperuricemia[tiab] OR gout[tiab] OR \"uric acid\"[tiab] OR \"xanthine oxidase\"[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+  "articulos": [
+   {
+    "pmid": "35310021",
+    "titulo": "Toxicity, Anti-Inflammatory, and Antioxidant Activities of Cubiu (Solanum sessiliflorum) and Its Interaction with Magnetic Field in the Skin Wound Healing.",
+    "autores": [
+     "Franco Dalenogare J",
+     "de Souza Vencato M",
+     "Franciele Feyh Dos Santos Montagner G",
+     "Duarte T",
+     "Maria Medeiros Frescura Duarte M",
+     "Camponogara C",
+     "Marchesan Oliveira S",
+     "Leite da Veiga M",
+     "de Ugalde Marques da Rocha MI",
+     "Pavanato MA",
+     "de Freitas Bauermann L"
+    ],
+    "revista": "Evidence-based complementary and alternative medicine : eCAM",
+    "revista_abrev": "Evid Based Complement Alternat Med",
+    "volumen": "2022",
+    "numero": "",
+    "paginas": "7562569",
+    "anio": 2022,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "Cubiu, an Amazonian fruit, is widely used as food and popular treatment for pathologies that present an inflammatory pattern, such as skin wound healing. However, there is still no confirmation in the scientific literature about the safety profile, as well as the anti-inflammatory, antioxidant, and healing actions of cubiu. This study is divided into two experimental protocols using Wistar rats. Thus, the first objective (protocol 1) of this study was to evaluate the toxicity of an oral administration of cubiu extract at different doses for 28 days. The macroscopic and microscopic analyses of the liver and kidney were performed, and the following analysis was determined in plasma: glutamic oxaloacetic transaminase, glutamic pyruvic transaminase, gamma-glutamyl transpeptidase, glucose, triglycerides, total cholesterol, urea, creatinine, and uric acid. After, we conducted the second protocol aimed to establish the potential antioxidant and anti-inflammatory capacity of cubiu and its interaction with magnetic field in skin wound healing. On days 3, 7, and 14 of treatment, skin and blood samples were collected and analyzed: the oxidative stress biomarkers (reactive substances to thiobarbituric acid, nonprotein thiols, superoxide dismutase, catalase, and glutathione S-transferase), myeloperoxidase enzymatic activity, and cytokines levels (interleukin 1, interleukin 6, interleukin 10, and tumor necrosis factor-alpha). The cubiu has shown to be safe and nontoxic. Both cubiu and magnetic field promoted decreased levels of proinflammatory and prooxidant biomarkers (interleukin 1, interleukin 6, tumor necrosis factor-alpha, and reactive substances to thiobarbituric acid), as well as increased levels of anti-inflammatory and antioxidant biomarkers (interleukin 10, nonprotein thiols, and superoxide dismutase), with greater potential when treatments are used in association. Thus, cubiu promotes antioxidant and anti-inflammatory action in skin wound healing, while also improving results of the conventional treatment for skin healing (magnetic field) when used in association.",
+    "doi": "10.1155/2022/7562569",
+    "pmcid": "PMC8930208",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35310021/",
+    "url_doi": "https://doi.org/10.1155/2022/7562569",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8930208/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "33117182",
+    "titulo": "\"Tobacco Is the Chief Medicinal Plant in My Work\": Therapeutic Uses of Tobacco in Peruvian Amazonian Medicine Exemplified by the Work of a Maestro Tabaquero.",
+    "autores": [
+     "Berlowitz I",
+     "Torres EG",
+     "Walt H",
+     "Wolf U",
+     "Maake C",
+     "Martin-Soelch C"
+    ],
+    "revista": "Frontiers in pharmacology",
+    "revista_abrev": "Front Pharmacol",
+    "volumen": "11",
+    "numero": "",
+    "paginas": "594591",
+    "anio": 2020,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "INTRODUCTION: Harmful usage of tobacco is a public health problem of global concern and, in many countries, the main risk factor for non-communicable diseases. Yet, in the Peruvian Amazon, the geographical region believed to be tobacco's historical birthplace, this plant is associated with a strikingly different usage and repute: Tobacco (especially Nicotiana rustica L.) in this area is described as a potent medicinal plant, used topically or via ingestion to treat a variety of health conditions. The goal of this transdisciplinary field study was to investigate clinical applications of the tobacco plant as per Amazonian medicine exemplified in the practice of a reputed Maestro Tabaquero, an Amazonian traditional healer whose medical specialization focuses on tobacco-based treatments.\nMETHODS: Using a transdisciplinary clinical approach, we conducted in-depth interviews with the tabaquero applying the systematizing expert interview method, in order to map modes of preparation and administration, indications, contraindications, effects, risks, adverse effects, and systemic aspects of tobacco-based remedies.\nRESULTS: The informant's descriptions revealed refined knowledge on this plant's therapeutic properties and scope, safety profile, and application techniques. The main indications mentioned included \"problems of the mind,\" of the respiratory system, parasitic illnesses (intestinal/skin), gout, and Amazonian epistemic conditions described as spiritual-energetic in nature. A liquid remedy taken orally was his most commonly used preparation, with acute/sub-acute effects involving a pronounced psychoactive component (altered state of consciousness) and physiological response (emesis, nausea). A skilled tabaquero that knows how to dose, administer, and intervene in case of adverse effects was considered imperative for safe treatment delivery.\nCONCLUSIONS: To our knowledge, this is the first study employing a transdisciplinary clinical approach to examine therapeutic applications of tobacco by an Amazonian tabaquero. Our findings significantly contribute to the growing research literature on Amazonian medicine and emergent psychedelic-assisted therapies and could, in the long-term, open new treatment avenues in several domains. Forthcoming studies should assess toxicity/safety and clinical outcomes of patients receiving Amazonian tobacco-based treatment.",
+    "doi": "10.3389/fphar.2020.594591",
+    "pmcid": "PMC7576958",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33117182/",
+    "url_doi": "https://doi.org/10.3389/fphar.2020.594591",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7576958/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "30477081",
+    "titulo": "On the Possible Chemical Justification of the Ethnobotanical Use of Hyptis obtusiflora in Amazonian Ecuador.",
+    "autores": [
+     "Luzuriaga-Quichimbo CX",
+     "Blanco-Salas J",
+     "Cerón-Martínez CE",
+     "Stanković MS",
+     "Ruiz-Téllez T"
+    ],
+    "revista": "Plants (Basel, Switzerland)",
+    "revista_abrev": "Plants (Basel)",
+    "volumen": "7",
+    "numero": "4",
+    "paginas": "",
+    "anio": 2018,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "In rural areas of Latin America, Hyptis infusions are very popular. Hyptis obtusiflora extends from Mexico throughout Central America to Bolivia and Peru. It has added value in Ecuador where it has been used by different ethnic groups. We aimed to learn about the traditional knowledge of ancient Kichwa cultures about this plant, and to contrast this knowledge with the published information organized in occidental databases. We proposed to use traditional knowledge as a source of innovation for social development. Our specific objectives were to catalogue the uses of H. obtusiflora in the community, to prospect on the bibliography on a possible chemical justification for its medicinal use, to propose new products for development, and to give arguments for biodiversity conservation. An ethnobotanical survey was made and a Prisma 2009 Flow Diagram was then followed for scientific validation. We rescued data that are novel contributions for the ethnobotany at the national level. The catalogued main activity of anti-inflammation can be related to the terpene composition and the inhibition of xanthine oxidase. This opens the possibility of researching the extract of this plant as an alternative to allopurinol or uricosuric drugs. This is a concrete example of an argument for biodiversity conservation.",
+    "doi": "10.3390/plants7040104",
+    "pmcid": "PMC6313881",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30477081/",
+    "url_doi": "https://doi.org/10.3390/plants7040104",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6313881/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "26457985",
+    "titulo": "Antioxidant Effects of Herbal Tea Leaves from Yacon (Smallanthus sonchifolius) on Multiple Free Radical and Reducing Power Assays, Especially on Different Superoxide Anion Radical Generation Systems.",
+    "autores": [
+     "Sugahara S",
+     "Ueda Y",
+     "Fukuhara K",
+     "Kamamuta Y",
+     "Matsuda Y",
+     "Murata T",
+     "Kuroda Y",
+     "Kabata K",
+     "Ono M",
+     "Igoshi K",
+     "Yasuda S"
+    ],
+    "revista": "Journal of food science",
+    "revista_abrev": "J Food Sci",
+    "volumen": "80",
+    "numero": "11",
+    "paginas": "C2420-9",
+    "anio": 2015,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Antioxidants",
+     "Asteraceae",
+     "Benzhydryl Compounds",
+     "Benzothiazoles",
+     "Biphenyl Compounds",
+     "Chlorpromazine",
+     "Free Radicals",
+     "Humans",
+     "Phenols",
+     "Picrates",
+     "Plant Extracts",
+     "Plant Leaves",
+     "Sulfonic Acids",
+     "Superoxides",
+     "Teas, Herbal"
+    ],
+    "tipo_estudio": "Estudio en humanos",
+    "nivel_evidencia": "Media",
+    "resumen": "UNLABELLED: Yacon (Smallanthus sonchifolius), a native Andean plant, has been cultivated as a crop and locally used as a traditional folk medicine for the people suffering from diabetes and digestive/renal disorders. However, the medicinal properties of this plant and its processed foods have not been completely established. This study investigates the potent antioxidative effects of herbal tea leaves from yacon in different free radical models and a ferric reducing model. A hot-water extract exhibited the highest yield of total polyphenol and scavenging effect on 1,1-diphenyl-2-picryl hydrazyl (DPPH) radical among four extracts prepared with hot water, methanol, ethanol, and ethylacetate. In addition, a higher reducing power of the hot-water extract was similarly demonstrated among these extracts. Varying concentrations of the hot-water extract resulted in different scavenging activities in four synthetic free radical models: DPPH radical (EC50 28.1 μg/mL), 2,2'-azinobis(3-ethylbenzothiazoline-6-sulfonic acid) cation radical (EC50 23.7 μg/mL), galvinoxyl radical (EC50 3.06 μg/mL), and chlorpromazine cation radical (EC50 475 μg/mL). The yacon tea-leaf extract further demonstrated superoxide anion (O2(-)) radical scavenging effects in the phenazine methosulfate-NADH-nitroblue tetrazolium (EC50 64.5 μg/mL) and xanthine oxidase assay systems (EC50 20.7 μg/mL). Subsequently, incubating human neutrophilic cells in the presence of the tea-leaf extract could suppress the cellular O2(-) radical generation (IC50 65.7 μg/mL) in a phorbol 12-myristate 13-acetate-activated cell model. These results support yacon tea leaves may be a good source of natural antioxidants for preventing O2(-) radical-mediated disorders.\nPRACTICAL APPLICATION: Yacon has been considered to be a potent alternative food source for patients who require a dietary cure in regional area, while the leaf part has been provided and consumed as an herbal tea in local markets. We demonstrated here potent antioxidative effects of the tea leaves from yacon in different free radical assays, reducing power assay, and cellular superoxide anion radical generation assay. Results support yacon tea leaves may be a good source of natural antioxidants for preventing O2(-) radical-mediated disorders.",
+    "doi": "10.1111/1750-3841.13092",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/26457985/",
+    "url_doi": "https://doi.org/10.1111/1750-3841.13092",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "21488753",
+    "titulo": "Bioactive properties of Tynanthus panurensis (Bureau) Sanwith bark extract, the Amazonian \"clavo huasca\".",
+    "autores": [
+     "Morales L",
+     "Acero N",
+     "Galán A",
+     "Perez-García C",
+     "Alguacil LF",
+     "Muñoz-Mingarro D"
+    ],
+    "revista": "Journal of medicinal food",
+    "revista_abrev": "J Med Food",
+    "volumen": "14",
+    "numero": "9",
+    "paginas": "939-43",
+    "anio": 2011,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Animals",
+     "Anti-Inflammatory Agents, Non-Steroidal",
+     "Antioxidants",
+     "Bignoniaceae",
+     "Edema",
+     "Enzyme Inhibitors",
+     "HL-60 Cells",
+     "Humans",
+     "Lipid Peroxidation",
+     "Liver",
+     "Medicine, Traditional",
+     "Plant Bark",
+     "Plant Extracts",
+     "Random Allocation",
+     "Rats",
+     "Rats, Sprague-Dawley",
+     "Rats, Wistar",
+     "South America",
+     "Tumor Necrosis Factor-alpha",
+     "Xanthine Oxidase"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "Tynanthus panurensis (Bureau) Sanwith (Bignoniaceae) is a liana vine used in traditional Amazonian medicine as a tonic and energizer as well as a treatment for rheumatism. These traditional indications prompted this study of the antioxidant and anti-inflammatory activities of T. panurensis bark extract (ETP). Phytochemical analysis of ETP showed the presence of saponins and a high concentration of phenols and flavonoids. A battery of in vitro tests revealed that the extract has free radical-scavenging antioxidant properties and reduces microsomal lipid peroxidation, uric acid synthesis, and tumor necrosis factor-α production. The anti-inflammatory properties of ETP were further confirmed in vivo in a rat carrageenan edema model, in which the extract exhibited a potent activity. These results support the idea that T. panurensis bark extract could be beneficial for treating inflammation and are in agreement with one of the main traditional uses of this plant.",
+    "doi": "10.1089/jmf.2010.0171",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/21488753/",
+    "url_doi": "https://doi.org/10.1089/jmf.2010.0171",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "14619457",
+    "titulo": "Bioassay screening of Amazonian plants.",
+    "autores": [
+     "Guerrero RO",
+     "Rivera SM",
+     "Rivera S",
+     "Sueiro LA"
+    ],
+    "revista": "Puerto Rico health sciences journal",
+    "revista_abrev": "P R Health Sci J",
+    "volumen": "22",
+    "numero": "3",
+    "paginas": "291-7",
+    "anio": 2003,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Animals",
+     "Artemia",
+     "Biological Assay",
+     "Biphenyl Compounds",
+     "Colorimetry",
+     "Drug Evaluation, Preclinical",
+     "Ecuador",
+     "Enzyme Inhibitors",
+     "Free Radical Scavengers",
+     "Gram-Negative Bacteria",
+     "Gram-Positive Bacteria",
+     "Hydrazines",
+     "Microbial Sensitivity Tests",
+     "Oxidation-Reduction",
+     "Picrates",
+     "Plant Extracts",
+     "Plants, Medicinal",
+     "Xanthine Oxidase",
+     "beta-Glucosidase"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "OBJECTIVE: The purpose of this study was to evaluate several biological activities of thirty plant extracts collected in the North West Amazon (Ecuador). Some of these plants are being used for their reputed medicinal properties by the natives of this region.\nMETHODS: Five in vitro bioassays were used to screen the plant material. 1. The brine shrimp lethality examination (BSLT) in microplate is a general test that seems capable of detecting a broad spectrum of bioactivity present in crude plant extracts. 2. Free radical scavenging properties were studied in a colorimetric assay using 2,2-diphenyl-1-picrylhydrazyl (DPPH). 3. The beta-glucosidase inhibition test is thought to be a method for the evaluation of anti-AIDS, anti-diabetic or anti-obesity compounds. 4. The xanthine oxidase inhibition assay is used to identify potential anti-gout agents. 5. The antibacterial activity that is being used to isolate and identify antibiotic drugs.\nRESULTS: In the BSLT, we found that Piscidia carthagenensis demonstrated very good activity with a LC50: 21.81 micrograms/mL. It is considered that plant extracts with low LC50 values may contain metabolites with cytotoxic, antifungal, insecticidal or pesticide activities. In the antioxidant activity bioassay, several plant extracts were confirmed to have excellent free radical scavenging properties. Rhus juglandifolia and Clusia venusta leaves exhibited an ED50: 3.12 micrograms/mL and 3.61 micrograms/mL, respectively. Piper reticulatum (84%), Inga heteroptera (77%), Clusia venusta (70.9%), and Rhus juglandifolia (70.5%) showed fairly good inhibition activity for beta-glucosidase. On the other hand, none of the plant extracts was capable of inhibiting xanthine oxidase. Finally, the Gram-positive microorganisms Staphylococcus aureus and Corynebacterium diphteriae were found to be sensitive to the majority of the plant extracts, whereas the Gram-negative bacteria Escherichia coli, Pseudomonas aeruginosa, Proteus vulgaris, and Salmonella typhi were proved to be resistant toward the plant extracts.\nCONCLUSIONS: It is important to continue investigating our plant kingdom, especially the world tropical reserves as an alternative for finding new or better drugs. It should be essential to follow-up this type of investigation to isolate and elucidate the active principles of the bio-positive plants.",
+    "doi": "",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/14619457/",
+    "url_doi": "",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28hyperuricemia%5Btiab%5D+OR+gout%5Btiab%5D+OR+%22uric+acid%22%5Btiab%5D+OR+%22xanthine+oxidase%22%5Btiab%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+ },
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 429"
+ ],
+ "en_cache": true
+}

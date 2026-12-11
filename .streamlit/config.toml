@@ -1,0 +1,35 @@
+# Tema profesional (sección 4.1 del plan). Apariencia fija en modo claro.
+[theme]
+base = "light"
+primaryColor = "#0E6E6E"            # petróleo: botones, enlaces, elementos activos
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6F8" # paneles
+textColor = "#1B2A36"
+linkColor = "#0E6E6E"
+borderColor = "#D5DCE2"
+baseRadius = "small"
+
+# Tipografía: IBM Plex Sans (interfaz) e IBM Plex Mono (fórmulas, SMILES, PMID, CID)
+font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
+headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@600;700&display=swap"
+codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+headingFontWeights = [700, 600, 600, 600, 600, 600]
+metricValueFontSize = "1.4rem"
+metricValueFontWeight = 600
+
+# Colores semánticos: niveles de evidencia (Alta verde, Media ámbar, Baja gris)
+greenColor = "#2E7D32"
+orangeColor = "#B26A00"
+grayColor = "#6B7785"
+blueColor = "#0F2A3D"
+
+# Gráficos y tablas
+chartCategoricalColors = ["#0E6E6E", "#0F2A3D", "#B26A00", "#2E7D32", "#6B7785", "#5B8FA8", "#8C5A3C"]
+dataframeHeaderBackgroundColor = "#0F2A3D"
+dataframeHeaderTextColor = "#FFFFFF"
+
+[client]
+toolbarMode = "minimal"   # oculta el menú de desarrollador y el botón de deploy
+
+[browser]
+gatherUsageStats = false

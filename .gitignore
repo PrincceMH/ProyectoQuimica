@@ -1,0 +1,16 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.streamlit/secrets.toml
+salidas/
+
+.env.*
+!.env.example
+venv/
+.venv/
+
+node_modules/
+dist/
+build/

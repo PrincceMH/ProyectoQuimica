@@ -1,0 +1,331 @@
+{
+ "enfermedad": {
+  "codigo": "13.4",
+  "nombre": "Alergias",
+  "clave": "alergias",
+  "consulta_pubmed": "(allergy[tiab] OR allergic[tiab] OR antiallergic[tiab] OR \"anti-allergic\"[tiab])",
+  "senales_alarma": []
+ },
+ "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
+ "errores": {},
+ "generado": "2026-12-10T21:50",
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen": "En el contexto de las alergias, diversas revisiones y estudios preclínicos evalúan el potencial de especies vegetales peruanas como *Lepidium meyenii* y *Carapa guianensis*. La evidencia disponible comprende estudios *in vitro*, modelos en animales y revisiones narrativas que documentan efectos antiinflamatorios, inmunorreguladores y antialérgicos de sus metabolitos secundarios.",
+  "ranking": [
+   {
+    "planta": "*Carapa guianensis*",
+    "justificacion": "Estudios en animales (*in vivo*) documentan una alta actividad antialérgica y antiinflamatoria al inhibir mediadores inflamatorios y reducir la presencia de linfocitos T, eosinófilos y mastocitos.",
+    "pmids": [
+     "37020602"
+    ]
+   },
+   {
+    "planta": "*Lepidium meyenii*",
+    "justificacion": "Cuenta con revisiones narrativas y ensayos *in vitro* o *in silico* que respaldan propiedades de inmunorregulación, efectos antiinflamatorios y actividad antialérgica mediante la inhibición de la liberación de β-hexosaminidasa.",
+    "pmids": [
+     "38440178",
+     "34590863"
+    ]
+   },
+   {
+    "planta": "*Schinus* sp.",
+    "justificacion": "Las investigaciones de género recopilan diversos metabolitos secundarios con potencial farmacológico general, aunque sin datos clínicos específicos para alergias en la literatura analizada.",
+    "pmids": [
+     "34886735"
+    ]
+   }
+  ],
+  "plan_accion": [
+   {
+    "paso": 1,
+    "accion": "Evaluación médica: acudir a un profesional de salud para el diagnóstico.",
+    "pmids": []
+   },
+   {
+    "paso": 2,
+    "accion": "Identificar y evitar los alérgenos desencadenantes conocidos en el entorno diario para prevenir reacciones de hipersensibilidad.",
+    "pmids": [
+     "33075139"
+    ]
+   },
+   {
+    "paso": 3,
+    "accion": "Considerar el estudio de compuestos bioactivos de plantas con respaldo preclínico, como los limonoides de *Carapa guianensis* y los metabolitos de *Lepidium meyenii*, como base para futuras investigaciones complementarias.",
+    "pmids": [
+     "38440178",
+     "37020602"
+    ]
+   },
+   {
+    "paso": 4,
+    "accion": "Monitorear posibles reacciones cutáneas o de fotoalergia al utilizar extractos herbales en la piel o cosméticos.",
+    "pmids": [
+     "34198300"
+    ]
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "Los extractos herbales aplicados en la piel pueden presentar riesgos de fotoalergia o dermatitis de contacto, por lo que se debe evaluar su seguridad y concentración antes de su uso.",
+    "pmids": [
+     "34198300",
+     "33075139"
+    ]
+   }
+  ]
+ },
+ "ia_descartadas": [],
+ "ranking": [],
+ "otras": {
+  "total": 23,
+  "consulta": "(allergy[tiab] OR allergic[tiab] OR antiallergic[tiab] OR \"anti-allergic\"[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+  "articulos": [
+   {
+    "pmid": "38440178",
+    "titulo": "Exploring the chemical and pharmacological variability of Lepidium meyenii: a comprehensive review of the effects of maca.",
+    "autores": [
+     "Ulloa Del Carpio N",
+     "Alvarado-Corella D",
+     "Quiñones-Laveriano DM",
+     "Araya-Sibaja A",
+     "Vega-Baudrit J",
+     "Monagas-Juan M",
+     "Navarro-Hoyos M",
+     "Villar-López M"
+    ],
+    "revista": "Frontiers in pharmacology",
+    "revista_abrev": "Front Pharmacol",
+    "volumen": "15",
+    "numero": "",
+    "paginas": "1360422",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Maca (Lepidium meyenii), a biennial herbaceous plant indigenous to the Andes Mountains, has a rich history of traditional use for its purported health benefits. Maca's chemical composition varies due to ecotypes, growth conditions, and post-harvest processing, contributing to its intricate phytochemical profile, including, macamides, macaenes, and glucosinolates, among other components. This review provides an in-depth revision and analysis of Maca's diverse bioactive metabolites, focusing on the pharmacological properties registered in pre-clinical and clinical studies. Maca is generally safe, with rare adverse effects, supported by preclinical studies revealing low toxicity and good human tolerance. Preclinical investigations highlight the benefits attributed to Maca compounds, including neuroprotection, anti-inflammatory properties, immunoregulation, and antioxidant effects. Maca has also shown potential for enhancing fertility, combating fatigue, and exhibiting potential antitumor properties. Maca's versatility extends to metabolic regulation, gastrointestinal health, cardio protection, antihypertensive activity, photoprotection, muscle growth, hepatoprotection, proangiogenic effects, antithrombotic properties, and antiallergic activity. Clinical studies, primarily focused on sexual health, indicate improved sexual desire, erectile function, and subjective wellbeing in men. Maca also shows promise in alleviating menopausal symptoms in women and enhancing physical performance. Further research is essential to uncover the mechanisms and clinical applications of Maca's unique bioactive metabolites, solidifying its place as a subject of growing scientific interest.",
+    "doi": "10.3389/fphar.2024.1360422",
+    "pmcid": "PMC10910417",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38440178/",
+    "url_doi": "https://doi.org/10.3389/fphar.2024.1360422",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910417/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "37020602",
+    "titulo": "Bioactive limonoids from Carapa guianensis seeds oil and the sustainable use of its by-products.",
+    "autores": [
+     "Pereira da Silva V",
+     "de Carvalho Brito L",
+     "Mesquita Marques A",
+     "da Cunha Camillo F",
+     "Raquel Figueiredo M"
+    ],
+    "revista": "Current research in toxicology",
+    "revista_abrev": "Curr Res Toxicol",
+    "volumen": "4",
+    "numero": "",
+    "paginas": "100104",
+    "anio": 2023,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Carapa guianensis (Andiroba, Meliaceae) is considered a multipurpose tree. In Brazil, Indigenous people have used it as insect repellent and in the treatment of various diseases. Most biological activities and popular uses are attributed to limonoids, which are highly oxygenated tetranortriterpenoids. More than 300 limonoids have been described in Meliaceae family. Limonoids from Andiroba oil have shown high anti-inflammatory and anti-allergic activities in vivo, by inhibiting platelet activating factors and many inflammatory mediators such as IL-5, IL-1β and TNF-α. It also reduced T lymphocytes, eosinophils and mast cells. In corroboration with the wide popular use of Andiroba oil, no significant cytotoxicity or genotoxicity in vivo was reported. This oil promotes apoptosis in a gastric cancer cell line (ACP02) at high concentrations, without showing mutagenic effects, and is suggested to increase the body's nonspecific resistance and adaptive capacity to stressors, exhibit some antioxidant activity, and protect against oxidative DNA damages. Recently, new methodologies of toxicological assays have been applied. They include in chemico, in vitro, in silico and ex vivo procedures, and take place to substitute the use of laboratory animals. Andiroba by-products have been used in sustainable oil production processes and as fertilizers and soil conditioners, raw material for soap production, biodegradable surfactants and an alternative natural source of biodegradable polymer in order to reduce environmental impacts. This review reinforces the relevance of Andiroba and highlights its ability to add value to its by-products and to minimize possible risks to the health of the Amazonian population.",
+    "doi": "10.1016/j.crtox.2023.100104",
+    "pmcid": "PMC10068018",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37020602/",
+    "url_doi": "https://doi.org/10.1016/j.crtox.2023.100104",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10068018/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34886735",
+    "titulo": "The genus Schinus (Anacardiaceae): a review on phytochemicals and biological aspects.",
+    "autores": [
+     "El-Nashar HAS",
+     "Mostafa NM",
+     "Abd El-Ghffar EA",
+     "Eldahshan OA",
+     "Singab ANB"
+    ],
+    "revista": "Natural product research",
+    "revista_abrev": "Nat Prod Res",
+    "volumen": "36",
+    "numero": "18",
+    "paginas": "4839-4857",
+    "anio": 2022,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Anacardiaceae",
+     "Anti-Bacterial Agents",
+     "Anti-Infective Agents",
+     "Antifungal Agents",
+     "Oils, Volatile",
+     "Phytochemicals",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "The genus Schinus belongs to family 'Anacardiaceae' and includes about 29 species originating from South America, distributed to Peru, Chile, Argentina, Brazil and Paraguay and cultivated in Egypt. Traditionally, Schinus plants are used to alleviate several and diverse diseases including rheumatism, hypertension, ulcers, gastric distress, menstrual disorders, gonorrhea, bronchitis, gingivitis, conjunctivitis, dysentery, wounds, urinary tract, and eye infections. Several phytochemical studies on the Schinus plants revealed presence of diverse bioactive compounds such as flavonoids, bioflavonoids, phenolic acids, tannins, catechins, terpenoids and essential oils. Besides, some Schinus species and their isolated active compounds showed important biological activities such as antibacterial, antifungal, insecticidal, antiparasitic, analgesic, cytotoxic, antitumor, antioxidant, antihypertensive, anti-inflammatory, antimycobacterial, anti-Parkinson, anti-allergic, antiviral, wound healing, chemoprotective, anthelmintic and hepatoprotective. This review attempts to summarize the phytochemical profile and biological activities of Schinus species that could guide researchers to undertake further investigation.",
+    "doi": "10.1080/14786419.2021.2012772",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34886735/",
+    "url_doi": "https://doi.org/10.1080/14786419.2021.2012772",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "33075139",
+    "titulo": "Prevalence, concomitant reactions, and factors associated with fragrance allergy in Thailand.",
+    "autores": [
+     "Sukakul T",
+     "Charoenpipatsin N",
+     "Svedman C",
+     "Boonchai W"
+    ],
+    "revista": "Contact dermatitis",
+    "revista_abrev": "Contact Dermatitis",
+    "volumen": "84",
+    "numero": "3",
+    "paginas": "175-182",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Adult",
+     "Age Factors",
+     "Allergens",
+     "Asteraceae",
+     "Case-Control Studies",
+     "Cosmetics",
+     "Dermatitis, Allergic Contact",
+     "Epoxy Resins",
+     "Female",
+     "Humans",
+     "Male",
+     "Middle Aged",
+     "Odorants",
+     "Patch Tests",
+     "Prevalence",
+     "Retrospective Studies",
+     "Thailand",
+     "Young Adult"
+    ],
+    "tipo_estudio": "Estudio en humanos",
+    "nivel_evidencia": "Media",
+    "resumen": "BACKGROUND: Fragrances are the most common cause of cosmetic contact allergy. Up-to-date information on contact allergy frequencies and relevance aids primary and secondary preventive measures.\nOBJECTIVES: To determine the prevalence, associated factors, and concomitant reactions in fragrance allergy among Thais.\nMETHODS: This retrospective study collected data from 2012 to 2019. The patient characteristics of fragrance and nonfragrance allergy groups were compared. Concurrent positive reactions to fragrance allergens (fragrance mix [FM] I, FM II, Myroxylon pereirae resin and hydroxyisohexyl 3-cyclohexene carboxaldehyde) and other baseline-series allergens were analysed.\nRESULTS: Of 1032 patients, 175 (17.0%) had fragrance allergy, with 57.7% of clinical relevance. FM I showed the highest prevalence (9.4%). The associated factors were being elderly, lesions on the extremities, metal allergy history, and long dermatitis duration. Contact allergies to epoxy resin and Compositae plants were significantly associated with fragrance allergy with an odds ratio of 5.95 (95% confidence interval [CI]: 5.21-6.80) and an odds ratio of 4.42 (95% CI: 1.58-12.36), respectively. No significant associations between colophonium (previously proposed as a fragrance marker) and fragrance allergens were found.\nCONCLUSIONS: The prevalence of fragrance contact allergy remains high and should be considered in old patients presenting with long-standing eczema on the extremities. Unlike reports from other countries, varied, significant, concomitant reactions were observed.",
+    "doi": "10.1111/cod.13723",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33075139/",
+    "url_doi": "https://doi.org/10.1111/cod.13723",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34198300",
+    "titulo": "Assessment of Skin Photoallergy Risk in Cosmetics Containing Herbal Extract Ingredients.",
+    "autores": [
+     "Pan N",
+     "Xia Y",
+     "Hou W",
+     "Zhu G",
+     "Zhang J",
+     "Lai W",
+     "Zheng Y"
+    ],
+    "revista": "Skin pharmacology and physiology",
+    "revista_abrev": "Skin Pharmacol Physiol",
+    "volumen": "34",
+    "numero": "5",
+    "paginas": "253-261",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Cosmetics",
+     "Dermatitis, Photoallergic",
+     "Humans",
+     "Patch Tests",
+     "Photosensitivity Disorders",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "Estudio en humanos",
+    "nivel_evidencia": "Media",
+    "resumen": "BACKGROUND/OBJECTIVE: In recent years, herbal extracts are becoming increasingly popular ingredients added in cosmetics; however, the assessment of their potential adverse effects on the skin remains unclear. As Coptis, Phellodendron amurense, curcumin, and shikonin are herbs currently used in cosmetic ingredients, the aim of this study was to assess their skin photoallergy (PA) potential and the concentrations at which they could safely be used.\nMETHODS: In the patch test, Coptis, P. amurense, curcumin, and shikonin with 5, 10, 25, and 50% concentration were applied on 33 healthy Chinese subjects using the T.R.U.E. TEST® patch test system for 48 h. Photopatch testing was performed on 206 Chinese subjects with predisposed photosensitivity history using the Scandinavian photopatch series, and subjects were irradiated by 50% UVA minimum erythema dose. Photopatch testing of herbal extracts was then performed on subjects diagnosed with PA.\nRESULTS: Thirty-three subjects (14 with type III skin and 19 with type IV skin) completed contact patch testing of herbal extracts. Coptis induced a contact allergy (CA) reaction on 2 subjects at 25% concentration and on 2 subjects at 10% concentration. P. amurense induced a CA reaction on 1 subject at 10% concentration and on 1 subject at 5% concentration. Shikonin induced a stimulating reaction on 1 subject at 10% concentration. Curcumin induced a stimulating reaction on 1 subject at 10% concentration. Of the 206 Chinese subjects predisposed for photosensitivity, 10.19% had PA, 16.5% showed CA, and 1.45% had both PA + CA. PA-induced substances were promethazine hydrochloride (15%, n = 31), chlorpromazine hydrochloride (10.84%, n = 19), perfume mix (5.82%, n = 12), atranorin (3.39%, n = 7), 6-methyl coumarine (3.39%, n = 7), balsam Peru (1.94%, n = 4), fentichlor (1.94%, n = 4), 3,3',4',5-tetrachloro salicylanilide (0.97%, n = 2), hexachlorophene (0.97%, n = 2), chlorhexidine digluconate (0.97%, n = 2), and 4-aminobenzoic acid 2-hydroxy-4-methoxybenzophenone (0.97%, n = 2). Coptis at 25, 10, and 5% concentration and P. amurense, shikonin, and curcumin each at 10 and 5% concentration induced negative photopatch test results in all 10 photosensitive subjects.\nCONCLUSION: We have shown that Coptis, shikonin, or curcumin at 5% concentration in cosmetics could be applied safely without inducing contact allergic and photosensitive reactions on the skin. These findings advance the understanding of herbal extract use in cosmetic ingredients as related to the fields of dermatopharmacology and dermatotoxicology.",
+    "doi": "10.1159/000515470",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34198300/",
+    "url_doi": "https://doi.org/10.1159/000515470",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34590863",
+    "titulo": "Decoding Multiple Biofunctions of Maca on Its Anti-allergic, Anti-inflammatory, Anti-thrombotic, and Pro-angiogenic Activities.",
+    "autores": [
+     "Purnomo KA",
+     "Korinek M",
+     "Tsai YH",
+     "Hu HC",
+     "Wang YH",
+     "Backlund A",
+     "Hwang TL",
+     "Chen BH",
+     "Wang SW",
+     "Wu CC",
+     "Chang FR"
+    ],
+    "revista": "Journal of agricultural and food chemistry",
+    "revista_abrev": "J Agric Food Chem",
+    "volumen": "69",
+    "numero": "40",
+    "paginas": "11856-11866",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Alkaloids",
+     "Anti-Allergic Agents",
+     "Anti-Inflammatory Agents",
+     "Humans",
+     "Lepidium",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Four active partition layers and ten isolates, including (5R)- and (5S)-macapyrrolidone A (1a, 1b), and four new alkaloids, (5R)- and (5S)-macapyrrolidone B (2a, 2b) and macapyrrolins D, E (3, 4), were isolated from maca (Lepidium meyenii Walp.), an indigenous food plant from Peru. Derived from the n-hexane layer, the macamide-rich fraction exhibited pro-angiogenic activity on EPC and HUVEC cells. Anti-thrombotic activity was displayed by the polar part of maca extracts (n-butanol and water layers). Both 75% methanol aq. (midlower polar part) and n-hexane (low polar part) layers, which showed signs of fatty acid content, markedly inhibited superoxide and elastase release in an anti-inflammatory assay. The 75% methanol aq. layer showed strong anti-allergic activity, and macapyrrolin A (5) was found active based on β-hexosaminidase release inhibition assays and a ChemGPS-NP experiment. These valuable bioactivity results suggest that maca is a food plant with good benefits for human health.",
+    "doi": "10.1021/acs.jafc.1c03485",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34590863/",
+    "url_doi": "https://doi.org/10.1021/acs.jafc.1c03485",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28allergy%5Btiab%5D+OR+allergic%5Btiab%5D+OR+antiallergic%5Btiab%5D+OR+%22anti-allergic%22%5Btiab%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+ },
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 429"
+ ],
+ "en_cache": true
+}

@@ -1,0 +1,2902 @@
+{
+ "nombre_cientifico": "Croton lechleri",
+ "nombre_consultado": "Croton lechleri",
+ "parametros": {
+  "n_papers": 8,
+  "anios_recientes": 10
+ },
+ "generado": "2026-12-10T19:04",
+ "catalogo": {
+  "nombre_comun": "Sangre de grado",
+  "nombre_cientifico": "Croton lechleri",
+  "familia": "Euphorbiaceae",
+  "region_peru": "Selva",
+  "origen": "Nativa",
+  "enfermedades": "ulcera|gastritis|piel|diarrea",
+  "uso_tradicional": "Látex para úlceras y heridas",
+  "cita_libro": "",
+  "terminos_pubmed": "",
+  "foto_principal": "433036862",
+  "lista_enfermedades": [
+   "ulcera",
+   "gastritis",
+   "piel",
+   "diarrea"
+  ]
+ },
+ "errores": {},
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen_ejecutivo": "*Croton lechleri* es un árbol de la familia Euphorbiaceae, conocido popularmente como sangre de grado debido a su látex rojo utilizado tradicionalmente en el Perú para la cicatrización de heridas y úlceras. En el territorio peruano se distribuye en diversas regiones amazónicas y de selva alta, registrándose principalmente en departamentos como Loreto, Pasco y San Martín en un rango altitudinal de 26 a 2060 m s. n. m. La evidencia científica acumulada (de nivel medio a bajo) respalda sus propiedades cicatrizantes, antiinflamatorias, antioxidantes, citotóxicas y antibacterianas.",
+  "evaluacion_evidencia": "Se registran 55 publicaciones en PubMed sobre *Croton lechleri*, de las cuales la evidencia evaluada abarca ensayos clínicos en humanos, estudios in vivo en animales, estudios in vitro y revisiones narrativas.",
+  "habitat": "En el Perú, *Croton lechleri* registra 309 observaciones biológicas distribuidas principalmente en la región amazónica y de selva alta, destacando los departamentos de Loreto (84 registros), Pasco (31), San Martín (29), Huánuco (17), Madre de Dios (17) y Amazonas (16), con presencia menor en Junín, Cajamarca, Ucayali, Cusco, La Libertad, Lambayeque y Puno. Se encuentra desde áreas de selva baja a 26 m s. n. m. hasta zonas montañosas de 2060 m s. n. m., con una mediana altitudinal de 300 m s. n. m. A nivel sudamericano, su presencia es también amplia en Ecuador y Colombia.",
+  "grupos_quimicos": [
+   {
+    "grupo": "Alcaloides",
+    "compuestos": [
+     "taspina",
+     "glaucina",
+     "isoboldina",
+     "magnoflorina",
+     "salutaridina"
+    ],
+    "comentario": "Grupo de metabolitos secundarios nitrogenados característicos de la resina de la especie.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Flavonoides y proantocianidinas",
+    "compuestos": [
+     "catequina",
+     "(+)-catequina",
+     "(-)-epicatequina"
+    ],
+    "comentario": "Constituyen el grupo fitoquímico cuantitativamente predominante en la resina de la planta.",
+    "fuente": "PMID 40043740"
+   },
+   {
+    "grupo": "Terpenos y terpenoides",
+    "compuestos": [
+     "ácido crolechínico"
+    ],
+    "comentario": "Diterpenos reportados en los análisis químicos de la resina y extractos.",
+    "fuente": "LOTUS/Wikidata"
+   }
+  ],
+  "principio_prioritario": {
+   "nombre": "taspina",
+   "nombre_ingles": "taspine",
+   "motivo": "Es el alcaloide verificado con mayor número de reportes científicos en la literatura asociada a la especie y reconocido por su contribución al efecto cicatrizante.",
+   "pmids": [
+    "40043740"
+   ]
+  },
+  "propiedades": [
+   {
+    "propiedad": "Cicatrizante y reparación tisular",
+    "descripcion": "El tratamiento tópico con látex de *Croton lechleri* moduló la deposición de colágeno y la angiogénesis, favoreciendo la reparación de heridas cutáneas.",
+    "tipo_estudio": "animales",
+    "pmids": [
+     "41810120"
+    ]
+   },
+   {
+    "propiedad": "Mejora de la hidratación y elasticidad cutánea",
+    "descripcion": "La aplicación de una crema con resina de *Croton lechleri* y aceite de *Punica granatum* incrementó el grosor de la dermis, la elasticidad y la hidratación de la piel en pacientes con estrías.",
+    "tipo_estudio": "humanos",
+    "pmids": [
+     "28280300"
+    ]
+   },
+   {
+    "propiedad": "Antibacteriana (sinergia fotodinámica)",
+    "descripcion": "La combinación de la savia de *Croton lechleri* al 5% con iluminación LED azul (415 nm) inhibió completamente el crecimiento bacteriano de *Escherichia coli* K-12.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "40165767"
+    ]
+   },
+   {
+    "propiedad": "Citotóxica e inducción de apoptosis en células tumorales",
+    "descripcion": "Extractos de ramitas de *Croton lechleri* indujeron apoptosis, necrosis y detención del ciclo celular con selectividad hacia células de melanoma maligno A375.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "39275010"
+    ]
+   },
+   {
+    "propiedad": "Antioxidante y reductora del estrés oxidativo vascular",
+    "descripcion": "La savia de *Croton lechleri* inhibió la glicación de albúmina, protegió contra la oxidación de lipoproteínas de baja densidad y redujo la producción de especies reactivas de oxígeno en células endoteliales.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "34338088"
+    ]
+   },
+   {
+    "propiedad": "Antiinflamatoria y gastroprotectora",
+    "descripcion": "La revisión de la literatura confirma efectos cicatrizantes, antiinflamatorios y beneficios gastrointestinales atribuidos a sus polifenoles y alcaloides.",
+    "tipo_estudio": "revisión",
+    "pmids": [
+     "40043740"
+    ]
+   }
+  ],
+  "resumenes": [
+   {
+    "pmid": "41810120",
+    "resumen_es": "Se evaluó el efecto de la crema de *Croton lechleri*, sola o en combinación con nitroglicerina, en la cicatrización de heridas cutáneas en la región metatarsiana de seis yeguas. Los tratamientos con *Croton lechleri* mostraron una mayor deposición de colágeno y modulación de la angiogénesis con el tiempo. Se concluyó que la savia contribuye a la reparación tisular al regular la inflamación y el remodelado de colágeno."
+   },
+   {
+    "pmid": "42797149",
+    "resumen_es": "Este estudio analizó el desarrollo de recubrimientos anticorrosivos industriales formulados con colofonia y resina de *Croton lechleri* aplicados sobre acero y aluminio. La incorporación de 0.5% en peso de la resina redujo la pérdida de masa por corrosión en agua de mar en un 55.1% aproximadamente, manteniendo la estabilidad térmica del material."
+   },
+   {
+    "pmid": "42879637",
+    "resumen_es": "Se evaluó el potencial osteoconductor de la savia de *Croton lechleri* combinada con matrices de colágeno o cera en defectos óseos craneales en ratas Wistar. Aunque la formación de hueso nuevo no difirió significativamente entre grupos, la combinación de savia con colágeno favoreció la persistencia del biomaterial y redujo la formación de tejido fibroso a los 30 y 60 días."
+   },
+   {
+    "pmid": "40043740",
+    "resumen_es": "Una revisión sistemática recopiló 33 investigaciones recientes sobre la fitoquímica y farmacología de *Croton lechleri*. Se identificó a las proantocianidinas como el grupo químico predominante, junto con alcaloides y diterpenos. Los datos validan sus propiedades tradicionales cicatrizantes, antiinflamatorias, antitumorales y gastrointestinales."
+   },
+   {
+    "pmid": "40165767",
+    "resumen_es": "Se investigó la acción sinérgica de la savia de *Croton lechleri* al 5% junto con luz LED azul (415 nm) contra *Escherichia coli* K-12 in vitro. La combinación de ambos tratamientos eliminó por completo el crecimiento bacteriano a las 12 horas de incubación, demostrando un potencial fotodinámico para el manejo de infecciones en heridas."
+   },
+   {
+    "pmid": "39275010",
+    "resumen_es": "Se examinaron las actividades citotóxicas de extractos de ramitas de *Croton lechleri* en células de melanoma A375 y queratinocitos normales HaCat. El extracto etanólico obtenido por Soxhlet indujo apoptosis y arresto del ciclo celular en fases G1 y G2/M con alta selectividad sobre las células tumorales."
+   },
+   {
+    "pmid": "34338088",
+    "resumen_es": "Se determinó la capacidad de la savia de *Croton lechleri* para inhibir la glicación de albúmina, la oxidación de LDL y la generación de especies reactivas de oxígeno en células endoteliales HUVEC. A concentraciones de 1.0 y 10.0 µg/mL, la savia redujo significativamente el estrés oxidativo inducido por H2O2, sugiriendo un rol protector en afecciones vasculares."
+   },
+   {
+    "pmid": "28280300",
+    "resumen_es": "Un ensayo clínico evaluó una formulación cosmética tópica con resina de *Croton lechleri* y aceite de *Punica granatum* para el tratamiento de estrías cutáneas. Tras seis semanas de aplicación, las mediciones biofísicas y ecográficas mostraron incrementos significativos en el grosor dérmico, la hidratación y la elasticidad de la piel."
+   }
+  ],
+  "precauciones": []
+ },
+ "ia_descartadas": [],
+ "taxonomia": {
+  "clave_gbif": 3057776,
+  "clave_coincidencia": 3057776,
+  "nombre_cientifico": "Croton lechleri",
+  "nombre_con_autor": "Croton lechleri Müll.Arg.",
+  "autor": "Müll.Arg.",
+  "estado": "ACCEPTED",
+  "nombre_aceptado": "Croton lechleri",
+  "rango": "SPECIES",
+  "tipo_coincidencia": "EXACT",
+  "confianza": 100,
+  "reino": "Plantae",
+  "filo": "Tracheophyta",
+  "clase": "Magnoliopsida",
+  "orden": "Malpighiales",
+  "familia": "Euphorbiaceae",
+  "genero": "Croton",
+  "especie": "Croton lechleri",
+  "basionimo": "",
+  "url": "https://www.gbif.org/species/3057776"
+ },
+ "nombres_comunes": {
+  "Español": [
+   "Ao yëhui",
+   "Hoja de sangre",
+   "Koyibe",
+   "Koñiwe",
+   "Masujin",
+   "Resina de sangre",
+   "Sacha tucufais",
+   "Sangre de drago"
+  ]
+ },
+ "imagenes": {
+  "taxon_id": 484648,
+  "nombre_inat": "Croton lechleri",
+  "nombre_comun_es": "Sangre de Drago",
+  "url_taxon": "https://www.inaturalist.org/taxa/484648",
+  "observaciones": 96,
+  "foto_principal": 433036862,
+  "fotos": [
+   {
+    "id": 433036862,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/433036862/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/433036862/medium.jpg",
+    "autor": "(c) Julio F. Campos, some rights reserved (CC BY-NC-SA)",
+    "licencia": "CC BY-NC-SA",
+    "enlace": "https://www.inaturalist.org/photos/433036862",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 2819106,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2819106/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/2819106/medium.jpg",
+    "autor": "(c) Vilseskogen, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/2819106",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 552557736,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/552557736/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/552557736/medium.jpg",
+    "autor": "(c) ellieemde, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/552557736",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 408146762,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408146762/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/408146762/medium.jpeg",
+    "autor": "(c) danplant, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/408146762",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 408146799,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408146799/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/408146799/medium.jpeg",
+    "autor": "(c) danplant, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/408146799",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 408146850,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/408146850/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/408146850/medium.jpeg",
+    "autor": "(c) danplant, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/408146850",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 601346650,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/601346650/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/601346650/medium.jpg",
+    "autor": "(c) Diogo Luiz, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/601346650",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 202101273,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/202101273/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/202101273/medium.jpg",
+    "autor": "(c) Daniel Velasco C., some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/202101273",
+    "fuente": "iNaturalist"
+   }
+  ]
+ },
+ "habitat": {
+  "total_peru": 309,
+  "total_mundo": 1338,
+  "departamentos": {
+   "Loreto": 84,
+   "Pasco": 31,
+   "San Martín": 29,
+   "Huánuco": 17,
+   "Madre de Dios": 17,
+   "Amazonas": 16,
+   "Junín": 6,
+   "Cajamarca": 4,
+   "Ucayali": 4,
+   "Cusco": 3,
+   "La Libertad": 1,
+   "Lambayeque": 1,
+   "Puno": 1
+  },
+  "puntos": [
+   {
+    "lat": -5.898889,
+    "lon": -77.380555,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -5.898889,
+    "lon": -77.380555,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -5.898889,
+    "lon": -77.380555,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -11.050278,
+    "lon": -75.081111,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.050278,
+    "lon": -75.081111,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.050278,
+    "lon": -75.081111,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -13.126111,
+    "lon": -70.190555,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -13.126111,
+    "lon": -70.190555,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -13.126111,
+    "lon": -70.190555,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -10.1825,
+    "lon": -75.573889,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.1825,
+    "lon": -75.573889,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.342222,
+    "lon": -75.964167,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.342222,
+    "lon": -75.964167,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.342222,
+    "lon": -75.964167,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.396111,
+    "lon": -76.215,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.396111,
+    "lon": -76.215,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.396111,
+    "lon": -76.215,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.396111,
+    "lon": -76.215,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.501817,
+    "lon": -76.483711,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.056111,
+    "lon": -75.968333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.056111,
+    "lon": -75.968333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.056111,
+    "lon": -75.968333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -7.056111,
+    "lon": -75.968333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -10.354167,
+    "lon": -75.285,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.354167,
+    "lon": -75.285,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -11.374444,
+    "lon": -73.991111,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.374444,
+    "lon": -73.991111,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.374444,
+    "lon": -73.991111,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -10.354167,
+    "lon": -75.285,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.354167,
+    "lon": -75.285,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.354167,
+    "lon": -75.285,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.354167,
+    "lon": -75.285,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -3.96381,
+    "lon": -73.42101,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.24953,
+    "lon": -72.90908,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -10.18729,
+    "lon": -75.5773,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -7.007222,
+    "lon": -78.081944,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -3.96422,
+    "lon": -73.42307,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.96422,
+    "lon": -73.42307,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.96422,
+    "lon": -73.42307,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -6.766667,
+    "lon": -79.833333,
+    "departamento": "Lambayeque"
+   },
+   {
+    "lat": -10.278333,
+    "lon": -75.516944,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.278333,
+    "lon": -75.516944,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.278333,
+    "lon": -75.516944,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -9.930833,
+    "lon": -75.045278,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -9.930833,
+    "lon": -75.045278,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -9.930833,
+    "lon": -75.045278,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -9.930833,
+    "lon": -75.045278,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -9.930833,
+    "lon": -75.045278,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.0725,
+    "lon": -75.550556,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.0725,
+    "lon": -75.550556,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.0725,
+    "lon": -75.550556,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.0725,
+    "lon": -75.550556,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.0725,
+    "lon": -75.550556,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.0725,
+    "lon": -75.550556,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.57,
+    "lon": -76.13,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.57,
+    "lon": -76.13,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.57,
+    "lon": -76.13,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.57,
+    "lon": -76.13,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.57,
+    "lon": -76.13,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.57,
+    "lon": -76.13,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -6.57,
+    "lon": -76.13,
+    "departamento": "San Martín"
+   },
+   {
+    "lat": -12.4725,
+    "lon": -69.01444,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -12.4725,
+    "lon": -69.01444,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -12.4725,
+    "lon": -69.01444,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -12.4725,
+    "lon": -69.01444,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -12.4725,
+    "lon": -69.01444,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -12.4725,
+    "lon": -69.01444,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -10.065,
+    "lon": -75.54888,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.065,
+    "lon": -75.54888,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.75,
+    "lon": -74.916667,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.75,
+    "lon": -74.916667,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.75,
+    "lon": -74.916667,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.75,
+    "lon": -74.916667,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.75,
+    "lon": -74.916667,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.75,
+    "lon": -74.916667,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.75,
+    "lon": -74.916667,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -3.78,
+    "lon": -73.28,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -5.011944,
+    "lon": -78.9025,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -15.039311,
+    "lon": -71.305226,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -5.30833,
+    "lon": -78.71666,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -4.95,
+    "lon": -78.98333,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -4.95,
+    "lon": -78.9833,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -5.03083,
+    "lon": -78.33833,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -4.91666,
+    "lon": -78.31666,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -5.152778,
+    "lon": -78.281944,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -3.71666,
+    "lon": -73.23333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -4.916667,
+    "lon": -78.316667,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -12.83416,
+    "lon": -69.28527,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -3.25,
+    "lon": -72.9,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.25,
+    "lon": -72.9,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.296977,
+    "lon": -72.95595,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.497863,
+    "lon": -73.112645,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.275833,
+    "lon": -72.938333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -12.81666,
+    "lon": -69.3,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -3.275833,
+    "lon": -72.938333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -2.121728,
+    "lon": -74.264343,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -13.21666,
+    "lon": -70.75,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -3.297234,
+    "lon": -72.9561,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.297084,
+    "lon": -72.956229,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -1.839,
+    "lon": -74.548615,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.275833,
+    "lon": -72.938333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -2.365859,
+    "lon": -74.093715,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -2.365859,
+    "lon": -74.093715,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -12.48333,
+    "lon": -69.05,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -2.365859,
+    "lon": -74.093715,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -2.365859,
+    "lon": -74.093715,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -2.365859,
+    "lon": -74.093715,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -4.92,
+    "lon": -73.75,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -12.48333,
+    "lon": -69.05,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -2.121728,
+    "lon": -74.264343,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -13.28333,
+    "lon": -70.8,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.83,
+    "lon": -69.33,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -11.849152,
+    "lon": -70.639074,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -12.53,
+    "lon": -69.25,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -9.616667,
+    "lon": -74.933334,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -2.75,
+    "lon": -76.5,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -2.75,
+    "lon": -76.5,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -4.366667,
+    "lon": -77.283333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -2.75,
+    "lon": -76.5,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.33333,
+    "lon": -76.33333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.16666,
+    "lon": -76.41666,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -2.833333,
+    "lon": -76.916667,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.25,
+    "lon": -75.833333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -2.916667,
+    "lon": -76.25,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -4.0,
+    "lon": -75.0,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -5.83333,
+    "lon": -77.75,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -9.5,
+    "lon": -75.8333,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -9.5,
+    "lon": -75.8333,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -9.3,
+    "lon": -74.96666,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -9.5,
+    "lon": -75.8333,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -3.766667,
+    "lon": -73.333333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -3.733333,
+    "lon": -73.233333,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -3.916667,
+    "lon": -77.7,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -13.66194,
+    "lon": -70.47888,
+    "departamento": "Puno"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -4.458056,
+    "lon": -78.156389,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -9.171951,
+    "lon": -74.380317,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.083333,
+    "lon": -76.15,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -4.461894,
+    "lon": -77.569435,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -4.461894,
+    "lon": -77.569435,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -10.0,
+    "lon": -76.0,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -9.163761,
+    "lon": -74.375627,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -4.446684,
+    "lon": -77.512288,
+    "departamento": "Loreto"
+   },
+   {
+    "lat": -8.522718,
+    "lon": -74.11416,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -5.833333,
+    "lon": -77.75,
+    "departamento": "Amazonas"
+   }
+  ],
+  "altitud": {
+   "min": 26,
+   "max": 2060,
+   "mediana": 300,
+   "n": 145
+  },
+  "paises": [
+   {
+    "pais": "EC",
+    "registros": 672
+   },
+   {
+    "pais": "PE",
+    "registros": 309
+   },
+   {
+    "pais": "CO",
+    "registros": 216
+   },
+   {
+    "pais": "BO",
+    "registros": 38
+   },
+   {
+    "pais": "BR",
+    "registros": 37
+   },
+   {
+    "pais": "US",
+    "registros": 6
+   }
+  ],
+  "url": "https://www.gbif.org/occurrence/search?taxon_key=3057776&country=PE"
+ },
+ "compuestos": [
+  {
+   "qid": "Q105248814",
+   "nombre": "(+)-Thaliporphine",
+   "nombre_en": "(+)-Thaliporphine",
+   "formula": "C20H23NO4",
+   "cid": 6992288,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105248814",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6992288",
+   "sinonimos": [
+    "(+)-Thaliporphine"
+   ],
+   "pmids_confirmacion": [
+    "12088421"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27268875",
+   "nombre": "(-)-salutaridine",
+   "nombre_en": "(-)-salutaridine",
+   "formula": "C19H21NO4",
+   "cid": 821366,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27268875",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/821366",
+   "sinonimos": [
+    "Salutaridine, (-)-",
+    "(-)-salutaridine",
+    "7UOY4F98SF",
+    "SALUTARIDINE (-)-FORM",
+    "Sinoacutine",
+    "Sinoacutin",
+    "(-?)?-?Salutaridine",
+    "L-Sinoacutine"
+   ],
+   "pmids_confirmacion": [
+    "17252423"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105031498",
+   "nombre": "(9S)-4,15-dimethoxy-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(17),2(7),3,5,13,15-hexaene-5,16-diol",
+   "nombre_en": "(9S)-4,15-dimethoxy-10-azatetracyclo[7.7.1.0²,⁷.0¹³,¹⁷]heptadeca-1(17),2(7),3,5,13,15-hexaene-5,16-diol",
+   "formula": "C18H19NO4",
+   "cid": 14539911,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105031498",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14539911",
+   "sinonimos": [
+    "NORISOBOLDINE",
+    "(+)-Norisoboldine",
+    "Norisoboldine, (+)-",
+    "63J46T4EQ3",
+    "(+)-Laurelliptine",
+    "Boldine Impurity 2",
+    "1,9-dihydroxy-2,10-dimethoxynoraporphine",
+    "(S)-(+)-Laurelliptine"
+   ],
+   "pmids_confirmacion": [
+    "12088421"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q83064274",
+   "nombre": "(R)-5,6,6a,7-tetrahydro-1,2,9,10-tetramethoxy-6-methyl-4H-dibenzo[de,g]quinoline",
+   "nombre_en": "(R)-5,6,6a,7-tetrahydro-1,2,9,10-tetramethoxy-6-methyl-4H-dibenzo[de,g]quinoline",
+   "formula": "C21H25NO4",
+   "cid": 1078819,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q83064274",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1078819",
+   "sinonimos": [
+    "l-Glaucine",
+    "glaucine, (R)-"
+   ],
+   "pmids_confirmacion": [
+    "12088421"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q2398298",
+   "nombre": "Glaucina",
+   "nombre_en": "glaucine",
+   "formula": "C21H25NO4",
+   "cid": 16754,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q2398298",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/16754",
+   "sinonimos": [
+    "Glaucine",
+    "Bromcholitin",
+    "(+)-Glaucine",
+    "d-Glaucine",
+    "Boldine dimethyl ether",
+    "Glauvent",
+    "S-(+)-Glaucine",
+    "Glaucine fumarate"
+   ],
+   "pmids_confirmacion": [
+    "12088421"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q15426252",
+   "nombre": "isoboldine",
+   "nombre_en": "isoboldine",
+   "formula": "C19H21NO4",
+   "cid": 133323,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q15426252",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/133323",
+   "sinonimos": [
+    "Isoboldine",
+    "(+)-Isoboldine",
+    "d-Isoboldine",
+    "(S)-Isoboldine",
+    "(S)-(+)-Isoboldine",
+    "6aalpha-Aporphine-1,9-diol, 2,10-dimethoxy-",
+    "Isoteolin",
+    "Isoteoline"
+   ],
+   "pmids_confirmacion": [
+    "12088421"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105152300",
+   "nombre": "Isoboldine",
+   "nombre_en": "Isoboldine",
+   "formula": "C19H21NO4",
+   "cid": 98369,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105152300",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/98369",
+   "sinonimos": [
+    "(.+/-.)-Isoboldine",
+    "LINHZVMHXABQLB-UHFFFAOYSA-N",
+    "1,9-Dihydroxy-2,10-dimethoxyaporphine",
+    "Aporphine, 2,5-dihydroxy-3,6-dimethoxy-",
+    "6a.alpha.-Aporphine-1, 2,10-dimethoxy-",
+    "(.+/-.)-1,9-Dihydroxy-2,10-dimethoxyaporphine",
+    "Aporphine-1,9-diol, 2,10-dimethoxy-, (.+/-.)-"
+   ],
+   "pmids_confirmacion": [
+    "12088421"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q15426208",
+   "nombre": "magnoflorina",
+   "nombre_en": "magnoflorine",
+   "formula": "C20H24NO4⁺",
+   "cid": 73337,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q15426208",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73337",
+   "sinonimos": [
+    "Magnoflorine",
+    "(+)-Magnoflorine",
+    "Escholine",
+    "Thalictrine",
+    "Escholin",
+    "Thalictrin",
+    "(S)-magnoflorine",
+    "(+)-Magnoflorine Iodide"
+   ],
+   "pmids_confirmacion": [
+    "12088421"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q7406319",
+   "nombre": "salutaridine",
+   "nombre_en": "salutaridine",
+   "formula": "C19H21NO4",
+   "cid": 5408233,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q7406319",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5408233",
+   "sinonimos": [
+    "Salutaridine",
+    "Floripavine",
+    "7X10PRH74D",
+    "(-)-Sinoacutine",
+    "Sinoacutine",
+    "(+)-salutaridine",
+    "SALUTARIDIN",
+    "SALUTARIDINE [MI]"
+   ],
+   "pmids_confirmacion": [
+    "17252423"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q5486808",
+   "nombre": "taspina",
+   "nombre_en": "taspine",
+   "formula": "C20H19NO6",
+   "cid": 215159,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q5486808",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/215159",
+   "sinonimos": [
+    "Taspine",
+    "V53XN9L07O",
+    "Thaspine",
+    "Taspin",
+    "taspine [M+H]+",
+    "2-dimethylaminoethyl(dimethoxy)[?]dione"
+   ],
+   "pmids_confirmacion": [
+    "23123266",
+    "12088421",
+    "2748730",
+    "758452",
+    "8350090",
+    "14598201",
+    "19798419",
+    "18596648"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105238337",
+   "nombre": "7-[(Dimethylamino)methyl]-5,12-dimethoxy-2,9-dioxatetracyclo[6.6.2.04,16.011,15]hexadeca-1(15),4,6,8(16),11,13-hexaene-3,10-dione",
+   "nombre_en": "7-[(Dimethylamino)methyl]-5,12-dimethoxy-2,9-dioxatetracyclo[6.6.2.04,16.011,15]hexadeca-1(15),4,6,8(16),11,13-hexaene-3,10-dione",
+   "formula": "C19H17NO6",
+   "cid": 162998515,
+   "familia": "Aminoácidos y péptidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105238337",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162998515",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105233094",
+   "nombre": "(2R,2'R,2''R)-2'alpha,2''alpha-Bis(3,4,5-trihydroxyphenyl)-2alpha-(3,4-dihydroxyphenyl)-4alpha,8':4'alpha,8''-terchroman-3beta,3'beta,3''beta,5,5',5'',7,7',7''-nonol",
+   "nombre_en": "(2R,2'R,2''R)-2'alpha,2''alpha-Bis(3,4,5-trihydroxyphenyl)-2alpha-(3,4-dihydroxyphenyl)-4alpha,8':4'alpha,8''-terchroman-3beta,3'beta,3''beta,5,5',5'',7,7',7''-nonol",
+   "formula": "C45H38O20",
+   "cid": 101607236,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105233094",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101607236",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105186400",
+   "nombre": "(2R,2'R,2''R)-2alpha,2'alpha,2''alpha-Tris(3,4,5-trihydroxyphenyl)-4alpha,8':4'alpha,8''-terchroman-3beta,3'beta,3''alpha,5,5',5'',7,7',7''-nonol",
+   "nombre_en": "(2R,2'R,2''R)-2alpha,2'alpha,2''alpha-Tris(3,4,5-trihydroxyphenyl)-4alpha,8':4'alpha,8''-terchroman-3beta,3'beta,3''alpha,5,5',5'',7,7',7''-nonol",
+   "formula": "C45H38O21",
+   "cid": 101607491,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105186400",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101607491",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105370539",
+   "nombre": "(2S,3S)-2-(3,4,5-trihydroxyphenyl)-6-[(2R,3S,4R)-3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2H-chromen-4-yl]-3,4-dihydro-2H-chromene-3,5,7-triol",
+   "nombre_en": "(2S,3S)-2-(3,4,5-trihydroxyphenyl)-6-[(2R,3S,4R)-3,5,7-trihydroxy-2-(3,4,5-trihydroxyphenyl)-3,4-dihydro-2H-chromen-4-yl]-3,4-dihydro-2H-chromene-3,5,7-triol",
+   "formula": "C30H26O14",
+   "cid": 163011745,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105370539",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163011745",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q72513814",
+   "nombre": "2,4,6-Trimethoxyphenol",
+   "nombre_en": "2,4,6-Trimethoxyphenol",
+   "formula": "C9H12O4",
+   "cid": 88563,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q72513814",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/88563",
+   "sinonimos": [
+    "2,4,6-Trimethoxyphenol",
+    "4MJL0GD54W",
+    "Phenol, 2,4,6-trimethoxy-",
+    "2,4,6-trimethoxylphenol",
+    "2,4,6-Trimethoxyphenol, AldrichCPR",
+    "2,4,6-Trimethoxyphen",
+    "2-HYDROXY-1,3,5-TRIMETHOXYBENZENE",
+    "2,4,6-Trimethoxyphenol 97%"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82123322",
+   "nombre": "2-(4-hydroxyphenyl)ethyl acetate",
+   "nombre_en": "2-(4-hydroxyphenyl)ethyl acetate",
+   "formula": "C10H12O3",
+   "cid": 637753,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q82123322",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/637753",
+   "sinonimos": [
+    "2-(4-hydroxyphenyl)ethyl acetate",
+    "4-Hydroxyphenethyl Acetate",
+    "4-(2-ACETOXY-ETHYL)PHENOL",
+    "4-(2-Acetoxyethyl)phenol",
+    "2-(p-Hydroxyphenyl)ethyl Acetate",
+    "Acetic Acid 2-(4-Hydroxyphenyl)ethyl Ester",
+    "4-Hydroxy-benzeneethanol 1-Acetate",
+    "Benzeneethanol, 4-hydroxy-, 1-acetate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27256773",
+   "nombre": "3,4-dimethoxyphenol",
+   "nombre_en": "3,4-dimethoxyphenol",
+   "formula": "C8H10O3",
+   "cid": 16251,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27256773",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/16251",
+   "sinonimos": [
+    "3,4-DIMETHOXYPHENOL",
+    "Phenol, 3,4-dimethoxy-",
+    "3,4-Bis(methyloxy)phenol",
+    "38B43WCU83",
+    "SMFFZOQLHYIRDA-UHFFFAOYSA-N",
+    "3,4-dimethoxy-phenol",
+    "3,4-Dimethoxyphenol, 97%",
+    "Phenol,4-dimethoxy-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q63409374",
+   "nombre": "17-(5-ethyl-6-methylheptan-2-yl)-10,13-dimethyl-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-ol",
+   "nombre_en": "17-(5-ethyl-6-methylheptan-2-yl)-10,13-dimethyl-2,3,4,7,8,9,11,12,14,15,16,17-dodecahydro-1H-cyclopenta[a]phenanthren-3-ol",
+   "formula": "C29H50O",
+   "cid": 86821,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q63409374",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/86821",
+   "sinonimos": [
+    "C29H50O",
+    ".beta.-Sitosterin",
+    ".beta.-Sitosterol",
+    ".alpha.-Phytosterol",
+    ".alpha.-Dihydrofucosterol",
+    "(-)-.beta.-Sitosterol",
+    "24.alpha.-Ethylcholesterol",
+    "Stigmast-5-en-3.beta.-ol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27136596",
+   "nombre": "beta-sitostenone",
+   "nombre_en": "beta-sitostenone",
+   "formula": "C29H48O",
+   "cid": 5484202,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q27136596",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5484202",
+   "sinonimos": [
+    "Stigmast-4-en-3-one",
+    "Stigmast-4-en-3-one (8CI)",
+    "beta-sitostenone",
+    "4-Stigmasten-3-one",
+    "24-Eceo",
+    "24-Ethyl-4-cholesten-3-one",
+    "gamma-sitostenone",
+    "?-Sitostenone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q121802",
+   "nombre": "Beta-sitosterol",
+   "nombre_en": "beta-sitosterol",
+   "formula": "C29H50O",
+   "cid": 222284,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q121802",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/222284",
+   "sinonimos": [
+    "BETA-SITOSTEROL",
+    "Sitosterol",
+    "Azuprostat",
+    "beta-Sitosterin",
+    "Quebrachol",
+    "Cinchol",
+    "Rhamnol",
+    "22,23-Dihydrostigmasterol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104415326",
+   "nombre": "beta-Sitosterol 3-O-beta-D-galactopyranoside",
+   "nombre_en": "beta-Sitosterol 3-O-beta-D-galactopyranoside",
+   "formula": "C35H60O6",
+   "cid": 296119,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q104415326",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/296119",
+   "sinonimos": [
+    "stigmast-5-en-3-yl hexopyranoside",
+    "beta-Sitosterol 3-O-beta-D-galactopyranoside",
+    "ST 29:1;O;Hex",
+    "|A-Sitosterol |A-D-glucoside"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q15410900",
+   "nombre": "daucosterol",
+   "nombre_en": "sitogluside",
+   "formula": "C35H60O6",
+   "cid": 5742590,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q15410900",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5742590",
+   "sinonimos": [
+    "Daucosterol",
+    "Sitogluside",
+    "Eleutheroside A",
+    "Daucosterin",
+    "Alexandrin",
+    "Coriandrinol",
+    "beta-Sitosterol glucoside",
+    "Doursterol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27145463",
+   "nombre": "(+)-catechin-(4α→8)-(-)-epigallocatechin",
+   "nombre_en": "(+)-catechin-(4α→8)-(-)-epigallocatechin",
+   "formula": "C30H26O13",
+   "cid": 11699925,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27145463",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11699925",
+   "sinonimos": [
+    "(+)-catechin-(4alpha->8)-(-)-epigallocatechin"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q72479982",
+   "nombre": "(+)-gallocatechin",
+   "nombre_en": "(+)-gallocatechin",
+   "formula": "C15H14O7",
+   "cid": 65084,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q72479982",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/65084",
+   "sinonimos": [
+    "(+)-Gallocatechin",
+    "Gallocatechin",
+    "Gallocatechol",
+    "(+)-gallocatechol",
+    "(2R,3S)-gallocatechin",
+    "d-Gallocatechin",
+    "Gallocatechol, (+-)-",
+    "(2R,3S)-2-(3,4,5-trihydroxyphenyl)chromane-3,5,7-triol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27145461",
+   "nombre": "(+)-gallocatechin-(4α→8)-(-)-epicatechin",
+   "nombre_en": "(+)-gallocatechin-(4α→8)-(-)-epicatechin",
+   "formula": "C30H26O13",
+   "cid": 11527214,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27145461",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11527214",
+   "sinonimos": [
+    "Gallocatechin-(4alpha->8)-epicatechin",
+    "(+)-gallocatechin-(4alpha->8)-(-)-epicatechin",
+    "Gallocatechin(4a->8)epicatechin"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q7247552",
+   "nombre": "(+)-procyanidin B2",
+   "nombre_en": "(+)-procyanidin B2",
+   "formula": "C30H26O12",
+   "cid": 122738,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q7247552",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/122738",
+   "sinonimos": [
+    "Procyanidin B2",
+    "Procyanidol B2",
+    "Procyanidin B-2",
+    "PROCYANIDIN B2, (+)-",
+    "(+)-Procyanidin B2",
+    "PROCYANIDINB2",
+    "Procyanidin dimer B2",
+    "2,3-cis-proanthocyanidin"
+   ],
+   "pmids_confirmacion": [
+    "20070402"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q51617505",
+   "nombre": "(-)-epigallocatechin",
+   "nombre_en": "(-)-epigallocatechin",
+   "formula": "C15H14O7",
+   "cid": 72277,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q51617505",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/72277",
+   "sinonimos": [
+    "(-)-Epigallocatechin",
+    "Epigallocatechin",
+    "Epigallocatechol",
+    "L-Epigallocatechin",
+    "epi-Gallocatechin",
+    "Antiscurvy factor C2",
+    "(-)-Epigallocatechol",
+    "Galloepicatechin"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q7247555",
+   "nombre": "(-)-procyanidin B4",
+   "nombre_en": "(-)-procyanidin B4",
+   "formula": "C30H26O12",
+   "cid": 147299,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q7247555",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/147299",
+   "sinonimos": [
+    "Procyanidin B4",
+    "Catechin-(4alpha->8)-epicatechin",
+    "Procyanidin B4, (-)-",
+    "Procyanidol B4",
+    "(-)-procyanidin B4",
+    "C30H26O12",
+    "Procyanidol B4 (Standard)",
+    "XFZJEEAOWLFHDH-VUGKQVTMSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q23050136",
+   "nombre": "(−)-epicatechin",
+   "nombre_en": "(−)-epicatechin",
+   "formula": "C15H14O6",
+   "cid": 72276,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q23050136",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/72276",
+   "sinonimos": [
+    "(-)-Epicatechin",
+    "Epicatechin",
+    "L-Epicatechin",
+    "Epicatechol",
+    "epi-Catechol",
+    "epi-Catechin",
+    "l-Acacatechin",
+    "(-)-Epicatechol"
+   ],
+   "pmids_confirmacion": [
+    "20070402"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q51617472",
+   "nombre": "Catechin (no stereochemistry defined)",
+   "nombre_en": "Catechin (no stereochemistry defined)",
+   "formula": "C15H14O6",
+   "cid": 1203,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q51617472",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1203",
+   "sinonimos": [
+    "2-(3,4-Dihydroxyphenyl)chroman-3,5,7-triol",
+    "(+/-)-Epicatechin",
+    "(+/-)-Catechin",
+    "DL-Catechin",
+    "(+/-)-catechol",
+    "Catechin (hydrate)",
+    "2-(3,4-Dihydroxyphenyl)chromane-3,5,7-triol",
+    "(+/-)-Catechin hydrate"
+   ],
+   "pmids_confirmacion": [
+    "20070402"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q415007",
+   "nombre": "Catechina",
+   "nombre_en": "(+)-catechin",
+   "formula": "C15H14O6",
+   "cid": 9064,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q415007",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9064",
+   "sinonimos": [
+    "Cianidanol",
+    "CATECHIN",
+    "Catechuic acid",
+    "D-Catechin",
+    "Catechinic acid",
+    "Cianidol",
+    "(+)-Catechol",
+    "(+)-Cyanidanol"
+   ],
+   "pmids_confirmacion": [
+    "20070402"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27139454",
+   "nombre": "flavan-3,3',4',5,5',7-hexol",
+   "nombre_en": "flavan-3,3',4',5,5',7-hexol",
+   "formula": "C15H14O7",
+   "cid": 1249,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27139454",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1249",
+   "sinonimos": [
+    "flavan-3,3',4',5,5',7-hexol",
+    "2-(3,4,5-trihydroxyphenyl)chromane-3,5,7-triol",
+    "Gallocatechol; (+)-gallocatechol; D-Gallocatechin;",
+    "(2S,3R)-2-(3,4,5-Trihydroxyphenyl)chroman-3,5,7-triol",
+    "Epigallocatechin;EGC;L-Epigallocatechin",
+    "Flavanol base + 5O",
+    "EGC,(-)-Epigallocatechin",
+    "(2R,3S)-2-(3,4,5-Trihydroxyphenyl)chroman-3,5,7-triol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q7247551",
+   "nombre": "Procianidina B1",
+   "nombre_en": "procyanidin B1",
+   "formula": "C30H26O12",
+   "cid": 11250133,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q7247551",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11250133",
+   "sinonimos": [
+    "Procyanidin B1",
+    "Proanthocyanidin B1",
+    "Endotelon",
+    "Procyanidin dimer B1",
+    "Epicatechin-(4beta->8)-ent-epicatechin",
+    "(+)-PROCYANIDIN B1",
+    "C30H26O12",
+    "Procyanidin D"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104974416",
+   "nombre": "(1S,2R)-1-(4-Hydroxy-3-methoxyphenyl)-2-[4-(3-hydroxypropyl)-2-methoxyphenoxy]propane-1,3-diol",
+   "nombre_en": "(1S,2R)-1-(4-Hydroxy-3-methoxyphenyl)-2-[4-(3-hydroxypropyl)-2-methoxyphenoxy]propane-1,3-diol",
+   "formula": "C20H26O7",
+   "cid": 10738419,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q104974416",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10738419",
+   "sinonimos": [
+    "XCZ76LMD8D",
+    "Erythro-guaiacylglycerol-beta-O-4'-dihydroconiferyl alcohol",
+    "erythro-Guaiacylglycerol beta-dihydroconiferyl ether",
+    "Erythro-guaiacylglycerol-|A-O-4'-dihydroconiferyl alcohol",
+    "(7S,8R)-guaiacyl-glycerol-beta-O-4'-neolignan",
+    "erythro-Guaiacylglycerol |_-dihydroconiferyl ether",
+    "erythro-Guaiacylglycerol |A-dihydroconiferyl ether"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105112945",
+   "nombre": "(4S,5S)-4-hydroxy-4-[(E,3R)-3-hydroxybut-1-enyl]-3,3,5-trimethylcyclohexan-1-one",
+   "nombre_en": "(4S,5S)-4-hydroxy-4-[(E,3R)-3-hydroxybut-1-enyl]-3,3,5-trimethylcyclohexan-1-one",
+   "formula": "C13H22O3",
+   "cid": 162964206,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105112945",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162964206",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105328040",
+   "nombre": "(7S,8R)-7-(2-(3-Furyl)ethyl)-7,8-dimethylbicyclo[4.4.0]dec-2-ene-2-carboxylic acid",
+   "nombre_en": "(7S,8R)-7-(2-(3-Furyl)ethyl)-7,8-dimethylbicyclo[4.4.0]dec-2-ene-2-carboxylic acid",
+   "formula": "C19H26O3",
+   "cid": 479908,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105328040",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/479908",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104971430",
+   "nombre": "(S)-4-Hydroxy-4-((S)-3-hydroxybutyl)-3,5,5-trimethylcyclohex-2-en-1-one",
+   "nombre_en": "(S)-4-Hydroxy-4-((S)-3-hydroxybutyl)-3,5,5-trimethylcyclohex-2-en-1-one",
+   "formula": "C13H22O3",
+   "cid": 25755223,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q104971430",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/25755223",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27114090",
+   "nombre": "1,3,5-trimethoxybenzene",
+   "nombre_en": "1,3,5-trimethoxybenzene",
+   "formula": "C9H12O3",
+   "cid": 69301,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q27114090",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/69301",
+   "sinonimos": [
+    "1,3,5-Trimethoxybenzene",
+    "Phloroglucinol trimethyl ether",
+    "sym-Trimethoxybenzene",
+    "Benzene, 1,3,5-trimethoxy-",
+    "1,3,5-Trimethyoxybenzene",
+    "00VJI3VG3D",
+    "Phloroglucinol Impurity 27",
+    "1,5-Trimethoxybenzene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82253115",
+   "nombre": "2-[4-(3-Hydroxypropyl)-2-methoxyphenoxy]-1,3-propanediol",
+   "nombre_en": "2-[4-(3-Hydroxypropyl)-2-methoxyphenoxy]-1,3-propanediol",
+   "formula": "C13H20O5",
+   "cid": 10264377,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q82253115",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10264377",
+   "sinonimos": [
+    "2-[4-(3-Hydroxypropyl)-2-methoxyphenoxy]-1,3-propanediol",
+    "2-[4-(3-hydroxypropyl)-2-methoxyphenoxy]propane-1,3-diol",
+    "2-(4-(3-hydroxypropyl)-2-methoxyphenoxy)propane-1,3-diol",
+    "2-(4-(3-Hydroxypropyl)-2-methoxyphenoxy)-1,3-propanediol",
+    "1,3-Propanediol, 2-[4-(3-hydroxypropyl)-2-methoxyphenoxy]-",
+    "2-(2-Methoxy-4-(3-oxidanylpropyl)phenoxy)propane-1,3-diol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q83023372",
+   "nombre": "3',4-O-Dimethylcedrusin",
+   "nombre_en": "3',4-O-Dimethylcedrusin",
+   "formula": "C21H26O6",
+   "cid": 124426,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q83023372",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/124426",
+   "sinonimos": [
+    "3',4-O-Dimethylcedrusin",
+    "4-O-Methyldihydrodehydrodiconiferyl alcohol",
+    "3,4-O-dimethylcedrusin",
+    "Cedrusin Impurity 1 (3,4-O-Dimethylcedrusin)"
+   ],
+   "pmids_confirmacion": [
+    "8350090"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27159232",
+   "nombre": "3,4,5-trimethoxy cinnamyl alcohol",
+   "nombre_en": "3,4,5-trimethoxy cinnamyl alcohol",
+   "formula": "C12H16O4",
+   "cid": 6436306,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q27159232",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6436306",
+   "sinonimos": [
+    "3,4,5-Trimethoxycinnamyl alcohol",
+    "(E)-3-(3,4,5-trimethoxyphenyl)prop-2-en-1-ol",
+    "trans-3,4,5-Trimethoxycinnamyl alcohol",
+    "3,4,5-trimethoxy cinnamyl alcohol",
+    "3-(3,4,5-trimethoxyphenyl)prop-2-en-1-ol",
+    "(2E)-3-(3,4,5-trimethoxyphenyl)prop-2-en-1-ol",
+    "2-Propen-1-ol, 3-(3,4,5-trimethoxyphenyl)-, (2E)-",
+    "trans-3-(3,4,5-Trimethoxyphenyl)allyl alcohol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27256154",
+   "nombre": "3,4-dimethoxybenzenepropanol",
+   "nombre_en": "3,4-dimethoxybenzenepropanol",
+   "formula": "C11H16O3",
+   "cid": 77528,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q27256154",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/77528",
+   "sinonimos": [
+    "3,4-Dimethoxybenzenepropanol",
+    "3-(3',4'-Dimethoxyphenyl)-1-propanol",
+    "3-(3,4-dimethoxyphenyl)propan-1-ol",
+    "3-(3,4-Dimethoxyphenyl)-1-propanol",
+    "Benzenepropanol, 3,4-dimethoxy-",
+    "3-(3,4-Dimethoxyphenyl)propanol",
+    "3-(3,4dimethoxy-phenyl)-propan-1-ol",
+    "3-(3,4-dimethoxy-phenyl)-propan-1-ol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104168539",
+   "nombre": "3-(3,4,5-trimethoxyphenyl)prop-2-en-1-ol",
+   "nombre_en": "3-(3,4,5-trimethoxyphenyl)prop-2-en-1-ol",
+   "formula": "C12H16O4",
+   "cid": 73924,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q104168539",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73924",
+   "sinonimos": [
+    "3',4',5'-Trimethoxycinnamyl alcohol",
+    "3-(3,4,5-trimethoxyphenyl)-2-propen-1-ol",
+    "3-(3,4,5-trimethoxyphenyl)prop-2-en-1-ol",
+    "trans-3,4-5-Trimethoxycinnamyl alcohol",
+    "2-Propen-1-ol, 3-(3,4,5-trimethoxyphenyl)-",
+    "HZDDMDAKGIRCPP-UHFFFAOYSA-N",
+    "3-(3,4,5-Trimethoxyphenyl) -2-propen-1-ol",
+    "3a(2),4a(2),5a(2)-Trimethoxycinnamyl alcohol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82236187",
+   "nombre": "3-(3,4,5-trimethoxyphenyl)propan-1-ol",
+   "nombre_en": "3-(3,4,5-trimethoxyphenyl)propan-1-ol",
+   "formula": "C12H18O4",
+   "cid": 6428843,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q82236187",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6428843",
+   "sinonimos": [
+    "3-(3,4,5-trimethoxyphenyl)propan-1-ol",
+    "3-(3,4,5-TRIMETHOXY-PHENYL)-PROPAN-1-OL",
+    "3-(3,4,5-Trimethoxyphenyl)-1-propanol",
+    "1-Propanol, 3-(3,4,5-trimethoxyphenyl)",
+    "3-(3,4,5-trimethoxyphenyl) propan-1-ol",
+    "3-(3,4,5-trimethoxyphenyl)propanol",
+    "3-(3,4,5-trimethoxyphenyl)-propan-1-ol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82909451",
+   "nombre": "4-O-Methylcedrusin",
+   "nombre_en": "4-O-Methylcedrusin",
+   "formula": "C20H24O6",
+   "cid": 44149614,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q82909451",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44149614",
+   "sinonimos": [
+    "4-O-Methylcedrusin"
+   ],
+   "pmids_confirmacion": [
+    "8350090"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105235087",
+   "nombre": "[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl] (2S,4aR,6aR,10aR,10bS)-2-(furan-3-yl)-6a,10b-dimethyl-4-oxo-1,2,4a,5,6,9,10,10a-octahydrobenzo[f]isochromene-7-carboxylate",
+   "nombre_en": "[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl] (2S,4aR,6aR,10aR,10bS)-2-(furan-3-yl)-6a,10b-dimethyl-4-oxo-1,2,4a,5,6,9,10,10a-octahydrobenzo[f]isochromene-7-carboxylate",
+   "formula": "C26H34O10",
+   "cid": 162877854,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105235087",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162877854",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q410698",
+   "nombre": "dimethoxybenzyl alcohol",
+   "nombre_en": "dimethoxybenzyl alcohol",
+   "formula": "C9H12O3",
+   "cid": 7118,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q410698",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7118",
+   "sinonimos": [
+    "3,4-Dimethoxybenzyl alcohol",
+    "(3,4-Dimethoxyphenyl)methanol",
+    "VERATRYL ALCOHOL",
+    "Benzenemethanol, 3,4-dimethoxy-",
+    "3,4-Dimethoxyphenylmethyl alcohol",
+    "3,4-dimethoxybenzenemethanol",
+    "dimethoxybenzyl alcohol",
+    "3,4-dimethoxy benzenemethanol"
+   ],
+   "pmids_confirmacion": [
+    "10820791"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105309646",
+   "nombre": "Korberin A",
+   "nombre_en": "Korberin A",
+   "formula": "C23H28O8",
+   "cid": 101926685,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105309646",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101926685",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105309643",
+   "nombre": "methyl (1aR,3aS,4R,5R,5'S,7S,7aS,7bS)-7-acetyloxy-5'-(furan-3-yl)-5,7a-dimethyl-2'-oxospiro[2,3,3a,5,6,7-hexahydro-1aH-naphtho[1,2-b]oxirene-4,3'-oxolane]-7b-carboxylate",
+   "nombre_en": "methyl (1aR,3aS,4R,5R,5'S,7S,7aS,7bS)-7-acetyloxy-5'-(furan-3-yl)-5,7a-dimethyl-2'-oxospiro[2,3,3a,5,6,7-hexahydro-1aH-naphtho[1,2-b]oxirene-4,3'-oxolane]-7b-carboxylate",
+   "formula": "C23H28O8",
+   "cid": 10025796,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105309643",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10025796",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105000995",
+   "nombre": "methyl (4aS,5R,5'S,6R,8S,8aR)-8-acetyloxy-5'-(furan-3-yl)-6,8a-dimethyl-2'-oxospiro[3,4,4a,6,7,8-hexahydronaphthalene-5,3'-oxolane]-1-carboxylate",
+   "nombre_en": "methyl (4aS,5R,5'S,6R,8S,8aR)-8-acetyloxy-5'-(furan-3-yl)-6,8a-dimethyl-2'-oxospiro[3,4,4a,6,7,8-hexahydronaphthalene-5,3'-oxolane]-1-carboxylate",
+   "formula": "C23H28O7",
+   "cid": 10454574,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105000995",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10454574",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105000996",
+   "nombre": "Methyl 8-acetyloxy-5'-(furan-3-yl)-6,8a-dimethyl-2'-oxospiro[3,4,4a,6,7,8-hexahydronaphthalene-5,3'-oxolane]-1-carboxylate",
+   "nombre_en": "Methyl 8-acetyloxy-5'-(furan-3-yl)-6,8a-dimethyl-2'-oxospiro[3,4,4a,6,7,8-hexahydronaphthalene-5,3'-oxolane]-1-carboxylate",
+   "formula": "C23H28O7",
+   "cid": 85147506,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105000996",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/85147506",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q402607",
+   "nombre": "Tirosol",
+   "nombre_en": "tyrosol",
+   "formula": "C8H10O2",
+   "cid": 10393,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q402607",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10393",
+   "sinonimos": [
+    "Tyrosol",
+    "2-(4-Hydroxyphenyl)ethanol",
+    "4-Hydroxyphenethyl alcohol",
+    "4-(2-Hydroxyethyl)phenol",
+    "p-Hydroxyphenethyl alcohol",
+    "4-Hydroxyphenylethanol",
+    "4-Hydroxybenzeneethanol",
+    "Benzeneethanol, 4-hydroxy-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104254227",
+   "nombre": "(-)-Hardwickiic acid",
+   "nombre_en": "(-)-Hardwickiic acid",
+   "formula": "C20H28O3",
+   "cid": 15559629,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104254227",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/15559629",
+   "sinonimos": [
+    "(-)-Hardwickic Acid",
+    "(-)-Hardwickiic acid",
+    "(-)-Hardwikiic acid",
+    "Hardwickic acid",
+    "(5R,8R,9S,10R)-(-)-Hardwikiic acid; Hardwickiic acid, (-)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105185621",
+   "nombre": "(1S,4aR,5S,6R,8aR)-5-[2-(furan-3-yl)ethyl]-5,6,8a-trimethyl-1,2,3,4,4a,6,7,8-octahydronaphthalene-1-carboxylic acid",
+   "nombre_en": "(1S,4aR,5S,6R,8aR)-5-[2-(furan-3-yl)ethyl]-5,6,8a-trimethyl-1,2,3,4,4a,6,7,8-octahydronaphthalene-1-carboxylic acid",
+   "formula": "C20H30O3",
+   "cid": 10064492,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105185621",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10064492",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104920661",
+   "nombre": "(Z)-2-[2-[(1S,2R,4aR,5S,8aR)-5-(hydroxymethyl)-1,2,4a-trimethyl-2,3,4,5,6,7,8,8a-octahydronaphthalen-1-yl]ethyl]but-2-ene-1,4-diol",
+   "nombre_en": "(Z)-2-[2-[(1S,2R,4aR,5S,8aR)-5-(hydroxymethyl)-1,2,4a-trimethyl-2,3,4,5,6,7,8,8a-octahydronaphthalen-1-yl]ethyl]but-2-ene-1,4-diol",
+   "formula": "C20H36O3",
+   "cid": 162999409,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104920661",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162999409",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104994252",
+   "nombre": "(Z)-2-[2-[(1S,2R,4aR,8aR)-5-(hydroxymethyl)-1,2,4a-trimethyl-2,3,4,7,8,8a-hexahydronaphthalen-1-yl]ethyl]but-2-ene-1,4-diol",
+   "nombre_en": "(Z)-2-[2-[(1S,2R,4aR,8aR)-5-(hydroxymethyl)-1,2,4a-trimethyl-2,3,4,7,8,8a-hexahydronaphthalen-1-yl]ethyl]but-2-ene-1,4-diol",
+   "formula": "C20H34O3",
+   "cid": 162985717,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104994252",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162985717",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104920660",
+   "nombre": "2-[2-[5-(Hydroxymethyl)-1,2,4a-trimethyl-2,3,4,5,6,7,8,8a-octahydronaphthalen-1-yl]ethyl]but-2-ene-1,4-diol",
+   "nombre_en": "2-[2-[5-(Hydroxymethyl)-1,2,4a-trimethyl-2,3,4,5,6,7,8,8a-octahydronaphthalen-1-yl]ethyl]but-2-ene-1,4-diol",
+   "formula": "C20H36O3",
+   "cid": 162999406,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104920660",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162999406",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104402149",
+   "nombre": "2-[2-[5-(Hydroxymethyl)-1,2,4a-trimethyl-2,3,4,7,8,8a-hexahydronaphthalen-1-yl]ethyl]but-2-ene-1,4-diol",
+   "nombre_en": "2-[2-[5-(Hydroxymethyl)-1,2,4a-trimethyl-2,3,4,7,8,8a-hexahydronaphthalen-1-yl]ethyl]but-2-ene-1,4-diol",
+   "formula": "C20H34O3",
+   "cid": 162985716,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104402149",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162985716",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104402148",
+   "nombre": "Crolechinic acid",
+   "nombre_en": "Crolechinic acid",
+   "formula": "C20H30O3",
+   "cid": 102237419,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104402148",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/102237419",
+   "sinonimos": [],
+   "pmids_confirmacion": [
+    "10820791"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q72481058",
+   "nombre": "hardwickiic acid",
+   "nombre_en": "hardwickiic acid",
+   "formula": "C20H28O3",
+   "cid": 6451316,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q72481058",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6451316",
+   "sinonimos": [
+    "Hardwickiic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105270843",
+   "nombre": "9-epi-Blumenol C",
+   "nombre_en": "9-epi-Blumenol C",
+   "formula": "C13H22O2",
+   "cid": 45257929,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105270843",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/45257929",
+   "sinonimos": [
+    "9-epi-Blumenol C"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  }
+ ],
+ "terminos_alternativos": [
+  "Oxydectes lechleri"
+ ],
+ "papers": {
+  "total": 55,
+  "consulta": "(\"Croton lechleri\"[tiab] OR \"Croton lechleri\"[mh] OR \"Oxydectes lechleri\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [
+   {
+    "pmid": "41810120",
+    "titulo": "Effect of Croton lechleri sap-based topical treatment, with or without nitroglycerin, on healing of equine metatarsal skin wounds.",
+    "autores": [
+     "Rosa MCB",
+     "Campos MEST",
+     "Albuquerque AS",
+     "Braz MS",
+     "Mapele RO",
+     "de Oliveira MCG",
+     "Toma HS",
+     "Ferraz PFP",
+     "Pereira RN",
+     "Raymundo DL"
+    ],
+    "revista": "Veterinary and animal science",
+    "revista_abrev": "Vet Anim Sci",
+    "volumen": "32",
+    "numero": "",
+    "paginas": "100598",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "Skin wounds in horses, particularly in the distal extremities, often heal slowly due to mechanical stress, compromised perfusion, and excessive fibroplasia. This study evaluated the effects of topical Croton lechleri (CL) cream, alone or in combination with nitroglycerin, on the healing of skin wounds in the metatarsal region of horses. Six mares received six standardized wounds in each region and were treated with: saline solution, nitroglycerin (0.1 or 1 mg/mL), CL (1 or 10 µg/mL), or CL + nitroglycerin (10 µg/mL + 1 mg/mL). Wound contraction, histology, and bacterial culture were evaluated. Wounds treated with CL demonstrated increased collagen deposition and reduced angiogenesis over time. Nitroglycerin reduced vessel count over time in metatarsal wounds but did not significantly alter contraction. In conclusion, Croton lechleri appears to aid in tissue repair by modulating collagen deposition, angiogenesis, and inflammation.",
+    "doi": "10.1016/j.vas.2026.100598",
+    "pmcid": "PMC12969322",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41810120/",
+    "url_doi": "https://doi.org/10.1016/j.vas.2026.100598",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12969322/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "42797149",
+    "titulo": "Natural Resin-Based Anticorrosive Coatings from Rosin and Croton lechleri for Metallic Surface Protection.",
+    "autores": [
+     "Ruiz-Sánchez CI",
+     "Suntaxi-Suntasig PA",
+     "Donoso C",
+     "Navas-Cárdenas CA"
+    ],
+    "revista": "Polymers",
+    "revista_abrev": "Polymers (Basel)",
+    "volumen": "18",
+    "numero": "18",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "Corrosion of metallic materials in aggressive environments remains a major challenge affecting the durability of industrial structures and equipment. In this context, protective coatings based on natural materials have attracted increasing attention as sustainable alternatives to conventional anticorrosive systems. This study evaluated the physicochemical, thermal, and anticorrosive properties of rosin-based coatings modified with Dragon's Blood (Croton lechleri). Formulations containing 0.5 wt.% and 1.0 wt.% of the natural resin were applied to carbon steel and aluminum substrates. The developed coatings were characterized by Fourier-transform infrared spectroscopy (FTIR), thermogravimetric analysis (TGA), and differential scanning calorimetry (DSC), while their anticorrosive performance was evaluated using an accelerated direct-current corrosion test in seawater for 60 min and seawater immersion tests for 30 days. Mass loss measurements, together with ANOVA and Tukey's multiple comparison tests, were used to compare the protective performance of the different formulations. FTIR analysis suggested that the incorporation of Dragon's Blood did not significantly modify the chemical structure of the rosin matrix, whereas TGA and DSC confirmed adequate thermal stability of the developed coatings. The formulation containing 0.5 wt.% Dragon's Blood consistently exhibited the lowest mass loss for both carbon steel and aluminum, corresponding to reductions of approximately 55.1% and 73.2%, respectively, compared with the uncoated controls after 30 days of seawater immersion. Both the 30-day seawater immersion test and the accelerated direct-current corrosion test consistently identified the formulation containing 0.5 wt.% Dragon's Blood as the most effective coating system. These findings demonstrate that Dragon's Blood is a promising sustainable bio-based additive capable of enhancing the barrier properties and anticorrosive performance of rosin-based coatings for metallic substrates exposed to marine environments.",
+    "doi": "10.3390/polym18182240",
+    "pmcid": "PMC13610993",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42797149/",
+    "url_doi": "https://doi.org/10.3390/polym18182240",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13610993/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "42879637",
+    "titulo": "Evaluation of the osteoconductive potential of Croton lechleri sap associated with collagen or wax-based carriers in critical-size bone defects in rat calvaria.",
+    "autores": [
+     "Carvalho DAL",
+     "Marques GS",
+     "Macêdo YR",
+     "Castro-Silva II"
+    ],
+    "revista": "Acta cirurgica brasileira",
+    "revista_abrev": "Acta Cir Bras",
+    "volumen": "41",
+    "numero": "",
+    "paginas": "e415926",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Evaluation Study"
+    ],
+    "mesh": [
+     "Animals",
+     "Rats, Wistar",
+     "Skull",
+     "Bone Regeneration",
+     "Collagen",
+     "Croton",
+     "Male",
+     "Time Factors",
+     "Waxes",
+     "Rats",
+     "Plant Extracts",
+     "Biocompatible Materials",
+     "Osteogenesis",
+     "Bone Substitutes"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "PURPOSE: To evaluate bone repair in critical size calvarial defects (8 mm) in rats treated with Croton lechleri sap (dragon's blood sap, DBS) combined with Hemospon® and Alveolex®.\nMETHODS: Seventy-two Wistar rats were divided into six groups: G1, Hemospon®; G2, Hemospon® + DBS; G3, Alveolex®; G4, Alveolex® + DBS; C-, blood clot; and C+, LuminaCoat® membrane. At 30 and 60 days, specimens were submitted to histological and histomorphometric analysis, quantifying newly formed bone, residual biomaterial, and connective tissue.\nRESULTS: No statistically significant differences were observed among groups in new bone formation. At 30 days, G3 presented the highest mean of newly formed bone (18.6 ± 6.8%), followed by G2 (16.0 ± 4.8%). G4 presented the lowest mean (10.7 ± 1.3%). At 60 days, C+ exhibited the greatest bone formation (29.5 ± 21.0%). G2 showed the highest biomaterial persistence at 30 (19.4 ± 0.6%) and 60 days (17.4 ± 3.9%). G3 presented the lowest connective tissue density at 30 days (49.2 ± 6.3%); C+ exhibited the lowest value at 60 days (38.9 ± 18.1%).\nCONCLUSION: Hemospon® associated with DBS proved to be the most promising osteoconductive system, favoring biomaterial persistence and reducing fibrogenesis, whereas the association with Alveolex® was less favorable. The DBS shows biotechnological potential, but its stabilizing effect on the scaffold requires further investigation.",
+    "doi": "10.1590/acb415926",
+    "pmcid": "PMC13666828",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42879637/",
+    "url_doi": "https://doi.org/10.1590/acb415926",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13666828/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "40043740",
+    "titulo": "A Review on Phytochemistry and Recent Pharmacology of Dragon's Blood (Croton lechleri), a Multifunctional Ethnomedicinal Resource from the Amazon Forest.",
+    "autores": [
+     "de Albuquerque RDDG",
+     "León-Vargas FR",
+     "Carrasco-Montañez DD",
+     "Carranza-Gonzales JL",
+     "Ramos-Rivas YVS"
+    ],
+    "revista": "Planta medica",
+    "revista_abrev": "Planta Med",
+    "volumen": "91",
+    "numero": "8",
+    "paginas": "409-418",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Phytochemicals",
+     "Plant Extracts",
+     "Humans",
+     "Medicine, Traditional",
+     "Croton",
+     "Animals",
+     "Anti-Inflammatory Agents",
+     "Forests",
+     "Resins, Plant",
+     "Antineoplastic Agents, Phytogenic",
+     "Wound Healing"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Croton lechleri, commonly known as \"Sangre de Drago\", is a widely utilized ethnomedicinal resource in the Amazon region, known for its diverse bioactive properties. These include wound-healing activity, anti-inflammatory effects, antitumor activity, and other therapeutic benefits. Despite its extensive traditional use, a comprehensive review of the scientific studies conducted over the past two decades is lacking, which hinders a thorough understanding of the chemical and pharmacological characteristics of this species. Hence, this review is essential to inform researchers and readers about the current state of knowledge in this field. A systematic search was conducted using databases such as Scopus and Google Scholar, yielding 33 relevant articles focusing on the phytochemistry and recent pharmacological investigations of C. lechleri. These studies identify proanthocyanidins as the predominant phytochemical group in terms of relative quantity. Additionally, other significant phytochemical groups include alkaloids, diterpenoids, phytosteroids, saponins, phenolics, and polyphenolics. The pharmacological studies reviewed highlight several potential therapeutic effects of C. lechleri, particularly those associated with its resin. These effects include wound-healing, antitumor, anti-inflammatory, and gastrointestinal benefits, among others. The findings underscore the remarkable medicinal importance of this species, supporting its continued investigation and potential therapeutic applications.",
+    "doi": "10.1055/a-2551-5681",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40043740/",
+    "url_doi": "https://doi.org/10.1055/a-2551-5681",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "40165767",
+    "titulo": "Enhanced antibacterial effect of blue light in combination with an Amazonian tree sap (Croton lechleri).",
+    "autores": [
+     "Manstein D",
+     "Silebi V"
+    ],
+    "revista": "Photochemistry and photobiology",
+    "revista_abrev": "Photochem Photobiol",
+    "volumen": "101",
+    "numero": "5",
+    "paginas": "1350-1360",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Light",
+     "Anti-Bacterial Agents",
+     "Escherichia coli K12",
+     "Blue Light",
+     "Croton"
+    ],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "In the United States, 8.2 million patients suffer from non-healing wounds which are often infected with antibiotic-resistant bacteria. Blue light (BL) and Sangre de Drago (Croton lechleri, SD) have potent mechanisms of antibacterial action through free radical formation and anti-biofilm effect, respectively. The aim of this pilot study was to evaluate the enhanced antibacterial effect of a novel combination treatment consisting of blue light and Sangre de Drago. Preliminary dosimetry measurements for effective SD concentration (5%) and 415-nm blue LED light fluence (125.3 J/cm2 with a standard variation of 5 mW) were performed. E. coli K-12 (volume 0.1-mL, concentration 2 × 105CFU/mL) was applied to each of 32 tryptic soy agar (TSA) plates. Inoculated TSA plates were separated into four groups: (1) no treatment (Control), (2) treatment with SD only, (3) treatment with blue light (BL) only, and (4) treatment with both SD and BL. Plates were incubated for 12 h at 37°C. Colony-forming units (CFUs) were analyzed using Image J software and count, size and overal TSA plate coverage were quantified. The median CFU count was highest in the Control group (157.9, interquartile range [IQR]: 112.0-157.9), followed by SD-only (60.5, IQR: 51.6-93.6), BL-only (33.7, IQR: 23.6-45.2), while no bacterial growth was observed in the combination treatment group (0, IQR: 0-0). The median CFU size was largest for control (0.44 mm2, IQR: 0.35-0.59 mm2), followed by BL-only (0.28 mm2, IQR: 0.19-0.43 mm2) and SD-only (0.16 mm2, IQR: 0.11-0.23 mm2). BL-only caused a marked reduction in total CFU count, while the median CFU size was only moderately decreased compared to Control. The significant reduction in CFU count may be due to the bactericidal action of BL on bacteria. Conversely, SD-only caused just a moderate decrease in CFU count but had the largest decrease in median CFU size, indicating a possible strong bacteriostatic mechanism of action by SD. The combination of BL and SD resulted in no bacterial growth. The Bliss independence model demonstrated a Bliss synergy value of 0.04 indicating low synergy between the two treatments, even though its presence was significant (p = 0.001). This initial investigation on the combination treatment using 5% SD and 415-nm BL demonstrates synergy resulting in an enhanced antibacterial effect compared to each treatment alone. Further investigation and validation of these results is required. If validated, this novel combination approach may be translated to clinical practice to help treat chronic wounds infected with antimicrobial-resistant bacteria, using non-traditional antimicrobial agents that bypass the most common bacterial mechanisms of antibiotic resistance.",
+    "doi": "10.1111/php.14061",
+    "pmcid": "PMC12466101",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40165767/",
+    "url_doi": "https://doi.org/10.1111/php.14061",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12466101/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "39275010",
+    "titulo": "Novel Insights into the Biological Activity of Croton lechleri Twigs Extracts and Advancements in Their Sustainable Recovery.",
+    "autores": [
+     "Tzintzarov A",
+     "Boyadzhieva SS",
+     "Coelho JAP",
+     "Tsvetanova F",
+     "Petrova M",
+     "Stoev G",
+     "Yankov DS",
+     "Ugrinova I",
+     "Stateva RP"
+    ],
+    "revista": "Molecules (Basel, Switzerland)",
+    "revista_abrev": "Molecules",
+    "volumen": "29",
+    "numero": "17",
+    "paginas": "",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Croton",
+     "Humans",
+     "Plant Extracts",
+     "Apoptosis",
+     "Cell Line, Tumor",
+     "Antioxidants",
+     "Antineoplastic Agents, Phytogenic",
+     "Cell Cycle Checkpoints",
+     "Phytochemicals",
+     "Cell Survival",
+     "Phenols"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Sangre de drago, the sap of Croton lechleri Müll. Arg. tree, has been used for centuries in traditional medicine owing to its diverse biological activities. Extracts derived from different parts of the species contain a multitude of phytochemicals with varied applications. Twigs, however, are among the least studied parts of the plant. This study unveils new biological activities of Croton lechleri twig extracts recovered by applying Soxhlet and advanced green techniques. For all extracts, total phenolic content and antioxidant activity were determined. Subsequently, four were selected, and their cytotoxic effects were assessed on both normal (HaCat) and malignant melanoma (A375) skin cell lines using the MTT assay and trypan blue exclusion assay. All showed dose-dependent cytotoxicity, with the Soxhlet ethanol extract demonstrating the highest selectivity towards A375 cells over HaCat cells. The extracts induced apoptosis and necrosis, as confirmed by Annexin V/PI dual-labeling and flow cytometry, highlighting their ability to trigger programmed cell death in cancer cells. The selective inhibition of cell cycle progression in A375 compared to HaCat observed both for Soxhlet ethanol and pressurized ethanol extracts induces cell cycle arrest at multiple points, primarily in the G1 and G2/M phases, and significantly reduces DNA synthesis as evidenced by the decrease in the S-phase population, confirmed by the EdU assay. Consequently, the Soxhlet extract composition was analyzed using LC-MS, which revealed their richness in polyphenolic compounds, particularly flavonoids from the flavonol subclass.",
+    "doi": "10.3390/molecules29174161",
+    "pmcid": "PMC11397310",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39275010/",
+    "url_doi": "https://doi.org/10.3390/molecules29174161",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11397310/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34338088",
+    "titulo": "Effects of Croton lechleri sap (Sangre de Drago) on AGEs formation, LDL oxidation and oxidative stress related to vascular diseases.",
+    "autores": [
+     "Chen Z",
+     "Bertin R",
+     "Marin R",
+     "Medjiofack Djeujo F",
+     "Froldi G"
+    ],
+    "revista": "Natural product research",
+    "revista_abrev": "Nat Prod Res",
+    "volumen": "36",
+    "numero": "16",
+    "paginas": "4165-4169",
+    "anio": 2022,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Albumins",
+     "Antioxidants",
+     "Croton",
+     "Hydrogen Peroxide",
+     "Lipoproteins, LDL",
+     "Oxidative Stress",
+     "Plant Extracts",
+     "Reactive Oxygen Species",
+     "Vascular Diseases"
+    ],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "The sap of Croton lechleri Müll. Arg. (Euphorbiaceae) is well-known in South American traditional medicine. This research investigated its activity against glycation and oxidative stress (glycoxidation) to estimate its usefulness in ROS-related diseases. The activity of the sap on albumin glycation, LDL oxidation and ROS formation was detected. C. lechleri sap inhibited BSA glycation and exhibited a protective effect against LDL oxidation; at the concentration of 0.8 µg/mL, it extended the Lag phase of almost 60%. Furthermore, the sap was studied on cell viability and ROS production in HUVEC showing valuable free-radical scavenging activity. In detail, the sap (1.0 and 10.0 μg/mL) significantly decreased the baseline level and H2O2-induced ROS production in HUVEC. This research showed for the first time the ability of C. lechleri sap to decrease the albumin glycation, LDL oxidation and ROS formation in HUVEC, supporting its potential in vascular diseases.",
+    "doi": "10.1080/14786419.2021.1960520",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34338088/",
+    "url_doi": "https://doi.org/10.1080/14786419.2021.1960520",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "28280300",
+    "titulo": "Improvement of skin condition in striae distensae: development, characterization and clinical efficacy of a cosmetic product containing Punica granatum seed oil and Croton lechleri resin extract.",
+    "autores": [
+     "Bogdan C",
+     "Iurian S",
+     "Tomuta I",
+     "Moldovan M"
+    ],
+    "revista": "Drug design, development and therapy",
+    "revista_abrev": "Drug Des Devel Ther",
+    "volumen": "11",
+    "numero": "",
+    "paginas": "521-531",
+    "anio": 2017,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Clinical Trial",
+     "Journal Article"
+    ],
+    "mesh": [
+     "Adult",
+     "Consumer Product Safety",
+     "Cosmetics",
+     "Croton",
+     "Female",
+     "Healthy Volunteers",
+     "Humans",
+     "Lythraceae",
+     "Middle Aged",
+     "Plant Extracts",
+     "Plant Oils",
+     "Seeds",
+     "Skin",
+     "Striae Distensae",
+     "Young Adult"
+    ],
+    "tipo_estudio": "Ensayo clínico (humanos)",
+    "nivel_evidencia": "Media",
+    "resumen": "Striae distensae are a frequent skin condition associated with pregnancy, weight change or lack of skin elasticity. The aim of this research was to obtain a topical product containing herbal active ingredients with documented antioxidant and anti-inflammatory activity (Punica granatum seed oil and Croton lechleri resin extract) and demonstrate its positive effect on prevention and treatment of striae distensae. First, the cream base formulation was optimized through experimental design. Secondly, the cream containing the two active ingredients was investigated in an interventional nonrandomized clinical trial. The clinical outcome was assessed through biophysical parameters and ultrasonographic evaluation. The state of the skin was evaluated by biophysical measurements and ultrasonography at the beginning of the study and after 3 and 6 weeks. The experimental design was successfully used to set the best ranges for the technological and formulation factors to obtain a cosmetic formulation with optimal characteristics. The study of clinical efficacy on the optimal formulation revealed an increase in the dermis thickness, hydration and elasticity values in both groups after 6 weeks of cream application. The new oil-in-water cream containing P. granatum seed oil and C. lechleri resin extract can be helpful in the prevention or improving of skin changes associated with striae.",
+    "doi": "10.2147/DDDT.S128470",
+    "pmcid": "PMC5338857",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28280300/",
+    "url_doi": "https://doi.org/10.2147/DDDT.S128470",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5338857/",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Croton+lechleri%22%5Btiab%5D+OR+%22Croton+lechleri%22%5Bmh%5D+OR+%22Oxydectes+lechleri%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "papers_recientes": 19,
+ "corpus_total": 55,
+ "papers_por_anio": {
+  "1979": 1,
+  "1989": 1,
+  "1993": 1,
+  "1994": 2,
+  "1995": 1,
+  "1996": 1,
+  "1997": 1,
+  "2000": 1,
+  "2001": 1,
+  "2002": 1,
+  "2003": 3,
+  "2004": 2,
+  "2006": 2,
+  "2008": 1,
+  "2009": 2,
+  "2010": 4,
+  "2012": 4,
+  "2013": 4,
+  "2015": 2,
+  "2016": 2,
+  "2017": 3,
+  "2018": 3,
+  "2019": 2,
+  "2021": 1,
+  "2022": 1,
+  "2023": 1,
+  "2024": 1,
+  "2025": 2,
+  "2026": 4
+ },
+ "ia_modelo_real": "gemini-3.6-flash",
+ "ia_avisos": [],
+ "sin_evidencia": false,
+ "principio": {
+  "nombre": "taspina",
+  "nombre_ingles": "taspine",
+  "motivo": "Es el alcaloide verificado con mayor número de reportes científicos en la literatura asociada a la especie y reconocido por su contribución al efecto cicatrizante.",
+  "pmids": [
+   "23123266",
+   "12088421",
+   "2748730",
+   "758452",
+   "8350090",
+   "14598201",
+   "19798419",
+   "18596648"
+  ],
+  "cid": 215159,
+  "en_lotus": true,
+  "verificacion": "Confirmado en papers",
+  "pubchem": {
+   "cid": 215159,
+   "nombre": "Taspine",
+   "formula": "C20H19NO6",
+   "peso_molecular": 369.4,
+   "masa_exacta": 369.12123733,
+   "xlogp": 2.8,
+   "tpsa": 74.3,
+   "donadores_h": 0,
+   "aceptores_h": 7,
+   "enlaces_rotables": 5,
+   "iupac": "5-[2-(dimethylamino)ethyl]-7,14-dimethoxy-2,9-dioxatetracyclo[6.6.2.04,16.011,15]hexadeca-1(14),4(16),5,7,11(15),12-hexaene-3,10-dione",
+   "smiles": "CN(C)CCC1=CC(=C2C3=C1C(=O)OC4=C(C=CC(=C34)C(=O)O2)OC)OC",
+   "smiles_conectividad": "CN(C)CCC1=CC(=C2C3=C1C(=O)OC4=C(C=CC(=C34)C(=O)O2)OC)OC",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/215159",
+   "imagen_2d": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/215159/PNG?image_size=500x500",
+   "lipinski": {
+    "cumple": true,
+    "violaciones": 0,
+    "detalle": [
+     {
+      "regla": "Peso molecular ≤ 500 g/mol",
+      "valor": 369.4,
+      "cumple": true
+     },
+     {
+      "regla": "XLogP ≤ 5",
+      "valor": 2.8,
+      "cumple": true
+     },
+     {
+      "regla": "Donadores de H ≤ 5",
+      "valor": 0,
+      "cumple": true
+     },
+     {
+      "regla": "Aceptores de H ≤ 10",
+      "valor": 7,
+      "cumple": true
+     }
+    ]
+   }
+  },
+  "sdf_3d": "215159\n  -OEChem-12102619053D\n\n 46 49  0     0  0  0  0  0  0999 V2000\n    0.7196   -2.2345   -0.3908 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4863    2.7282    0.0450 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.0050    3.9172   -0.1969 O   0  0  0  0  0  0  0  0  0  0  0  0\n    3.2120   -3.4233   -0.1520 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.5266   -2.4446   -0.6938 O   0  0  0  0  0  0  0  0  0  0  0  0\n    3.7511    2.9144    0.3486 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.1097   -1.4980    0.3282 N   0  0  0  0  0  0  0  0  0  0  0  0\n    0.4559    0.5489   -0.2355 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.6847   -0.2268   -0.4360 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.9348    0.3910   -0.5568 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.7499   -0.0551   -0.1092 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.2093   -0.3604   -0.7725 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.3362    1.9317   -0.1575 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.8697   -1.4379   -0.1882 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8907    0.7206    0.0905 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.0359    1.7847   -0.4757 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.8808   -0.7441    0.5521 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.8971    2.5645   -0.2750 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.5683   -1.7038   -0.5207 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.1032   -2.0707   -0.0728 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.7741    2.1976    0.1759 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.1411    0.1029    0.2094 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.2422   -1.2907    0.1270 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.0824   -0.6897   -0.4085 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.6790   -1.9439    1.6007 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.2203    4.4797    1.0974 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.1019   -4.1579    1.0670 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.8704    0.3179   -1.3294 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.1095   -1.1995   -1.4658 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.0028    2.2757   -0.5638 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.0748    0.1563    1.1517 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.1825   -1.3582    1.1352 H   0  0  0  0  0  0  0  0  0  0  0  0\n    5.0445    0.6863    0.3652 H   0  0  0  0  0  0  0  0  0  0  0  0\n    5.2180   -1.7607    0.2196 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -7.0481   -1.2074   -0.4579 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.2530    0.2880    0.0569 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.7859   -0.5451   -1.4517 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.9668   -2.5780    2.1407 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.9531   -1.1031    2.2484 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -6.5727   -2.5547    1.4305 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.1642    4.1194    1.5187 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.2752    5.5668    0.9935 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.3907    4.2328    1.7674 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.1998   -5.2219    0.8355 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.1256   -3.9885    1.5319 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.9020   -3.8742    1.7581 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1 14  1  0  0  0  0\n  1 19  1  0  0  0  0\n  2 13  1  0  0  0  0\n  2 21  1  0  0  0  0\n  3 18  1  0  0  0  0\n  3 26  1  0  0  0  0\n  4 20  1  0  0  0  0\n  4 27  1  0  0  0  0\n  5 19  2  0  0  0  0\n  6 21  2  0  0  0  0\n  7 17  1  0  0  0  0\n  7 24  1  0  0  0  0\n  7 25  1  0  0  0  0\n  8  9  2  0  0  0  0\n  8 11  1  0  0  0  0\n  8 13  1  0  0  0  0\n  9 10  1  0  0  0  0\n  9 19  1  0  0  0  0\n 10 12  1  0  0  0  0\n 10 16  2  0  0  0  0\n 11 14  1  0  0  0  0\n 11 15  2  0  0  0  0\n 12 17  1  0  0  0  0\n 12 28  1  0  0  0  0\n 12 29  1  0  0  0  0\n 13 18  2  0  0  0  0\n 14 20  2  0  0  0  0\n 15 21  1  0  0  0  0\n 15 22  1  0  0  0  0\n 16 18  1  0  0  0  0\n 16 30  1  0  0  0  0\n 17 31  1  0  0  0  0\n 17 32  1  0  0  0  0\n 20 23  1  0  0  0  0\n 22 23  2  0  0  0  0\n 22 33  1  0  0  0  0\n 23 34  1  0  0  0  0\n 24 35  1  0  0  0  0\n 24 36  1  0  0  0  0\n 24 37  1  0  0  0  0\n 25 38  1  0  0  0  0\n 25 39  1  0  0  0  0\n 25 40  1  0  0  0  0\n 26 41  1  0  0  0  0\n 26 42  1  0  0  0  0\n 26 43  1  0  0  0  0\n 27 44  1  0  0  0  0\n 27 45  1  0  0  0  0\n 27 46  1  0  0  0  0\nM  END\n> <PUBCHEM_COMPOUND_CID>\n215159\n\n> <PUBCHEM_CONFORMER_RMSD>\n0.8\n\n> <PUBCHEM_CONFORMER_DIVERSEORDER>\n2\n7\n1\n6\n4\n5\n3\n\n> <PUBCHEM_MMFF94_PARTIAL_CHARGES>\n28\n1 -0.23\n10 -0.14\n12 0.14\n13 0.08\n14 0.08\n15 0.09\n16 -0.15\n17 0.27\n18 0.08\n19 0.63\n2 -0.23\n20 0.08\n21 0.63\n22 -0.15\n23 -0.15\n24 0.27\n25 0.27\n26 0.28\n27 0.28\n3 -0.36\n30 0.15\n33 0.15\n34 0.15\n4 -0.36\n5 -0.57\n6 -0.57\n7 -0.81\n9 0.09\n\n> <PUBCHEM_EFFECTIVE_ROTOR_COUNT>\n5\n\n> <PUBCHEM_PHARMACOPHORE_FEATURES>\n9\n1 3 acceptor\n1 4 acceptor\n1 5 acceptor\n1 6 acceptor\n1 7 cation\n6 1 8 9 11 14 19 rings\n6 11 14 15 20 22 23 rings\n6 2 8 11 13 15 21 rings\n6 8 9 10 13 16 18 rings\n\n> <PUBCHEM_HEAVY_ATOM_COUNT>\n27\n\n> <PUBCHEM_ATOM_DEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ATOM_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_DEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ISOTOPIC_ATOM_COUNT>\n0\n\n> <PUBCHEM_COMPONENT_COUNT>\n1\n\n> <PUBCHEM_CACTVS_TAUTO_COUNT>\n1\n\n> <PUBCHEM_CONFORMER_ID>\n0003487700000002\n\n> <PUBCHEM_MMFF94_ENERGY>\n123.7214\n\n> <PUBCHEM_FEATURE_SELFOVERLAP>\n45.802\n\n> <PUBCHEM_SHAPE_FINGERPRINT>\n10411042 1 18195243321940432166\n10967382 1 18339635767350418644\n1100329 8 17836648895741227017\n11578080 2 17315054586023802556\n11796584 16 17168140157392628707\n12107183 9 18125732184442689745\n12236239 1 17703511103772646783\n12403259 226 18264766563023760428\n12553582 1 18340477954454675582\n12788726 201 18334012752916233474\n13140716 1 18267294529593339490\n138480 1 14592366583349442781\n14178342 30 18267285557675930624\n14223421 5 18410288082369679868\n14787075 74 18113625611389506322\n14790565 3 17543919356732063557\n14863182 85 18190185774631789244\n14866123 147 17833269719073649907\n14955137 171 18121793973656211617\n15042514 8 17689996730776494982\n15081414 286 18269000949938328245\n15475509 84 18058744498450123433\n15927050 60 17331406874712754052\n16945 1 18412252931392280068\n17492 89 18192990426836285266\n19591789 44 18411417323713391741\n20739085 24 18339098059062350457\n21041028 32 18413109437907270469\n21267235 1 18411141320963197382\n21421861 104 18335127709589303642\n21478907 32 18337951165260114117\n221490 88 18337107865479402108\n22182313 1 18261936523326528989\n2334 1 17978782738578706476\n23558518 356 18118693118826795136\n23559900 14 18264757762451173934\n2748010 2 18053090732218201276\n314194 84 18339079419104538087\n3421961 26 18409731776730626523\n350125 39 18411982442831421972\n352729 6 17694214470396901510\n3886686 26 17180211462997890154\n5104073 3 18125149447269221050\n58807428 26 18124581240233488144\n59554788 170 18342181072159497052\n59755656 215 18408886265189398308\n79837 15 17549261432849129273\n9709674 26 17838331878617694615\n\n> <PUBCHEM_SHAPE_MULTIPOLES>\n515.45\n9.56\n5.1\n0.91\n10.6\n2.44\n-0.21\n-7.25\n-2.16\n-2.23\n-1.45\n0.71\n-0.21\n0.27\n\n> <PUBCHEM_SHAPE_SELFOVERLAP>\n1141.153\n\n> <PUBCHEM_SHAPE_VOLUME>\n277.3\n\n> <PUBCHEM_COORDINATE_TYPE>\n2\n5\n10\n\n$$$$\n"
+ },
+ "resumenes_es": {
+  "41810120": "Se evaluó el efecto de la crema de *Croton lechleri*, sola o en combinación con nitroglicerina, en la cicatrización de heridas cutáneas en la región metatarsiana de seis yeguas. Los tratamientos con *Croton lechleri* mostraron una mayor deposición de colágeno y modulación de la angiogénesis con el tiempo. Se concluyó que la savia contribuye a la reparación tisular al regular la inflamación y el remodelado de colágeno.",
+  "42797149": "Este estudio analizó el desarrollo de recubrimientos anticorrosivos industriales formulados con colofonia y resina de *Croton lechleri* aplicados sobre acero y aluminio. La incorporación de 0.5% en peso de la resina redujo la pérdida de masa por corrosión en agua de mar en un 55.1% aproximadamente, manteniendo la estabilidad térmica del material.",
+  "42879637": "Se evaluó el potencial osteoconductor de la savia de *Croton lechleri* combinada con matrices de colágeno o cera en defectos óseos craneales en ratas Wistar. Aunque la formación de hueso nuevo no difirió significativamente entre grupos, la combinación de savia con colágeno favoreció la persistencia del biomaterial y redujo la formación de tejido fibroso a los 30 y 60 días.",
+  "40043740": "Una revisión sistemática recopiló 33 investigaciones recientes sobre la fitoquímica y farmacología de *Croton lechleri*. Se identificó a las proantocianidinas como el grupo químico predominante, junto con alcaloides y diterpenos. Los datos validan sus propiedades tradicionales cicatrizantes, antiinflamatorias, antitumorales y gastrointestinales.",
+  "40165767": "Se investigó la acción sinérgica de la savia de *Croton lechleri* al 5% junto con luz LED azul (415 nm) contra *Escherichia coli* K-12 in vitro. La combinación de ambos tratamientos eliminó por completo el crecimiento bacteriano a las 12 horas de incubación, demostrando un potencial fotodinámico para el manejo de infecciones en heridas.",
+  "39275010": "Se examinaron las actividades citotóxicas de extractos de ramitas de *Croton lechleri* en células de melanoma A375 y queratinocitos normales HaCat. El extracto etanólico obtenido por Soxhlet indujo apoptosis y arresto del ciclo celular en fases G1 y G2/M con alta selectividad sobre las células tumorales.",
+  "34338088": "Se determinó la capacidad de la savia de *Croton lechleri* para inhibir la glicación de albúmina, la oxidación de LDL y la generación de especies reactivas de oxígeno en células endoteliales HUVEC. A concentraciones de 1.0 y 10.0 µg/mL, la savia redujo significativamente el estrés oxidativo inducido por H2O2, sugiriendo un rol protector en afecciones vasculares.",
+  "28280300": "Un ensayo clínico evaluó una formulación cosmética tópica con resina de *Croton lechleri* y aceite de *Punica granatum* para el tratamiento de estrías cutáneas. Tras seis semanas de aplicación, las mediciones biofísicas y ecográficas mostraron incrementos significativos en el grosor dérmico, la hidratación y la elasticidad de la piel."
+ },
+ "kpi": {
+  "papers": 55,
+  "mejor_nivel": "Media",
+  "compuestos": 61,
+  "compuestos_confirmados": 18,
+  "registros_peru": 309,
+  "altitud": "26–2 060 m"
+ },
+ "enlaces_extra": {
+  "google_academico": "https://scholar.google.com/scholar?q=%22Croton+lechleri%22",
+  "scielo": "https://search.scielo.org/?q=Croton+lechleri&lang=es",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Croton+lechleri%22%5Btiab%5D+OR+%22Croton+lechleri%22%5Bmh%5D+OR+%22Oxydectes+lechleri%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "en_cache": true
+}

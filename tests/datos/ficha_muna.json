@@ -1,0 +1,2829 @@
+{
+ "nombre_cientifico": "Minthostachys mollis",
+ "nombre_consultado": "Minthostachys mollis",
+ "parametros": {
+  "n_papers": 8,
+  "anios_recientes": 10
+ },
+ "generado": "2026-12-10T19:01",
+ "catalogo": {
+  "nombre_comun": "Muña",
+  "nombre_cientifico": "Minthostachys mollis",
+  "familia": "Lamiaceae",
+  "region_peru": "Sierra",
+  "origen": "Nativa",
+  "enfermedades": "resfrios|indigestion|gastritis",
+  "uso_tradicional": "Infusión digestiva y para cólicos; vapores para resfríos",
+  "cita_libro": "",
+  "terminos_pubmed": "",
+  "foto_principal": "710229861",
+  "lista_enfermedades": [
+   "resfrios",
+   "indigestion",
+   "gastritis"
+  ]
+ },
+ "errores": {},
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen_ejecutivo": "*Minthostachys mollis*, conocida comúnmente como muña, es una planta aromática de la familia Lamiaceae utilizada tradicionalmente como infusión digestiva, para el alivio de cólicos y en vapores para resfríos. En el Perú, su presencia se registra principalmente en la región andina en departamentos como Cajamarca, Áncash y Cusco, abarcando un rango de altitud entre los 980 y 4500 msnm. La evidencia científica acumulada en PubMed es predominantemente de nivel bajo (estudios in vitro y en animales), destacando propiedades antioxidantes, antibacterianas, antifúngicas e inhibidoras de la enzima acetilcolinesterasa, además de reportarse toxicidad hepática y pulmonar a dosis elevadas en modelos animales.",
+  "evaluacion_evidencia": "Se registran 21 publicaciones en PubMed sobre *Minthostachys mollis*, compuestas principalmente por ensayos in vitro y estudios en animales (nivel de evidencia bajo), además de revisiones narrativas de nivel medio. No se encontraron ensayos clínicos controlados en humanos que certifiquen sus usos medicinales tradicionales.",
+  "habitat": "*Minthostachys mollis* cuenta con 268 registros documentados en el Perú, concentrados fundamentalmente en la región de la sierra. Destaca su presencia en los departamentos de Cajamarca (34 registros), Áncash (25), Cusco (24), Junín (19), La Libertad (18) y Amazonas (11), con reportes menores en Lima, Huánuco, Piura, Apurímac, Arequipa, Pasco, Puno, Lambayeque y Moquegua. Su distribución altitudinal oscila entre los 980 y 4500 msnm, alcanzando una mediana de 2767 msnm. En el ámbito sudamericano, es una especie ampliamente documentada en países como Ecuador, Colombia, Bolivia, Argentina y Venezuela.",
+  "grupos_quimicos": [
+   {
+    "grupo": "Terpenos y terpenoides",
+    "compuestos": [
+     "pulegona",
+     "limoneno",
+     "β-pineno",
+     "α-pineno",
+     "mentona",
+     "β-ocimeno",
+     "linalol",
+     "mirceno",
+     "piperitona",
+     "óxido de β-cariofileno",
+     "α-terpineol",
+     "acetato de bornilo",
+     "canfeno",
+     "cariofileno",
+     "sabineno",
+     "α-tujeno",
+     "γ-terpineno"
+    ],
+    "comentario": "Constituyen la fracción mayoritaria del aceite esencial foliar de la planta, destacando la prevalencia de monoterpenos oxigenados.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Monoterpenos oxigenados adicionales",
+    "compuestos": [
+     "carvacrol",
+     "1,8-cineol"
+    ],
+    "comentario": "Compuestos volátiles secundarios identificados mediante análisis por cromatografía de gases acoplada a espectrometría de masas (GC-MS).",
+    "fuente": "PMID 42422091"
+   }
+  ],
+  "principio_prioritario": {
+   "nombre": "pulegona",
+   "nombre_ingles": "pulegone",
+   "motivo": "Es el monoterpeno oxigenado reportado sistemáticamente como el componente mayoritario en el aceite esencial de *Minthostachys mollis* (alcanzando concentraciones de 55,2% a 63,82%), contando con confirmación bibliográfica en 7 publicaciones.",
+   "pmids": [
+    "42422091",
+    "19731611"
+   ]
+  },
+  "propiedades": [
+   {
+    "propiedad": "Inhibición de la acetilcolinesterasa",
+    "descripcion": "El aceite esencial de la planta inhibe in vitro la enzima acetilcolinesterasa humana, atribuyéndose esta actividad a las interacciones moleculares de sus componentes volátiles principales como la pulegona.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "42422091"
+    ],
+    "fragmento": "The extract showed antioxidant activity",
+    "fragmento_es": "El extracto mostró actividad antioxidante"
+   },
+   {
+    "propiedad": "Antioxidante",
+    "descripcion": "Extractos foliares enriquecidos en compuestos fenólicos y formulaciones de aceite esencial mostraron capacidad para neutralizar radicales libres y reducir especies reactivas en modelos in vitro de decoloración por DPPH, ABTS y FRAP.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "41880927",
+     "41516808",
+     "39581625"
+    ]
+   },
+   {
+    "propiedad": "Antifúngica",
+    "descripcion": "El aceite esencial puro presentó actividad inhibitoria in vitro contra la levadura *Candida albicans*, observándose halos de inhibición significativos aunque de menor magnitud en comparación con el antifúngico fluconazol.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "35343445"
+    ]
+   },
+   {
+    "propiedad": "Antibacteriana",
+    "descripcion": "El aceite esencial mostró un efecto inhibidor sobre el crecimiento de bacterias Gram-positivas y Gram-negativas, con especial sensibilidad detectada en cepas de *Bacillus subtilis* y *Salmonella typhi*.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "19731611"
+    ]
+   }
+  ],
+  "resumenes": [
+   {
+    "pmid": "41880927",
+    "resumen_es": "Estudio in vitro orientado a analizar el perfil metabolómico fenólico de *Minthostachys mollis* y *Clinopodium bolivianum* mediante LC-ESI-QToF y evaluar su capacidad antioxidante por métodos spectrophotométricos (FRAP y ABTS). Se identificaron tentativamente 51 compuestos fenólicos, determinándose que *C. bolivianum* presenta una mayor concentración de fenoles y actividad antioxidante superior a la de *M. mollis*."
+   },
+   {
+    "pmid": "42422091",
+    "resumen_es": "Investigación in vitro e in silico que caracterizó la composición química y estereoestructura del aceite esencial de *Minthostachys mollis* por GC-MS enantioselectivo, identificando pulegona (63,82%) como constituyente mayoritario. El aceite inhibió la acetilcolinesterasa humana in vitro, realizándose acoplamiento y dinámica molecular para evaluar los sitios de unión de sus monoterpenos."
+   },
+   {
+    "pmid": "41516808",
+    "resumen_es": "Estudio in vitro enfocado en el desarrollo de nanoemulsiones de aceite esencial de *Minthostachys mollis* mediante ultrasonido para su incorporación en biopelículas de almidón modificado. La formulación optimizada redujo la permeabilidad al vapor de agua, aumentó la rigidez mecánica y alcanzó un 95,6% de inhibición de DPPH, demostrando potencial como empaque biodegradable activo."
+   },
+   {
+    "pmid": "39581625",
+    "resumen_es": "Ensayo in vitro que evaluó la protección contra la oxidación lipídica del aceite de girasol al combinar aceites esenciales de *Minthostachys mollis* y *Origanum vulgare*. Si bien la combinación redujo la formación de marcadores de oxidación frente al control, no se observó una acción sinérgica que superara la eficacia de los aceites aplicados individualmente."
+   },
+   {
+    "pmid": "35343445",
+    "resumen_es": "Evaluación in vitro de la eficacia antifúngica de cuatro concentraciones del aceite esencial de *Minthostachys mollis* frente a *Candida albicans* mediante difusión en disco. La concentración pura (100%) mostró los mayores halos de inhibición entre las diluciones de la planta, si bien el control positivo de fluconazol demostró una efectividad significativamente mayor."
+   },
+   {
+    "pmid": "31929789",
+    "resumen_es": "Estudio de toxicidad oral aguda y subcrónica (28 días) del aceite esencial de *Minthostachys mollis* en ratas. Una dosis única de 2000 mg/kg causó mortalidad en el 100% de los sujetos con hemorragia e infiltrado inflamatorio pulmonar, mientras que dosis repetidas de 250 y 500 mg/kg/día provocaron toxicidad hepática evidenciada por incremento en las enzimas AST y ALT, pérdida de peso y mortalidad parcial."
+   },
+   {
+    "pmid": "19731611",
+    "resumen_es": "Análisis in vitro del aceite esencial de *Minthostachys mollis* proveniente de los Andes venezolanos mediante GC-MS, reportando pulegona (55,2%) y trans-mentona (31,5%) como componentes dominantes. El aceite exhibió actividad antibacteriana considerable frente a patógenos Gram-positivos y Gram-negativos, destacando su inhibición sobre *Bacillus subtilis* y *Salmonella typhi*."
+   },
+   {
+    "pmid": "18579110",
+    "resumen_es": "Revisión narrativa sobre la etnobotánica, fitoquímica y farmacología del género *Minthostachys* en la región andina. Se señala que la mayoría de investigaciones previas se han centrado en *Minthostachys verticillata*, mientras que *Minthostachys mollis*, a pesar de su elevado consumo tradicional, ha contado con menor atención farmacológica detallada."
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "El aceite esencial de *Minthostachys mollis* presenta riesgo de toxicidad aguda y subcrónica en modelos animales (ratas). Dosis elevadas (2000 mg/kg) provocan efectos letales rápidos con daño tisular pulmonar y hemorragias, mientras que la administración continua de dosis de 250 a 500 mg/kg/día causa pérdida de peso, mortalidad e indicador de hepatotoxicidad caracterizado por la elevación de las transaminasas séricas AST y ALT.",
+    "pmids": [
+     "31929789"
+    ]
+   }
+  ]
+ },
+ "ia_descartadas": [],
+ "taxonomia": {
+  "clave_gbif": 7306778,
+  "clave_coincidencia": 7306778,
+  "nombre_cientifico": "Minthostachys mollis",
+  "nombre_con_autor": "Minthostachys mollis (Benth.) Griseb.",
+  "autor": "(Benth.) Griseb.",
+  "estado": "ACCEPTED",
+  "nombre_aceptado": "Minthostachys mollis",
+  "rango": "SPECIES",
+  "tipo_coincidencia": "EXACT",
+  "confianza": 100,
+  "reino": "Plantae",
+  "filo": "Tracheophyta",
+  "clase": "Magnoliopsida",
+  "orden": "Lamiales",
+  "familia": "Lamiaceae",
+  "genero": "Minthostachys",
+  "especie": "Minthostachys mollis",
+  "basionimo": "Mentha mollis Benth.",
+  "url": "https://www.gbif.org/species/7306778"
+ },
+ "nombres_comunes": {
+  "Español": [
+   "Churana panka",
+   "Menta",
+   "Menta chiquita",
+   "Mishki yaku",
+   "Muña",
+   "Poleo",
+   "Pumín",
+   "Tifo",
+   "Tipo",
+   "Tipo blanco",
+   "Tipu",
+   "Yurak tipu"
+  ]
+ },
+ "imagenes": {
+  "taxon_id": 704436,
+  "nombre_inat": "Minthostachys mollis",
+  "nombre_comun_es": "Menta chiquita",
+  "url_taxon": "https://www.inaturalist.org/taxa/704436",
+  "observaciones": 1413,
+  "foto_principal": 710229861,
+  "fotos": [
+   {
+    "id": 710229861,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710229861/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/710229861/medium.jpg",
+    "autor": "(c) Noemi Guerrero, some rights reserved (CC BY-SA)",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/photos/710229861",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 271210047,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271210047/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/271210047/medium.jpeg",
+    "autor": "(c) Mayriliz Coro, some rights reserved (CC BY-NC), uploaded by Mayriliz Coro",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/271210047",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 196249444,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196249444/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/196249444/medium.jpeg",
+    "autor": "(c) Mayriliz Coro, some rights reserved (CC BY-NC), uploaded by Mayriliz Coro",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/196249444",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 543548682,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543548682/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/543548682/medium.jpg",
+    "autor": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/543548682",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 543548740,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543548740/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/543548740/medium.jpg",
+    "autor": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/543548740",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 709399895,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709399895/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/709399895/medium.jpg",
+    "autor": "(c) Alfredo Pichihua Pérez, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/709399895",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 709399929,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709399929/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/709399929/medium.jpg",
+    "autor": "(c) Alfredo Pichihua Pérez, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/709399929",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 544586390,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544586390/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/544586390/medium.jpg",
+    "autor": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/544586390",
+    "fuente": "iNaturalist"
+   }
+  ]
+ },
+ "habitat": {
+  "total_peru": 268,
+  "total_mundo": 1891,
+  "departamentos": {
+   "Cajamarca": 34,
+   "Áncash": 25,
+   "Cusco": 24,
+   "Junín": 19,
+   "La Libertad": 18,
+   "Amazonas": 11,
+   "Lima": 7,
+   "Huánuco": 7,
+   "Piura": 6,
+   "Apurímac": 6,
+   "Arequipa": 3,
+   "Pasco": 3,
+   "Puno": 2,
+   "Lambayeque": 1,
+   "Moquegua": 1
+  },
+  "puntos": [
+   {
+    "lat": -9.514517,
+    "lon": -77.522508,
+    "departamento": "Áncash",
+    "clave": 1000,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.654792,
+    "lon": -73.317254,
+    "departamento": "Apurímac",
+    "clave": 1001,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.651787,
+    "lon": -73.323407,
+    "departamento": "Apurímac",
+    "clave": 1002,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -11.900364,
+    "lon": -76.437765,
+    "departamento": "Lima",
+    "clave": 1003,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.65394,
+    "lon": -73.35115,
+    "departamento": "Apurímac",
+    "clave": 1004,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.636169,
+    "lon": -73.350379,
+    "departamento": "Apurímac",
+    "clave": 1005,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.65388,
+    "lon": -73.322151,
+    "departamento": "Apurímac",
+    "clave": 1006,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.584329,
+    "lon": -70.985438,
+    "departamento": "Cusco",
+    "clave": 1007,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.593951,
+    "lon": -70.980434,
+    "departamento": "Cusco",
+    "clave": 1008,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.590418,
+    "lon": -70.975027,
+    "departamento": "Cusco",
+    "clave": 1009,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.583148,
+    "lon": -70.98909,
+    "departamento": "Cusco",
+    "clave": 1010,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.954445,
+    "lon": -78.263099,
+    "departamento": "Cajamarca",
+    "clave": 1011,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -11.915515,
+    "lon": -76.43801,
+    "departamento": "Lima",
+    "clave": 1012,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.59361,
+    "lon": -76.76583,
+    "departamento": "Huánuco",
+    "clave": 1013,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.064636,
+    "lon": -76.172082,
+    "departamento": "Huánuco",
+    "clave": 1014,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.107774,
+    "lon": -77.685738,
+    "departamento": "Áncash",
+    "clave": 1015,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -15.767,
+    "lon": -74.225,
+    "departamento": "Arequipa",
+    "clave": 1016,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.199368,
+    "lon": -77.035125,
+    "departamento": "Áncash",
+    "clave": 1017,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.598611,
+    "lon": -77.791944,
+    "departamento": "Amazonas",
+    "clave": 1018,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.598611,
+    "lon": -77.791944,
+    "departamento": "Amazonas",
+    "clave": 1019,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.12821,
+    "lon": -77.178447,
+    "departamento": "Áncash",
+    "clave": 1020,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.153408,
+    "lon": -77.160012,
+    "departamento": "Áncash",
+    "clave": 1021,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.162338,
+    "lon": -77.142047,
+    "departamento": "Áncash",
+    "clave": 1022,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.12795,
+    "lon": -77.148488,
+    "departamento": "Áncash",
+    "clave": 1023,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.137738,
+    "lon": -77.163208,
+    "departamento": "Áncash",
+    "clave": 1024,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.49085,
+    "lon": -72.55102,
+    "departamento": "Cusco",
+    "clave": 1025,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad",
+    "clave": 1026,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad",
+    "clave": 1027,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.029556,
+    "lon": -77.783917,
+    "departamento": "La Libertad",
+    "clave": 1028,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.029444,
+    "lon": -77.783889,
+    "departamento": "La Libertad",
+    "clave": 1029,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.030933,
+    "lon": -77.826783,
+    "departamento": "La Libertad",
+    "clave": 1030,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.030883,
+    "lon": -77.826833,
+    "departamento": "La Libertad",
+    "clave": 1031,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.922283,
+    "lon": -77.898983,
+    "departamento": "Amazonas",
+    "clave": 1032,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.623611,
+    "lon": -75.295278,
+    "departamento": "Pasco",
+    "clave": 1033,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.04565,
+    "lon": -77.852683,
+    "departamento": "La Libertad",
+    "clave": 1034,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.623611,
+    "lon": -75.295278,
+    "departamento": "Pasco",
+    "clave": 1035,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.922222,
+    "lon": -77.898889,
+    "departamento": "Amazonas",
+    "clave": 1036,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad",
+    "clave": 1037,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad",
+    "clave": 1038,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad",
+    "clave": 1039,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -11.461111,
+    "lon": -76.6025,
+    "departamento": "Lima",
+    "clave": 1040,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.14,
+    "lon": -77.71,
+    "departamento": "Áncash",
+    "clave": 1041,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.583333,
+    "lon": -70.883334,
+    "departamento": "Cusco",
+    "clave": 1042,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.23,
+    "lon": -78.47,
+    "departamento": "Cajamarca",
+    "clave": 1043,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.89111,
+    "lon": -78.29416,
+    "departamento": "Cajamarca",
+    "clave": 1044,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.89111,
+    "lon": -78.29416,
+    "departamento": "Cajamarca",
+    "clave": 1045,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.36416,
+    "lon": -78.79638,
+    "departamento": "Cajamarca",
+    "clave": 1046,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.36416,
+    "lon": -78.79638,
+    "departamento": "Cajamarca",
+    "clave": 1047,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -5.07805,
+    "lon": -78.91916,
+    "departamento": "Cajamarca",
+    "clave": 1048,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -5.078055,
+    "lon": -78.919167,
+    "departamento": "Cajamarca",
+    "clave": 1049,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.0,
+    "lon": -79.16666,
+    "departamento": "Cajamarca",
+    "clave": 1050,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.0,
+    "lon": -79.16666,
+    "departamento": "Cajamarca",
+    "clave": 1051,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.25,
+    "lon": -78.8333,
+    "departamento": "Cajamarca",
+    "clave": 1052,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -12.5,
+    "lon": -72.5,
+    "departamento": "Cusco",
+    "clave": 1053,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -5.0,
+    "lon": -80.3333,
+    "departamento": "Piura",
+    "clave": 1054,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.416667,
+    "lon": -70.9,
+    "departamento": "Cusco",
+    "clave": 1055,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -5.364722,
+    "lon": -79.5975,
+    "departamento": "Piura",
+    "clave": 1056,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.51666,
+    "lon": -77.51666,
+    "departamento": "Áncash",
+    "clave": 1057,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali",
+    "clave": 1058,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali",
+    "clave": 1059,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.516667,
+    "lon": -77.516667,
+    "departamento": "Áncash",
+    "clave": 1060,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -5.78333,
+    "lon": -77.9,
+    "departamento": "Amazonas",
+    "clave": 1061,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -5.78,
+    "lon": -77.9,
+    "departamento": "Amazonas",
+    "clave": 1062,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.160833,
+    "lon": -78.444167,
+    "departamento": "Cajamarca",
+    "clave": 1063,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.983333,
+    "lon": -78.55,
+    "departamento": "La Libertad",
+    "clave": 1064,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.8825,
+    "lon": -78.133333,
+    "departamento": "Cajamarca",
+    "clave": 1065,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.368,
+    "lon": -78.796,
+    "departamento": "Cajamarca",
+    "clave": 1066,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.03333,
+    "lon": -78.23333,
+    "departamento": "Cajamarca",
+    "clave": 1067,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.033333,
+    "lon": -78.233333,
+    "departamento": "Cajamarca",
+    "clave": 1068,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.933333,
+    "lon": -78.5,
+    "departamento": "La Libertad",
+    "clave": 1069,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.38333,
+    "lon": -72.05,
+    "departamento": "Cusco",
+    "clave": 1070,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.01666,
+    "lon": -76.36666,
+    "departamento": "Lima",
+    "clave": 1071,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.360556,
+    "lon": -78.793889,
+    "departamento": "Cajamarca",
+    "clave": 1072,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.25,
+    "lon": -76.616667,
+    "departamento": "Huánuco",
+    "clave": 1073,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.5,
+    "lon": -76.75,
+    "departamento": "Huánuco",
+    "clave": 1074,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.078333,
+    "lon": -78.349167,
+    "departamento": "Cajamarca",
+    "clave": 1075,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -5.316667,
+    "lon": -79.5,
+    "departamento": "Piura",
+    "clave": 1076,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.41666,
+    "lon": -76.43333,
+    "departamento": "Pasco",
+    "clave": 1077,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -11.5,
+    "lon": -75.0,
+    "departamento": "Junín",
+    "clave": 1078,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.25,
+    "lon": -78.8333,
+    "departamento": "Cajamarca",
+    "clave": 1079,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.78333,
+    "lon": -77.93333,
+    "departamento": "Amazonas",
+    "clave": 1080,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.76666,
+    "lon": -76.08333,
+    "departamento": "Huánuco",
+    "clave": 1081,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.7075,
+    "lon": -77.804167,
+    "departamento": "Amazonas",
+    "clave": 1082,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -11.265,
+    "lon": -75.63333,
+    "departamento": "Junín",
+    "clave": 1083,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -5.33333,
+    "lon": -79.3,
+    "departamento": "Cajamarca",
+    "clave": 1084,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.29777,
+    "lon": -76.13333,
+    "departamento": "Huánuco",
+    "clave": 1085,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -12.5,
+    "lon": -72.5,
+    "departamento": "Cusco",
+    "clave": 1086,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "departamento": "Ucayali",
+    "clave": 1087,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -15.6194,
+    "lon": -71.9528,
+    "departamento": "Arequipa",
+    "clave": 1088,
+    "provincia": "Cusco",
+    "localidad": "Valle Sagrado",
+    "altitud": "3400 m",
+    "fecha": "2021-03-04",
+    "institucion": "iNaturalist"
+   }
+  ],
+  "altitud": {
+   "min": 980,
+   "max": 4500,
+   "mediana": 2767,
+   "n": 46
+  },
+  "paises": [
+   {
+    "pais": "EC",
+    "registros": 765
+   },
+   {
+    "pais": "PE",
+    "registros": 268
+   },
+   {
+    "pais": "CO",
+    "registros": 241
+   },
+   {
+    "pais": "BO",
+    "registros": 101
+   },
+   {
+    "pais": "AR",
+    "registros": 74
+   },
+   {
+    "pais": "VE",
+    "registros": 65
+   },
+   {
+    "pais": "ZZ",
+    "registros": 3
+   },
+   {
+    "pais": "BR",
+    "registros": 2
+   }
+  ],
+  "url": "https://www.gbif.org/occurrence/search?taxon_key=7306778&country=PE"
+ },
+ "compuestos": [
+  {
+   "qid": "Q415563",
+   "nombre": "Etinilestradiol",
+   "nombre_en": "ethinylestradiol",
+   "formula": "C20H24O2",
+   "cid": 5991,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q415563",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5991",
+   "sinonimos": [
+    "ethinyl estradiol",
+    "ETHINYLESTRADIOL",
+    "Ethynylestradiol",
+    "Ethynyl estradiol",
+    "Ethinyloestradiol",
+    "Estinyl",
+    "17-Ethinylestradiol",
+    "17alpha-Ethynylestradiol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Posible error de la base de datos",
+   "motivo_alerta": "Estrógeno sintético de anticonceptivos; no es un producto natural de plantas"
+  },
+  {
+   "qid": "Q27105203",
+   "nombre": "(+)-menthone",
+   "nombre_en": "(+)-menthone",
+   "formula": "C10H18O",
+   "cid": 443159,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27105203",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/443159",
+   "sinonimos": [
+    "(+)-Menthone",
+    "D-menthone",
+    "(1S,4R)-p-menthan-3-one",
+    "Menthone, (+)-",
+    "(2R,5S)-2-isopropyl-5-methylcyclohexanone",
+    "(2R,5S)-5-methyl-2-(propan-2-yl)cyclohexan-1-one",
+    "(+)-(1S,4R)-menthone",
+    "15F1B5K9A5"
+   ],
+   "pmids_confirmacion": [
+    "19731611",
+    "16104818",
+    "16124247"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27109029",
+   "nombre": "(+)-neoisomenthol",
+   "nombre_en": "(+)-neoisomenthol",
+   "formula": "C10H20O",
+   "cid": 19244,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27109029",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/19244",
+   "sinonimos": [
+    "(+)-neoisomenthol",
+    "(1R,2R,5R)-5-methyl-2-(propan-2-yl)cyclohexan-1-ol",
+    "(R,R,R)-Menthol",
+    "Neoisomenthol, (+)-",
+    "cyclohexanol, 5-methyl-2-(1-methylethyl)-, (1R,2R,5R)-",
+    "90E7IB31QH",
+    "Neoisomenthol",
+    "(1R,2R,5R)-2-isopropyl-5-methylcyclohexanol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27089418",
+   "nombre": "(+)-neomenthol",
+   "nombre_en": "(+)-neomenthol",
+   "formula": "C10H20O",
+   "cid": 439263,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27089418",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/439263",
+   "sinonimos": [
+    "(+)-Neomenthol",
+    "d-Neomenthol",
+    "Neomenthol, (+)-",
+    "(1S,2S,5R)-5-methyl-2-(propan-2-yl)cyclohexan-1-ol",
+    "Menthol, (1R,3S,4S)-(+)-",
+    "(1S,2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",
+    "42RE7MA7PA",
+    "(+) Neomenthol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27121450",
+   "nombre": "(-)-germacrene D",
+   "nombre_en": "(-)-germacrene D",
+   "formula": "C15H24",
+   "cid": 5317570,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27121450",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5317570",
+   "sinonimos": [
+    "Germacrene D",
+    "V2I9ATG34E",
+    "1-Methyl-5-methylene-8-(1-methylethyl)-1,6-cyclodecadiene",
+    "(1E,5E,7xi)-germacra-1(10),4(15),5-triene",
+    "(-)-Germacrene D",
+    "(1E,5E)-germacra-1(10),4(15),5-triene",
+    "d-germacrene",
+    "germacrene-d"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q63398072",
+   "nombre": "(-)-isomenthol",
+   "nombre_en": "(-)-isomenthol",
+   "formula": "C10H20O",
+   "cid": 6432468,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q63398072",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6432468",
+   "sinonimos": [
+    "Isomenthol",
+    "DL-ISOMENTHOL",
+    "Cyclohexanol, 5-methyl-2-(1-methylethyl)-, (1R,2S,5S)-rel-",
+    "(A+-)-Isomenthol",
+    "(-)-isomenthol",
+    "(+/-)-isomenthol",
+    "Emtricitabine Impurity 28",
+    "(1R,2S,5S)-2-ISOPROPYL-5-METHYLCYCLOHEXANOL"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27116856",
+   "nombre": "(-)-isomenthone",
+   "nombre_en": "(-)-isomenthone",
+   "formula": "C10H18O",
+   "cid": 6432469,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27116856",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6432469",
+   "sinonimos": [
+    "dl-Isomenthone",
+    "P-MENTHAN-3-ONE, CIS",
+    "(+-)-isomenthone",
+    "alpha-ISOMENTHONE",
+    "Isomenthone, (+-)-",
+    "Isomenthone",
+    "(-)-isomenthone",
+    "(+/-)-isomenthone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27089405",
+   "nombre": "(-)-limonene",
+   "nombre_en": "(-)-limonene",
+   "formula": "C10H16",
+   "cid": 439250,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27089405",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/439250",
+   "sinonimos": [
+    "(-)-Limonene",
+    "l-Limonene",
+    "beta-Limonene",
+    "Limonene, (-)-",
+    "Limonene, L-",
+    "P-Mentha-1,8-diene, (S)-(-)-",
+    "47MAJ1Y2NE",
+    "Cyclohexene, 1-methyl-4-(1-methylethenyl)-, (S)-"
+   ],
+   "pmids_confirmacion": [
+    "42422091",
+    "41373415",
+    "17583499",
+    "21936639",
+    "27943550",
+    "37470420"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104253249",
+   "nombre": "(1aS,4aS,7S,7aR,7bS)-1,1,7-trimethyl-4-methylidene-1a,2,3,4a,5,6,7a,7b-octahydrocyclopropa[h]azulen-7-ol",
+   "nombre_en": "(1aS,4aS,7S,7aR,7bS)-1,1,7-trimethyl-4-methylidene-1a,2,3,4a,5,6,7a,7b-octahydrocyclopropa[h]azulen-7-ol",
+   "formula": "C15H24O",
+   "cid": 97032059,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104253249",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/97032059",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104947261",
+   "nombre": "(2-isopropyl-5-methylcyclohexyl)acetic acid",
+   "nombre_en": "(2-isopropyl-5-methylcyclohexyl)acetic acid",
+   "formula": "C12H22O2",
+   "cid": 19913496,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104947261",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/19913496",
+   "sinonimos": [
+    "2-[5-methyl-2-(propan-2-yl)cyclohexyl]acetic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q26777012",
+   "nombre": "(3E)-β-ocimene",
+   "nombre_en": "(3E)-β-ocimene",
+   "formula": "C10H16",
+   "cid": 5281553,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q26777012",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281553",
+   "sinonimos": [
+    "trans-beta-Ocimene",
+    "(E)-beta-ocimene",
+    "(3E)-3,7-dimethylocta-1,3,6-triene",
+    "Ocimene trans-beta-form",
+    "1,3,6-Octatriene, 3,7-dimethyl-, (E)-",
+    "3,7-dimethyl-1,3E,6-octatriene",
+    "beta-OCIMENE, (3E)-",
+    "trans-3,7-Dimethyl-1,3,6-Octatriene"
+   ],
+   "pmids_confirmacion": [
+    "27943550",
+    "37470420"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q26777005",
+   "nombre": "(3Z)-β-ocimene",
+   "nombre_en": "(3Z)-β-ocimene",
+   "formula": "C10H16",
+   "cid": 5320250,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q26777005",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5320250",
+   "sinonimos": [
+    "cis-beta-Ocimene",
+    "1,3,6-Octatriene, 3,7-dimethyl-, (Z)-",
+    "beta-(Z)-ocimene",
+    "(z)-3,7-dimethyl-1,3,6-octatriene",
+    "beta-Ocimene, (3Z)-",
+    "CIS BETA OCIMENE",
+    "Ocimene, cis-beta-",
+    "OCIMENE CIS-beta-FORM"
+   ],
+   "pmids_confirmacion": [
+    "27943550",
+    "37470420"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q36502089",
+   "nombre": "(S,1Z,6Z)-8-Isopropyl-1-methyl-5-methylenecyclodeca-1,6-diene",
+   "nombre_en": "(S,1Z,6Z)-8-Isopropyl-1-methyl-5-methylenecyclodeca-1,6-diene",
+   "formula": "C15H24",
+   "cid": 91723653,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q36502089",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91723653",
+   "sinonimos": [
+    "germacrene-d",
+    "Isogermacrene D",
+    "(-)-Isogermacrene D",
+    "GAIBLDCXCZKKJE-ACWLMNNXSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27104380",
+   "nombre": "alfa-pineno",
+   "nombre_en": "alpha-pinene",
+   "formula": "C10H16",
+   "cid": 6654,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27104380",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6654",
+   "sinonimos": [
+    "ALPHA-PINENE",
+    "2,6,6-Trimethylbicyclo[3.1.1]hept-2-ene",
+    "Acintene A",
+    "pin-2(3)-ene",
+    "alfa-Pinene",
+    "Sylvapine A",
+    "PINENE, ALPHA",
+    "Leavo-95"
+   ],
+   "pmids_confirmacion": [
+    "42422091",
+    "21936639",
+    "27943550",
+    "37470420"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27109437",
+   "nombre": "alfa-terpineol",
+   "nombre_en": "alpha-terpineol",
+   "formula": "C10H18O",
+   "cid": 17100,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27109437",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/17100",
+   "sinonimos": [
+    "alpha-TERPINEOL",
+    "2-(4-methylcyclohex-3-en-1-yl)propan-2-ol",
+    "p-Menth-1-en-8-ol",
+    "alpha-Terpinenol",
+    "1-p-Menthen-8-ol",
+    "1-Menthene-8-ol",
+    "Terpenol",
+    "Terpineol schlechthin"
+   ],
+   "pmids_confirmacion": [
+    "27943550"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q300928",
+   "nombre": "beta-pineno",
+   "nombre_en": "β-pinene",
+   "formula": "C10H16",
+   "cid": 14896,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q300928",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14896",
+   "sinonimos": [
+    "BETA-PINENE",
+    "Nopinene",
+    "Terebenthene",
+    "Terbenthene",
+    "2(10)-Pinene",
+    "Pseudopinen",
+    "6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane",
+    "6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane"
+   ],
+   "pmids_confirmacion": [
+    "42422091",
+    "41373415",
+    "21936639",
+    "27943550",
+    "37470420"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27103499",
+   "nombre": "Borneol",
+   "nombre_en": "borneol",
+   "formula": "C10H18O",
+   "cid": null,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27103499",
+   "pubchem": null,
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q780165",
+   "nombre": "bornyl acetate",
+   "nombre_en": "bornyl acetate",
+   "formula": "C12H20O2",
+   "cid": 6448,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q780165",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6448",
+   "sinonimos": [
+    "Acetic acid 1,7,7-trimethyl-bicyclo(2.2.1)hept-2-yl ester",
+    "Acetic acid 1,7,7-trimethyl-bicyclo[2.2.1]hept-2-yl ester",
+    "BORNYL ACETATE",
+    "1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl acetate",
+    "D,L-Isobornyl Acetate",
+    "Borneol, acetate",
+    "Bornyl acetic ether",
+    "2-Camphanol acetate"
+   ],
+   "pmids_confirmacion": [
+    "27943550"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q416775",
+   "nombre": "Canfeno",
+   "nombre_en": "camphene",
+   "formula": "C10H16",
+   "cid": 6616,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q416775",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6616",
+   "sinonimos": [
+    "CAMPHENE",
+    "Comphene",
+    "DL-Camphene",
+    "2,2-Dimethyl-3-methylenenorbornane",
+    "2,2-Dimethyl-3-methylenebicyclo[2.2.1]heptane",
+    "2,2-dimethyl-3-methylidenebicyclo[2.2.1]heptane",
+    "3,3-Dimethyl-2-methylenenorbornane",
+    "3,3-Dimethyl-2-methylenenorcamphane"
+   ],
+   "pmids_confirmacion": [
+    "27943550"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q421614",
+   "nombre": "Cariofileno",
+   "nombre_en": "caryophyllene",
+   "formula": "C15H24",
+   "cid": 5281515,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q421614",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281515",
+   "sinonimos": [
+    "BETA-CARYOPHYLLENE",
+    "Caryophyllene",
+    "(-)-trans-Caryophyllene",
+    "L-Caryophyllene",
+    "trans-beta-caryophyllene",
+    "beta-Caryophyllen",
+    "(-)-Caryophyllene",
+    "(-)-E-Caryophyllene"
+   ],
+   "pmids_confirmacion": [
+    "41373415"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q1225152",
+   "nombre": "dihydrocarveol",
+   "nombre_en": "dihydrocarveol",
+   "formula": "C10H18O",
+   "cid": 12072,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1225152",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/12072",
+   "sinonimos": [
+    "2-Methyl-5-(1-methylethenyl)cyclohexanol",
+    "2-methyl-5-(1-methylvinyl)cyclohexan-1-ol",
+    "Dihydrocarveol",
+    "1,6-Dihydrocarveol",
+    "2-methyl-5-(prop-1-en-2-yl)cyclohexanol",
+    "8-p-Menthen-2-ol",
+    "Neodihydrocarveol",
+    "Cyclohexanol, 2-methyl-5-(1-methylethenyl)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q1995108",
+   "nombre": "Humuleno",
+   "nombre_en": "humulene",
+   "formula": "C15H24",
+   "cid": 5281520,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1995108",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281520",
+   "sinonimos": [
+    "Humulene",
+    "alpha-Humulene",
+    "ALPHA-CARYOPHYLLENE",
+    "(1E,4E,8E)-2,6,6,9-tetramethylcycloundeca-1,4,8-triene",
+    "1,4,8-Cycloundecatriene, 2,6,6,9-tetramethyl-, (E,E,E)-",
+    "(1E,4E,8E)-2,6,6,9-tetramethyl-1,4,8-cycloundecatriene",
+    "54W56MD2WD",
+    "a-humulene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q67879962",
+   "nombre": "isomenthyl acetate",
+   "nombre_en": "isomenthyl acetate",
+   "formula": "C12H22O2",
+   "cid": 6432225,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q67879962",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6432225",
+   "sinonimos": [
+    "Isomenthyl acetate",
+    "Menthol, acetate, iso-",
+    "Isomenthol acetate",
+    "2-Isopropyl-5-methylcyclohexyl acetate #",
+    "XHXUANMFYXWVNG-JLLWLGSASA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q278809",
+   "nombre": "limoneno",
+   "nombre_en": "(±)-limonene",
+   "formula": "C10H16",
+   "cid": 22311,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q278809",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/22311",
+   "sinonimos": [
+    "1-methyl-4-prop-1-en-2-ylcyclohexene",
+    "LIMONENE",
+    "Dipentene",
+    "Cinene",
+    "Cajeputene",
+    "DL-Limonene",
+    "Kautschin",
+    "Dipenten"
+   ],
+   "pmids_confirmacion": [
+    "42422091",
+    "41373415",
+    "17583499",
+    "21936639",
+    "27943550",
+    "37470420"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q410932",
+   "nombre": "Linalool",
+   "nombre_en": "linalool",
+   "formula": "C10H18O",
+   "cid": 6549,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q410932",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6549",
+   "sinonimos": [
+    "Linalool",
+    "3,7-Dimethylocta-1,6-dien-3-ol",
+    "Linalol",
+    "LINALYL ALCOHOL",
+    "beta-Linalool",
+    "3,7-Dimethyl-1,6-octadien-3-ol",
+    "allo-Ocimenol",
+    "dl-Linalool"
+   ],
+   "pmids_confirmacion": [
+    "41373415",
+    "37470420"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104251828",
+   "nombre": "menthyl acetate",
+   "nombre_en": "menthyl acetate",
+   "formula": "C12H22O2",
+   "cid": 62335,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104251828",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/62335",
+   "sinonimos": [
+    "(+)-menthyl acetate",
+    "(1S,2R,5S)-2-isopropyl-5-methylcyclohexyl acetate",
+    "(1S)-(+)-Menthyl acetate",
+    "menthol acetate",
+    "[(1S,2R,5S)-5-methyl-2-propan-2-ylcyclohexyl] acetate",
+    "(dl)-Menthyl acetate",
+    "(+-)-Menthol acetate",
+    "(+-)-Menthyl acetate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q424902",
+   "nombre": "Mentona",
+   "nombre_en": "(–)-menthone",
+   "formula": "C10H18O",
+   "cid": 26447,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q424902",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/26447",
+   "sinonimos": [
+    "MENTHONE",
+    "p-Menthone",
+    "trans-Menthone",
+    "trans-Menthan-3-one",
+    "Neomenthone",
+    "Menthone racemic",
+    "trans-p-Menthan-3-one",
+    "p-Menthan-3-one, trans-"
+   ],
+   "pmids_confirmacion": [
+    "19731611",
+    "16104818",
+    "16124247"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q424577",
+   "nombre": "Mirceno",
+   "nombre_en": "myrcene",
+   "formula": "C10H16",
+   "cid": 31253,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q424577",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/31253",
+   "sinonimos": [
+    "MYRCENE",
+    "beta-Myrcene",
+    "7-Methyl-3-methylene-1,6-octadiene",
+    "1,6-Octadiene, 7-methyl-3-methylene-",
+    "7-methyl-3-methylideneocta-1,6-diene",
+    "beta-geraniolene",
+    "3-Methylene-7-methyl-1,6-octadiene",
+    "3M39CZS25B"
+   ],
+   "pmids_confirmacion": [
+    "37470420",
+    "40244245"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27149810",
+   "nombre": "Neomenthyl acetate",
+   "nombre_en": "Neomenthyl acetate",
+   "formula": "C12H22O2",
+   "cid": 75699,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27149810",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/75699",
+   "sinonimos": [
+    "(+)-Neomenthyl acetate",
+    "Neomenthyl acetate",
+    "(1S)-(+)-Neomenthyl acetate",
+    "d-Neomenthyl acetate",
+    "(1S,2S,5R)-2-isopropyl-5-methylcyclohexyl acetate",
+    "(1S,2S,5R)-5-methyl-2-(propan-2-yl)cyclohexyl acetate",
+    "[(1S,2S,5R)-5-methyl-2-propan-2-ylcyclohexyl] acetate",
+    "[(1S,2S,5R)-2-isopropyl-5-methyl-cyclohexyl] acetate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27117020",
+   "nombre": "p-menth-8-en-3-one",
+   "nombre_en": "p-menth-8-en-3-one",
+   "formula": "C10H16O",
+   "cid": 34645,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27117020",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/34645",
+   "sinonimos": [
+    "Cyclohexanone, 5-methyl-2-(1-methylethenyl)-",
+    "5-methyl-2-(prop-1-en-2-yl)cyclohexan-1-one",
+    "p-menth-8-en-3-one",
+    "1-Methyl-4-isopropenyl-3-cyclohexanone",
+    "5-methyl-2-(prop-1-en-2-yl)cyclohexanone",
+    "(-)-trans-Isopulegone",
+    "2-Isopropenyl-5-methylcyclohexanone #",
+    "(-)-trans-p-Menth-8-en-3-one"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27102310",
+   "nombre": "piperitenone",
+   "nombre_en": "piperitenone",
+   "formula": "C10H14O",
+   "cid": 381152,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27102310",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/381152",
+   "sinonimos": [
+    "Piperitenone",
+    "3-Terpinolenone",
+    "Pulespenone",
+    "p-Mentha-1,4(8)-dien-3-one",
+    "2-CYCLOHEXEN-1-ONE, 3-METHYL-6-(1-METHYLETHYLIDENE)-",
+    "3-Methyl-6-(1-methylethylidene)cyclohex-2-en-1-one",
+    "1-Methyl-4-isopropylidene-1-cyclohexen-3-one",
+    "3-Methyl-6-(propan-2-ylidene)cyclohex-2-enone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q2041498",
+   "nombre": "piperitona",
+   "nombre_en": "DL-piperitone",
+   "formula": "C10H16O",
+   "cid": 6987,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q2041498",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6987",
+   "sinonimos": [
+    "PIPERITONE",
+    "3-Carvomenthenone",
+    "2-Cyclohexen-1-one, 3-methyl-6-(1-methylethyl)-",
+    "3-methyl-6-propan-2-ylcyclohex-2-en-1-one",
+    "(+-)-Piperitone",
+    "p-Menth-1-en-3-one",
+    "6-Isopropyl-3-methylcyclohex-2-enone",
+    "DL-Piperitone"
+   ],
+   "pmids_confirmacion": [
+    "37470420",
+    "40244245"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q413816",
+   "nombre": "Pulegona",
+   "nombre_en": "pulegone",
+   "formula": "C10H16O",
+   "cid": 442495,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q413816",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/442495",
+   "sinonimos": [
+    "Pulegone",
+    "(+)-Pulegone",
+    "d-Pulegone",
+    "Pulegon",
+    "(+)-(R)-Pulegone",
+    "Pulegone, d-",
+    "(1R)-(+)-p-Menth-4(8)-en-3-one",
+    "3-Methyl-6-isopropylidenecyclohexanone"
+   ],
+   "pmids_confirmacion": [
+    "42422091",
+    "19731611",
+    "16104818",
+    "16124247",
+    "21936639",
+    "27943550",
+    "40244245"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q421278",
+   "nombre": "sabinena",
+   "nombre_en": "sabinene",
+   "formula": "C10H16",
+   "cid": 18818,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q421278",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/18818",
+   "sinonimos": [
+    "SABINENE",
+    "Sabinen",
+    "1-Isopropyl-4-methylenebicyclo[3.1.0]hexane",
+    "Bicyclo[3.1.0]hexane, 4-methylene-1-(1-methylethyl)-",
+    "THUJENE, 4(10)-",
+    "4-methylidene-1-propan-2-ylbicyclo[3.1.0]hexane",
+    "Bicyclo(3.1.0)hexane, 4-methylene-1-(1-methylethyl)-",
+    "4-methylidene-1-propan-2-ylbicyclo(3.1.0)hexane"
+   ],
+   "pmids_confirmacion": [
+    "42422091"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q1376658",
+   "nombre": "spathulenol",
+   "nombre_en": "spathulenol",
+   "formula": "C15H24O",
+   "cid": 92231,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1376658",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/92231",
+   "sinonimos": [
+    "Spathulenol",
+    "(+)-Spathulenol",
+    "7XV9L96SJJ",
+    "espatulenol",
+    "Spatulenol",
+    "sphatulenol",
+    "Spathulenol?",
+    "spathulenol,(+)-spathulenol,espatulenol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q2405051",
+   "nombre": "terpinolene",
+   "nombre_en": "terpinolene",
+   "formula": "C10H16",
+   "cid": 11463,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q2405051",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11463",
+   "sinonimos": [
+    "TERPINOLENE",
+    "Isoterpinene",
+    "Terpinolen",
+    "alpha-Terpinolene",
+    "p-Mentha-1,4(8)-diene",
+    "4-Isopropylidene-1-methylcyclohexene",
+    "1,4(8)-p-Menthadiene",
+    "Nofmer TP"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104249272",
+   "nombre": "α-thujene",
+   "nombre_en": "α-thujene",
+   "formula": "C10H16",
+   "cid": 6451618,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104249272",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6451618",
+   "sinonimos": [
+    "alpha thujene"
+   ],
+   "pmids_confirmacion": [
+    "27943550"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27136294",
+   "nombre": "β-caryophyllene oxide",
+   "nombre_en": "β-caryophyllene oxide",
+   "formula": "C15H24O",
+   "cid": 1742210,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27136294",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1742210",
+   "sinonimos": [
+    "Caryophyllene oxide",
+    "beta-Caryophyllene oxide",
+    "Caryophylene oxide",
+    "Epoxycaryophyllene",
+    "trans-caryophyllene oxide",
+    "(-)-BETA-CARYOPHYLLENE EPOXIDE",
+    "(-)-Caryophyllene oxide",
+    "(-)Carophyllene oxide"
+   ],
+   "pmids_confirmacion": [
+    "37470420",
+    "40244245"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q423975",
+   "nombre": "γ‑terpineno",
+   "nombre_en": "γ‑terpinene",
+   "formula": "C10H16",
+   "cid": 7461,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q423975",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7461",
+   "sinonimos": [
+    "GAMMA-TERPINENE",
+    "p-Mentha-1,4-diene",
+    "Crithmene",
+    "Moslene",
+    "gamma-Terpinen",
+    "4-Isopropyl-1-methyl-1,4-cyclohexadiene",
+    "1,4-p-Menthadiene",
+    "1-Isopropyl-4-methyl-1,4-cyclohexadiene"
+   ],
+   "pmids_confirmacion": [
+    "27943550"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q161667",
+   "nombre": "1-octen-3-ol",
+   "nombre_en": "oct-1-en-3-ol",
+   "formula": "C8H16O",
+   "cid": 18827,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q161667",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/18827",
+   "sinonimos": [
+    "1-OCTEN-3-OL",
+    "Oct-1-en-3-ol",
+    "Vinyl amyl carbinol",
+    "Amyl vinyl carbinol",
+    "1-Vinylhexanol",
+    "3-Hydroxy-1-octene",
+    "Matsuica alcohol",
+    "Mushroom alcohol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  }
+ ],
+ "terminos_alternativos": [
+  "Bystropogon mollis",
+  "Mentha mollis"
+ ],
+ "papers": {
+  "total": 21,
+  "consulta": "(\"Minthostachys mollis\"[tiab] OR \"Minthostachys mollis\"[mh] OR \"Bystropogon mollis\"[tiab] OR \"Mentha mollis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [
+   {
+    "pmid": "41880927",
+    "titulo": "Unraveling the phenolic profiles of Clinopodium bolivianum (Benth.) Kuntze and Minthostachys mollis (Benth.) Griseb.: A comprehensive LC-QtoF metabolomic study of underexplored Peruvian medicinal plants.",
+    "autores": [
+     "García-Acosta N",
+     "Moratilla-Rivera I",
+     "Jordán M",
+     "Balderas C",
+     "Clavo ZM",
+     "Rodríguez JL",
+     "Mateos R"
+    ],
+    "revista": "Journal of pharmaceutical and biomedical analysis",
+    "revista_abrev": "J Pharm Biomed Anal",
+    "volumen": "276",
+    "numero": "",
+    "paginas": "117476",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Metabolomics",
+     "Plants, Medicinal",
+     "Phenols",
+     "Peru",
+     "Antioxidants",
+     "Lamiaceae",
+     "Plant Extracts",
+     "Chromatography, Liquid",
+     "Metabolome",
+     "Spectrometry, Mass, Electrospray Ionization"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Medicinal plants remain a primary healthcare resource worldwide, particularly in regions with strong cultural traditions and limited economic development. In Peru, muña [Minthostachys mollis (Benth.) Griseb.] and inca muña [Clinopodium bolivianum (Benth.) Kuntze], both Lamiaceae species used for gastrointestinal and anti-inflammatory purposes, are poorly characterized at the metabolomic level, limiting the availability of phytochemical data required to ensure the quality and authenticity of commercial preparations. This study aimed to unravel and comprehensively characterize the phenolic metabolomes of both species and evaluate their antioxidant capacity, providing novel chemical evidence for species differentiation assessment. The samples underwent a two-stage solid-liquid extraction, and the resulting extracts were analyzed using Folin-Ciocalteu, FRAP and ABTS assays, and extensively profiled by LC-ESI-QToF based metabolomics. Morphological characterization was performed by light microscopy. The results showed that inca muña had a higher phenolic content, expressed as milligrams of gallic acid equivalents (mg GAE) per 200 mL of infusion (201 vs. 134 mg GAE/200 mL, and superior antioxidant capacity in FRAP and ABTS assays. A total of fifty-one phenolic compounds were tentatively identified, predominantly flavonols, flavones, hydroxybenzoic acids, and hydroxycinnamic acids. Multivariate metabolomic analysis revealed distinct phenolic profiles between species, highlighting clear interspecific differences. Muña stood out for phenylacetaldehyde, galloyl sucrose, and isoflavones, while inca muña showed higher levels of cudraflavone and naringenin, proposed as potential discriminant biomarkers. Together, these findings unravel the phenolic metabolomes of two underexplored Peruvian medicinal plants, support their antioxidant potential, and provide a comprehensive metabolomic basis for chemical differentiation and paved the way to a more accurate authenticity assessment in commercial herbal preparations.",
+    "doi": "10.1016/j.jpba.2026.117476",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41880927/",
+    "url_doi": "https://doi.org/10.1016/j.jpba.2026.117476",
+    "url_pmc": "",
+    "termino_alternativo": "",
+    "cuartil": "Q1",
+    "bases": [
+     "PubMed"
+    ],
+    "wos": "sin verificar",
+    "issn": []
+   },
+   {
+    "pmid": "42422091",
+    "titulo": "Chemical and enantioselective GC-MS characterization of Minthostachys mollis (Benth.) Griseb. Essential oil from Peru and its acetylcholinesterase inhibitory activity.",
+    "autores": [
+     "Herrera-Calderon O",
+     "Calva J",
+     "Guzmán-Flores JM",
+     "Peña-Rojas G",
+     "Andia-Ayme V",
+     "Loyola-Gonzales E",
+     "Pari-Olarte JB",
+     "Almeida-Galindo JS"
+    ],
+    "revista": "Frontiers in pharmacology",
+    "revista_abrev": "Front Pharmacol",
+    "volumen": "17",
+    "numero": "",
+    "paginas": "1864128",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "BACKGROUND: Minthostachys mollis (Benth.) Griseb., an aromatic medicinal plant widely used in traditional medicine in Peru, was investigated using an integrated chemical, enantioselective, and acetylcholinesterase (AChE) inhibitory approach.\nAIM: To characterize the chemical and enantiomeric composition of M. mollis essential oil by GC-MS, evaluate its AChE inhibitory activity in vitro, and explore the molecular interactions of its volatile constituents with human AChE through molecular docking and molecular dynamics simulations.\nMETHODS: The essential oil (EO) collected from the leaves via steam distillation was analyzed using Gas Chromatography-Mass Spectrometry (GC-MS). Enantioselective GC-MS analysis was performed for the first time on this species. AChE inhibitory activity was evaluated in vitro using Ellman's assay, and molecular docking and molecular dynamics studies were performed on human AChE (PDB: 4EY7).\nRESULTS: GC-MS analysis revealed 33 volatile compounds, of which 30 were structurally identified, accounting for 100% of the total EO composition. Oxygenated monoterpenes were the predominant chemical class (86.24%), with pulegone (63.82%) as the major constituent, followed by carvacrol (5.52%), 1,8-cineole (5.50%), and (E)-isocitral (4.98%). Enantioselective analysis revealed a marked stereochemical preference, including enantiomerically pure (S)-(-)-limonene and (1R,5R)-(+)-sabinene, as well as the predominance of (1S,5S)-(-)-α-pinene (92.54%, e.e. = 84.97%) and (1S,5S)-(-)-β-pinene (80.63%, e.e. = 61.86%). The AChE inhibitory activity showed a moderate inhibitory effect of the EO, with an IC50 value of 466.4 ± 1.01 μg/mL. Sesquiterpenes such as γ-muurolene, δ-amorphene, and β-bourbonene exhibited the most favorable binding affinities (ΔG values ranging from -7.3 to -7.0 kcal/mol), mainly mediated by hydrophobic interactions within the catalytic and peripheral anionic sites.\nCONCLUSION: This study provides a comprehensive chemical and stereochemical characterization of M. mollis EO, supporting its relevance as a source of bioactive volatile compounds with moderate AChE inhibitory activity.",
+    "doi": "10.3389/fphar.2026.1864128",
+    "pmcid": "PMC13341438",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42422091/",
+    "url_doi": "https://doi.org/10.3389/fphar.2026.1864128",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13341438/",
+    "termino_alternativo": "",
+    "cuartil": "Q1",
+    "bases": [
+     "PubMed"
+    ],
+    "wos": "sin verificar",
+    "issn": []
+   },
+   {
+    "pmid": "41516808",
+    "titulo": "Developing Active Modified Starch-Based Films Incorporated with Ultrasound-Assisted Muña (Minthostachys mollis) Essential Oil Nanoemulsions.",
+    "autores": [
+     "Flores-Bao JA",
+     "Pérez-Córdoba LJ",
+     "Martínez-Tapia P",
+     "Peña-Carrasco F",
+     "Sobral PJDA",
+     "Moraes IF",
+     "Velezmoro-Sánchez C"
+    ],
+    "revista": "Polymers",
+    "revista_abrev": "Polymers (Basel)",
+    "volumen": "18",
+    "numero": "1",
+    "paginas": "",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "In this study, an I-optimal design was used to select an optimal muña essential oil nanoemulsion (MEO-NE) for application in active starch-based films. Four independent variables were used to optimize the process: emulsifier concentration (X1) (% w/w), sonication time (X2) (min), essential oil concentration (X3) (% w/w), and emulsifier type (X4) (Tween 80 or sapote gum). Results revealed that MEO-NE containing 5.24% of MEO, 6% Tween® 80, and 9 min of ultrasound treatment exhibited a small droplet size (Y1) (48.6 nm), moderate ζ-potential (Y2) (-15 mV), and DPPH inhibition (Y3) (95.6%). Starch-based films were incorporated with optimized MEO-NE at 5% (F1) and 10% (F2) and compared with control films (F0). F1 and F2 exhibited lower moisture content, water solubility, and water vapor permeability than F0; however, their contact angles were higher. The addition of MEO-NE into the polymeric matrix increased the stiffness of F1 and F2; however, the elongation at yield was slightly lower than that of F0, resulting in less stretchable composite films. All films were disintegrated by more than 90% after 5 days of burial under composting conditions. The incorporation of MEO-NE into composite films significantly enhanced their properties, suggesting their potential use as eco-friendly packaging.",
+    "doi": "10.3390/polym18010023",
+    "pmcid": "PMC12787671",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41516808/",
+    "url_doi": "https://doi.org/10.3390/polym18010023",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12787671/",
+    "termino_alternativo": "",
+    "cuartil": "Q1",
+    "bases": [
+     "PubMed"
+    ],
+    "wos": "sin verificar",
+    "issn": []
+   },
+   {
+    "pmid": "39581625",
+    "titulo": "Oxidation protection efficiency of the combination of Minthostachys mollis K. and Origanum vulgare L. essential oils with \"chain-breaking\" and \"termination-enhancing\" antioxidant mechanisms.",
+    "autores": [
+     "Juncos NS",
+     "Ponso CFC",
+     "Grosso NR",
+     "Olmedo RH"
+    ],
+    "revista": "Journal of food science",
+    "revista_abrev": "J Food Sci",
+    "volumen": "89",
+    "numero": "12",
+    "paginas": "9166-9178",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Oils, Volatile",
+     "Antioxidants",
+     "Origanum",
+     "Oxidation-Reduction",
+     "Sunflower Oil",
+     "Plant Oils",
+     "Lipid Peroxidation"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "The use of antioxidants is known to reduce lipid oxidation. This study aimed to assess the interaction of two antioxidant mechanisms, namely, \"chain-breaking\" and \"termination-enhancing\" by combining natural antioxidants derived from \"oregano\" (Origanum vulgare L.) and \"peperina\" (Minthostachys mollis K.) essential oils (EOs) in an accelerated oxidation process of sunflower oil at 60°C. Concentrations of 0.05% w/w (1) and 0.02% w/w (2) of the combined oregano and peperina EOs were evaluated. Chemical and volatile oxidation markers were determined in comparison with the pure compounds, an antioxidant-free control, and a BHT-treated sample (0.02% w/w). Although the combinations exhibited lower oxidation indicator values (Anisidine ≈ 136) compared to the control (Anisidine ≈ 213), no evidence of a synergistic effect was observed (Anisidine: Oregano 1 ≈ 52; Oregano 2 ≈ 199; Peperina 1 ≈ 155; Peperina 2 ≈ 153), indicating that the combination did not enhance their antioxidant activity beyond that of the pure EOs. Thus, evaluating these combinations in other food matrices is important. PRACTICAL APPLICATION: Food oxidation is one of the main causes of food spoilage, and the search for natural antioxidants has become a necessity for society's increasing food knowledge and consumption preference. The research is focused on demonstrating that not only natural phenolic compounds with a \"chain-breaking\" mechanism have efficient antioxidant activity but also non-phenolic terpenes using the \"termination enhancer\" mechanism are efficient, but also the combination of them, which provides more alternative antioxidants for industrial applications.",
+    "doi": "10.1111/1750-3841.17546",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39581625/",
+    "url_doi": "https://doi.org/10.1111/1750-3841.17546",
+    "url_pmc": "",
+    "termino_alternativo": "",
+    "cuartil": "Q1",
+    "bases": [
+     "PubMed"
+    ],
+    "wos": "sin verificar",
+    "issn": []
+   },
+   {
+    "pmid": "35343445",
+    "titulo": "Comparison of the Antifungal Efficacy of Four Concentrations of Minthostachys mollis (Muña) Essential Oil against Candida albicans: An In Vitro Study.",
+    "autores": [
+     "Huamaní K",
+     "Vilchez L",
+     "Mauricio F",
+     "Jáuregui H",
+     "Munive-Degregori A",
+     "Mayta-Tovalino F"
+    ],
+    "revista": "The journal of contemporary dental practice",
+    "revista_abrev": "J Contemp Dent Pract",
+    "volumen": "22",
+    "numero": "11",
+    "paginas": "1227-1231",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Antifungal Agents",
+     "Candida albicans",
+     "Fluconazole",
+     "Microbial Sensitivity Tests",
+     "Oils, Volatile"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "AIM AND OBJECTIVE: This paper aims to compare the antifungal efficacy of four concentrations of Minthostachys mollis essential oil (MEO) against Candida albicans ATCC 10231.\nMATERIALS AND METHODS: This study was conducted in vitro. Ten kilograms of M. mollis (Muña) were collected in the city of Tarma, Peru. The plant was then dried in the shade at room temperature (21°C), and the essential oil was obtained through distillation. C. albicans ATCC 10231 was cultured at a MacFarland scale of 0.5, which corresponds to a concentration of 3 × 108 CFU/mL. Each plate was filled with one of the four MEO concentrations (25, 50, 75, or 100%), dimethyl sulfoxide (negative control), or fluconazole (positive control), a known antifungal agent. After incubation, each plate was examined using the Kirby-Bauer method.\nRESULTS: Compared to MEO 25%, MEO 50%, and MEO 75%, MEO 100% had the highest antifungal efficacy at 24, 48, and 72 hours of evaluation, with an average of 18.9 ± 0.7, 18.2 ± 0.7, and 17.0 ± 0.4 mm, respectively. However, fluconazole had higher efficacy (27.9 ± 0.5, 27.5 ± 0.5, and 23.7 ± 0.7 mm, respectively). Post hoc analysis showed that there were significant differences between all concentrations of the MEO groups and their respective positive and negative control groups (p <0.001).\nCONCLUSION: Among the MEO groups, the pure concentration (MEO 100%) had the highest antifungal efficacy. However, fluconazole presented greater efficacy, and the differences were statistically significant.\nCLINICAL SIGNIFICANCE: This research allowed to know the efficacy of this natural resource against one of the most prevalent fungi in the oral cavity. Therefore, a line of research could be opened to deepen its potential benefits for oral health.",
+    "doi": "",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35343445/",
+    "url_doi": "",
+    "url_pmc": "",
+    "termino_alternativo": "",
+    "cuartil": "Q1",
+    "bases": [
+     "PubMed"
+    ],
+    "wos": "sin verificar",
+    "issn": []
+   },
+   {
+    "pmid": "31929789",
+    "titulo": "Potential Toxicity of the Essential Oil from Minthostachys mollis: A Medicinal Plant Commonly Used in the Traditional Andean Medicine in Peru.",
+    "autores": [
+     "Rojas-Armas JP",
+     "Arroyo-Acevedo JL",
+     "Ortiz-Sánchez JM",
+     "Palomino-Pacheco M",
+     "Hilario-Vargas HJ",
+     "Herrera-Calderón O",
+     "Hilario-Vargas J"
+    ],
+    "revista": "Journal of toxicology",
+    "revista_abrev": "J Toxicol",
+    "volumen": "2019",
+    "numero": "",
+    "paginas": "1987935",
+    "anio": 2019,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "Medicinal plants are used throughout the world and the World Health Organization supports its use by recommending quality, safety and efficacy. Minthostachys mollis is distributed in the Andes of South America and is used by the population for various diseases. While studies have shown their pharmacological properties, the information about their safety is very limited. Then, the goal of this research was to determine the acute oral toxicity and in repeated doses during 28 days of Minthostachys mollis essential oil (Mm-EO) in rats. For the acute toxicity test two groups of rats, of three animals each, were used. Each group received Mm-EO in a single dose of 2000 or 300 mg/kg of body weight. For the repeated dose toxicity test, four groups of 10 rats each were used. Doses of 100, 250 and 500 mg/kg/day were used, one group was control. With the single dose of Mm-EO of 2000 mg/kg of body weight, the three rats in the group showed immediate signs of toxicity and died between 36 and 72 hours. In the lung, inflammatory infiltrate was observed, predominantly lymphocytic with severe hemorrhage and presence of macrophages with hemosiderin. In the repeated dose study, male rats (5/5) and female rats (2/5) died at the dose of 500 mg/kg/day. The body weight of both male and female rats decreased significantly with doses of 250 and 500 mg/kg/day. The serum levels of AST and ALT increased significantly and the histopathological study revealed chronic and acute inflammatory infiltrate in the lung; while in the liver was observed in 80% of the cases (24/30) mild chronic inflammatory infiltrate and in some of those cases there was vascular congestion and in one case cytoplasmic vacuolization. The Mm-EO presented moderate acute oral toxicity, while with repeated doses for 28 days; there was evidence of toxicity, in a dose-dependent manner, mainly at the hepatic level.",
+    "doi": "10.1155/2019/1987935",
+    "pmcid": "PMC6942890",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/31929789/",
+    "url_doi": "https://doi.org/10.1155/2019/1987935",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6942890/",
+    "termino_alternativo": "",
+    "cuartil": "Q1",
+    "bases": [
+     "PubMed"
+    ],
+    "wos": "sin verificar",
+    "issn": []
+   },
+   {
+    "pmid": "19731611",
+    "titulo": "Chemical composition and in vitro antibacterial activity of the essential oil of Minthostachys mollis (Kunth) Griseb Vaught from the Venezuelan Andes.",
+    "autores": [
+     "Mora FD",
+     "Araque M",
+     "Rojas LB",
+     "Ramirez R",
+     "Silva B",
+     "Usubillaga A"
+    ],
+    "revista": "Natural product communications",
+    "revista_abrev": "Nat Prod Commun",
+    "volumen": "4",
+    "numero": "7",
+    "paginas": "997-1000",
+    "anio": 2009,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Anti-Bacterial Agents",
+     "Bacteria",
+     "Gas Chromatography-Mass Spectrometry",
+     "Lamiaceae",
+     "Microbial Sensitivity Tests",
+     "Oils, Volatile"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Chemical constituents of the essential oil from the leaves of Minthostachys mollis (Kunth) Griseb Vaught var. mollis collected in January 2008 at Tuñame, Trujillo State, Venezuela, were separated and identified by GC-MS analysis. The essential oil was obtained by hydrodistillation and thirteen components (98.5% of the sample) were identified by comparison with the Wiley GC-MS library data base. The two major components were pulegone (55.2%) and trans-menthone (31.5%). The essential oil showed a significant inhibitory effect against Gram-positive and Gram-negative bacteria, especially Bacillus subtilis and Salmonella typhi (4 microg/mL).",
+    "doi": "",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/19731611/",
+    "url_doi": "",
+    "url_pmc": "",
+    "termino_alternativo": "",
+    "cuartil": "Q1",
+    "bases": [
+     "PubMed"
+    ],
+    "wos": "sin verificar",
+    "issn": []
+   },
+   {
+    "pmid": "18579110",
+    "titulo": "Ethnobotany, biochemistry and pharmacology of Minthostachys (Lamiaceae).",
+    "autores": [
+     "Schmidt-Lebuhn AN"
+    ],
+    "revista": "Journal of ethnopharmacology",
+    "revista_abrev": "J Ethnopharmacol",
+    "volumen": "118",
+    "numero": "3",
+    "paginas": "343-53",
+    "anio": 2008,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Antiparasitic Agents",
+     "Ethnobotany",
+     "Lamiaceae",
+     "Oils, Volatile",
+     "Plant Extracts",
+     "Plants, Medicinal",
+     "South America"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "AIMS OF THE STUDY: The South American mint genus Minthostachys is of great importance in the Andes as a medicinal, aromatic, culinary and commercial essential oil plant. After decades of taxonomic confusion and virtual indeterminability of specimens, new systematic and taxonomic work has been conducted in recent years. The present paper attempts to summarize the state of knowledge about Minthostachys with a focus on ethnobotany, analyses of essential oil content and pharmacology, to identify the currently accepted species names for the plants examined in these previous studies, and to assess where additional research is needed.\nMATERIALS AND METHODS: All available studies on Minthostachys were obtained and evaluated. Herbaria were contacted to identify voucher specimens cited in the respective publications.\nRESULTS AND CONCLUSIONS: The great majority of published studies was conducted on a single species, Argentinean Minthostachys verticillata. In contrast, the most widely distributed and well-known species (Minthostachys mollis) as well as several locally important and intensively used species (e.g., Minthostachys acutifolia) have received disproportionately little attention, and virtually nothing is known about the local endemics among the 17 species currently recognized. In many cases, however, it is difficult to relate the results to taxonomic entities due to the lack of voucher specimens. Future research efforts should especially be directed at studying the chemistry and potential for use of several common but so far neglected species of the central and northern Andes, at disentangling environmental and genetic influences on essential oil composition, at prerequisites for cultivation, and at the pharmacological basis of the most important traditional uses. Because of the morphological complexity of the genus, future researchers are urged to deposit voucher specimens of the plants used in their studies to facilitate species identification and to make the results more comparable and reproducible.",
+    "doi": "10.1016/j.jep.2008.05.030",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/18579110/",
+    "url_doi": "https://doi.org/10.1016/j.jep.2008.05.030",
+    "url_pmc": "",
+    "termino_alternativo": "",
+    "cuartil": "Q1",
+    "bases": [
+     "PubMed"
+    ],
+    "wos": "sin verificar",
+    "issn": []
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Minthostachys+mollis%22%5Btiab%5D+OR+%22Minthostachys+mollis%22%5Bmh%5D+OR+%22Bystropogon+mollis%22%5Btiab%5D+OR+%22Mentha+mollis%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "papers_recientes": 13,
+ "corpus_total": 21,
+ "papers_por_anio": {
+  "2005": 3,
+  "2008": 2,
+  "2009": 1,
+  "2012": 1,
+  "2016": 1,
+  "2017": 1,
+  "2019": 1,
+  "2021": 2,
+  "2024": 3,
+  "2025": 4,
+  "2026": 2
+ },
+ "ia_modelo_real": "gemini-3.6-flash",
+ "ia_avisos": [],
+ "sin_evidencia": false,
+ "principio": {
+  "nombre": "pulegona",
+  "nombre_ingles": "pulegone",
+  "motivo": "Es el monoterpeno oxigenado reportado sistemáticamente como el componente mayoritario en el aceite esencial de *Minthostachys mollis* (alcanzando concentraciones de 55,2% a 63,82%), contando con confirmación bibliográfica en 7 publicaciones.",
+  "pmids": [
+   "42422091",
+   "19731611",
+   "16104818",
+   "16124247",
+   "21936639",
+   "27943550",
+   "40244245"
+  ],
+  "cid": 442495,
+  "en_lotus": true,
+  "verificacion": "Confirmado en papers",
+  "pubchem": {
+   "cid": 442495,
+   "nombre": "(+)-Pulegone",
+   "formula": "C10H16O",
+   "peso_molecular": 152.23,
+   "masa_exacta": 152.12011513,
+   "xlogp": 2.8,
+   "tpsa": 17.1,
+   "donadores_h": 0,
+   "aceptores_h": 1,
+   "enlaces_rotables": 0,
+   "iupac": "(5R)-5-methyl-2-propan-2-ylidenecyclohexan-1-one",
+   "smiles": "C[C@@H]1CCC(=C(C)C)C(=O)C1",
+   "smiles_conectividad": "CC1CCC(=C(C)C)C(=O)C1",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/442495",
+   "imagen_2d": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/442495/PNG?image_size=500x500",
+   "lipinski": {
+    "cumple": true,
+    "violaciones": 0,
+    "detalle": [
+     {
+      "regla": "Peso molecular ≤ 500 g/mol",
+      "valor": 152.23,
+      "cumple": true
+     },
+     {
+      "regla": "XLogP ≤ 5",
+      "valor": 2.8,
+      "cumple": true
+     },
+     {
+      "regla": "Donadores de H ≤ 5",
+      "valor": 0,
+      "cumple": true
+     },
+     {
+      "regla": "Aceptores de H ≤ 10",
+      "valor": 1,
+      "cumple": true
+     }
+    ]
+   }
+  },
+  "sdf_3d": "442495\n  -OEChem-12102619023D\n\n 27 27  0     1  0  0  0  0  0999 V2000\n    0.6224    2.1079   -0.4721 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.2243   -0.0994   -0.1985 C   0  0  2  0  0  0  0  0  0  0  0  0\n   -1.4980   -1.4130    0.1179 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.4138    1.1027    0.2950 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.1258   -1.4512   -0.5520 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.7010   -0.2537   -0.1984 C   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0228    1.0745   -0.1835 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.6212   -0.0926    0.4198 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.9986   -0.3049    0.1279 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.7650   -1.5954    0.1410 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.7733    0.9251    0.5029 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.3347   -0.0214   -1.2886 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.0929   -2.2640   -0.2354 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.3858   -1.5303    1.2038 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.3965    1.1463    1.3906 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.8774    2.0268   -0.0699 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2525   -1.4809   -1.6415 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.3401   -2.3964   -0.2604 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.5746   -0.1776    1.5108 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.1499    0.8344    0.1741 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.2177   -0.9290    0.0404 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.8056   -1.4184   -0.1556 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.7707   -2.0242    1.1479 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.3871   -2.3392   -0.5652 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.6899    0.6433    1.0358 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.0845    1.4830   -0.3860 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.2346    1.5742    1.2005 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1  7  2  0  0  0  0\n  2  3  1  0  0  0  0\n  2  4  1  0  0  0  0\n  2  8  1  0  0  0  0\n  2 12  1  0  0  0  0\n  3  5  1  0  0  0  0\n  3 13  1  0  0  0  0\n  3 14  1  0  0  0  0\n  4  7  1  0  0  0  0\n  4 15  1  0  0  0  0\n  4 16  1  0  0  0  0\n  5  6  1  0  0  0  0\n  5 17  1  0  0  0  0\n  5 18  1  0  0  0  0\n  6  7  1  0  0  0  0\n  6  9  2  0  0  0  0\n  8 19  1  0  0  0  0\n  8 20  1  0  0  0  0\n  8 21  1  0  0  0  0\n  9 10  1  0  0  0  0\n  9 11  1  0  0  0  0\n 10 22  1  0  0  0  0\n 10 23  1  0  0  0  0\n 10 24  1  0  0  0  0\n 11 25  1  0  0  0  0\n 11 26  1  0  0  0  0\n 11 27  1  0  0  0  0\nM  END\n> <PUBCHEM_COMPOUND_CID>\n442495\n\n> <PUBCHEM_CONFORMER_RMSD>\n0.4\n\n> <PUBCHEM_CONFORMER_DIVERSEORDER>\n1\n3\n4\n2\n\n> <PUBCHEM_MMFF94_PARTIAL_CHARGES>\n8\n1 -0.57\n10 0.14\n11 0.14\n4 0.06\n5 0.14\n6 -0.12\n7 0.49\n9 -0.28\n\n> <PUBCHEM_EFFECTIVE_ROTOR_COUNT>\n0.8\n\n> <PUBCHEM_PHARMACOPHORE_FEATURES>\n3\n1 1 acceptor\n3 9 10 11 hydrophobe\n6 2 3 4 5 6 7 rings\n\n> <PUBCHEM_HEAVY_ATOM_COUNT>\n11\n\n> <PUBCHEM_ATOM_DEF_STEREO_COUNT>\n1\n\n> <PUBCHEM_ATOM_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_DEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ISOTOPIC_ATOM_COUNT>\n0\n\n> <PUBCHEM_COMPONENT_COUNT>\n1\n\n> <PUBCHEM_CACTVS_TAUTO_COUNT>\n5\n\n> <PUBCHEM_CONFORMER_ID>\n0006C07F00000001\n\n> <PUBCHEM_MMFF94_ENERGY>\n21.2925\n\n> <PUBCHEM_FEATURE_SELFOVERLAP>\n15.223\n\n> <PUBCHEM_SHAPE_FINGERPRINT>\n10219947 1 18412546496432818955\n10857977 72 18408595959453997768\n12032990 46 18337398140665169807\n12251169 10 18343014472035187106\n12382932 28 18341046436178196642\n12423570 1 12941822432739511908\n12524768 44 18413669097704746526\n14325111 11 18413388722281614689\n14993402 34 18411421721538298383\n15775835 57 17917430968479044771\n161256 15 18339360764999958878\n16945 1 18336545031226451093\n193761 8 17834396005063292711\n20511035 2 18198907100683654815\n207724 885 18407761434602857035\n20871998 184 18198617727246360182\n20871998 22 18197501727492615086\n23235685 24 18342454859223712865\n23463225 33 18337673018550832910\n23552423 10 18119530079035071559\n241688 4 18121788226794550617\n2748010 2 18266172838153190277\n29004967 10 18187363255025828592\n369184 2 18341607109814917931\n5084963 1 18129376012499125050\n53812653 166 18200027481631531240\n7364860 26 18272090513525063668\n\n> <PUBCHEM_SHAPE_MULTIPOLES>\n220.51\n4.57\n1.84\n0.71\n1.07\n0.18\n0\n-0.6\n-0.96\n-0.61\n0.15\n0.01\n0.01\n0\n\n> <PUBCHEM_SHAPE_SELFOVERLAP>\n439.44\n\n> <PUBCHEM_SHAPE_VOLUME>\n131.3\n\n> <PUBCHEM_COORDINATE_TYPE>\n2\n5\n10\n\n$$$$\n"
+ },
+ "resumenes_es": {
+  "41880927": "Estudio in vitro orientado a analizar el perfil metabolómico fenólico de *Minthostachys mollis* y *Clinopodium bolivianum* mediante LC-ESI-QToF y evaluar su capacidad antioxidante por métodos spectrophotométricos (FRAP y ABTS). Se identificaron tentativamente 51 compuestos fenólicos, determinándose que *C. bolivianum* presenta una mayor concentración de fenoles y actividad antioxidante superior a la de *M. mollis*.",
+  "42422091": "Investigación in vitro e in silico que caracterizó la composición química y estereoestructura del aceite esencial de *Minthostachys mollis* por GC-MS enantioselectivo, identificando pulegona (63,82%) como constituyente mayoritario. El aceite inhibió la acetilcolinesterasa humana in vitro, realizándose acoplamiento y dinámica molecular para evaluar los sitios de unión de sus monoterpenos.",
+  "41516808": "Estudio in vitro enfocado en el desarrollo de nanoemulsiones de aceite esencial de *Minthostachys mollis* mediante ultrasonido para su incorporación en biopelículas de almidón modificado. La formulación optimizada redujo la permeabilidad al vapor de agua, aumentó la rigidez mecánica y alcanzó un 95,6% de inhibición de DPPH, demostrando potencial como empaque biodegradable activo.",
+  "39581625": "Ensayo in vitro que evaluó la protección contra la oxidación lipídica del aceite de girasol al combinar aceites esenciales de *Minthostachys mollis* y *Origanum vulgare*. Si bien la combinación redujo la formación de marcadores de oxidación frente al control, no se observó una acción sinérgica que superara la eficacia de los aceites aplicados individualmente.",
+  "35343445": "Evaluación in vitro de la eficacia antifúngica de cuatro concentraciones del aceite esencial de *Minthostachys mollis* frente a *Candida albicans* mediante difusión en disco. La concentración pura (100%) mostró los mayores halos de inhibición entre las diluciones de la planta, si bien el control positivo de fluconazol demostró una efectividad significativamente mayor.",
+  "31929789": "Estudio de toxicidad oral aguda y subcrónica (28 días) del aceite esencial de *Minthostachys mollis* en ratas. Una dosis única de 2000 mg/kg causó mortalidad en el 100% de los sujetos con hemorragia e infiltrado inflamatorio pulmonar, mientras que dosis repetidas de 250 y 500 mg/kg/día provocaron toxicidad hepática evidenciada por incremento en las enzimas AST y ALT, pérdida de peso y mortalidad parcial.",
+  "19731611": "Análisis in vitro del aceite esencial de *Minthostachys mollis* proveniente de los Andes venezolanos mediante GC-MS, reportando pulegona (55,2%) y trans-mentona (31,5%) como componentes dominantes. El aceite exhibió actividad antibacteriana considerable frente a patógenos Gram-positivos y Gram-negativos, destacando su inhibición sobre *Bacillus subtilis* y *Salmonella typhi*.",
+  "18579110": "Revisión narrativa sobre la etnobotánica, fitoquímica y farmacología del género *Minthostachys* en la región andina. Se señala que la mayoría de investigaciones previas se han centrado en *Minthostachys verticillata*, mientras que *Minthostachys mollis*, a pesar de su elevado consumo tradicional, ha contado con menor atención farmacológica detallada."
+ },
+ "kpi": {
+  "papers": 21,
+  "mejor_nivel": "Media",
+  "compuestos": 40,
+  "compuestos_confirmados": 20,
+  "registros_peru": 268,
+  "altitud": "980–4 500 m"
+ },
+ "enlaces_extra": {
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Minthostachys+mollis%22%5Btiab%5D+OR+%22Minthostachys+mollis%22%5Bmh%5D+OR+%22Bystropogon+mollis%22%5Btiab%5D+OR+%22Mentha+mollis%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "en_cache": true,
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "consulta de prueba",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ],
+  "encontrados": 12,
+  "revisados": 12,
+  "cumplen": 9,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    21
+   ],
+   [
+    "Además en inglés",
+    21
+   ],
+   [
+    "Publicados desde 2019",
+    12
+   ],
+   [
+    "Revista Q1-Q3",
+    9
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ },
+ "composicion_origen": {
+  "papers_revisados": 2,
+  "errores": {},
+  "muestras": [
+   {
+    "pmid": "42422091",
+    "doi": "10.1/x",
+    "revista": "J Ess Oil Res",
+    "anio": 2022,
+    "cuartil": "Q2",
+    "lugar": {
+     "pais": "Peru",
+     "departamento": "Cusco",
+     "localidad": "Valle Sagrado",
+     "altitud": "3400 m"
+    },
+    "frase_lugar": "collected in Cusco",
+    "parte_planta": "hojas",
+    "tipo_muestra": "aceite esencial",
+    "metodo_extraccion": "hidrodestilación Clevenger",
+    "frase_metodo": "Clevenger",
+    "rendimiento_pct": 1.2,
+    "tecnica_analitica": "GC-MS",
+    "equipo": "Agilent 7890B",
+    "frase_equipo": "GC-MS Agilent 7890B",
+    "compuestos": [
+     {
+      "nombre": "Pulegone",
+      "porcentaje": 62.4,
+      "frase": "Pulegone (62.4%)",
+      "terpenoide": true
+     },
+     {
+      "nombre": "Menthone",
+      "porcentaje": 21.3,
+      "frase": "menthone (21.3%)",
+      "terpenoide": true
+     }
+    ]
+   },
+   {
+    "pmid": "41880927",
+    "doi": "",
+    "revista": "Molecules",
+    "anio": 2023,
+    "cuartil": "Q1",
+    "lugar": {
+     "pais": "Argentina",
+     "departamento": "",
+     "localidad": "Tucumán",
+     "altitud": ""
+    },
+    "frase_lugar": "Tucumán",
+    "parte_planta": "hojas",
+    "tipo_muestra": "aceite esencial",
+    "metodo_extraccion": "",
+    "frase_metodo": "",
+    "rendimiento_pct": null,
+    "tecnica_analitica": "",
+    "equipo": "",
+    "frase_equipo": "",
+    "compuestos": [
+     {
+      "nombre": "Pulegone",
+      "porcentaje": 35.0,
+      "frase": "Pulegone (35.0%)",
+      "terpenoide": true
+     }
+    ]
+   }
+  ]
+ },
+ "referencias": {
+  "42422091": {
+   "pmid": "42422091",
+   "titulo": "Titulo de prueba",
+   "autores": [
+    "Lopez A"
+   ],
+   "revista": "Rev",
+   "revista_abrev": "Rev",
+   "volumen": "1",
+   "numero": "",
+   "paginas": "1-2",
+   "anio": 2022,
+   "doi": "10.1/x",
+   "cuartil": "Q1",
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42422091/",
+   "url_doi": "",
+   "wos": "sin verificar"
+  }
+ }
+}

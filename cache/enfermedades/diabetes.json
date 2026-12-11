@@ -1,0 +1,1731 @@
+{
+ "enfermedad": {
+  "codigo": "13.23",
+  "nombre": "Diabetes",
+  "clave": "diabetes",
+  "consulta_pubmed": "(diabetes[tiab] OR \"Diabetes Mellitus\"[mh] OR hypoglycemic[tiab] OR antidiabetic[tiab] OR \"blood glucose\"[tiab])",
+  "senales_alarma": [
+   "No suspender metformina, insulina u otros medicamentos",
+   "Algunas plantas bajan la glucosa y pueden causar hipoglucemia junto con los medicamentos",
+   "Glucosa muy alta, mucha sed, orina frecuente o pérdida de peso sin causa"
+  ]
+ },
+ "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
+ "errores": {},
+ "generado": "2026-12-10T19:45",
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen": "Diversas plantas medicinales y alimenticias peruanas cuentan con respaldo científico respecto a su potencial en el manejo complementario de la diabetes mellitus. Especies como *Smallanthus sonchifolius* destacan por disponer de revisiones sistemáticas y metaanálisis de ensayos clínicos en humanos que evalúan sus beneficios metabólicos (PMID 41459090). Por su parte, *Psidium guajava* y *Moringa oleifera* presentan revisiones sistemáticas y metaanálisis en modelos animales o revisiones integrativas que respaldan su actividad antidiabética e inhibidora de enzimas clave del metabolismo de carbohidratos (PMID 37170987, PMID 34207664). Otras plantas como *Opuntia ficus-indica* y *Geranium dielsianum* cuentan con estudios piloto e investigaciones de campo en humanos (PMID 28851251, PMID 23718140). Finalmente, especies como *Cinnamomum verum*, *Stevia rebaudiana*, *Chenopodium quinoa*, *Physalis peruviana* y *Cyclanthera pedata* muestran evidencias de nivel medio a bajo sustentadas en revisiones narrativas, ensayos preclínicos in vivo en roedores o modelos in vitro.",
+  "ranking": [
+   {
+    "planta": "Smallanthus sonchifolius",
+    "justificacion": "Encabeza el ranking al contar con un metaanálisis de ensayos clínicos en humanos que respalda sus beneficios en la salud metabólica (PMID 41459090), complementado con estudios en roedores que evidencian una mejora en la resistencia a la insulina hepática (PMID 23712282) e inhibición de la α-glucosidasa (PMID 34668149).",
+    "pmids": [
+     "41459090",
+     "23712282",
+     "34668149",
+     "36838901"
+    ]
+   },
+   {
+    "planta": "Psidium guajava",
+    "justificacion": "Posee una revisión sistemática que resume su potencial antidiabético, perfil fitoquímico (flavonoides, triterpenoides) y ensayos clínicos (PMID 37170987), respaldada por revisiones de amplio alcance sobre sus efectos en la reducción de glucosa in vitro e in vivo (PMID 41017930, PMID 34289769).",
+    "pmids": [
+     "37170987",
+     "41017930",
+     "34289769"
+    ]
+   },
+   {
+    "planta": "Moringa oleifera",
+    "justificacion": "Cuenta con una revisión sistemática y metaanálisis en roedores diabéticos que valida su efecto en el control de la hiperglucemia (PMID 34207664), además de revisiones narrativas que reportan ensayos en humanos e inhibición de las enzimas α-amilasa y α-glucosidasa (PMID 25808883, PMID 31429148).",
+    "pmids": [
+     "34207664",
+     "25808883",
+     "31429148"
+    ]
+   },
+   {
+    "planta": "Opuntia ficus-indica",
+    "justificacion": "Dispone de un estudio clínico piloto de intervención en humanos que evaluó extractos del cladodio sobre parámetros metabólicos y glucemia (PMID 28851251), así como revisiones sobre la acción de sus betalaínas y fibra soluble en el síndrome metabólico (PMID 41978207, PMID 35927821).",
+    "pmids": [
+     "28851251",
+     "41978207",
+     "35927821"
+    ]
+   },
+   {
+    "planta": "Geranium dielsianum",
+    "justificacion": "Presenta estudios etnomédicos en humanos sobre su comercialización tradicional como antidiabético (PMID 23718140), además de ensayos en ratones que demuestran la inhibición de la α-glucosidasa intestinal (PMID 16794329) y caracterización fitoquímica de su compuesto activo astilbina (PMID 41376105).",
+    "pmids": [
+     "23718140",
+     "16794329",
+     "41376105"
+    ]
+   },
+   {
+    "planta": "Cinnamomum verum",
+    "justificacion": "Posee revisiones narrativas que compilan ensayos en humanos sobre el control glucémico (PMID 30144878) y estudios preclínicos en animales que evalúan la reducción de glucosa sérica mediante sus ácidos hidroxicinámicos (PMID 36908342, PMID 42178077).",
+    "pmids": [
+     "30144878",
+     "36908342",
+     "42178077"
+    ]
+   },
+   {
+    "planta": "Stevia rebaudiana",
+    "justificacion": "Respaldada por revisiones narrativas de nivel medio que documentan la actividad hipoglucemiante de sus glucósidos de estviol (estviósido, rebaudiósido A) como sustitutos no calóricos de la sacarosa (PMID 36770924, PMID 34803554, PMID 32031079).",
+    "pmids": [
+     "36770924",
+     "34803554",
+     "32031079"
+    ]
+   },
+   {
+    "planta": "Chenopodium quinoa",
+    "justificacion": "Sustentada en revisiones narrativas que destacan el aporte de su fibra dietética, fitoesteroles y saponinas para regular la glucemia y prevenir desórdenes metabólicos (PMID 39753698, PMID 38547702, PMID 35276913, PMID 32092899).",
+    "pmids": [
+     "39753698",
+     "38547702",
+     "35276913",
+     "32092899"
+    ]
+   },
+   {
+    "planta": "Physalis peruviana",
+    "justificacion": "Cuenta con evidencia preclínica en roedores e in vitro en adipocitos que muestra la reducción de glucosa extracelular y la regulación de biomarcadores metabólicos mediante la acción de flavonoides como la rutina (PMID 38509628, PMID 38501737, PMID 39458573).",
+    "pmids": [
+     "38509628",
+     "38501737",
+     "39458573"
+    ]
+   },
+   {
+    "planta": "Cyclanthera pedata",
+    "justificacion": "Presenta investigaciones preclínicas in vitro e in silico sobre la inhibición de la enzima convertidora de angiotensina I y la activación del receptor PPARγ por la crisina-6-C-fucopiranósido (PMID 40286240, PMID 20185303).",
+    "pmids": [
+     "40286240",
+     "20185303"
+    ]
+   }
+  ],
+  "plan_accion": [
+   {
+    "paso": 1,
+    "accion": "Evaluación médica: acudir a un profesional de salud para el diagnóstico.",
+    "pmids": []
+   },
+   {
+    "paso": 2,
+    "accion": "Sustituir los azúcares refinados de la dieta por edulcorantes naturales no calóricos basados en *Stevia rebaudiana*, contribuyendo a evitar picos hiperglucémicos.",
+    "pmids": [
+     "36770924",
+     "32031079"
+    ]
+   },
+   {
+    "paso": 3,
+    "accion": "Incorporar en el régimen alimenticio alimentos funcionales de alto contenido de fibra e inulina como la raíz de *Smallanthus sonchifolius* y los granos de *Chenopodium quinoa* para mejorar la sensibilidad a la insulina y el perfil metabólico.",
+    "pmids": [
+     "41459090",
+     "39753698"
+    ]
+   },
+   {
+    "paso": 4,
+    "accion": "Considerar la inclusión dietética de infusiones u hojas de *Psidium guajava* o *Moringa oleifera* como complemento nutricional con propiedades inhibidoras de la α-glucosidasa observadas en estudios experimentales.",
+    "pmids": [
+     "37170987",
+     "31429148"
+    ]
+   },
+   {
+    "paso": 5,
+    "accion": "Realizar un monitoreo glucémico rutinario para evaluar la respuesta corporal al consumo de plantas medicinales con potencial hipoglucemiante.",
+    "pmids": [
+     "30144878"
+    ]
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "Bajo ninguna circunstancia se debe suspender o ajustar la dosis de medicamentos prescritos como la metformina o la insulina sin la autorización explícita del médico tratante.",
+    "pmids": []
+   },
+   {
+    "texto": "La combinación de fármacos antidiabéticos con especies vegetales que reducen la glucosa en sangre (como *Moringa oleifera* o *Geranium dielsianum*) puede potenciar el efecto hipoglucemiante y provocar cuadros de hipoglucemia severa.",
+    "pmids": [
+     "31429148",
+     "16794329"
+    ]
+   },
+   {
+    "texto": "Ante la presencia de signos de alarma como hiperglucemia marcada, sed desmedida (polidipsia), necesidad frecuente de orinar (poliuria) o pérdida de peso involuntaria, se requiere evaluación médica inmediata.",
+    "pmids": []
+   }
+  ]
+ },
+ "ia_descartadas": [],
+ "ranking": [
+  {
+   "nombre_comun": "Moringa",
+   "nombre_cientifico": "Moringa oleifera",
+   "region": "Costa",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 279,
+   "mejor_nivel": "Alta",
+   "articulos": [
+    {
+     "pmid": "34207664",
+     "titulo": "Moringa oleifera Lam. in Diabetes Mellitus: A Systematic Review and Meta-Analysis.",
+     "autores": [
+      "Watanabe S",
+      "Okoshi H",
+      "Yamabe S",
+      "Shimada M"
+     ],
+     "revista": "Molecules (Basel, Switzerland)",
+     "revista_abrev": "Molecules",
+     "volumen": "26",
+     "numero": "12",
+     "paginas": "",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Meta-Analysis",
+      "Systematic Review"
+     ],
+     "mesh": [
+      "Animals",
+      "Blood Glucose",
+      "Diabetes Mellitus, Experimental",
+      "Dietary Supplements",
+      "Moringa oleifera",
+      "Phytotherapy",
+      "Plant Extracts",
+      "Plants, Medicinal"
+     ],
+     "tipo_estudio": "Revisión sistemática / metaanálisis",
+     "nivel_evidencia": "Alta",
+     "resumen": "Plant-derived phytochemicals have been interested in as nutraceuticals for preventing the onset and progress of diabetes mellitus and its serious complications in recent years. Moringa oleifera Lam. is used in vegetables and in herbal medicine for its health-promoting properties against various diseases including diabetes mellitus. This study aimed to examine an effect of Moringa oleifera on diabetic hyperglycemia and dyslipidemia by meta-analyzing the current evidence of diabetic rodent models. Peer-reviewed studies written in English from two databases, PubMed and Embase, were searched to 30 April 2021. Studies reporting blood glucose or lipid levels in diabetic rodents with and without receiving extracts of Moringa oleifera were included. Forty-four studies enrolling 349 diabetic rodents treated with extracts of Moringa oleifera and 350 diabetic controls reported blood glucose levels. The pooled effect size was -3.92 (95% CI: -4.65 to -3.19) with a substantial heterogeneity. This effect was likely to be, at least in part, modified by the type of diabetic models. Moreover, diabetic hypertriglyceridemia and hypercholesterolemia were also significantly improved in diabetic rodent models treated with Moringa oleifera.",
+     "doi": "10.3390/molecules26123513",
+     "pmcid": "PMC8229498",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34207664/",
+     "url_doi": "https://doi.org/10.3390/molecules26123513",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8229498/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "31429148",
+     "titulo": "Moringa oleifera and glycemic control: A review of current evidence and possible mechanisms.",
+     "autores": [
+      "Ahmad J",
+      "Khan I",
+      "Blundell R"
+     ],
+     "revista": "Phytotherapy research : PTR",
+     "revista_abrev": "Phytother Res",
+     "volumen": "33",
+     "numero": "11",
+     "paginas": "2841-2848",
+     "anio": 2019,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Animals",
+      "Blood Glucose",
+      "Diabetes Mellitus",
+      "Drug Evaluation",
+      "Humans",
+      "Hypoglycemic Agents",
+      "Liver",
+      "Moringa oleifera",
+      "Phytotherapy",
+      "Plant Extracts",
+      "Plant Leaves",
+      "Plants, Medicinal",
+      "Prediabetic State",
+      "Signal Transduction"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Maintaining glycemic control in diabetes and prediabetes is necessary to prevent many health complications and mortality. Although different hypoglycemic drugs are used for this purpose, there is still a growing interest in the use of medicinal plants due to their low price, easy availability, and fewer or no side effects. Moringa (Moringa oleifera Lam.) is a medicinal plant that has been traditionally used in the management of diabetes. This review aims to present the existing literature published until February 2019 on the role of moringa leaves in glycemia and their physiological mechanisms. In the conducted studies, moringa leaves have shown to reduce glycemia, without causing any adverse effects. The proposed mechanisms for reducing glycemia include inhibition of α-amylase and α-glucosidase activities, increased glucose uptake in the muscles and liver, inhibition of glucose uptake from the intestine, decreased gluconeogenesis in the liver, and increased insulin secretion and sensitivity. However, these studies are limited in numbers and mostly conducted in animals, in vitro and in vivo. Therefore, long-term human studies are required to determine the hypoglycemic effect of moringa leaves, their physiological mechanisms, active ingredients, and safety. Overall, this review provides evidence that moringa leaves have the possibility to be used as a glycemic control agent in diabetes and prediabetes.",
+     "doi": "10.1002/ptr.6473",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/31429148/",
+     "url_doi": "https://doi.org/10.1002/ptr.6473",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "25808883",
+     "titulo": "Review of the Safety and Efficacy of Moringa oleifera.",
+     "autores": [
+      "Stohs SJ",
+      "Hartman MJ"
+     ],
+     "revista": "Phytotherapy research : PTR",
+     "revista_abrev": "Phytother Res",
+     "volumen": "29",
+     "numero": "6",
+     "paginas": "796-804",
+     "anio": 2015,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Animals",
+      "Antioxidants",
+      "Clinical Trials as Topic",
+      "Humans",
+      "Hypoglycemic Agents",
+      "Hypolipidemic Agents",
+      "Moringa oleifera",
+      "Plant Extracts",
+      "Plant Leaves",
+      "Toxicity Tests"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Moringa oleifera leaves, seeds, bark, roots, sap, and flowers are widely used in traditional medicine, and the leaves and immature seed pods are used as food products in human nutrition. Leaf extracts exhibit the greatest antioxidant activity, and various safety studies in animals involving aqueous leaf extracts indicate a high degree of safety. No adverse effects were reported in association with human studies. Five human studies using powdered whole leaf preparations of M. oleifera have been published, which have demonstrated anti-hyperglycemic (antidiabetic) and anti-dyslipidemic activities. These activities have been confirmed using extracts as well as leaf powders in animal studies. A rapidly growing number of published studies have shown that aqueous, hydroalcohol, or alcohol extracts of M. oleifera leaves possess a wide range of additional biological activities including antioxidant, tissue protective (liver, kidneys, heart, testes, and lungs), analgesic, antiulcer, antihypertensive, radioprotective, and immunomodulatory actions. A wide variety of polyphenols and phenolic acids as well as flavonoids, glucosinolates, and possibly alkaloids is believed to be responsible for the observed effects. Standardization of products is an issue. However, the results of published studies to date involving M. oleifera are very promising. Additional human studies using standardized extracts are highly desirable.",
+     "doi": "10.1002/ptr.5325",
+     "pmcid": "PMC6680322",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/25808883/",
+     "url_doi": "https://doi.org/10.1002/ptr.5325",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680322/",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Moringa+oleifera%22%5Btiab%5D+OR+%22Moringa+oleifera%22%5Bmh%5D+OR+%22Anoma+moringa%22%5Btiab%5D+OR+%22Guilandia+moringa%22%5Btiab%5D+OR+%22Guilandina+moringa%22%5Btiab%5D+OR+%22Hyperanthera+decandra%22%5Btiab%5D+OR+%22Hyperanthera+moringa%22%5Btiab%5D+OR+%22Hyperanthera+pterygosperma%22%5Btiab%5D+OR+%22Moringa+amara%22%5Btiab%5D+OR+%22Moringa+domestica%22%5Btiab%5D+OR+%22Moringa+edulis%22%5Btiab%5D+OR+%22Moringa+eracta%22%5Btiab%5D+OR+%22Moringa+erecta%22%5Btiab%5D+OR+%22Moringa+moringa%22%5Btiab%5D+OR+%22Moringa+nux-eben%22%5Btiab%5D+OR+%22Moringa+octogona%22%5Btiab%5D+OR+%22Moringa+parvifolia%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Guayaba",
+   "nombre_cientifico": "Psidium guajava",
+   "region": "Costa y Selva",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 108,
+   "mejor_nivel": "Alta",
+   "articulos": [
+    {
+     "pmid": "41017930",
+     "titulo": "Guava (Psidium guajava): A brief overview of its therapeutic and health potential.",
+     "autores": [
+      "Butt E",
+      "Altemimi AB",
+      "Younas A",
+      "Butt MS",
+      "Jalal M",
+      "Bhatty M",
+      "Abdi G",
+      "Aadil RM"
+     ],
+     "revista": "Food chemistry: X",
+     "revista_abrev": "Food Chem X",
+     "volumen": "31",
+     "numero": "",
+     "paginas": "103027",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "BACKGROUND: The guava (Psidium guajava) has long been valued for its variety of pharmacological characteristics. The plant has bioactive chemicals in its leaves, fruit, and bark, which enhance its potential for therapeutic use.\nOBJECTIVE: The goal of this review is to compile the most recent information on the pharmacological properties of guava, with an emphasis on its anti-inflammatory, anti-hypertensive, anti-obesity, antioxidant, antidiarrheal and antidiabetic properties as well as on its ability to treat dental diseases and increase haemoglobin levels in body.\nMETHODS: To assess the potential health benefits derived from guava, a thorough review of it in vitro, and vivo clinical investigations was carried out.\nRESULTS: The main cause of guava's strong bioactivity is its flavonoids. Its application in the treatment of different diseases is supported by evidence. The medicinal potential of its inclusion in functional meals is encouraging.\nCONCLUSION: The guava fruit has a wide range of therapeutic properties and is rich in nutrients. More human trials are needed to confirm efficacy, optimize dosage, and guarantee safety in long-term usage, even though preclinical research appears encouraging.",
+     "doi": "10.1016/j.fochx.2025.103027",
+     "pmcid": "PMC12466288",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41017930/",
+     "url_doi": "https://doi.org/10.1016/j.fochx.2025.103027",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12466288/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "37170987",
+     "titulo": "Psidium guajava: An Insight into Ethnomedicinal Uses, Phytochemistry, and Pharmacology.",
+     "autores": [
+      "Chechani B",
+      "Roat P",
+      "Hada S",
+      "Yadav DK",
+      "Kumari N"
+     ],
+     "revista": "Combinatorial chemistry & high throughput screening",
+     "revista_abrev": "Comb Chem High Throughput Screen",
+     "volumen": "27",
+     "numero": "1",
+     "paginas": "2-39",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "mesh": [
+      "Humans",
+      "Anti-Infective Agents",
+      "Anti-Inflammatory Agents",
+      "Antioxidants",
+      "Hypoglycemic Agents",
+      "Medicine, Traditional",
+      "Parasympatholytics",
+      "Phytochemicals",
+      "Phytotherapy",
+      "Plant Extracts",
+      "Psidium"
+     ],
+     "tipo_estudio": "Revisión sistemática / metaanálisis",
+     "nivel_evidencia": "Alta",
+     "resumen": "BACKGROUND: Psidium guajava (guava) is widely distributed in tropical and subtropical regions and adapted to various environmental conditions. Guava is an important economic fruit widely used as food and folk medicine. It contains flavonoids, alkaloids, tannins, triterpenoids, reducing sugars, essential oils, carotenoids, polyphenols, etc. The presence of triterpenoid acids such as guavacoumaric, ursolic, jacoumaric, guajavanoic, guavenoic, and Asiatic acids helps to develop novel drugs against various diseases. It is used traditionally for medicinal purposes, mainly for antioxidant, antimicrobial, antispasmodic, antidiabetic, anticancer, antiallergy, anti-inflammatory, and hepato-protective properties.\nOBJECTIVE: The systematic literature study aims to summarize its botanical description, phytochemicals, pharmacological activities, and clinical trials. This review focuses on the plant's chemical composition and scientific approaches to human welfare.\nMETHODS: A systematic literature search was done on Psidium guajava through previous literature and online databases such as Google Scholar, Pubmed, Science Direct, etc., to explain its ethnomedicinal uses, phytochemistry, and pharmacological applications.\nRESULTS: Previous literature studies of Psidium guajava suggest it can serve as antioxidant, antimicrobial, antispasmodic, antidiabetic, anticancer, anti-allergy, anti-inflammatory, and hepatoprotective effects. Successful clinical trials performed on the plant extracts against infantile rotaviral enteritis and infectious gastroenteritis showed future directions to work with the plant for clinical applications.\nCONCLUSION: In this review, an attempt is made to show all literature studied, especially in phytochemistry, pharmacology, clinical trials and uses as traditional folk medicine around the world. The leaves have been used by folklore over the years to treat various ailments such as skin ulcers, diarrhoea, vaginal irritation, cough, conjunctivitis, etc. Further studies are required to explore more therapeutic remedies and to develop new medicines for future perspectives.",
+     "doi": "10.2174/1386207326666230426093315",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37170987/",
+     "url_doi": "https://doi.org/10.2174/1386207326666230426093315",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "34289769",
+     "titulo": "Guava (Psidium guajava L.): a glorious plant with cancer preventive and therapeutic potential.",
+     "autores": [
+      "Jamieson S",
+      "Wallace CE",
+      "Das N",
+      "Bhattacharyya P",
+      "Bishayee A"
+     ],
+     "revista": "Critical reviews in food science and nutrition",
+     "revista_abrev": "Crit Rev Food Sci Nutr",
+     "volumen": "63",
+     "numero": "2",
+     "paginas": "192-223",
+     "anio": 2023,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Review",
+      "Journal Article"
+     ],
+     "mesh": [
+      "Humans",
+      "Psidium",
+      "Medicine, Traditional",
+      "Neoplasms"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Guava (Psidium guajava L.) tree (Myrtaceae family) bears fruit rich in vitamins, fiber, and other nutrients. While native to Latin America, guava is grown in many tropical and subtropical regions across the globe where it has long been used in traditional medicine to treat a myriad of ailments. Guava has been shown to exhibit a number of biological and pharmacological activities, such as antioxidant, anti-inflammatory, immunomodulatory, antimicrobial, antidiabetic, and anticancer properties. Several parts of the plant, including the leaves, fruits, seeds, peels, pulp, bark, and oil, produce phytochemicals with medicinal properties. Emerging research has found that guava bioactive phytochemicals exert antitumorigenic effects against various human malignancies through multiple mechanisms. While there are numerous individual studies that document the anticancer effects of guava constituents, an up-to-date, comprehensive, and critical review of available research data has not been performed. Therefore, the purpose of this review is to present a complete analysis of the cancer preventive and anticancer therapeutic potential of guava-derived products and guava constituents, with a focus on the cellular and molecular mechanisms of action. The bioavailability, pharmacokinetics, and toxicity of guava as well as limitations, challenges, and future directions of research have also been discussed.",
+     "doi": "10.1080/10408398.2021.1945531",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34289769/",
+     "url_doi": "https://doi.org/10.1080/10408398.2021.1945531",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Psidium+guajava%22%5Btiab%5D+OR+%22Psidium+guajava%22%5Bmh%5D+OR+%22Guaiava+pyriformis%22%5Btiab%5D+OR+%22Guajava+pumila%22%5Btiab%5D+OR+%22Guajava+pyrifera%22%5Btiab%5D+OR+%22Myrtus+guajava%22%5Btiab%5D+OR+%22Psidium+angustifolium%22%5Btiab%5D+OR+%22Psidium+aromaticum%22%5Btiab%5D+OR+%22Psidium+chodatianum%22%5Btiab%5D+OR+%22Psidium+crispum%22%5Btiab%5D+OR+%22Psidium+cujavillus%22%5Btiab%5D+OR+%22Psidium+cujavus%22%5Btiab%5D+OR+%22Psidium+ellipticum%22%5Btiab%5D+OR+%22Psidium+fragrans%22%5Btiab%5D+OR+%22Psidium+globosum%22%5Btiab%5D+OR+%22Psidium+guava%22%5Btiab%5D+OR+%22Psidium+igatemyense%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Stevia",
+   "nombre_cientifico": "Stevia rebaudiana",
+   "region": "Selva",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 138,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "36770924",
+     "titulo": "Steviol Glycosides from Stevia rebaudiana: An Updated Overview of Their Sweetening Activity, Pharmacological Properties, and Safety Aspects.",
+     "autores": [
+      "Orellana-Paucar AM"
+     ],
+     "revista": "Molecules (Basel, Switzerland)",
+     "revista_abrev": "Molecules",
+     "volumen": "28",
+     "numero": "3",
+     "paginas": "",
+     "anio": 2023,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Humans",
+      "Stevia",
+      "Glucosides",
+      "Diterpenes, Kaurane",
+      "Sweetening Agents",
+      "Sucrose",
+      "Glycosides"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "This literature-based review synthesizes the available scientific information about steviol glycosides as natural sweeteners and molecules with therapeutic potential. In addition, it discusses the safety concerns regarding human consumption. Steviol glycosides exhibit a superior sweetener proficiency to that of sucrose and are noncaloric, noncariogenic, and nonfermentative. Scientific evidence encourages stevioside and rebaudioside A as sweetener alternatives to sucrose and supports their use based on their absences of harmful effects on human health. Moreover, these active compounds isolated from Stevia rebaudiana possess interesting medicinal activities, including antidiabetic, antihypertensive, anti-inflammatory, antioxidant, anticancer, and antidiarrheal activity. The described bioactivities of steviol glycosides deserve special attention based on their dose dependence and specific pathological situations. Further clinical research is needed to understand underlying mechanisms of action, therapeutic indexes, and pharmacological applications.",
+     "doi": "10.3390/molecules28031258",
+     "pmcid": "PMC9920402",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36770924/",
+     "url_doi": "https://doi.org/10.3390/molecules28031258",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9920402/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "34803554",
+     "titulo": "Natural sweetener Stevia rebaudiana: Functionalities, health benefits and potential risks.",
+     "autores": [
+      "Peteliuk V",
+      "Rybchuk L",
+      "Bayliak M",
+      "Storey KB",
+      "Lushchak O"
+     ],
+     "revista": "EXCLI journal",
+     "revista_abrev": "EXCLI J",
+     "volumen": "20",
+     "numero": "",
+     "paginas": "1412-1430",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Stevia rebaudiana is a South American plant, the cultivation of which is increasing worldwide due to its high content of sweet compounds. Stevia sweetness is mainly due to steviol glycosides, that are ~250-300 times sweeter than sucrose. Many studies have suggested the benefits of Stevia extract over sugar and artificial sweeteners, but it is still not a very popular sugar substitute. This review summarizes current data on the biological activities of S. rebaudiana extract and its individual glycosides, including anti-hypertensive, anti-obesity, anti-diabetic, antioxidant, anti-cancer, anti-inflammatory, and antimicrobial effects and improvement of kidney function. Possible side effects and toxicity of Stevia extract are also discussed.",
+     "doi": "10.17179/excli2021-4211",
+     "pmcid": "PMC8600158",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34803554/",
+     "url_doi": "https://doi.org/10.17179/excli2021-4211",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8600158/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "32031079",
+     "titulo": "Stevia as a Natural Sweetener: A Review.",
+     "autores": [
+      "Arumugam B",
+      "Subramaniam A",
+      "Alagaraj P"
+     ],
+     "revista": "Cardiovascular & hematological agents in medicinal chemistry",
+     "revista_abrev": "Cardiovasc Hematol Agents Med Chem",
+     "volumen": "18",
+     "numero": "2",
+     "paginas": "94-103",
+     "anio": 2020,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Animals",
+      "Anti-Bacterial Agents",
+      "Anti-Inflammatory Agents",
+      "Antihypertensive Agents",
+      "Biological Products",
+      "Glycosides",
+      "Humans",
+      "Hypoglycemic Agents",
+      "Stevia",
+      "Sweetening Agents"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Stevia rebaudiana of the Asteraceae family is a perennial shrub. It is a sweetener herb also known as sweet weed, sweet leaf, sweet herbs and honey leaf, native to Argentina, Brazil and Paraguay. The leaves of stevia are sweeter than sucrose with zero calories. Steviol, a diterpenoid glycoside derivative identified from this plant, is sweeter than sucrose and is safe when used as a sweetening agent. Diabetic and obese people with hyperglycemia who are in a condition to follow a strict diet can use stevioside as an alternative sweetener. In addition to its hypoglycemic property, the plant also exhibits antibacterial, anti-inflammatory, hypotensive, antiseptic, diuretic, anti-fertility and cardiotonic properties. It has also been documented to show good effects on treating skin diseases such as dermatitis, acne, eczema etc. The leaves of stevia with enriched phytoconstituents could be an alternative natural sweetener for children, adults and old age persons who have a craze to drink beverages and eat sweetened food products in their habitual life.",
+     "doi": "10.2174/1871525718666200207105436",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32031079/",
+     "url_doi": "https://doi.org/10.2174/1871525718666200207105436",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Stevia+rebaudiana%22%5Btiab%5D+OR+%22Stevia+rebaudiana%22%5Bmh%5D+OR+%22Eupatorium+rebaudianum%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Quinua",
+   "nombre_cientifico": "Chenopodium quinoa",
+   "region": "Sierra",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 79,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "39753698",
+     "titulo": "Unraveling the Role of Quinoa in Managing Metabolic Disorders: A Comprehensive Review.",
+     "autores": [
+      "Jangra A",
+      "Kumar V",
+      "Kumar S",
+      "Mehra R",
+      "Kumar A"
+     ],
+     "revista": "Current nutrition reports",
+     "revista_abrev": "Curr Nutr Rep",
+     "volumen": "14",
+     "numero": "1",
+     "paginas": "4",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Chenopodium quinoa",
+      "Humans",
+      "Metabolic Diseases",
+      "Gastrointestinal Microbiome",
+      "Functional Food",
+      "Antioxidants",
+      "Obesity"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "PURPOSE OF REVIEW: The review aims to address the knowledge gap and promote the widespread adoption of quinoa as a functional food for improving metabolic health. By presenting a comprehensive overview of its nutritional profile and bioactive components, the review aims to increase consumers' awareness of the potential therapeutic benefits of incorporating quinoa into diets.\nRECENT FINDINGS: Recent studies have highlighted the diverse range of bioactive compounds in quinoa, such as phytosterols, saponins, phenolic acids, phytoecdysteroids, and betalains. These compounds exhibit various health-promoting properties, such as anti-inflammatory, antioxidant, antidiabetic, and gut microbiota-modulating effects. Furthermore, research indicates that regular quinoa consumption can improve metabolic parameters, including reduced cholesterol levels, blood sugar, fat accumulation, and blood pressure. These findings highlight the potential of quinoa as a dietary tool for preventing and managing metabolic disorders, such as obesity, cardiovascular diseases, diabetes, and gut dysbiosis. The article concludes that quinoa has emerged as a promising solution to food security challenges due to its adaptability to diverse environments and rich nutritional profile. However, some findings are not consistent in the mentioned studies, therefore, well-designed cohort randomized clinical trials with diverse populations are needed. While in vivo studies are necessary to elucidate the specific mechanisms behind the potential benefits of quinoa.",
+     "doi": "10.1007/s13668-024-00600-5",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39753698/",
+     "url_doi": "https://doi.org/10.1007/s13668-024-00600-5",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "38547702",
+     "titulo": "Nutritional and functional perspectives of pseudocereals.",
+     "autores": [
+      "Nandan A",
+      "Koirala P",
+      "Dutt Tripathi A",
+      "Vikranta U",
+      "Shah K",
+      "Gupta AJ",
+      "Agarwal A",
+      "Nirmal N"
+     ],
+     "revista": "Food chemistry",
+     "revista_abrev": "Food Chem",
+     "volumen": "448",
+     "numero": "",
+     "paginas": "139072",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Humans",
+      "Nutritive Value",
+      "Functional Food",
+      "Chenopodium quinoa",
+      "Amaranthus",
+      "Fagopyrum",
+      "Edible Grain",
+      "Animals",
+      "Dietary Fiber",
+      "Triticum"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "An increase in the consumption of carbohydrate-rich cereals over past few decades has led to increased metabolic disorders in population. This nutritional imbalance in diets may be corrected by substituting cereal grains with pseudocereals that are richer in high-quality proteins, dietary fibers, unsaturated fats, and bioactive compounds (e.g., polyphenols and phytosterols) as compared to cereal grains. These nutrients have been associated with numerous health benefits, such as hypolipidemic, anti-inflammatory, anti-hypertensive, anti-cancer, and hepatoprotective properties, and benefits against obesity and diabetes. In this review, the nutritional composition and health benefits of quinoa, amaranth, and buckwheat are compared against wheat, maize, and rice. Subsequently, the processing treatments applied to quinoa, amaranth, and buckwheat and their applications into food products are discussed. This is relevant since there is substantial market potential for both pseudocereals and functional foods formulated with pseudocereals. Despite clear benefits, the current progress is slowed down by the fact that the cultivation of these pseudocereals is limited to its native regions. Therefore, to meet the global needs, it is imperative to support worldwide cultivation of these nutrient-rich pseudocereals.",
+     "doi": "10.1016/j.foodchem.2024.139072",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38547702/",
+     "url_doi": "https://doi.org/10.1016/j.foodchem.2024.139072",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "35276913",
+     "titulo": "Nutritional Composition and Bioactive Components in Quinoa (Chenopodium quinoa Willd.) Greens: A Review.",
+     "autores": [
+      "Pathan S",
+      "Siddiqui RA"
+     ],
+     "revista": "Nutrients",
+     "revista_abrev": "Nutrients",
+     "volumen": "14",
+     "numero": "3",
+     "paginas": "",
+     "anio": 2022,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Antioxidants",
+      "Chenopodium quinoa",
+      "Edible Grain",
+      "Humans",
+      "Nutritive Value",
+      "Seeds"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Quinoa (Chenopodium quinoa Willd.) is a nutrient-rich grain native to South America and eaten worldwide as a healthy food, sometimes even referred to as a \"superfood\". Like quinoa grains, quinoa greens (green leaves, sprouts, and microgreens) are also rich in nutrients and have health promoting properties such as being antimicrobial, anticancer, antidiabetic, antioxidant, antiobesity, and cardio-beneficial. Quinoa greens are gluten-free and provide an excellent source of protein, amino acids, essential minerals, and omega-3 fatty acids. Quinoa greens represent a promising value-added vegetable that could resolve malnutrition problems and contribute to food and nutritional security. The greens can be grown year-round (in the field, high tunnel, and greenhouse) and have short growth durations. In addition, quinoa is salt-, drought-, and cold-tolerant and requires little fertilizer and water to grow. Nevertheless, consumption of quinoa greens as leafy vegetables is uncommon. To date, only a few researchers have investigated the nutritional properties, phytochemical composition, and human health benefits of quinoa greens. We undertook a comprehensive review of the literature on quinoa greens to explore their nutritional and functional significance to human health and to bring awareness to their use in human diets.",
+     "doi": "10.3390/nu14030558",
+     "pmcid": "PMC8840215",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35276913/",
+     "url_doi": "https://doi.org/10.3390/nu14030558",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8840215/",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Chenopodium+quinoa%22%5Btiab%5D+OR+%22Chenopodium+quinoa%22%5Bmh%5D+OR+%22Chenopodium+atriplicis%22%5Btiab%5D+OR+%22Chenopodium+ccoyto%22%5Btiab%5D+OR+%22Chenopodium+ccuchi-huila%22%5Btiab%5D+OR+%22Chenopodium+chilense%22%5Btiab%5D+OR+%22Chenopodium+guinoa%22%5Btiab%5D+OR+%22Chenopodium+leucospermum%22%5Btiab%5D+OR+%22Chenopodium+nuttallii%22%5Btiab%5D+OR+%22Chenopodium+punctulatum%22%5Btiab%5D+OR+%22Chenopodium+purpurascens%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Tuna",
+   "nombre_cientifico": "Opuntia ficus-indica",
+   "region": "Sierra",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 49,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "41978207",
+     "titulo": "The Prickly Solution to Metabolic Syndrome: A Multitarget View on the Opuntia ficus-indica Fruit Phytocomplex.",
+     "autores": [
+      "Russo C",
+      "Surdo S",
+      "Valle MS",
+      "Malaguarnera L"
+     ],
+     "revista": "Nutrients",
+     "revista_abrev": "Nutrients",
+     "volumen": "18",
+     "numero": "7",
+     "paginas": "",
+     "anio": 2026,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Opuntia",
+      "Humans",
+      "Metabolic Syndrome",
+      "Fruit",
+      "Oxidative Stress",
+      "Animals",
+      "Dietary Supplements",
+      "Plant Extracts",
+      "Phytochemicals"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Metabolic syndrome (MetS) is a multifactorial cardiometabolic condition characterized by insulin resistance, visceral adiposity, dyslipidemia, hypertension, and chronic low-grade inflammation, collectively increasing the risk of type 2 diabetes mellitus, non-alcoholic fatty liver disease, and cardiovascular disease. Growing interest has focused on plant-derived dietary strategies capable of targeting multiple pathogenic pathways simultaneously. Opuntia ficus-indica fruits (OFIF) represent a complex food matrix containing betalains, polyphenols, carotenoids, soluble fiber, functional amino acids, vitamins, and minerals. Experimental evidence suggests that these constituents interact with key molecular networks implicated in MetS pathophysiology, including redox-sensitive pathways (NRF2), inflammatory signaling (NF-κB), energy-sensing regulators (AMPK), and lipid metabolism proliferator-activated receptor alpha (PPAR-α) dependent mechanisms. Preclinical studies consistently report associations with improvements in oxidative stress, inflammatory markers, hepatic steatosis, and glucose homeostasis following OFIF supplementation. However, human evidence remains limited by small sample size, short intervention duration, and variability in compositional standardization. This narrative review adopts a systems-level perspective to integrate mechanistic, preclinical, and early clinical evidence in the context of metabolic syndrome pathophysiology, while critically addressing translational gaps, compositional variability, and current limitations in human validation.",
+     "doi": "10.3390/nu18071157",
+     "pmcid": "PMC13074319",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41978207/",
+     "url_doi": "https://doi.org/10.3390/nu18071157",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13074319/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "35927821",
+     "titulo": "Opuntia ficus indica (L.) Mill. An Ancient Plant Source of Nutraceuticals.",
+     "autores": [
+      "Sinicropi MS",
+      "Baldino N",
+      "Ceramella J",
+      "Iacopetta D",
+      "Scali E",
+      "Basile G",
+      "Saturnino C",
+      "Catalano A"
+     ],
+     "revista": "Current topics in medicinal chemistry",
+     "revista_abrev": "Curr Top Med Chem",
+     "volumen": "22",
+     "numero": "21",
+     "paginas": "1736-1749",
+     "anio": 2022,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Review",
+      "Journal Article"
+     ],
+     "mesh": [
+      "Male",
+      "Humans",
+      "Opuntia",
+      "Plant Extracts",
+      "COVID-19",
+      "Antioxidants",
+      "Dietary Supplements",
+      "Colitis"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Opuntia ficus-indica (L.) Mill. (OFI) is a plant with numerous beneficial properties known in traditional medicine. It has been a domesticated plant in Latin America, Africa, Mediterranean countries, the Middle East, India and Australia. Nowadays, the research concentrates on natural compounds to lower costs and the possible side effects of synthetic compounds. The use of nutraceuticals, bioactive compounds of vegetable origin with important nutritional values, is encouraged. OFI has shown numerous activities due to its high content of antioxidants, including flavonoids and ascorbate, pigments, carotenoids and betalains, phenolic acids and other phytochemical components, such as biopeptides and soluble fibers. The most important effects of OFI are represented by the activity against acne, arthrosis, dermatosis, diabetes, diarrhea, fever, high blood pressure, prostatitis, rheumatism, stomachache, tumor, wart, allergy, wound, colitis and some viral diseases. Moreover, a promising role has been suggested in inflammatory bowel disease, colitis and metabolic syndrome. The most recent studies addressed the role of OFI in preventing and treating COVID-19 disease. In light of the above, this review summarizes the biological activities and health benefits that this plant may exert.",
+     "doi": "10.2174/1568026622666220803151814",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35927821/",
+     "url_doi": "https://doi.org/10.2174/1568026622666220803151814",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "28851251",
+     "titulo": "Targeting Aging with Functional Food: Pasta with Opuntia Single-Arm Pilot Study.",
+     "autores": [
+      "Aiello A",
+      "Di Bona D",
+      "Candore G",
+      "Carru C",
+      "Zinellu A",
+      "Di Miceli G",
+      "Nicosia A",
+      "Gambino CM",
+      "Ruisi P",
+      "Caruso C",
+      "Vasto S",
+      "Accardi G"
+     ],
+     "revista": "Rejuvenation research",
+     "revista_abrev": "Rejuvenation Res",
+     "volumen": "21",
+     "numero": "3",
+     "paginas": "249-256",
+     "anio": 2018,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Adult",
+      "Aged",
+      "Aging",
+      "Anti-Inflammatory Agents",
+      "Antioxidants",
+      "Cardiovascular Diseases",
+      "Cell Proliferation",
+      "Diabetes Mellitus",
+      "Diabetes Mellitus, Type 2",
+      "Dietary Supplements",
+      "Female",
+      "Functional Food",
+      "Healthy Volunteers",
+      "Humans",
+      "Inflammation",
+      "Longevity",
+      "Longitudinal Studies",
+      "Male",
+      "Metabolic Syndrome",
+      "Middle Aged",
+      "Obesity",
+      "Opuntia",
+      "Oxidative Stress",
+      "Phenotype",
+      "Pilot Projects",
+      "Plant Extracts",
+      "Young Adult"
+     ],
+     "tipo_estudio": "Estudio en humanos",
+     "nivel_evidencia": "Media",
+     "resumen": "Interventions to extend life span represent the new perspective in aging investigation. Healthy dietary habits are important modifiable factors that can favor a healthy aging phenotype. Many studies have demonstrated benefits for metabolic syndrome and type 2 diabetes mellitus resulting from the traditional Mediterranean foods. Opuntia Ficus Indica (OFI), widespread in the Mediterranean basin, belongs to the Cactaceae family. It is known for its antioxidant and anti-inflammatory properties. Moreover, products containing extracts from OFI fruits or cladodes have been used to control obesity and other metabolic parameters, such as glycemia and lipid profile. The aim of this study was to analyze the antioxidant and anti-inflammatory effect of pasta with 3% of OFI cladode extracts added to show its beneficial effect in human health. We performed a single arm longitudinal intervention study in 42 healthy volunteers, administrating 500 g/week of this functional pasta for 30 days. Our pasta had antioxidant and anti-inflammatory properties with putative effect on the aging process and related metabolic diseases. We also demonstrated a hypoglycemic effect. The results are preliminary, but it is possible to speculate that our pasta could be considered an effective food for the prevention of age-related metabolic disorders.",
+     "doi": "10.1089/rej.2017.1992",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28851251/",
+     "url_doi": "https://doi.org/10.1089/rej.2017.1992",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Opuntia+ficus-indica%22%5Btiab%5D+OR+%22Opuntia+ficus-indica%22%5Bmh%5D+OR+%22Cactus+chinensis%22%5Btiab%5D+OR+%22Cactus+decumanus%22%5Btiab%5D+OR+%22Cactus+ficus%22%5Btiab%5D+OR+%22Cactus+ficus-indica%22%5Btiab%5D+OR+%22Cactus+opuntia%22%5Btiab%5D+OR+%22Opuntia+apurimacensis%22%5Btiab%5D+OR+%22Opuntia+arcei%22%5Btiab%5D+OR+%22Opuntia+castillae%22%5Btiab%5D+OR+%22Opuntia+chinensis%22%5Btiab%5D+OR+%22Opuntia+cordobensis%22%5Btiab%5D+OR+%22Opuntia+cordodensis%22%5Btiab%5D+OR+%22Opuntia+fusicaulis%22%5Btiab%5D+OR+%22Opuntia+incarnadilla%22%5Btiab%5D+OR+%22Opuntia+joconostle%22%5Btiab%5D+OR+%22Opuntia+labouretiana%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Canela",
+   "nombre_cientifico": "Cinnamomum verum",
+   "region": "Cultivada",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 35,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "42178077",
+     "titulo": "Hydroxycinnamic acids target COPII cargo sorting machinery to attenuate inflammation via the cGAS-STING axis.",
+     "autores": [
+      "Ma X",
+      "Wang J",
+      "Guo Y",
+      "Nan Y",
+      "Guo L",
+      "Wang Y",
+      "Jiang M",
+      "Yang M",
+      "Ma W"
+     ],
+     "revista": "Journal of ethnopharmacology",
+     "revista_abrev": "J Ethnopharmacol",
+     "volumen": "369",
+     "numero": "",
+     "paginas": "121881",
+     "anio": 2026,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Animals",
+      "Humans",
+      "Male",
+      "Mice",
+      "Anti-Inflammatory Agents",
+      "cGAS-STING Signaling Pathway",
+      "Coumaric Acids",
+      "Diabetes Mellitus, Type 2",
+      "HEK293 Cells",
+      "Inflammation",
+      "Membrane Proteins",
+      "Mice, Inbred C57BL",
+      "Nucleotidyltransferases",
+      "STING Protein"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Hydroxycinnamic acids (HCAs), specifically cinnamic, caffeic, and ferulic acids, are core bioactive components of traditional Chinese medicinal herbs such as Cinnamomi Cortex (Cinnamomum aromaticum Nees) and Asafoetida (Ferula assa-foetida L.), used for regulating metabolic disorders and inflammation. Despite their widespread clinical application, their specific molecular targets remain unidentified.\nAIM OF THE STUDY: This study elucidates HCA molecular targets and mechanisms. Using in vitro and in vivo models, we establish a mechanistic foundation for HCA-rich TCM herbs in treating T2DM and metabolic/autoinflammatory disorders.\nMATERIALS AND METHODS: Crystal complex structures of HCA-COPII were solved to define binding modalities. In vitro, HCA effects on steatosis, TBK1/IRF3/STING signaling, and STING translocation were evaluated in AML12 and HEK-293T cells. In vivo, T2DM was induced in C57BL/6J mice using HFD and STZ. HCAs (30, 60 mg/kg, i.g.) were assessed against metformin for their ability to improve glucose tolerance (OGTT), insulin sensitivity (ITT/HOMA-IR), and dyslipidemia, while modulating hepatic cGAS-STING-mediated inflammation.\nRESULTS: Structural and biochemical analyses show HCAs bind the Sec24 B-site of COPII competitively with STING. In vitro, HCAs reduce lipid accumulation in AML12 cells and inhibit TBK1/IRF3/STING signaling by blocking STING ER-to-Golgi translocation. In vivo, oral HCAs (30, 60 mg/kg, i.g.) restore glucose and lipid homeostasis while alleviating hepatic injury in T2DM mice. By inhibiting the cGAS-STING axis, HCAs demonstrate efficacy comparable to metformin, providing a mechanistic basis for treating metabolic and autoinflammatory diseases.\nCONCLUSIONS: HCAs attenuate inflammation and steatosis in T2DM by targeting the Sec24 B-site to attenuate COPII-mediated STING trafficking, providing a novel molecular basis for their pharmacological efficacy.",
+     "doi": "10.1016/j.jep.2026.121881",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42178077/",
+     "url_doi": "https://doi.org/10.1016/j.jep.2026.121881",
+     "url_pmc": "",
+     "termino_alternativo": "Cinnamomum aromaticum"
+    },
+    {
+     "pmid": "36908342",
+     "titulo": "Combined antidiabetic potential of camel milk yogurt with Cinnamomum verum and Stevia rebaudiana by using rodent modelling.",
+     "autores": [
+      "Hameed A",
+      "Ishtiaq F",
+      "Zeeshan M",
+      "Akhtar S",
+      "Ismail T",
+      "Ahmad RS",
+      "Amir M",
+      "Anwar MJ"
+     ],
+     "revista": "Journal of food science and technology",
+     "revista_abrev": "J Food Sci Technol",
+     "volumen": "60",
+     "numero": "3",
+     "paginas": "1175-1184",
+     "anio": 2023,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "This study aimed to evaluate anti-diabetic potential of functional camel milk yogurt enriched with Cinnamomum verum and Stevia rebaudiana that not only mask its peculiar flavour rather have an antidiabetic effect as well. Sixty-three pathogen free STZ-induced albino Wistar rats were categorized into 7 groups on the basis of treatments. From each treatment group three animals were dissected periodically at 0, 7 and 21 days of study to determine the effect of all treatments on physicochemical parameters, serum glucose, serum chemistry and haematology. The study revealed that the mean blood glucose level in the untreated control group was within normal range (100-108 mg/dl) while there was noticeable decrease in mean blood glucose level of all the treated groups during three weeks' trial. Decline in blood glucose level (46%) was higher in animal group containing functional camel milk yogurt (T4) at 3rd week of trial as compared to other treatments.",
+     "doi": "10.1007/s13197-023-05671-w",
+     "pmcid": "PMC9998783",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36908342/",
+     "url_doi": "https://doi.org/10.1007/s13197-023-05671-w",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998783/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "30144878",
+     "titulo": "To what extent does cinnamon administration improve the glycemic and lipid profiles?",
+     "autores": [
+      "Santos HO",
+      "da Silva GAR"
+     ],
+     "revista": "Clinical nutrition ESPEN",
+     "revista_abrev": "Clin Nutr ESPEN",
+     "volumen": "27",
+     "numero": "",
+     "paginas": "1-9",
+     "anio": 2018,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Antioxidants",
+      "Blood Glucose",
+      "Cinnamomum zeylanicum",
+      "Diabetes Mellitus, Type 2",
+      "Dietary Supplements",
+      "Fasting",
+      "Glycated Hemoglobin",
+      "Humans",
+      "Hypoglycemic Agents",
+      "Lipids",
+      "Phytotherapy",
+      "Plant Extracts",
+      "Randomized Controlled Trials as Topic",
+      "Treatment Outcome"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "BACKGROUND & AIMS: Cinnamon is a condiment used in cooking and by some in large quantities as a supplement with purported hypoglycemic and lipid-lowering potential. The current literature review aims to discuss the evidence of cinnamon administration regarding its hypoglycemic and lipid-lowering effects, summarizing clinical recommendations.\nMETHODS: Electronic databases including PubMed, Cochrane library, Science Direct and Web of Science were searched with the scientific name of the plant as well as the common name. The search for articles was based on following keywords: \"cinnamon diabetes\", \"cinnamon diabetes type 2\", \"cinnamon and diabetes type 2\", \"Cinnamomum aromaticum\", \"Cinnamomum cassia\", \"Cinnamomum verum\", \"Cinnamomum zeylanicum\". We carried out inclusion criteria between 2003 and 2018 focusing on human studies.\nRESULTS: Concerning glycemic profile, in individuals with type II diabetes mellitus the fasting blood glucose reduced from 12.9 to 52.2 mg/dL and HbA1c from 0.27 to 0.83%, whereas serum insulin decreased in few studies. Research papers ranged from 6 to 17 weeks in duration. The lipid lowering potential, in turn, is most controversial compared to anti-hyperglycemic potential. Also cinnamon administration has been claimed to reduce fat mass and raise serum antioxidants, but the studies used inaccurate methods. Two species are most investigated, C. cassia/aromaticum, and C.zeylanicum/verum.\nCONCLUSIONS: About 1-6 g of these cinnamon species mainly in powder seems to be an adjunct drug treatment for type 2 diabetes mellitus and other conditions of glycemic impairment. However, more controlled clinical trials are needed.",
+     "doi": "10.1016/j.clnesp.2018.07.011",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30144878/",
+     "url_doi": "https://doi.org/10.1016/j.clnesp.2018.07.011",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Cinnamomum+verum%22%5Btiab%5D+OR+%22Cinnamomum+verum%22%5Bmh%5D+OR+%22Camphora+mauritiana%22%5Btiab%5D+OR+%22Camphora+syringifolia%22%5Btiab%5D+OR+%22Camphorina+cinnamomum%22%5Btiab%5D+OR+%22Canella+ceilanica%22%5Btiab%5D+OR+%22Cinnamomum+alexii%22%5Btiab%5D+OR+%22Cinnamomum+aromaticum%22%5Btiab%5D+OR+%22Cinnamomum+barthei%22%5Btiab%5D+OR+%22Cinnamomum+bengalense%22%5Btiab%5D+OR+%22Cinnamomum+biafranum%22%5Btiab%5D+OR+%22Cinnamomum+bonplandii%22%5Btiab%5D+OR+%22Cinnamomum+boutonii%22%5Btiab%5D+OR+%22Cinnamomum+capense%22%5Btiab%5D+OR+%22Cinnamomum+cayennense%22%5Btiab%5D+OR+%22Cinnamomum+cinnamomum%22%5Btiab%5D+OR+%22Cinnamomum+commersonii%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Pasuchaca",
+   "nombre_cientifico": "Geranium dielsianum",
+   "region": "Sierra (puna)",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 3,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "41376105",
+     "titulo": "Pasuchaca (Geranium dielsiaum Knuth): A New Source of Astilbin with Antiglycation Activity.",
+     "autores": [
+      "Zuo G",
+      "Wu Z",
+      "Kim HY",
+      "Feng J",
+      "Lee SK",
+      "Quispe YNG",
+      "Lim SS"
+     ],
+     "revista": "Foods (Basel, Switzerland)",
+     "revista_abrev": "Foods",
+     "volumen": "14",
+     "numero": "23",
+     "paginas": "",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Fitoquímico / otro",
+     "nivel_evidencia": "Baja",
+     "resumen": "Pasuchaca (Geranium dielsianum Knuth), a traditional Peruvian medicinal plant from the Geraniaceae family used for diabetes management, was investigated for its antiglycative properties. This study aimed to screen, isolate, and identify the active antiglycative compounds from its aerial parts. By coupling a methylglyoxal (MGO)-HPLC screening assay with high-speed counter-current chromatography (HSCCC), seven dihydroflavonol derivatives were separated and identified from the 80% methanol extract. The compounds were identified as 2,3-dihydromyricetin 3-O-α-rhamnopyranoside (1), (+)-taxifolin 3-O-β-D-xylopyranoside (2), astilbin (6), isoastilbin (8), 3″-acetyl astilbin (9), and 2″-acetyl astilbin (11). Astilbin was identified as the major constituent, with remarkably high contents of 252.41 mg/g in the 80% methanol extract and 541.04 mg/g in the partitioned upper layer fraction. Astilbin demonstrated potent antiglycation activity across all stages of protein glycation (early, middle, late, and whole stages), significantly surpassing the positive control aminoguanidine. Furthermore, the formation of MGO-astilbin adducts was confirmed by LC-ESI-MS, validating its role as an effective MGO scavenger. This report is the first to isolate these phytochemicals from Pasuchaca. The findings establish astilbin as the key antiglycative component of Pasuchaca, substantiating its traditional use and highlighting its potential as a source of functional food ingredients or natural therapeutics for mitigating glycative stress.",
+     "doi": "10.3390/foods14234167",
+     "pmcid": "PMC12692292",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41376105/",
+     "url_doi": "https://doi.org/10.3390/foods14234167",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12692292/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "23718140",
+     "titulo": "Peril in the market-classification and dosage of species used as anti-diabetics in Lima, Peru.",
+     "autores": [
+      "Bussmann RW",
+      "Paniagua-Zambrana N",
+      "Chamorro MR",
+      "Moreira NM",
+      "del Rosario Cuadros Negri ML",
+      "Olivera J"
+     ],
+     "revista": "Journal of ethnobiology and ethnomedicine",
+     "revista_abrev": "J Ethnobiol Ethnomed",
+     "volumen": "9",
+     "numero": "",
+     "paginas": "37",
+     "anio": 2013,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Diabetes Mellitus",
+      "Humans",
+      "Peru",
+      "Phytotherapy",
+      "Plant Extracts",
+      "Plants, Medicinal"
+     ],
+     "tipo_estudio": "Estudio en humanos",
+     "nivel_evidencia": "Media",
+     "resumen": "BACKGROUND: Peru is what Peruvian anthropologist Lupe Camino calls the “health axis” of the old Central Andean culture area stretching from Ecuador to Bolivia. In particular in the North of the country the traditional use of medicinal dates back as far as the first millennium B.C. Both healers, and the wider population, often buy their medicinal plants in local markets, but there is very little comparative information available about which plants are sold under which vernacular name at any given time, for which indication, and which dosage information and information about side effects is given by vendors. For this study we used two traditionally used species groups “Hercampuri” Gentianella spec. (Gentianaceae) and “Pasuchaca” Geranium spec. (Geraniaceae.), found in the Mercado Aviación in Lima, as small, clearly circumscribed plant group frequently used to treat symptoms of diabetes as a test case to study the taxonomy, indications, dosage, indicated side effects, and additional species used as admixtures and hypothesized that: 1. A wide variety of different species is sold under the same common name, and often several common names exist for one species. 2. There is no consistency in the dosage, or a relationship between dosage and species marketed under one name. 3. However, there is consistency in the knowledge about usage and side effects.\nMETHODS: Surveys focusing on medicinal plants sold and their properties were conducted at the Mercado Aviaciónin Lima in December 2012. Vouchers of all specimens were deposited at the National Herbarium of Peru.\nRESULTS AND CONCLUSIONS: Our surveys in Mercado Aviación in Lima yielded four species of Gentianella, two of Geranium, and three additional species from three genera used as common additives that were sold as anti-diabetic. These results indicate that even in case of only a few plant species, used for a very clearly circumscribed application, patients run a considerable risk when purchasing their remedies in the market. The possible side effects in this case are the more serious because diabetes has to be treated long term, and as such the patients are ingesting possible toxic remedies over a long period of time. Much more control, and a much more stringent identification of the material sold in public markets, and entering the global supply chain via internet sales, would be needed.",
+     "doi": "10.1186/1746-4269-9-37",
+     "pmcid": "PMC3738155",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/23718140/",
+     "url_doi": "https://doi.org/10.1186/1746-4269-9-37",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3738155/",
+     "termino_alternativo": "pasuchaca"
+    },
+    {
+     "pmid": "16794329",
+     "titulo": "Inhibitory effects of pasuchaca (Geranium dielsiaum) extract on alpha-glucosidase in mouse.",
+     "autores": [
+      "Karato M",
+      "Yamaguchi K",
+      "Takei S",
+      "Kino T",
+      "Yazawa K"
+     ],
+     "revista": "Bioscience, biotechnology, and biochemistry",
+     "revista_abrev": "Biosci Biotechnol Biochem",
+     "volumen": "70",
+     "numero": "6",
+     "paginas": "1482-4",
+     "anio": 2006,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Animals",
+      "Blood Glucose",
+      "Enzyme Inhibitors",
+      "Geranium",
+      "Glycoside Hydrolase Inhibitors",
+      "Intestine, Small",
+      "Male",
+      "Mice",
+      "Plant Extracts",
+      "alpha-Glucosidases"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "The methanolic extract of pasuchaca (Geranium dielsiaum) (PsEx) was found to suppress blood glucose elevation after oral administration of sucrose, maltose, and starch, but not after oral administration of glucose, in the mouse. In vitro examination of the inhibitory effect of PsEx on maltase activity revealed that PsEx strongly inhibited mouse small intestine maltase activity. Taken together, these results suggest that the inhibitory effect of PsEx on alpha-glucosidase activity might contribute to delay in carbohydrate digestion and subsequent lowering of the blood glucose level, thereby leading to prevention and cure of diabetes.",
+     "doi": "10.1271/bbb.50420",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/16794329/",
+     "url_doi": "https://doi.org/10.1271/bbb.50420",
+     "url_pmc": "",
+     "termino_alternativo": "Geranium dielsiaum"
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Geranium+dielsianum%22%5Btiab%5D+OR+%22Geranium+dielsianum%22%5Bmh%5D+OR+%22Geranium+dielsiaum%22%5Btiab%5D+OR+%22Geranium+ayavacense%22%5Btiab%5D+OR+%22pasuchaca%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Yacón",
+   "nombre_cientifico": "Smallanthus sonchifolius",
+   "region": "Sierra",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 35,
+   "mejor_nivel": "Baja",
+   "articulos": [
+    {
+     "pmid": "36838901",
+     "titulo": "Quantification of Enhydrin and Uvedalin in the Ethanolic Extract of Smallanthus sonchifolius Leaves Validated by the HPLC Method.",
+     "autores": [
+      "Tamhid HA",
+      "Hertiani T",
+      "Murti YB",
+      "Murwanti R"
+     ],
+     "revista": "Molecules (Basel, Switzerland)",
+     "revista_abrev": "Molecules",
+     "volumen": "28",
+     "numero": "4",
+     "paginas": "",
+     "anio": 2023,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Chromatography, High Pressure Liquid",
+      "Sesquiterpenes",
+      "Plant Extracts",
+      "Ethanol",
+      "Asteraceae"
+     ],
+     "tipo_estudio": "Fitoquímico / otro",
+     "nivel_evidencia": "Baja",
+     "resumen": "Yacon leaf (Smallanthus sonchifolius, Asteraceae) ethanolic extracts are widely used in herbal medicine preparation for diabetes. They contain two sesquiterpene lactones (enhydrin (1) and uvedalin (2)) as major bioactive compounds. To provide a suitable method of analysis for the extract's quality control, we developed and validated a simultaneous HPLC-UV method using the compounds as markers. Compounds 1 and 2 were isolated using a freeze crystallization technique followed by a preparative HPLC. Spectrometry data for 1 and 2 were determined and compared to the literature. Chromatographic separation was carried out for 30 min with a mobile phase that used 60% water and 40% acetonitrile and a C18 column (250 × 4.6 mm, 5 µm) as the stationary phase. The flow was set to 1 mL min-1 and detection was conducted at 210 nm. The validation method was conducted according to the ICH guidelines, which included linearity, precision, accuracy, LOD, and LOQ. The calibration curve of both compounds was linear (R 2 > 0.9999), with the limit of detection and quantification as follows, respectively, 0.52 and 1.57 µg/mL for 1, and 0.144 and 0.436 µg/mL for 2. The percentages of recovery and repeatability (%RSD) were, 101.46 and 0.30% for 1, and 97.68 and 0.08% for 2, respectively. The 1 and 2 were 1.67 and 0.88% in the Ykal extract, and 1.26 and 0.56% in the Ycin extract, respectively. The method was found to be linear, precise, accurate, and suitable to be applied for control quality analyses of yacon leaf extract.",
+     "doi": "10.3390/molecules28041913",
+     "pmcid": "PMC9959401",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36838901/",
+     "url_doi": "https://doi.org/10.3390/molecules28041913",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9959401/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "34668149",
+     "titulo": "Investigation of Yacon Leaves (Smallanthus sonchifolius) for α-Glucosidase Inhibitors Using Metabolomics and In Silico Approach.",
+     "autores": [
+      "Aziz Z",
+      "Yuliana ND",
+      "Simanjuntak P",
+      "Rafi M",
+      "Mulatsari E",
+      "Abdillah S"
+     ],
+     "revista": "Plant foods for human nutrition (Dordrecht, Netherlands)",
+     "revista_abrev": "Plant Foods Hum Nutr",
+     "volumen": "76",
+     "numero": "4",
+     "paginas": "487-493",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Asteraceae",
+      "Chromatography, Liquid",
+      "Glycoside Hydrolase Inhibitors",
+      "Metabolomics",
+      "Plant Extracts",
+      "Plant Leaves",
+      "Tandem Mass Spectrometry"
+     ],
+     "tipo_estudio": "In vitro / in silico",
+     "nivel_evidencia": "Baja",
+     "resumen": "Yacon (Smallanthus sonchifolius (Poepp.) H. Robinson) leaves is traditionally consumed as herbal tea in many countries including Indonesia. This plant's antidiabetic properties have been extensively researched, but studies on the responsible active compound identification are scarce. Information on the active compounds is critical for the consistency of Yacon herbal tea quality. The aim of this study was to identify α-glucosidase inhibitors in Indonesian Yacon leaves grown in two different locations using FTIR- and LC-MS/MS-based metabolomics in combination with in silico technique. Yacon leaves ethanol (50 and 95%) and water extracts were tested for α-glucosidase inhibitory activity, with the 95% ethanol extract being the most active. Geographical origins were found to have no major impact on the activity. In parallel, chemical profile of Yacon leaves extract was determined using FTIR and LC-MS/MS. Orthogonal Projection to Latent Structure (OPLS) was used to analyze both sets of data. OPLS analysis of FTIR data showed that compounds associated to α-glucosidase inhibitor activity included those with functional groups -OH, stretched CH, carbonyl, and alkene. It was consistent with the result of OPLS analysis of LC-MS/MS data, which revealed that based on their VIP and Y-related coefficient value, nystose, 1-kestose, luteolin-3'-7-di-O-glucoside, and 1,3-O-dicaffeoilquinic acid isomers, strongly linked to Yacon's α-glucosidase inhibitor activity. In silico study supported these findings, revealing that the four compounds were potent α-glucosidase inhibitors with docking score in the range of - 100.216 to - 115.657 kcal/mol, which are similar to acarbose (- 115.774 kcal/mol) as a reference drug.",
+     "doi": "10.1007/s11130-021-00926-3",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34668149/",
+     "url_doi": "https://doi.org/10.1007/s11130-021-00926-3",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "23712282",
+     "titulo": "Yacon diet (Smallanthus sonchifolius, Asteraceae) improves hepatic insulin resistance via reducing Trb3 expression in Zucker fa/fa rats.",
+     "autores": [
+      "Satoh H",
+      "Audrey Nguyen MT",
+      "Kudoh A",
+      "Watanabe T"
+     ],
+     "revista": "Nutrition & diabetes",
+     "revista_abrev": "Nutr Diabetes",
+     "volumen": "3",
+     "numero": "5",
+     "paginas": "e70",
+     "anio": 2013,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "OBJECTIVE: Yacon is a perennial plant forming a clump of >20 big, edible underground tubers. Yacon, which originates from South America, has become increasingly popular in the Japanese diet for tubers have a lower caloric value and a high fiber content. Recent studies have suggested that yacon feeding ameliorates diabetes as indicated by reduced blood glucose.\nMETHODS: We fed male Zucker fa/fa rats for 5 weeks with isocaloric normal chow diet containing from 6.5% control aroid or 6.5% yacon. Insulin sensitivity was evaluated by euglycemic-hyperinsulinemic clamp study.\nRESULTS: Body weight was comparable between yacon- and aroid-fed rats. In the basal state, yacon feeding had an effect to lower fasting glucose levels from 184.1±4.1 to 167.8±2.7 mg dl(-1) (P<0.01), as well as basal hepatic glucose output (HGO) from 9.9±0.4 to 7.4 ± 0.2 mg kg(-1) per min (P<0.01). During the clamp studies, the glucose infusion rate required to maintain euglycemia was increased by 12.3% in yacon-fed rat. The insulin suppression of HGO was also increased in yacon-fed rats compared with control rats (85.3±2.4% vs 77.0±3.0%; P<0.05), whereas the glucose disposal rate was not different between the two groups. Consistent with the clamp data, the insulin-stimulated phosphorylation of Akt was significantly enhanced in liver but not in skeletal muscle. Furthermore, tribbles 3 (Trb3) expression, which is a negative regulator of Akt activity, was markedly reduced in the liver of yacon-fed rats compared with control rats.\nCONCLUSION: These results indicate that the effect of yacon feeding to reduce blood glucose is likely due to its beneficial effects on hepatic insulin sensitivity in the insulin resistant state.",
+     "doi": "10.1038/nutd.2013.11",
+     "pmcid": "PMC3671746",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/23712282/",
+     "url_doi": "https://doi.org/10.1038/nutd.2013.11",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3671746/",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Smallanthus+sonchifolius%22%5Btiab%5D+OR+%22Smallanthus+sonchifolius%22%5Bmh%5D+OR+%22Helianthus+esculentus%22%5Btiab%5D+OR+%22Polymnia+edulis%22%5Btiab%5D+OR+%22Polymnia+sonchifolia%22%5Btiab%5D+OR+%22Silphium+edule%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Aguaymanto",
+   "nombre_cientifico": "Physalis peruviana",
+   "region": "Sierra",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 19,
+   "mejor_nivel": "Baja",
+   "articulos": [
+    {
+     "pmid": "38501737",
+     "titulo": "Effect of saline stress on the metabolic profile and antidiabetic potential of Physalis peruviana.",
+     "autores": [
+      "González-Buenrostro N",
+      "Pérez-Ramírez IF",
+      "Mora O",
+      "Rios-Lozano A",
+      "Vázquez-Barrios ME",
+      "Reynoso-Camacho R",
+      "Figueroa-Pérez MG"
+     ],
+     "revista": "Natural product research",
+     "revista_abrev": "Nat Prod Res",
+     "volumen": "39",
+     "numero": "11",
+     "paginas": "3154-3159",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Animals",
+      "Hypoglycemic Agents",
+      "Physalis",
+      "Mice",
+      "3T3-L1 Cells",
+      "Rats",
+      "Plant Leaves",
+      "Flavonoids",
+      "Phenols",
+      "Plant Extracts",
+      "Fruit",
+      "Polyphenols",
+      "Male",
+      "Alkaloids",
+      "Salt Stress",
+      "Adipocytes",
+      "Glucose",
+      "Rats, Wistar"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "Goldenberry is a fruit widely utilised for treating diabetes. Its nutraceutical properties can be enhanced by subjecting it to saline stress during cultivation. This study aimed to evaluate the effects of applying NaCl (0, 10, 20, 30, and 40 mM) to goldenberry plants on the metabolite profile and hypoglycaemic potential of both fruit and leaf decoctions. The findings demonstrated that NaCl increases the phenolic content, flavonoids, and hydrolysable polyphenols in leaf decoctions. Additionally, four alkaloids previously unreported in Physalis peruviana were identified. Saline stress improved the profile of extractable and non-extractable phenolic compounds in both leaves and fruits. Furthermore, incubation with decoctions of stressed leaves at a concentration of 0.50 mg/mL reduced extracellular glucose levels in 3T3-L1 adipocytes. Moreover, extracts of leaves subjected to 40 mM NaCl stress slightly diminished the postprandial hyperglycaemic peak in healthy rats, potentially attributable to increased glucose uptake in 3T3-L1 adipocytes.",
+     "doi": "10.1080/14786419.2024.2331608",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38501737/",
+     "url_doi": "https://doi.org/10.1080/14786419.2024.2331608",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "39458573",
+     "titulo": "Rutin and Physalis peruviana Extract: Population Pharmacokinetics in New Zealand Rabbits.",
+     "autores": [
+      "Domínguez Moré GP",
+      "Rey DP",
+      "Valderrama IH",
+      "Ospina LF",
+      "Aragón DM"
+     ],
+     "revista": "Pharmaceutics",
+     "revista_abrev": "Pharmaceutics",
+     "volumen": "16",
+     "numero": "10",
+     "paginas": "",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "Background/Objectives: An extract of calyces from Physalis peruviana with hypoglycemic activity is being considered as a potential herbal medicine. Preclinical pharmacokinetics (PK) studies of the extract in rats, focusing on plasma concentrations of its main compound, rutin, and its metabolites, revealed PK interactions in the extract matrix that improved the absorption of rutin metabolites compared to the pure compound, among other PK effects. This research aimed to study the PK of rutin alone and in the extract and assess potential PK interactions in the extract matrix on the flavonoid and its metabolites in rabbits, a nonrodent species; Methods: Animals received pure rutin or extract orally and intravenously. The PK analysis used noncompartmental and population pharmacokinetics (popPK) methods, and simple allometry was applied to predict human PK parameters; Results: The rutin concentration-time profile fit a two-compartment model with first-order elimination, while its metabolites fit a double first-order absorption model. The extract matrix led to increased absorption, distribution, and elimination of rutin as well as increased bioavailability of its metabolites in rabbits; Conclusions: The popPK model defined the equations for PK parameters describing these findings, and the increased volume of distribution and clearance of rutin was maintained in human predictions. These results will support the development of a new herbal medicine.",
+     "doi": "10.3390/pharmaceutics16101241",
+     "pmcid": "PMC11510156",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39458573/",
+     "url_doi": "https://doi.org/10.3390/pharmaceutics16101241",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11510156/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "38509628",
+     "titulo": "Effects of Physalis peruviana L. (leaf crude extracts) on blood glucose and functional biomarkers in streptozotocin-nicotinamide-induced diabetic rats.",
+     "autores": [
+      "Kasali FM",
+      "Kadima JN",
+      "Safari JB",
+      "Agaba AG",
+      "Tusiimire J",
+      "Witika BA"
+     ],
+     "revista": "Die Pharmazie",
+     "revista_abrev": "Pharmazie",
+     "volumen": "79",
+     "numero": "1",
+     "paginas": "6-10",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Rats",
+      "Animals",
+      "Blood Glucose",
+      "Niacinamide",
+      "Rats, Wistar",
+      "Streptozocin",
+      "Physalis",
+      "Diabetes Mellitus, Experimental",
+      "Hypoglycemic Agents",
+      "Plant Extracts",
+      "Plant Leaves",
+      "Diabetes Mellitus, Type 2",
+      "Biomarkers"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "Promoting antidiabetic phytomedicines necessitates evidence-based preclinical investigations, particularly in animal models. The present study investigated the validity of using the streptozotocin-nicotinamide-induced type 2 diabetic (STZ/NA-induced T2DM) model to evaluate the effects of Physalis peruviana leaf crude extracts on controlling blood glucose levels and regulating physiological biomarkers in rats. Aqueous and methanol extracts dissolved in carboxymethylcellulose 1% (100, 200, mg/kg/day) were administered orally to STZ/NA-induced T2DM rats alongside glibenclamide (5 mg/kg) as the standard drug for four weeks. Blood samples were collected in fasting rats on days 1, 7, 14, 21, and 28 to measure glucose concentration, lipoprotein-cholesterol, and common serum biomarkers. Nutrition characteristics were also monitored, as well as the pancreas histology. Administration of STZ/NA in Wistar rats induced the T2DM significantly lower than did STZ alone (glycaemia 200 vs 400 mg/dL). The significant effects observed with plant extracts compared to untreated diabetic rats were blood glucose reduction (28-52 %), HDL-C increase, LDL-C decrease, ALAT increase, WBC increase, body weight gain (24%), and pancreas protection. The findings confirm the antidiabetic effect of P. peruviana in T2DM animal model.",
+     "doi": "10.1691/ph.2024.3640",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38509628/",
+     "url_doi": "https://doi.org/10.1691/ph.2024.3640",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Physalis+peruviana%22%5Btiab%5D+OR+%22Physalis+peruviana%22%5Bmh%5D+OR+%22Alkekengi+pubescens%22%5Btiab%5D+OR+%22Boberella+peruviana%22%5Btiab%5D+OR+%22Herschelia+edulis%22%5Btiab%5D+OR+%22Physalis+barbadensis%22%5Btiab%5D+OR+%22Physalis+bulbosa%22%5Btiab%5D+OR+%22Physalis+chenopodiifolia%22%5Btiab%5D+OR+%22Physalis+edulis%22%5Btiab%5D+OR+%22Physalis+esculenta%22%5Btiab%5D+OR+%22Physalis+incana%22%5Btiab%5D+OR+%22Physalis+latifolia%22%5Btiab%5D+OR+%22Physalis+pubescens%22%5Btiab%5D+OR+%22Physalis+tomentosa%22%5Btiab%5D+OR+%22Physalis+tuberosa%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Caigua",
+   "nombre_cientifico": "Cyclanthera pedata",
+   "region": "Costa y Sierra",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 2,
+   "mejor_nivel": "Baja",
+   "articulos": [
+    {
+     "pmid": "40286240",
+     "titulo": "Selective Activity of Chrysin-6-C-Fucopyranoside from Cyclanthera pedata Toward Peroxisome Proliferator-Activated Receptor Gamma.",
+     "autores": [
+      "Zuccolo M",
+      "Bassoli A",
+      "Borgonovo G",
+      "Giupponi L",
+      "Giorgi A",
+      "Moriello AS",
+      "Iannotti FA"
+     ],
+     "revista": "Molecules (Basel, Switzerland)",
+     "revista_abrev": "Molecules",
+     "volumen": "30",
+     "numero": "7",
+     "paginas": "",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "PPAR gamma",
+      "Flavonoids",
+      "Humans",
+      "Plant Extracts",
+      "Plant Leaves"
+     ],
+     "tipo_estudio": "Fitoquímico / otro",
+     "nivel_evidencia": "Baja",
+     "resumen": "Caigua (Cyclanthera pedata (L.) Schrad.) is a traditional herbal remedy traditionally used in Latin America for its health benefits and to treat metabolic disorders, including diabetes. Despite interest in its herbal use, the phytochemical properties of caigua's secondary metabolites are poorly known. This study aimed to isolate the main flavone glycosides from the leaves of caigua landrace cultivated in the Camonica Valley (Italy) using flash chromatography and evaluate their potential activity toward peroxisome proliferator-activated receptors (PPARs) and transient receptor potential (TRP) ion channels through luciferase and intracellular calcium assays. We found that the caigua species-specific flavone glycoside, chrysin-6-C-fucopyranoside, showed potent and selective activity toward PPARγ, with no effects on other PPAR subtypes or TRP channels. These findings indicate that the caigua plant could offer a safer alternative to conventional PPARγ agonists, whose use as antidiabetic drugs is limited by severe side effects that currently restrict the clinical use of conventional PPAR agonists.",
+     "doi": "10.3390/molecules30071626",
+     "pmcid": "PMC11990759",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40286240/",
+     "url_doi": "https://doi.org/10.3390/molecules30071626",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11990759/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "20185303",
+     "titulo": "Phenolic compounds, antioxidant activity and in vitro inhibitory potential against key enzymes relevant for hyperglycemia and hypertension of commonly used medicinal plants, herbs and spices in Latin America.",
+     "autores": [
+      "Ranilla LG",
+      "Kwon YI",
+      "Apostolidis E",
+      "Shetty K"
+     ],
+     "revista": "Bioresource technology",
+     "revista_abrev": "Bioresour Technol",
+     "volumen": "101",
+     "numero": "12",
+     "paginas": "4676-89",
+     "anio": 2010,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Animals",
+      "Antioxidants",
+      "Beverages",
+      "Biphenyl Compounds",
+      "Capsicum",
+      "Chromatography, High Pressure Liquid",
+      "Enzyme Inhibitors",
+      "Glycoside Hydrolase Inhibitors",
+      "Hyperglycemia",
+      "Hypertension",
+      "Latin America",
+      "Peptidyl-Dipeptidase A",
+      "Phenols",
+      "Phytotherapy",
+      "Picrates",
+      "Plants, Medicinal",
+      "Spices",
+      "Sus scrofa",
+      "alpha-Amylases"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "Traditionally used medicinal plants, herbs and spices in Latin America were investigated to determine their phenolic profiles, antioxidant activity and in vitro inhibitory potential against key enzymes relevant for hyperglycemia and hypertension. High phenolic and antioxidant activity-containing medicinal plants and spices such as Chancapiedra (Phyllantus niruri L.), Zarzaparrilla (Smilax officinalis), Yerba Mate (Ilex paraguayensis St-Hil), and Huacatay (Tagetes minuta) had the highest anti-hyperglycemia relevant in vitro alpha-glucosidase inhibitory activities with no effect on alpha-amylase. Molle (Schinus molle), Maca (Lepidium meyenii Walp), Caigua (Cyclanthera pedata) and ginger (Zingiber officinale) inhibited significantly the hypertension relevant angiotensin I-converting enzyme (ACE). All evaluated pepper (Capsicum) genus exhibited both anti-hyperglycemia and anti-hypertension potential. Major phenolic compounds in Matico (Piper angustifolium R.), Guascas (Galinsoga parviflora) and Huacatay were chlorogenic acid and hydroxycinnamic acid derivatives. Therefore, specific medicinal plants, herbs and spices from Latin America have potential for hyperglycemia and hypertension prevention associated with Type 2 diabetes.",
+     "doi": "10.1016/j.biortech.2010.01.093",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/20185303/",
+     "url_doi": "https://doi.org/10.1016/j.biortech.2010.01.093",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Cyclanthera+pedata%22%5Btiab%5D+OR+%22Cyclanthera+pedata%22%5Bmh%5D+OR+%22Anguria+pedatisecta%22%5Btiab%5D+OR+%22Anguria+pedisecta%22%5Btiab%5D+OR+%22Cyclanthera+digitata%22%5Btiab%5D+OR+%22Cyclanthera+edulis%22%5Btiab%5D+OR+%22Momordica+pedata%22%5Btiab%5D+OR+%22Momordica+pedisecta%22%5Btiab%5D%29+AND+%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  }
+ ],
+ "otras": {
+  "total": 42,
+  "consulta": "(diabetes[tiab] OR \"Diabetes Mellitus\"[mh] OR hypoglycemic[tiab] OR antidiabetic[tiab] OR \"blood glucose\"[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+  "articulos": [
+   {
+    "pmid": "41459090",
+    "titulo": "Yacon root is a functional food beneficial for human health: a meta-analysis of clinical trials.",
+    "autores": [
+     "Pan LH",
+     "Yao ZW",
+     "Hu WF",
+     "Jia HT",
+     "Ren WL",
+     "Wang PP",
+     "Ling SP",
+     "Zhu H"
+    ],
+    "revista": "Frontiers in nutrition",
+    "revista_abrev": "Front Nutr",
+    "volumen": "12",
+    "numero": "",
+    "paginas": "1739768",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Systematic Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "UNLABELLED: Yacon (Smallanthus sonchifolius) is a perennial herbaceous plant in the Asteraceae family, native to the Andean region of South America. Yacon root (YR) is considered to be a functional food but with inconsistent conclusions. We hypothesized that YR beneficially modulates human health. This study aims to evaluate the effects of YR on human health through clinical trials to determine whether YR can be classified as a functional food. We systematically searched PubMed, Cochrane Library, Springer, and Web of Science for clinical outcomes related to YR from 2000 to 2025. The health benefits of YR were evaluated through a meta-analysis. Twelve studies were included in the analysis. The pooled results showed that YR significantly reduced BMI [SMD = -0.81, 95%CI (-1.54, -0.08)], decreased stool pH [SMD = -1.12, 95%CI (-1.61, -0.62)], softened stools [SMD = 0.94, 95%CI (0.08, 1.80)], facilitated defecation [SMD = 4.03, 95% CI (0.54, 7.52)], improved fiber consumption patterns [SMD = 0.58, 95%CI (0.18, -0.99)]. Additionally, YR tends to reduce body weight, waist circumference, postprandial blood glucose and triglyceride levels, and dietary intake of energy, carbohydrates, fats, and proteins. Collectively, YR shows evidence supporting its classification as a functional food for weight control, constipation relief. These effects may be ascribed to active components, such as inulin-type fructans and phenolic compounds. However, the limited quality of the included studies indicates that future high-quality clinical trials are necessary to confirm YR's effectiveness.\nSYSTEMATIC REVIEW REGISTRATION: https://www.crd.york.ac.uk/prospero/display_record.php?ID=CRD42024606929, identifier (CRD42024606929).",
+    "doi": "10.3389/fnut.2025.1739768",
+    "pmcid": "PMC12738341",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41459090/",
+    "url_doi": "https://doi.org/10.3389/fnut.2025.1739768",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12738341/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "39765849",
+    "titulo": "Chilean Papaya (Vasconcellea pubescens): A Native Fruit with a High Health-Promoting Functional Potential.",
+    "autores": [
+     "Lemus-Mondaca R",
+     "Puente-Díaz L",
+     "Cifuentes A",
+     "Lizama K",
+     "González P"
+    ],
+    "revista": "Antioxidants (Basel, Switzerland)",
+    "revista_abrev": "Antioxidants (Basel)",
+    "volumen": "13",
+    "numero": "12",
+    "paginas": "",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Papaya fruit is commonly known for its nutritional and medicinal value. It is a perennial, herbaceous, and trioecious cross-pollinated species with male, female, and hermaphrodite plants. The Chilean papaya, originating from South America, has been extensively spread throughout the Andean nations, cultivated primarily in the Coquimbo and Valparaíso valleys in Chile, between 34°41' and 36°33' latitude south. Its intense aroma, yellow color, and oblong shape characterize this fruit. It also stands out for its high content of carotenoids, vitamins, proteins, and polysaccharides, which make it a great functional food. Also, papaya contains bioactive compounds with antifungal, anti-inflammatory, and wound-healing effects. For years, the fruit has been used to produce canned fruit, juice, and candies to satisfy the local market. Chilean papaya has significant economic importance, supplying both local and international markets. This review aims to consolidate the evidence-based information on the native Chilean papaya (Vasconcellea pubescens) as a food matrix. The fruit's ripening process, nutritional composition, industrial applications, and health-promoting properties, including its antioxidant and antidiabetic effects, are thoroughly examined. Additionally, the extraction of papaya oil, encapsulation of bioactive compounds, industrial and artisanal processing techniques, and patents are explored, highlighting the diverse applications and potential benefits of this fruit.",
+    "doi": "10.3390/antiox13121521",
+    "pmcid": "PMC11726888",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39765849/",
+    "url_doi": "https://doi.org/10.3390/antiox13121521",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11726888/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34297755",
+    "titulo": "Prevalence of metabolic syndrome and diabetes mellitus type-2 and their association with intake of dairy and legume in Andean communities of Ecuador.",
+    "autores": [
+     "Baldeón ME",
+     "Felix C",
+     "Fornasini M",
+     "Zertuche F",
+     "Largo C",
+     "Paucar MJ",
+     "Ponce L",
+     "Rangarajan S",
+     "Yusuf S",
+     "López-Jaramillo P"
+    ],
+    "revista": "PloS one",
+    "revista_abrev": "PLoS One",
+    "volumen": "16",
+    "numero": "7",
+    "paginas": "e0254812",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Adult",
+     "Aged",
+     "Dairy Products",
+     "Diabetes Mellitus, Type 2",
+     "Diet",
+     "Dietary Fiber",
+     "Ecuador",
+     "Fabaceae",
+     "Female",
+     "Humans",
+     "Male",
+     "Meat Products",
+     "Metabolic Syndrome",
+     "Middle Aged",
+     "Socioeconomic Factors"
+    ],
+    "tipo_estudio": "Estudio en humanos",
+    "nivel_evidencia": "Media",
+    "resumen": "Metabolic syndrome (MetS) and type 2 diabetes (T2D) are metabolic alterations associated with high morbidity and mortality, particularly in low and middle-income countries. Diet has a significant impact on the risk to develop MetS and T2D; in this regard, consumption of fruits, vegetables, and protein rich foods (from plant and animals) are important to prevent and manage these pathologies. There are limited studies regarding the potential association between Andean foods rich in proteins and the presence of cardio-metabolic conditions in Ecuador. It is necessary to develop new low-cost, local-culturally acceptable strategies to reduce the burden of cardio-metabolic diseases. We describe the prevalence (baseline data) of MetS and T2D in the Ecuadorian cohort of the Prospective Urban and Rural Epidemiology (PURE) study and their potential association with the consumption of protein rich foods, including beef, white meat, dairy and legumes. In this cross-sectional study, we assessed 1,997 individuals aged 35-70 years (mean age 51 years, 72% women), included in the Ecuadorian cohort of the PURE study, from February to December 2018. The prevalence of MetS was 42% for male and 44% for female participants; the prevalence of T2D was 9% for male and 10% for female. Metabolic syndrome and T2D were more common in women older than 50 years of age with primary education or less, low economic income, and with obesity; MetS was more frequent in the rural area while T2D was more frequent in the urban area. Using logistic regression analysis, we observed a significant protective effect of higher consumption of dairy and legumes in the prevalence of MetS and T2D compared with low consumption. It will be important to develop policies for ample production and consumption of protein rich foods such as legumes and dairy, part of traditional diets, to reduce the burden of cardio-metabolic diseases.",
+    "doi": "10.1371/journal.pone.0254812",
+    "pmcid": "PMC8301611",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34297755/",
+    "url_doi": "https://doi.org/10.1371/journal.pone.0254812",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8301611/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "33234091",
+    "titulo": "Ethnopharmacology, Phytochemistry and Biological Activities of Native Chilean Plants.",
+    "autores": [
+     "Salehi B",
+     "Sharifi-Rad J",
+     "Herrera-Bravo J",
+     "Salazar LA",
+     "Delporte C",
+     "Barra GV",
+     "Cazar Ramirez ME",
+     "López MD",
+     "Ramírez-Alarcón K",
+     "Cruz-Martins N",
+     "Martorell M"
+    ],
+    "revista": "Current pharmaceutical design",
+    "revista_abrev": "Curr Pharm Des",
+    "volumen": "27",
+    "numero": "7",
+    "paginas": "953-970",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ],
+    "mesh": [
+     "Berberis",
+     "Chile",
+     "Elaeocarpaceae",
+     "Ethnopharmacology",
+     "Humans",
+     "Phytochemicals",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "The native flora of Chile has unique characteristics due to the geographical situation of the country, with the vast desert in the North, Patagonia in the South, the Andean Mountains on the east and the Pacific Ocean on the west. This exclusivity is reflected in high concentrations of phytochemicals in the fruits and leaves of its native plants. Some examples are Aristotelia chilensis (Molina), Stuntz (maqui), Berberis microphylla G. Forst. (calafate), Peumus boldus Molina (boldo), Ribes magellanicum Poir. (Magellan currant), Ugni molinae Turcz. (murtilla), Rubus geoides Sm. (miñe miñe), Drimys winteri J.R.Forst. & G.Forst. (canelo), Luma apiculata (DC.) Burret (arrayán) distributed throughout the entire Chilean territory. Some of these Chilean plants have been used for centuries in the country's traditional medicine. The most recent studies of phytochemical characterization of parts of Chilean plants show a wide spectrum of antioxidant compounds, phenolic components, terpenoids and alkaloids, which have shown biological activity in both in vitro and in vivo studies. This manuscript covers the entire Chilean territory characterizing the phytochemical profile and reporting some of its biological properties, focusing mainly on antioxidant, anti-inflammatory, antimicrobial, chemopreventive and cytotoxic activity, and potential against diabetes, metabolic syndrome and gastrointestinal disorders.",
+    "doi": "10.2174/1381612826666201124105623",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33234091/",
+    "url_doi": "https://doi.org/10.2174/1381612826666201124105623",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "32092899",
+    "titulo": "Quinoa (Chenopodium quinoa Willd.): An Overview of the Potentials of the \"Golden Grain\" and Socio-Economic and Environmental Aspects of Its Cultivation and Marketization.",
+    "autores": [
+     "Angeli V",
+     "Miguel Silva P",
+     "Crispim Massuela D",
+     "Khan MW",
+     "Hamar A",
+     "Khajehei F",
+     "Graeff-Hönninger S",
+     "Piatti C"
+    ],
+    "revista": "Foods (Basel, Switzerland)",
+    "revista_abrev": "Foods",
+    "volumen": "9",
+    "numero": "2",
+    "paginas": "",
+    "anio": 2020,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Quinoa (Chenopodium quinoa Willd.) is native to the Andean region and has attracted a global growing interest due its unique nutritional value. The protein content of quinoa grains is higher than other cereals while it has better distribution of essential amino acids. It can be used as an alternative to milk proteins. Additionally, quinoa contains a high amount of essential fatty acids, minerals, vitamins, dietary fibers, and carbohydrates with beneficial hypoglycemic effects while being gluten-free. Furthermore, the quinoa plant is resistant to cold, salt, and drought, which leaves no doubt as to why it has been called the \"golden grain\". On that account, production of quinoa and its products followed an increasing trend that gained attraction in 2013, as it was proclaimed to be the international year of quinoa. In this respect, this review provides an overview of the published results regarding the nutritional and biological properties of quinoa that have been cultivated in different parts of the world during the last two decades. This review sheds light on how traditional quinoa processing and products evolved and are being adopted into novel food processing and modern food products, as well as noting the potential of side stream processing of quinoa by-products in various industrial sectors. Furthermore, this review moves beyond the technological aspects of quinoa production by addressing the socio-economic and environmental challenges of its production, consumption, and marketizations to reflect a holistic view of promoting the production and consumption of quinoa.",
+    "doi": "10.3390/foods9020216",
+    "pmcid": "PMC7074363",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32092899/",
+    "url_doi": "https://doi.org/10.3390/foods9020216",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7074363/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "30911350",
+    "titulo": "Antioxidant Properties of Amazonian Fruits: A Mini Review of In Vivo and In Vitro Studies.",
+    "autores": [
+     "Avila-Sosa R",
+     "Montero-Rodríguez AF",
+     "Aguilar-Alonso P",
+     "Vera-López O",
+     "Lazcano-Hernández M",
+     "Morales-Medina JC",
+     "Navarro-Cruz AR"
+    ],
+    "revista": "Oxidative medicine and cellular longevity",
+    "revista_abrev": "Oxid Med Cell Longev",
+    "volumen": "2019",
+    "numero": "",
+    "paginas": "8204129",
+    "anio": 2019,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Antioxidants",
+     "Fruit",
+     "Phytochemicals",
+     "South America"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Brazil, Colombia, Ecuador, Peru, Bolivia, Venezuela, Suriname, Guyana, and French Guiana share an area of 7,295,710 km2 of the Amazon region. It is estimated that the Amazonian forest offers the greatest flora and fauna biodiversity on the planet and on its surface could cohabit 50% of the total existing living species; according to some botanists, it would contain about 16-20% of the species that exist today. This region has native fruit trees in which functional properties are reported as antioxidant and antiproliferative characteristics. Amazon plants offer a great therapeutic potential attributed to the content of bioactive phytochemicals. The aim of this mini review is to examine the state of the art of the main bioactive components of the most studied Amazonian plants. Among the main functional compounds reported were phenolic compounds, unsaturated fatty acids, carotenoids, phytosterols, and tocopherols, with flavonoids and carotenoids being the groups of greatest interest. The main beneficial effect reported has been the antioxidant effect, evaluated in most of the fruits investigated; other reported functional properties were antimicrobial, antimutagenic, antigenotoxic, analgesic, immunomodulatory, anticancer, bronchodilator, antiproliferative, and anti-inflammatory, including hypercholesterolemic effects, leishmanicidal activity, induction of apoptosis, protective action against diabetes, gastroprotective activity, and antidepressant effects.",
+    "doi": "10.1155/2019/8204129",
+    "pmcid": "PMC6398032",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30911350/",
+    "url_doi": "https://doi.org/10.1155/2019/8204129",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6398032/",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28diabetes%5Btiab%5D+OR+%22Diabetes+Mellitus%22%5Bmh%5D+OR+hypoglycemic%5Btiab%5D+OR+antidiabetic%5Btiab%5D+OR+%22blood+glucose%22%5Btiab%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+ },
+ "ia_modelo_real": "gemini-3.6-flash",
+ "ia_avisos": [],
+ "en_cache": true
+}

@@ -1,0 +1,671 @@
+{
+ "enfermedad": {
+  "codigo": "Extra",
+  "nombre": "Faringitis (agregada por la profesora)",
+  "clave": "faringitis",
+  "consulta_pubmed": "(pharyngitis[tiab] OR \"sore throat\"[tiab] OR tonsillitis[tiab] OR \"Streptococcus pyogenes\"[tiab])",
+  "senales_alarma": [
+   "Fiebre alta con placas de pus en la garganta (puede ser bacteriana y requerir antibiótico)",
+   "Dificultad para tragar saliva o para respirar",
+   "Dolor que dura más de una semana"
+  ]
+ },
+ "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
+ "errores": {},
+ "generado": "2026-12-10T19:47",
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen": "Diversas plantas medicinales evaluadas presentan distintos niveles de evidencia científica para el abordaje de afecciones faríngeas. *Zingiber officinale* cuenta con la evidencia de mayor jerarquía, respaldada por un ensayo clínico aleatorizado en humanos sobre la reducción del dolor de garganta mediante soluciones aromáticas en espray (PMID: 39644858), protocolos de revisión sistemática en faringitis crónica (PMID: 32791655) y ensayos *in vitro* que demuestran su actividad antibacteriana frente a patógenos como *Streptococcus pyogenes* (PMID: 28653916). En un nivel intermedio, *Thymus vulgaris* dispone de revisiones narrativas en infecciones otorrinolaringológicas (PMID: 42043716), estudios *in vitro* de sus vapores de aceite esencial contra bacterias respiratorias (PMID: 34770961) y ensayos *ex vivo* en tejido animal (PMID: 32512899). Por su parte, *Eucalyptus globulus* posee únicamente evidencia de nivel bajo basada en modelos *in vitro* e *in silico* referentes a su capacidad antibacteriana y antibiofilm (PMID: 42071016, PMID: 42436153, PMID: 21591991). Otras especies analizadas (*Sambucus peruviana*, *Piper aduncum*, *Tara spinosa*, *Plantago major* y *Citrus aurantiifolia*) no cuentan con publicaciones registradas en la base de datos para esta condición específica.",
+  "ranking": [
+   {
+    "planta": "*Zingiber officinale*",
+    "justificacion": "Ocupa el primer lugar al presentar ensayos clínicos aleatorizados en humanos para la disminución del dolor de garganta (PMID: 39644858), revisiones sistemáticas en faringitis (PMID: 32791655) y caracterización *in vitro* contra patógenos faríngeos (PMID: 28653916).",
+    "pmids": [
+     "39644858",
+     "32791655",
+     "28653916"
+    ]
+   },
+   {
+    "planta": "*Thymus vulgaris*",
+    "justificacion": "Se ubica en segundo lugar debido a la presencia de revisiones narrativas del área otorrinolaringológica (PMID: 42043716), ensayos de la fase de vapor del aceite esencial frente a *Streptococcus pyogenes* (PMID: 34770961) y evaluaciones *ex vivo* en íleon de cobayo (PMID: 32512899).",
+    "pmids": [
+     "42043716",
+     "34770961",
+     "32512899"
+    ]
+   },
+   {
+    "planta": "*Eucalyptus globulus*",
+    "justificacion": "Se sitúa en tercer orden al poseer exclusivamente evidencia *in vitro* referente a la inhibición del crecimiento bacteriano y formación de biofilm de bacterias Gram positivas y cepas multirresistentes (PMID: 42071016, PMID: 42436153, PMID: 21591991).",
+    "pmids": [
+     "42071016",
+     "42436153",
+     "21591991"
+    ]
+   }
+  ],
+  "plan_accion": [
+   {
+    "paso": 1,
+    "accion": "Evaluación médica: acudir a un profesional de salud para el diagnóstico.",
+    "pmids": []
+   },
+   {
+    "paso": 2,
+    "accion": "Monitorear la presencia de señales de alarma como fiebre elevada con placas de pus faríngeas, dificultad respiratoria o dolor con más de una semana de evolución, los cuales requieren atención clínica inmediata para desestimar una etiología bacteriana que precise antibioterapia.",
+    "pmids": []
+   },
+   {
+    "paso": 3,
+    "accion": "Considerar el empleo coadyuvante de preparaciones o aspersiones bucales a base de *Zingiber officinale* para colaborar en el alivio sintomático del dolor faríngeo, respaldado por ensayos clínicos y de laboratorio (PMID: 39644858, PMID: 28653916).",
+    "pmids": [
+     "39644858",
+     "28653916"
+    ]
+   },
+   {
+    "paso": 4,
+    "accion": "Aprovechar la inhalación o uso indirecto de los vapores aromáticos de *Thymus vulgaris* como soporte complementario, dada su actividad antiséptica observada en estudios *in vitro* sobre bacterias del tracto respiratorio superior (PMID: 34770961, PMID: 42043716).",
+    "pmids": [
+     "34770961",
+     "42043716"
+    ]
+   },
+   {
+    "paso": 5,
+    "accion": "Mantener reposo e hidratación adecuada, utilizando extractos de *Eucalyptus globulus* únicamente como terapia tópica o de vaporización ambiental complementaria en función de sus propiedades antisépticas *in vitro* (PMID: 21591991).",
+    "pmids": [
+     "21591991"
+    ]
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "Las manifestaciones como fiebre alta con exudado purulento en las amígdalas, dificultad para deglutir o persistencia del dolor superior a siete días constituyen signos de severidad que exigen valoración médica urgente.",
+    "pmids": []
+   },
+   {
+    "texto": "La actividad antibacteriana observada para *Thymus vulgaris* y *Eucalyptus globulus* procede en su mayoría de cultivos *in vitro* y ensayos fitoquímicos, por lo que no debe asumirse que sustituyen la necesidad de antibióticos sistémicos prescritos por un profesional (PMID: 34770961, PMID: 42071016).",
+    "pmids": [
+     "34770961",
+     "42071016"
+    ]
+   },
+   {
+    "texto": "Los resultados espasmolíticos y antimicrobianos en modelos *ex vivo* e *in silico* no permiten extrapolar esquemas de dosificación directa ni garantizan efectividad clínica terapéutica en seres humanos (PMID: 32512899, PMID: 42436153).",
+    "pmids": [
+     "32512899",
+     "42436153"
+    ]
+   }
+  ]
+ },
+ "ia_descartadas": [],
+ "ranking": [
+  {
+   "nombre_comun": "Kion (jengibre)",
+   "nombre_cientifico": "Zingiber officinale",
+   "region": "Selva",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 7,
+   "mejor_nivel": "Alta",
+   "articulos": [
+    {
+     "pmid": "39644858",
+     "titulo": "The effect of an aromatic solution applied after percutaneous nephrolithotomy on sore throat, thirst, and nausea-vomiting: A randomised controlled trial.",
+     "autores": [
+      "Gökçe E",
+      "Yurtseven Ş",
+      "Arslan S",
+      "Süren M",
+      "Akdoğan N"
+     ],
+     "revista": "Complementary therapies in clinical practice",
+     "revista_abrev": "Complement Ther Clin Pract",
+     "volumen": "58",
+     "numero": "",
+     "paginas": "101934",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Randomized Controlled Trial"
+     ],
+     "mesh": [
+      "Humans",
+      "Female",
+      "Male",
+      "Pharyngitis",
+      "Adult",
+      "Double-Blind Method",
+      "Middle Aged",
+      "Thirst",
+      "Oils, Volatile",
+      "Postoperative Nausea and Vomiting",
+      "Nephrolithotomy, Percutaneous",
+      "Plant Oils",
+      "Zingiber officinale",
+      "Lavandula",
+      "Aromatherapy"
+     ],
+     "tipo_estudio": "Ensayo clínico (humanos)",
+     "nivel_evidencia": "Alta",
+     "resumen": "BACKGROUND AND PURPOSE: Common postoperative symptoms are known to impede recovery, indicating the necessity for non-pharmacological alternatives to address these symptoms. This study aimed to investigate the effect of an aromatic solution prepared from lavender and ginger oil on sore throat, thirst, and nausea-vomiting after percutaneous nephrolithotomy (PNL) surgery.\nMATERIALS AND METHODS: The trial used an experimental, double-blind randomised controlled group design with three arms. It was conducted between 2021 and 2023 in the urology department of a hospital, involving 110 patients (37 experimental, 37 placebo, 36 control) who underwent PNL. A personal information form, a visual analogue scale (VAS) for sore throat and thirst, and a verbal descriptive scale (VDS) for nausea and vomiting were used. The prepared aromatic solution was applied as a mouth spray at 0, 2, 4, 6, and 8 h postoperatively.\nRESULTS: A statistically significant decrease in sore throat scores was observed in the experimental group compared to the placebo and control groups following the intervention. Thirst levels decreased in both the placebo and experimental groups, with the experimental group showing lower thirst scores than the other groups. Additionally, the experimental group showed a significant reduction in nausea and vomiting scores compared to the other groups.\nCONCLUSION: This study found that the aromatic solution had beneficial effects on sore throat, thirst, and nausea-vomiting in the postoperative period. To our knowledge, this is among the first studies exploring combined effects of lavender and ginger oils on postoperative symptoms after PNL surgery, potentially offering new insights to the literature.\nCLINICALTRIALS GOV ID: NCT05522023.",
+     "doi": "10.1016/j.ctcp.2024.101934",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39644858/",
+     "url_doi": "https://doi.org/10.1016/j.ctcp.2024.101934",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "32791655",
+     "titulo": "The efficacy and safety of Banxia-Houpo-Tang for chronic pharyngitis: A protocol for systematic review and meta analysis.",
+     "autores": [
+      "Xu C",
+      "Yue R",
+      "Lv X",
+      "Wu T",
+      "Yang M",
+      "Chen Y"
+     ],
+     "revista": "Medicine",
+     "revista_abrev": "Medicine (Baltimore)",
+     "volumen": "99",
+     "numero": "30",
+     "paginas": "e19922",
+     "anio": 2020,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Chronic Disease",
+      "Drugs, Chinese Herbal",
+      "Zingiber officinale",
+      "Humans",
+      "Magnolia",
+      "Meta-Analysis as Topic",
+      "Perilla",
+      "Pharyngitis",
+      "Phytotherapy",
+      "Pinellia",
+      "Systematic Reviews as Topic",
+      "Wolfiporia"
+     ],
+     "tipo_estudio": "Revisión sistemática / metaanálisis",
+     "nivel_evidencia": "Alta",
+     "resumen": "BACKGROUND: Chronic pharyngitis is a common disease with a dry throat, sore throat, pharyngeal itching, dry cough, and difficulty in swallowing, bringing inconvenience to patients' daily life. Banxia-Houpo-Tang (BHT) has proven to be effective in the treatment of chronic pharyngitis, yet its real extent is not well understood. To prove this point, we will perform a protocol for a systematic review and meta-analysis of BHT for chronic pharyngitis.\nMETHODS/DESIGN: We will search for electronic databases both English and Chinese from inception to December 2019. Two experienced researchers select the qualified articles from: The Cochrane Library, EBM Reviews, OVID, Web of Science, PubMed, Chinese National Knowledge Infrastructure (CNKI), China Academic Journal Network Publishing Database (CAJD), China Biomedical Literature database (CBM), VIP Database for Chinese Technical Periodicals (VIP). Journal Integration Platform and WAN FANG Database. We select the appropriate searching language. The primary outcome was remission rate, and the secondary outcomes include clinical symptoms, clinical examination, adverse event. Data extraction and quality assessment will be conducted by 2 experienced researchers independently. Data analysis and the risk of bias assessment will be determined by RevMan 5.3 software.\nRESULTS: Based on the current proofs, we will get the exact evidence about the safety and effectiveness of BHT in the treatment of chronic pharyngitis.\nCONCLUSION: Our study is the first meta-analysis to evaluate the efficacy and safety of BHT in the treatment of chronic pharyngitis, and it will provide evidence for alternative treatment for the management of chronic pharyngitis.\nOSF REGISTRATION NUMBER: DOI 10.17605/OSF.IO/QNF6X.",
+     "doi": "10.1097/MD.0000000000019922",
+     "pmcid": "PMC7387004",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32791655/",
+     "url_doi": "https://doi.org/10.1097/MD.0000000000019922",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7387004/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "28653916",
+     "titulo": "Biological activities of Allium sativum and Zingiber officinale extracts on clinically important bacterial pathogens, their phytochemical and FT-IR spectroscopic analysis.",
+     "autores": [
+      "Awan UA",
+      "Ali S",
+      "Shahnawaz AM",
+      "Shafique I",
+      "Zafar A",
+      "Khan MAR",
+      "Ghous T",
+      "Saleem A",
+      "Andleeb S"
+     ],
+     "revista": "Pakistan journal of pharmaceutical sciences",
+     "revista_abrev": "Pak J Pharm Sci",
+     "volumen": "30",
+     "numero": "3",
+     "paginas": "729-745",
+     "anio": 2017,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Allium",
+      "Anti-Bacterial Agents",
+      "Antioxidants",
+      "Chromatography, Thin Layer",
+      "Zingiber officinale",
+      "Microbial Sensitivity Tests",
+      "Plant Extracts",
+      "Spectroscopy, Fourier Transform Infrared"
+     ],
+     "tipo_estudio": "In vitro / in silico",
+     "nivel_evidencia": "Baja",
+     "resumen": "The spread of bacterial infectious diseases is a major public threat. Herbs and spices have offered an excellent, important and useful source of antimicrobial agents against many pathological infections. In the current study, the antimicrobial potency of fresh, naturally and commercial dried Allium sativum and Zingiber officinale extracts had been investigated against seven local clinical bacterial isolates such as Escherichia coli, Pseudomonas aeruginosa, Klebsiella pneumonia, Staphylococcus aureus, Streptococcus pyogenes, Staphylococcus epidermidis, and Serratia marcesnces by the agar disc diffusion method. All tested pathogens except P. aeruginosa and E. coli were most susceptible to ethanolic and methanolic extracts of A. sativum. Similarly, chloroform and diethyl ether extracts of Z. officinale showed a greater zone of inhibition of tested pathogens except for P. aeruginosa and E. coli. We found that all extracts of A. sativum and Z. officinale have a strong antibacterial effect compared to recommended standard antibiotics through activity index. All results were evaluated statistically and a significant difference was recorded at P< 0.05. Antioxidant activity of extracts showed that 10 out of 13 extracts have high scavenging potential. Thin layer chromatography profiling of all extracts of A. sativum and Z. officinale proposed the presence of various phytochemicals such as tannins, phenols, alkaloids, steroids and saponins. Retention factor of diverse phytochemicals provides a valuable clue regarding their polarity and the selection of solvents for separation of phytochemicals. Significant inhibition of S. aureus was also observed through TLC-Bioautography. FT-IR Spectrometry was also performed to characterize both natural and commercial extracts of A. sativum and Z. officinale to evaluate bioactive compounds. These findings provide new insights to use A. sativum and Z. officinale as potential plant sources for controlling pathogenic bacteria and potentially considered as cost-effective in the management of diseases and to the threat of drug resistance phenomenon.",
+     "doi": "",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28653916/",
+     "url_doi": "",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Zingiber+officinale%22%5Btiab%5D+OR+%22Zingiber+officinale%22%5Bmh%5D+OR+%22Amomum+angustifolium%22%5Btiab%5D+OR+%22Amomum+zingiber%22%5Btiab%5D+OR+%22Amomum+zinziba%22%5Btiab%5D+OR+%22Curcuma+longifolia%22%5Btiab%5D+OR+%22Zingiber+aromaticum%22%5Btiab%5D+OR+%22Zingiber+cholmondeleyi%22%5Btiab%5D+OR+%22Zingiber+majus%22%5Btiab%5D+OR+%22Zingiber+missionis%22%5Btiab%5D+OR+%22Zingiber+sianginensis%22%5Btiab%5D+OR+%22Zingiber+sichuanense%22%5Btiab%5D+OR+%22Zingiber+zingiber%22%5Btiab%5D%29+AND+%28pharyngitis%5Btiab%5D+OR+%22sore+throat%22%5Btiab%5D+OR+tonsillitis%5Btiab%5D+OR+%22Streptococcus+pyogenes%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Tomillo",
+   "nombre_cientifico": "Thymus vulgaris",
+   "region": "Cultivada",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 13,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "42043716",
+     "titulo": "Medicinal plants as alternative and adjunct antimicrobial agents in ear, nose, and throat (ENT) Infections.",
+     "autores": [
+      "Kayıran SD",
+      "Özdaş T",
+      "Güven Bölgen UM",
+      "Çevikelli T",
+      "Şahan MN",
+      "Ertuğrul H",
+      "Işıldaklı A",
+      "Özkurt S",
+      "Acar Y",
+      "Demirkıran E"
+     ],
+     "revista": "Inflammopharmacology",
+     "revista_abrev": "Inflammopharmacology",
+     "volumen": "34",
+     "numero": "6",
+     "paginas": "3755-3781",
+     "anio": 2026,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Humans",
+      "Plants, Medicinal",
+      "Anti-Infective Agents",
+      "Plant Extracts",
+      "Animals",
+      "Otorhinolaryngologic Diseases",
+      "Phytotherapy"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Medicinal plants are widely used worldwide for ear, nose, and throat (ENT) disorders and have a long history of traditional application. This review aims to summarize current experimental and clinical evidence on medicinal plants used for ENT conditions such as otitis externa/media, tinnitus, vertigo, allergic rhinitis, pharyngitis, and laryngitis, and to support the identification of new plant species with antimicrobial potential against ENT pathogens. This review thoroughly summarizes recent developments from 2020 to 2025 and was conducted using electronic databases, including PubMed, Web of Science, Scopus, ScienceDirect, and Google Scholar, with predefined ENT and medicinal plants-related keywords. Frequently used species include Lavandula angustifolia, Thymus vulgaris, Curcuma longa, Zingiber officinale, Origanum vulgare, Glycyrrhiza glabra, Mentha piperita, Matricaria chamomilla, and Syzygium aromaticum, many of which show In vitro antibacterial, antifungal, or antiviral activity relevant to upper airway and oral/ENT infections. Evidence indicates that selected medicinal plants and their extracts or essential oils inhibit key ENT-related pathogens, including multidrug-resistant respiratory and pharyngeal bacteria. The compiled data, structured in comparative tables, highlight promising taxa and preparation types, and underscore gaps in clinical validation, standardization, and safety assessment. Overall, this review provides an evidence-based overview of ENT-related phytotherapy and a framework for future pharmacological and phytochemical studies aimed at developing novel plant-derived antimicrobials for ear, nose, and throat diseases.",
+     "doi": "10.1007/s10787-026-02251-0",
+     "pmcid": "PMC13275630",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42043716/",
+     "url_doi": "https://doi.org/10.1007/s10787-026-02251-0",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13275630/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "34770961",
+     "titulo": "Antibacterial Activity of Thymus vulgaris L. Essential Oil Vapours and Their GC/MS Analysis Using Solid-Phase Microextraction and Syringe Headspace Sampling Techniques.",
+     "autores": [
+      "Antih J",
+      "Houdkova M",
+      "Urbanova K",
+      "Kokoska L"
+     ],
+     "revista": "Molecules (Basel, Switzerland)",
+     "revista_abrev": "Molecules",
+     "volumen": "26",
+     "numero": "21",
+     "paginas": "",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Anti-Bacterial Agents",
+      "Gas Chromatography-Mass Spectrometry",
+      "Haemophilus influenzae",
+      "Microbial Sensitivity Tests",
+      "Oils, Volatile",
+      "Solid Phase Microextraction",
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes",
+      "Thymus Plant"
+     ],
+     "tipo_estudio": "Fitoquímico / otro",
+     "nivel_evidencia": "Baja",
+     "resumen": "While the inhalation of Thymus vulgaris L. essential oil (EO) is commonly approved for the treatment of mild respiratory infections, there is still a lack of data regarding the antimicrobial activity and chemical composition of its vapours. The antibacterial activity of the three T. vulgaris EOs against respiratory pathogens, including Haemophilus influenzae, Staphylococcus aureus, and Streptococcus pyogenes, was assessed in both liquid and vapour phases using the broth microdilution volatilisation (BMV) method. With the aim of optimising a protocol for the characterisation of EO vapours, their chemical profiles were determined using two headspace sampling techniques coupled with GC/MS: solid-phase microextraction (HS-SPME) and syringe headspace sampling technique (HS-GTS). All EO sample vapours exhibited antibacterial activity with minimum inhibitory concentrations (MIC) ranging from 512 to 1024 μg/mL. According to the sampling technique used, results showed a different distribution of volatile compounds. Notably, thymol was found in lower amounts in the headspace-peak percentage areas below 5.27% (HS-SPME) and 0.60% (HS-GTS)-than in EOs (max. 48.65%), suggesting that its antimicrobial effect is higher in vapour. Furthermore, both headspace sampling techniques were proved to be complementary for the analysis of EO vapours, whereas HS-SPME yielded more accurate qualitative results and HS-GTS proved a better technique for quantitative analysis.",
+     "doi": "10.3390/molecules26216553",
+     "pmcid": "PMC8588168",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34770961/",
+     "url_doi": "https://doi.org/10.3390/molecules26216553",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8588168/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "32512899",
+     "titulo": "Thymus vulgaris L. Essential Oil Solid Formulation: Chemical Profile and Spasmolytic and Antimicrobial Effects.",
+     "autores": [
+      "Micucci M",
+      "Protti M",
+      "Aldini R",
+      "Frosini M",
+      "Corazza I",
+      "Marzetti C",
+      "Mattioli LB",
+      "Tocci G",
+      "Chiarini A",
+      "Mercolini L",
+      "Budriesi R"
+     ],
+     "revista": "Biomolecules",
+     "revista_abrev": "Biomolecules",
+     "volumen": "10",
+     "numero": "6",
+     "paginas": "",
+     "anio": 2020,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Research Support, Non-U.S. Gov't"
+     ],
+     "mesh": [
+      "Animals",
+      "Anti-Bacterial Agents",
+      "Antifungal Agents",
+      "Bifidobacterium breve",
+      "Candida albicans",
+      "Drug Compounding",
+      "Escherichia coli",
+      "Guinea Pigs",
+      "Limosilactobacillus fermentum",
+      "Male",
+      "Microbial Sensitivity Tests",
+      "Molecular Structure",
+      "Muscle Contraction",
+      "Oils, Volatile",
+      "Parasympatholytics",
+      "Pseudomonas aeruginosa",
+      "Salmonella",
+      "Staphylococcus aureus",
+      "Streptococcus pyogenes",
+      "Thymus Plant"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "A new Thymus vulgaris L. solid essential oil (SEO) formulation composed of liquid EO linked to solid excipients has been chemically analysed and evaluated for its intestinal spasmolytic and antispastic effects in ex vivo ileum and colon of guinea pig and compared with liquid EO and excipients. Liquid EO and solid linked EO were analysed by original capillary electrochromatography coupled to diode array detection (CEC-DAD) and liquid chromatography-tandem mass spectrometry (LC-MS/MS) methodologies. The main bioactive constituents are thymol and carvacrol, with minor constituents for a total of 12 selected analysed compounds. Liquid EO was the most effective in decreasing basal contractility in ileum and colon; excipients addiction permitted normal contractility pattern in solid linked EO SEO. In ileum and colon, the Thymus vulgaris L. solid formulation exerted the relaxant activity on K+-depolarized intestinal smooth muscle as well as liquid EO. The solid essential oil exhibits antimicrobial activity against different strains (Staphylococcus aureus, Streptococcus pyogenes, Pseudomonas aeruginosa, Escherichia coli, Salmonella Thyphimurium, Candida albicans) similarly to liquid oil, with activity against pathogen, but not commensal strains (Bifidobacterium Breve, Lactobacillus Fermentum) in intestinal homeostasis. Therefore, Thymus vulgaris L. solid essential oil formulation can be proposed as a possible spasmolytic and antispastic tool in medicine.",
+     "doi": "10.3390/biom10060860",
+     "pmcid": "PMC7356897",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32512899/",
+     "url_doi": "https://doi.org/10.3390/biom10060860",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7356897/",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Thymus+vulgaris%22%5Btiab%5D+OR+%22Thymus+vulgaris%22%5Bmh%5D+OR+%22Origanum+thymus%22%5Btiab%5D+OR+%22Thymus+collinus%22%5Btiab%5D%29+AND+%28pharyngitis%5Btiab%5D+OR+%22sore+throat%22%5Btiab%5D+OR+tonsillitis%5Btiab%5D+OR+%22Streptococcus+pyogenes%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Eucalipto",
+   "nombre_cientifico": "Eucalyptus globulus",
+   "region": "Sierra",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 8,
+   "mejor_nivel": "Baja",
+   "articulos": [
+    {
+     "pmid": "42071016",
+     "titulo": "Antibacterial and antibiofilm activity of a triterpenoid-rich Eucalyptus globulus leaf extract against gram-positive bacteria.",
+     "autores": [
+      "Spaggiari C",
+      "Spadini C",
+      "Righetti L",
+      "Mezzasalma N",
+      "Cupola A",
+      "Pieroni M",
+      "Annunziato G",
+      "Cabassi CS",
+      "Costantino G"
+     ],
+     "revista": "Scientific reports",
+     "revista_abrev": "Sci Rep",
+     "volumen": "16",
+     "numero": "1",
+     "paginas": "",
+     "anio": 2026,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Biofilms",
+      "Plant Extracts",
+      "Anti-Bacterial Agents",
+      "Plant Leaves",
+      "Triterpenes",
+      "Eucalyptus",
+      "Microbial Sensitivity Tests",
+      "Gram-Positive Bacteria",
+      "Ursolic Acid",
+      "Streptococcus pyogenes",
+      "Staphylococcus aureus",
+      "Pentacyclic Triterpenes"
+     ],
+     "tipo_estudio": "In vitro / in silico",
+     "nivel_evidencia": "Baja",
+     "resumen": "Eucalyptus globulus leaf extract (EGL) is a phytocomplex associated with antimicrobial and anti-inflammatory effects, but a comprehensive characterization of its chemical composition and its relationship with biological activity remains limited. In this study, we combined untargeted metabolomic profiling with functional antibacterial and antibiofilm assays to characterize EGL and to investigate the relationship between its chemical composition and biological activity. Untargeted UHPLC-TWIMS-QTOF analysis revealed a complex profile dominated by polyphenols and pentacyclic triterpenoids. Targeted quantification identified asiatic acid and ursolic acid as major triterpenoid components, present at concentrations of 47.29 ± 0.13 µg/mL and 16.12 ± 0.32 µg/mL, respectively. The antibacterial and antibiofilm activities of EGL were evaluated against clinically relevant Gram-positive pathogens, including Streptococcus pyogenes, Staphylococcus aureus, methicillin-resistant S. aureus and Streptococcus mutans. The two major triterpenoids identified in the extract, asiatic acid and ursolic acid, were tested separately as reference compounds to explore their individual antibacterial and antibiofilm activity in comparison with the whole extract. EGL inhibited bacterial growth with MIC values ranging from 62.5 µg/mL to 437.5 µg/mL, while the triterpenoids showed stronger activity, with MIC values of 2 µg/mL for ursolic acid and 4 µg/mL for asiatic acid against Streptococcus pyogenes. In antibiofilm assays, asiatic acid and ursolic acid showed MBIC values between 2 and 32 µg/mL, whereas the whole extract displayed partial inhibitory activity. Pre-exposure of bacterial cultures to EGL or its major triterpenoids enhanced antibiofilm efficacy, reducing MBIC values by up to fourfold. Overall, these results indicate that EGL is a chemically characterized multicomponent system with measurable antibacterial and antibiofilm activity against Gram-positive pathogens. The study highlights the importance of integrating chemical profiling with functional assays to better understand the activity of complex phytocomplexes and supports further investigation of phytochemical-based strategies targeting early stages of biofilm formation.",
+     "doi": "10.1038/s41598-026-50090-4",
+     "pmcid": "PMC13332241",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42071016/",
+     "url_doi": "https://doi.org/10.1038/s41598-026-50090-4",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13332241/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "42436153",
+     "titulo": "GC-MS based chemical composition and in vitro antibacterial activity of the essential oils of Eucalyptus cultivars.",
+     "autores": [
+      "Sataie-Mokhtari T",
+      "Soltani-Nezhad S",
+      "Salehi Sardoei A",
+      "Shahdadi F",
+      "Fazeli-Nasab B",
+      "Asgharipour MR"
+     ],
+     "revista": "Scientific reports",
+     "revista_abrev": "Sci Rep",
+     "volumen": "",
+     "numero": "",
+     "paginas": "",
+     "anio": 2026,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "In vitro / in silico",
+     "nivel_evidencia": "Baja",
+     "resumen": "Infectious diseases continue to pose a significant threat to global health, particularly in developing countries, where they rank among the leading causes of mortality. The escalating costs of antibiotic treatments, combined with the growing resistance of pathogens, highlight the urgent need for alternative therapies, such as those derived from plant sources like Eucalyptus, which has shown diverse antimicrobial properties. This study aims to analyze the chemical composition and antimicrobial properties of essential oils extracted from various Eucalyptus species collected in Jiroft city, Iran. By exploring these plant-based compounds, the research seeks to contribute to the development of alternative treatments for infectious diseases, especially in the context of increasing antibiotic resistance and the growing global interest in herbal medicines. Leaves of Eucalyptus globulus Labill., Eucalyptus camaldulensis Dehnh., and Eucalyptus microtheca F. Muell. were used for essential oil extraction, followed by chemical composition analysis using gas chromatography-mass spectrometry (GC/MS). The antibacterial effects of various concentrations of the essential oils on Streptococcus pyogenes, Escherichia coli, and Staphylococcus aureus were evaluated using the agar disk-diffusion method. Additionally, the minimum inhibitory concentration (MIC) and minimum bactericidal concentration (MBC) of the essential oils were determined for each bacterium using the tube dilution method. Twenty-one components were identified in the essential oils. The total percentages of identified compounds in the essential oils were 98.54% for E. globulus, 89.46% for E. microtheca, and 96.02% for E. camaldulensis. The predominant compound in all Eucalyptus varieties was eucalyptol (E. globulus: 83.5%, E. microtheca: 29.5%, E. camaldulensis: 64.1%). Essential oils from E. camaldulensis and E. globulus exhibited significant antibacterial activity against S. aureus and S. pyogenes, whereas E. microtheca essential oil showed antibacterial activity only against S. aureus and no activity against S. pyogenes. The MIC of E. camaldulensis for S. aureus and S. pyogenes was less than 8.7 µg/ml, while the MIC of E. globulus for S. aureus was 31.25 µg/ml and for S. pyogenes was 62.5 µg/ml. For E. microtheca, the MIC was 15.6 µg/ml for S. aureus, but no activity was observed against S. pyogenes (MIC > 1000 µg/ml). The essential oils from Eucalyptus cultivars demonstrated inhibitory effects against S. pyogenes and S. aureus and may have potential applications as natural preservatives.",
+     "doi": "10.1038/s41598-026-54827-z",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42436153/",
+     "url_doi": "https://doi.org/10.1038/s41598-026-54827-z",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "21591991",
+     "titulo": "Antibacterial activity of essential oils from Eucalyptus and of selected components against multidrug-resistant bacterial pathogens.",
+     "autores": [
+      "Mulyaningsih S",
+      "Sporer F",
+      "Reichling J",
+      "Wink M"
+     ],
+     "revista": "Pharmaceutical biology",
+     "revista_abrev": "Pharm Biol",
+     "volumen": "49",
+     "numero": "9",
+     "paginas": "893-9",
+     "anio": 2011,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Anti-Bacterial Agents",
+      "Cyclohexanols",
+      "Drug Resistance, Multiple",
+      "Drug Resistance, Multiple, Bacterial",
+      "Eucalyptol",
+      "Eucalyptus",
+      "Gram-Negative Bacteria",
+      "Gram-Negative Bacterial Infections",
+      "Gram-Positive Bacteria",
+      "Gram-Positive Bacterial Infections",
+      "Humans",
+      "Microbial Sensitivity Tests",
+      "Monoterpenes",
+      "Oils, Volatile",
+      "Phytotherapy",
+      "Plant Extracts",
+      "Plant Leaves"
+     ],
+     "tipo_estudio": "In vitro / in silico",
+     "nivel_evidencia": "Baja",
+     "resumen": "CONTEXT: Eucalyptus globulus Labill (Myrtaceae) is the principal source of eucalyptus oil in the world and has been used as an antiseptic and for relieving symptoms of cough, cold, sore throat, and other infections. The oil, well known as 'eucalyptus oil' commercially, has been produced from the leaves. Biological properties of the essential oil of fruits from E. globulus have not been investigated much.\nOBJECTIVE: The present study was performed to examine the antimicrobial activity of the fruit oil of E. globulus (EGF) and the leaf oils of E. globulus (EGL), E. radiata Sieber ex DC (ERL) and E. citriodora Hook (ECL) against multidrug-resistant (MDR) bacteria. Furthermore, this study was attempted to characterize the oils as well as to establish a relationship between the chemical composition and the corresponding antimicrobial properties.\nMATERIALS AND METHODS: The chemical composition of the oils was analyzed by GLC-MS. The oils and isolated major components of the oils were tested against MDR bacteria using the broth microdilution method.\nRESULTS: EGF exerted the most pronounced activity against methicillin-resistant Staphylococcus aureus (MIC ~ 250 µg/ml). EGF mainly consisted of aromadendrene (31.17%), whereas ECL had citronellal (90.07%) and citronellol (4.32%) as the major compounds. 1,8-cineole was most abundant in EGL (86.51%) and ERL (82.66%).\nDISCUSSION AND CONCLUSION: The activity of the oils can be ranked as EGF > ECL > ERL ~ EGL. However, all the oils and the components were hardly active against MDR Gram-negative bacteria. Aromadendrene was found to be the most active, followed by citronellol, citronellal and 1,8-cineole.",
+     "doi": "10.3109/13880209.2011.553625",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/21591991/",
+     "url_doi": "https://doi.org/10.3109/13880209.2011.553625",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Eucalyptus+globulus%22%5Btiab%5D+OR+%22Eucalyptus+globulus%22%5Bmh%5D+OR+%22Eucalyptus+gigantea%22%5Btiab%5D%29+AND+%28pharyngitis%5Btiab%5D+OR+%22sore+throat%22%5Btiab%5D+OR+tonsillitis%5Btiab%5D+OR+%22Streptococcus+pyogenes%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Sauco",
+   "nombre_cientifico": "Sambucus peruviana",
+   "region": "Sierra",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 0,
+   "mejor_nivel": "Sin datos",
+   "articulos": [],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Sambucus+peruviana%22%5Btiab%5D+OR+%22Sambucus+peruviana%22%5Bmh%5D+OR+%22Sambucus+graveolens%22%5Btiab%5D+OR+%22Sambucus+oreopola%22%5Btiab%5D+OR+%22Sambucus+suaveolens%22%5Btiab%5D%29+AND+%28pharyngitis%5Btiab%5D+OR+%22sore+throat%22%5Btiab%5D+OR+tonsillitis%5Btiab%5D+OR+%22Streptococcus+pyogenes%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Matico",
+   "nombre_cientifico": "Piper aduncum",
+   "region": "Selva",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 0,
+   "mejor_nivel": "Sin datos",
+   "articulos": [],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Piper+aduncum%22%5Btiab%5D+OR+%22Piper+aduncum%22%5Bmh%5D+OR+%22Artanthe+adunca%22%5Btiab%5D+OR+%22Artanthe+bahiensis%22%5Btiab%5D+OR+%22Artanthe+cearensis%22%5Btiab%5D+OR+%22Artanthe+celtidifolia%22%5Btiab%5D+OR+%22Artanthe+galeottii%22%5Btiab%5D+OR+%22Artanthe+granulosa%22%5Btiab%5D+OR+%22Artanthe+lanceata%22%5Btiab%5D+OR+%22Artanthe+linguifolia%22%5Btiab%5D+OR+%22Artanthe+velloziana%22%5Btiab%5D+OR+%22Artanthe+vellozoana%22%5Btiab%5D+OR+%22Lepianthes+granulatum%22%5Btiab%5D+OR+%22Piper+aducum%22%5Btiab%5D+OR+%22Piper+aduncifolium%22%5Btiab%5D+OR+%22Piper+anguillispicum%22%5Btiab%5D+OR+%22Piper+angustifolium%22%5Btiab%5D%29+AND+%28pharyngitis%5Btiab%5D+OR+%22sore+throat%22%5Btiab%5D+OR+tonsillitis%5Btiab%5D+OR+%22Streptococcus+pyogenes%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Tara",
+   "nombre_cientifico": "Tara spinosa",
+   "region": "Costa y Sierra",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 0,
+   "mejor_nivel": "Sin datos",
+   "articulos": [],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Tara+spinosa%22%5Btiab%5D+OR+%22Tara+spinosa%22%5Bmh%5D+OR+%22Caesalpinia+horrida%22%5Btiab%5D+OR+%22Caesalpinia+mucronata%22%5Btiab%5D+OR+%22Caesalpinia+pectinata%22%5Btiab%5D+OR+%22Caesalpinia+spinosa%22%5Btiab%5D+OR+%22Caesalpinia+tara%22%5Btiab%5D+OR+%22Caesalpinia+tinctoria%22%5Btiab%5D+OR+%22Coulteria+chilensis%22%5Btiab%5D+OR+%22Coulteria+horrida%22%5Btiab%5D+OR+%22Coulteria+tinctoria%22%5Btiab%5D+OR+%22Poinciana+mucronata%22%5Btiab%5D+OR+%22Poinciana+spinosa%22%5Btiab%5D+OR+%22Poinciana+tara%22%5Btiab%5D+OR+%22Tara+tinctoria%22%5Btiab%5D%29+AND+%28pharyngitis%5Btiab%5D+OR+%22sore+throat%22%5Btiab%5D+OR+tonsillitis%5Btiab%5D+OR+%22Streptococcus+pyogenes%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Llantén",
+   "nombre_cientifico": "Plantago major",
+   "region": "Sierra",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 0,
+   "mejor_nivel": "Sin datos",
+   "articulos": [],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Plantago+major%22%5Btiab%5D+OR+%22Plantago+major%22%5Bmh%5D+OR+%22Plantago+adriatica%22%5Btiab%5D+OR+%22Plantago+altissima%22%5Btiab%5D+OR+%22Plantago+angustata%22%5Btiab%5D+OR+%22Plantago+borysthenica%22%5Btiab%5D+OR+%22Plantago+bracteata%22%5Btiab%5D+OR+%22Plantago+compressiscapa%22%5Btiab%5D+OR+%22Plantago+crenata%22%5Btiab%5D+OR+%22Plantago+dentata%22%5Btiab%5D+OR+%22Plantago+dilatata%22%5Btiab%5D+OR+%22Plantago+dostalii%22%5Btiab%5D+OR+%22Plantago+dregeana%22%5Btiab%5D+OR+%22Plantago+exaltata%22%5Btiab%5D+OR+%22Plantago+fonticola%22%5Btiab%5D+OR+%22Plantago+gigas%22%5Btiab%5D+OR+%22Plantago+gouanii%22%5Btiab%5D%29+AND+%28pharyngitis%5Btiab%5D+OR+%22sore+throat%22%5Btiab%5D+OR+tonsillitis%5Btiab%5D+OR+%22Streptococcus+pyogenes%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Limón",
+   "nombre_cientifico": "Citrus aurantiifolia",
+   "region": "Costa",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 0,
+   "mejor_nivel": "Sin datos",
+   "articulos": [],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Citrus+aurantiifolia%22%5Btiab%5D+OR+%22Citrus+aurantiifolia%22%5Bmh%5D+OR+%22Citrus+acida%22%5Btiab%5D+OR+%22Citrus+davaoensis%22%5Btiab%5D+OR+%22Citrus+excelsa%22%5Btiab%5D+OR+%22Citrus+javanica%22%5Btiab%5D+OR+%22Citrus+lima%22%5Btiab%5D+OR+%22Citrus+limonellus%22%5Btiab%5D+OR+%22Citrus+longispina%22%5Btiab%5D+OR+%22Citrus+macrophylla%22%5Btiab%5D+OR+%22Citrus+montana%22%5Btiab%5D+OR+%22Citrus+nipis%22%5Btiab%5D+OR+%22Citrus+notissima%22%5Btiab%5D+OR+%22Citrus+ovata%22%5Btiab%5D+OR+%22Citrus+papaya%22%5Btiab%5D+OR+%22Citrus+pseudolimonum%22%5Btiab%5D+OR+%22Citrus+spinosissima%22%5Btiab%5D%29+AND+%28pharyngitis%5Btiab%5D+OR+%22sore+throat%22%5Btiab%5D+OR+tonsillitis%5Btiab%5D+OR+%22Streptococcus+pyogenes%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  }
+ ],
+ "otras": {
+  "total": 1,
+  "consulta": "(pharyngitis[tiab] OR \"sore throat\"[tiab] OR tonsillitis[tiab] OR \"Streptococcus pyogenes\"[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+  "articulos": [
+   {
+    "pmid": "26945980",
+    "titulo": "Gallesia integrifolia (Spreng.) Harms: In vitro and in vivo antibacterial activities and mode of action.",
+    "autores": [
+     "Arunachalam K",
+     "Ascêncio SD",
+     "Soares IM",
+     "Souza Aguiar RW",
+     "da Silva LI",
+     "de Oliveira RG",
+     "Balogun SO",
+     "de Oliveira Martins DT"
+    ],
+    "revista": "Journal of ethnopharmacology",
+    "revista_abrev": "J Ethnopharmacol",
+    "volumen": "184",
+    "numero": "",
+    "paginas": "128-37",
+    "anio": 2016,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Animals",
+     "Anti-Bacterial Agents",
+     "Behavior, Animal",
+     "CHO Cells",
+     "Cell Survival",
+     "Cricetulus",
+     "Female",
+     "Gram-Negative Bacteria",
+     "Gram-Positive Bacteria",
+     "Male",
+     "Mice",
+     "Microbial Sensitivity Tests",
+     "Phytolaccaceae",
+     "Phytotherapy",
+     "Plant Bark",
+     "Plant Extracts",
+     "Rats, Wistar",
+     "Staphylococcal Infections"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Gallesia integrifolia (Phytolaccaceae) is commonly known as \"pau-d'alho\" in Brazil or \"garlic plant\" due to the strong scent of garlic peculiar to all parts of the plant. The bark decoction is used for the treatment of microbial infections among other diseases by different ethnic groups in Brazil, Peruvian Amazonians, Bolivia and Mosetene Indians. This study aimed to advance in the antibacterial activity and characterize the mode of action of the hydroethanolic extract of the inner stem bark of G. integrifolia (HEGi) using in vivo and in vitro experimental models.\nMATERIALS AND METHODS: The qualitative and quantitative phytochemical analyzes of HEGi were carried out using colorimetric and HPLC technique. The cytotoxic potential of HEGi was evaluated against CHO-K1 cells by Alamar blue assay and its acute toxicity was assessed by the Hippocratic screening test using Swiss-Webster mice. The antibacterial activity was evaluated by micro- dilution method against ten strains of Gram-positive and Gram-negative bacteria. The mode of action of HEGi was investigated by outer membrane permeability, nucleotide leakage and potassium efflux assays. In vivo infection model was established by using Staphylococcus aureus infection model Wistar rats.\nRESULTS: Qualitative phytochemical analysis of HEGi revealed the presence of saponins, alkaloids, phenolic compounds and flavonoids. Phytochemical quantification of HEGi showed that higher total phenolic (80.10±0.62mg GAE/g) and flavonoid (16.10±0.03mg RE/g) contents. HPLC fingerprint analysis revealed the presence of gallic acid, rutin, and morin. In the Alamar blue assay no cytotoxic effect of HEGi in CHO-K1 cells was observed up to 200µg/mL, and no signs or symptoms of acute toxicity were observed in mice of both sexes at higher doses of up to 2000mg/kg, p.o. HEGi demonstrated bacteriostatic effect against selected Gram positive and Gram negative bacterial pathogens. Its mode of action is associated, at least partly, with changes in the permeability of bacterial membranes, evidenced by the increased entry of hydrophobic antibiotic in Pseudomonas aeruginosa, intense K(+) efflux and nucleotides leakage in Shigella flexneri, Streptococcus pyogenes and S. aureus. HEGi attenuated the experimental blood borne S. aureus infection in rats at all the tested doses levels (10, 50 and 250mg/kg).\nCONCLUSION: HEGi is safe at the dose tested when used acutely, and it presented broad antibacterial effect, which support its traditional use in the treatment of bacterial infections. It contains well known important phytochemicals, recognized to be active against bacterial pathogens in vitro and might be collectively responsible for the antibacterial activity of HEGi. It is bacteriostatic in nature, with membrane perturbation being one of it mode of action. HEGi represent a potential phytotherapic antibacterial agent.",
+    "doi": "10.1016/j.jep.2016.03.005",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/26945980/",
+    "url_doi": "https://doi.org/10.1016/j.jep.2016.03.005",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28pharyngitis%5Btiab%5D+OR+%22sore+throat%22%5Btiab%5D+OR+tonsillitis%5Btiab%5D+OR+%22Streptococcus+pyogenes%22%5Btiab%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+ },
+ "ia_modelo_real": "gemini-3.6-flash",
+ "ia_avisos": [],
+ "en_cache": true
+}

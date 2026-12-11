@@ -1,0 +1,1877 @@
+{
+ "nombre_cientifico": "Smallanthus sonchifolius",
+ "nombre_consultado": "Smallanthus sonchifolius",
+ "parametros": {
+  "n_papers": 8,
+  "anios_recientes": 10
+ },
+ "generado": "2026-12-10T19:03",
+ "catalogo": {
+  "nombre_comun": "Yacón",
+  "nombre_cientifico": "Smallanthus sonchifolius",
+  "familia": "Asteraceae",
+  "region_peru": "Sierra",
+  "origen": "Nativa",
+  "enfermedades": "diabetes|estrenimiento|obesidad",
+  "uso_tradicional": "Raíz y hojas para glucosa",
+  "cita_libro": "",
+  "terminos_pubmed": "",
+  "foto_principal": "54014003",
+  "lista_enfermedades": [
+   "diabetes",
+   "estrenimiento",
+   "obesidad"
+  ]
+ },
+ "errores": {},
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen_ejecutivo": "*Smallanthus sonchifolius*, conocido comúnmente como yacón, es una especie de la familia Asteraceae nativa de la región andina. En el Perú se distribuye en diversas regiones montañosas entre los 26 y 3800 m s. n. m., con mayor presencia de registros documentados en el departamento de Cajamarca. La evidencia científica de nivel alto (revisiones sistemáticas) respalda el uso de su harina para mejorar parámetros metabólicos y glucémicos, mientras que evidencia de nivel bajo (estudios in vitro y en animales) sugiere actividades citotóxicas, antifúngicas e inhibidoras de la enzima α-glucosidasa.",
+  "evaluacion_evidencia": "Existen 144 publicaciones en PubMed sobre *Smallanthus sonchifolius*. La evidencia disponible abarca desde caracterizaciones fitoquímicas y ensayos in vitro o en modelos animales hasta revisiones sistemáticas sobre sus efectos en parámetros metabólicos.",
+  "habitat": "En el Perú, *Smallanthus sonchifolius* cuenta con 77 registros de presencia en GBIF, concentrándose principalmente en la región andina. Los departamentos con mayor número de observaciones son Cajamarca (17), Áncash (12), Pasco (7), La Libertad (4) y Lima (4). La especie se desarrolla en un amplio rango altitudinal que abarca desde los 26 hasta los 3800 m s. n. m., con una mediana de 2804 m s. n. m.",
+  "grupos_quimicos": [
+   {
+    "grupo": "Lactonas sesquiterpénicas",
+    "compuestos": [
+     "enhidrina",
+     "sonchifolina",
+     "fluctuanina",
+     "polymatin B"
+    ],
+    "comentario": "Abundantes en el tejido foliar de la planta; asociadas a actividades biológicas y citotóxicas.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Compuestos fenólicos",
+    "compuestos": [
+     "ácido (E)-clorogénico",
+     "3,5-dicaffeoylquinic acid"
+    ],
+    "comentario": "Fenoles involucrados en las propiedades antioxidantes de la planta.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Terpenos y terpenoides",
+    "compuestos": [
+     "ent-kaur-16-en-19-oic acid",
+     "fitol"
+    ],
+    "comentario": "Diterpenos y alcoholes terpénicos identificados en la especie.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Aminoácidos y péptidos",
+    "compuestos": [
+     "triptófano",
+     "DL-tryptophan"
+    ],
+    "comentario": "Aminoácidos presentes en la composición química reportada.",
+    "fuente": "LOTUS/Wikidata"
+   }
+  ],
+  "principio_prioritario": {
+   "nombre": "enhidrina",
+   "nombre_ingles": "enhydrin",
+   "motivo": "Es la lactona sesquiterpénica más citada en la literatura científica para esta especie (confirmada en 18 publicaciones), constituyendo un marcador fitoquímico característico de sus hojas.",
+   "pmids": [
+    "36469689",
+    "38794228"
+   ]
+  },
+  "propiedades": [
+   {
+    "propiedad": "Modulación de parámetros metabólicos y glucemia",
+    "descripcion": "El consumo de harina de la raíz de *Smallanthus sonchifolius* favorece la reducción de la glucemia, la hemoglobina glicosilada (HbA1c), los lípidos plasmáticos, la masa de grasa corporal y el peso corporal, además de mejorar la microbiota intestinal y el perfil antioxidante.",
+    "tipo_estudio": "revisión",
+    "pmids": [
+     "38794228"
+    ]
+   },
+   {
+    "propiedad": "Inhibición de la enzima α-glucosidasa",
+    "descripcion": "Extractos foliares y derivados sesquiterpénicos (como los smallantholides A-C y los ácidos cafeoilquínicos) presentan actividad inhibidora in vitro sobre la α-glucosidasa, enzima clave en el metabolismo de carbohidratos.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "40616434",
+     "34668149"
+    ]
+   },
+   {
+    "propiedad": "Actividad citotóxica y antitumoral in vitro",
+    "descripcion": "El extracto metanólico foliar suprime la proliferación y migración celular de la línea de carcinoma hepatocelular humano HepG2, induciendo arresto del ciclo celular, necrosis y reducción de especies reactivas de oxígeno.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "31443460"
+    ]
+   },
+   {
+    "propiedad": "Protección de la salud intestinal en carcinogénesis colorrectal",
+    "descripcion": "La dieta con *Smallanthus sonchifolius* en ratas *Wistar* con cáncer colorrectal inducido redujo el pH intestinal y la formación de lesiones neoplásicas, al tiempo que incrementó los niveles de acetato y promovió géneros bacterianos benéficos como *Dorea*, *Collinsela* y *Bifidobacteria*.",
+    "tipo_estudio": "animales",
+    "pmids": [
+     "37740322"
+    ]
+   },
+   {
+    "propiedad": "Actividad antifúngica",
+    "descripcion": "El aceite esencial extraído de tubérculos y nanoencapsulado en poli-ε-caprolactona inhibió el crecimiento in vitro e in vivo de los hongos fitopatógenos *Sclerotinia sclerotiorum* y *Valsa mali*.",
+    "tipo_estudio": "animales",
+    "pmids": [
+     "40666806"
+    ]
+   }
+  ],
+  "resumenes": [
+   {
+    "pmid": "40616434",
+    "resumen_es": "El estudio aisló tres nuevos derivados sesquiterpénicos (smallantholides A-C) y dos glucósidos fenilpropanoides a partir de tallos y hojas de *Smallanthus sonchifolius*. La estructura celular de los compuestos aislados fue confirmada mediante técnicas de RMN, CD y HR-TOF-MS. Las moléculas obtenidas mostraron capacidad inhibidora in vitro de la enzima α-glucosidasa."
+   },
+   {
+    "pmid": "42511298",
+    "resumen_es": "Se evaluó el perfil sensorial y la aceptabilidad de un jarabe de fructosa obtenido de extracto de *Smallanthus sonchifolius* mediante hidrólisis enzimática. Mediante un panel entrenado de 12 evaluadores y análisis multivariado (PCA y HCA), se determinó que la percepción organoléptica del producto es homogénea y reproducible para aplicaciones funcionales."
+   },
+   {
+    "pmid": "40666806",
+    "resumen_es": "Investigadores desarrollaron nanoesferas biodegradables de poli-ε-caprolactona para encapsular el aceite esencial del tubérculo de *Smallanthus sonchifolius*. Las nanoesferas lograron una eficiencia de encapsulamiento del 98%, protegiendo el aceite de la degradación UV y demostrando una alta inhibición in vivo contra *Sclerotinia sclerotiorum* y *Valsa mali*."
+   },
+   {
+    "pmid": "38794228",
+    "resumen_es": "Una revisión sistemática analizó 7 estudios clínicos y experimentales sobre el consumo de harina de *Smallanthus sonchifolius*. Se concluyó que el uso de la harina contribuye a disminuir la glucemia, la HbA1c, los lípidos en plasma, el peso corporal y la circunferencia de la cintura, promoviendo mejoras en la microbiota intestinal."
+   },
+   {
+    "pmid": "36469689",
+    "resumen_es": "Este estudio evaluó la toxicidad y composición fitoquímica de un extracto etanólico y una mezcla de lactonas crudas de hojas de *Smallanthus sonchifolius*. Mediante los ensayos MTT y de cometa, se halló que las dosis elevadas del extracto etanólico y la mezcla de lactonas mostraron citotoxicidad y alteraron la viabilidad celular de forma proporcional a la concentración empleada."
+   },
+   {
+    "pmid": "37740322",
+    "resumen_es": "Se evaluó el efecto de *Smallanthus sonchifolius* y kéfir en ratas *Wistar* con cáncer colorrectal inducido por 1,2-dimetilhidrazina. La dieta suplementada con yacón redujo las lesiones neoplásicas cancerígenas y el pH intestinal, aumentando los niveles de acetato y estimulando la presencia de *Bifidobacteria*, a diferencia de la combinación con kéfir."
+   },
+   {
+    "pmid": "34668149",
+    "resumen_es": "Mediante análisis metabolómico por FTIR y LC-MS/MS acoplado a técnicas in silico, se identificaron inhibidores de α-glucosidasa en hojas de *Smallanthus sonchifolius*. Los resultados confirmaron que los extractos etanólicos concentrados al 95% presentaron la mayor actividad, destacando metabolitos como nistosa, 1-kestosa y derivados del ácido cafeoilquínico."
+   },
+   {
+    "pmid": "31443460",
+    "resumen_es": "Se evaluó la actividad citotóxica in vitro de un extracto metanólico de hojas de *Smallanthus sonchifolius* sobre células de carcinoma hepatocelular humano (HepG2). El extracto inhibió la proliferación y migración de células cancerosas, indujo arresto en el ciclo celular, necrosis y suprimió la formación de especies reactivas de oxígeno."
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "En ensayos de toxicidad in vitro, la aplicación de altas dosis de extractos etanólicos y mezclas de lactonas sesquiterpénicas provenientes de hojas de *Smallanthus sonchifolius* redujo significativamente la viabilidad celular, mostrando citotoxicidad.",
+    "pmids": [
+     "36469689"
+    ]
+   }
+  ]
+ },
+ "ia_descartadas": [],
+ "taxonomia": {
+  "clave_gbif": 3145311,
+  "clave_coincidencia": 3145311,
+  "nombre_cientifico": "Smallanthus sonchifolius",
+  "nombre_con_autor": "Smallanthus sonchifolius (Poepp. & Endl.) H.Rob.",
+  "autor": "(Poepp. & Endl.) H.Rob.",
+  "estado": "ACCEPTED",
+  "nombre_aceptado": "Smallanthus sonchifolius",
+  "rango": "SPECIES",
+  "tipo_coincidencia": "EXACT",
+  "confianza": 100,
+  "reino": "Plantae",
+  "filo": "Tracheophyta",
+  "clase": "Magnoliopsida",
+  "orden": "Asterales",
+  "familia": "Asteraceae",
+  "genero": "Smallanthus",
+  "especie": "Smallanthus sonchifolius",
+  "basionimo": "Polymnia sonchifolia Poepp. & Endl.",
+  "url": "https://www.gbif.org/species/3145311"
+ },
+ "nombres_comunes": {
+  "Español": [
+   "Ajipa",
+   "Aricoma",
+   "Jiquimilla",
+   "Jícama",
+   "Jíquima",
+   "Llacón",
+   "Yacón"
+  ],
+  "Portugués": [
+   "Batata-yacon",
+   "Yacon"
+  ],
+  "Inglés": [
+   "Yacon"
+  ]
+ },
+ "imagenes": {
+  "taxon_id": 327644,
+  "nombre_inat": "Smallanthus sonchifolius",
+  "nombre_comun_es": "Yacón",
+  "url_taxon": "https://www.inaturalist.org/taxa/327644",
+  "observaciones": 324,
+  "foto_principal": 54014003,
+  "fotos": [
+   {
+    "id": 54014003,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/54014003/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/54014003/medium.jpg",
+    "autor": "(c) onidiras-iNaturalist, some rights reserved (CC BY-NC), uploaded by onidiras-iNaturalist",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/54014003",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 111359132,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/111359132/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/111359132/medium.jpg",
+    "autor": "(c) Forest and Kim Starr, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/111359132",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 835647,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/835647/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/835647/medium.jpg",
+    "autor": "(c) edibleoffice, some rights reserved (CC BY-NC-SA)",
+    "licencia": "CC BY-NC-SA",
+    "enlace": "https://www.inaturalist.org/photos/835647",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 835648,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/835648/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/835648/medium.jpg",
+    "autor": "(c) peganum, some rights reserved (CC BY-SA)",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/photos/835648",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 269959872,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269959872/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/269959872/medium.jpeg",
+    "autor": "(c) Rodrigo Rijalba, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/269959872",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 269959913,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269959913/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/269959913/medium.jpeg",
+    "autor": "(c) Rodrigo Rijalba, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/269959913",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 269959968,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/269959968/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/269959968/medium.jpeg",
+    "autor": "(c) Rodrigo Rijalba, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/269959968",
+    "fuente": "iNaturalist"
+   }
+  ]
+ },
+ "habitat": {
+  "total_peru": 77,
+  "total_mundo": 448,
+  "departamentos": {
+   "Cajamarca": 17,
+   "Áncash": 12,
+   "Pasco": 7,
+   "La Libertad": 4,
+   "Lima": 4,
+   "Ayacucho": 2,
+   "Cusco": 2,
+   "Lambayeque": 1,
+   "Puno": 1,
+   "Ucayali": 1
+  },
+  "puntos": [
+   {
+    "lat": -6.523323,
+    "lon": -78.785613,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -10.43359,
+    "lon": -76.43981,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -12.080459,
+    "lon": -76.94414,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -7.1478,
+    "lon": -78.468552,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -7.043583,
+    "lon": -77.803883,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -6.766667,
+    "lon": -79.833333,
+    "departamento": "Lambayeque"
+   },
+   {
+    "lat": -10.633056,
+    "lon": -75.999722,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.633056,
+    "lon": -75.999722,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.633056,
+    "lon": -75.999722,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.633056,
+    "lon": -75.999722,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -5.078056,
+    "lon": -78.919167,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -14.13,
+    "lon": -69.53,
+    "departamento": "Puno"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.05,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.55,
+    "lon": -71.9167,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -6.933,
+    "lon": -78.15,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -6.933,
+    "lon": -78.15,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -12.29,
+    "lon": -75.8,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -6.6667,
+    "lon": -78.5,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -9.23,
+    "lon": -77.72,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -9.23,
+    "lon": -77.71,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -9.22,
+    "lon": -77.6,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -9.22,
+    "lon": -77.6,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -13.13,
+    "lon": -73.78,
+    "departamento": "Ayacucho"
+   },
+   {
+    "lat": -10.14,
+    "lon": -77.15,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -10.12,
+    "lon": -77.15,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -6.69,
+    "lon": -78.53,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -6.6636,
+    "lon": -78.4438,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -6.55,
+    "lon": -78.65,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -7.64,
+    "lon": -78.04,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -13.55,
+    "lon": -71.916702,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -6.933,
+    "lon": -78.150002,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -6.933,
+    "lon": -78.150002,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -12.29,
+    "lon": -75.800003,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -6.6667,
+    "lon": -78.5,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -9.23,
+    "lon": -77.720001,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -9.23,
+    "lon": -77.709999,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -9.22,
+    "lon": -77.599998,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -9.22,
+    "lon": -77.599998,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -13.13,
+    "lon": -73.779999,
+    "departamento": "Ayacucho"
+   },
+   {
+    "lat": -10.14,
+    "lon": -77.150002,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -10.12,
+    "lon": -77.150002,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -6.69,
+    "lon": -78.529999,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -6.6636,
+    "lon": -78.443802,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -6.55,
+    "lon": -78.650002,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -7.64,
+    "lon": -78.040001,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -8.522718,
+    "lon": -74.11416,
+    "departamento": "Ucayali"
+   }
+  ],
+  "altitud": {
+   "min": 26,
+   "max": 3800,
+   "mediana": 2804,
+   "n": 27
+  },
+  "paises": [
+   {
+    "pais": "CO",
+    "registros": 99
+   },
+   {
+    "pais": "PE",
+    "registros": 77
+   },
+   {
+    "pais": "BR",
+    "registros": 58
+   },
+   {
+    "pais": "EC",
+    "registros": 49
+   },
+   {
+    "pais": "BO",
+    "registros": 38
+   },
+   {
+    "pais": "NZ",
+    "registros": 22
+   },
+   {
+    "pais": "NL",
+    "registros": 8
+   },
+   {
+    "pais": "US",
+    "registros": 8
+   }
+  ],
+  "url": "https://www.gbif.org/occurrence/search?taxon_key=3145311&country=PE"
+ },
+ "compuestos": [
+  {
+   "qid": "Q27103394",
+   "nombre": "DL-tryptophan",
+   "nombre_en": "DL-tryptophan",
+   "formula": "C11H12N2O2",
+   "cid": 4099458,
+   "familia": "Aminoácidos y péptidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27103394",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/4099458",
+   "sinonimos": [
+    "2-azaniumyl-3-(1H-indol-3-yl)propanoate",
+    "D-Tryptophan, 20",
+    "L-Tryptophan, 5",
+    "tryptophan zwitterion",
+    "2-ammonio-3-(1H-indol-3-yl)propanoate"
+   ],
+   "pmids_confirmacion": [
+    "10552877",
+    "26041224",
+    "29287348"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q181003",
+   "nombre": "triptófano",
+   "nombre_en": "tryptophan",
+   "formula": "C11H12N2O2",
+   "cid": 6305,
+   "familia": "Aminoácidos y péptidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q181003",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6305",
+   "sinonimos": [
+    "L-tryptophan",
+    "tryptophan",
+    "L-Tryptophane",
+    "Tryptophane",
+    "(S)-Tryptophan",
+    "trofan",
+    "tryptacin",
+    "(2S)-2-amino-3-(1H-indol-3-yl)propanoic acid"
+   ],
+   "pmids_confirmacion": [
+    "10552877",
+    "26041224",
+    "29287348"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105158131",
+   "nombre": "(1S,2S,3S,4R,5S,7R)-3-[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy-2,4-dihydroxy-7-(hydroxymethyl)-6,8-dioxabicyclo[3.2.1]octane-5-carboxylic acid",
+   "nombre_en": "(1S,2S,3S,4R,5S,7R)-3-[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy-2,4-dihydroxy-7-(hydroxymethyl)-6,8-dioxabicyclo[3.2.1]octane-5-carboxylic acid",
+   "formula": "C17H18O11",
+   "cid": 21580074,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105158131",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21580074",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104971606",
+   "nombre": "(1S,3R,4R,5S)-3-[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy-1,4,5-trihydroxycyclohexane-1-carboxylic acid",
+   "nombre_en": "(1S,3R,4R,5S)-3-[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy-1,4,5-trihydroxycyclohexane-1-carboxylic acid",
+   "formula": "C16H18O9",
+   "cid": 7067333,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104971606",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7067333",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105381452",
+   "nombre": "(2R,3R,4S,5S)-2,4-bis[[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy]-3,5-dihydroxyhexanedioic acid",
+   "nombre_en": "(2R,3R,4S,5S)-2,4-bis[[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy]-3,5-dihydroxyhexanedioic acid",
+   "formula": "C24H22O14",
+   "cid": 163188664,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105381452",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163188664",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105231367",
+   "nombre": "(2R,3S,4R,5S)-2,5-bis[[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy]-3,4-dihydroxyhexanedioic acid",
+   "nombre_en": "(2R,3S,4R,5S)-2,5-bis[[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy]-3,4-dihydroxyhexanedioic acid",
+   "formula": "C24H22O14",
+   "cid": 163193404,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105231367",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163193404",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105255232",
+   "nombre": "(2S,3S,4S,5R)-2,3,5-tris[[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy]-4-hydroxyhexanedioic acid",
+   "nombre_en": "(2S,3S,4S,5R)-2,3,5-tris[[(E)-3-(3,4-dihydroxyphenyl)prop-2-enoyl]oxy]-4-hydroxyhexanedioic acid",
+   "formula": "C33H28O17",
+   "cid": 163191243,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105255232",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163191243",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82410773",
+   "nombre": "1-(5-Acetyl-2-hydroxyphenyl)-3-methylbutan-1-one",
+   "nombre_en": "1-(5-Acetyl-2-hydroxyphenyl)-3-methylbutan-1-one",
+   "formula": "C13H16O3",
+   "cid": 13308867,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q82410773",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/13308867",
+   "sinonimos": [
+    "1-(5-Acetyl-2-hydroxyphenyl)-3-methylbutan-1-one",
+    "1-(5-acetyl-2-hydroxyphenyl)-3-methyl-1-butanone",
+    "4-Hydroxy-3-isovalerylacetophenone",
+    "1-(5-acetyl-2-hydroxy-phenyl)-3-methyl-butan-1-one",
+    "SXPHHWILAWXFLE-UHFFFAOYSA-N",
+    "4'-Hydroxy-3'-isovalerylacetophenone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27134233",
+   "nombre": "3,5-dicaffeoylquinic acid",
+   "nombre_en": "3,5-dicaffeoylquinic acid",
+   "formula": "C25H24O12",
+   "cid": null,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27134233",
+   "pubchem": null,
+   "sinonimos": [],
+   "pmids_confirmacion": [
+    "12537459"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105015635",
+   "nombre": "4,5-di-O-caffeoyl-2,7-anhydro-d-glycero-beta-d-galacto-oct-2-ulopyranosonic acid",
+   "nombre_en": "4,5-di-O-caffeoyl-2,7-anhydro-d-glycero-beta-d-galacto-oct-2-ulopyranosonic acid",
+   "formula": "C26H24O14",
+   "cid": 21580092,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105015635",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21580092",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82937463",
+   "nombre": "4-Hydroxy-3-(3-methyl-2-butenyl)acetophenone",
+   "nombre_en": "4-Hydroxy-3-(3-methyl-2-butenyl)acetophenone",
+   "formula": "C13H16O2",
+   "cid": 442916,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q82937463",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/442916",
+   "sinonimos": [
+    "4-hydroxy-3-(3-methyl-2-butenyl)acetophenone",
+    "1-[4-hydroxy-3-(3-methylbut-2-enyl)phenyl]ethanone",
+    "4-H-3-(MB)AP",
+    "1-(4-hydroxy-3-(3-methylbut-2-enyl)phenyl)ethanone",
+    "1-[4-hydroxy-3-(3-methylbut-2-en-1-yl)phenyl]ethan-1-one",
+    "3-PRENYL-4-HYDROXYACETOPHENONE",
+    "4'-Hydroxy-3'-prenylacetophenone",
+    "1-(4-Hydroxy-3-(3-methylbut-2-en-1-yl)phenyl)ethanone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q82359730",
+   "nombre": "5-Acetyl-2-(1-hydroxy-1-methylethyl)benzofuran",
+   "nombre_en": "5-Acetyl-2-(1-hydroxy-1-methylethyl)benzofuran",
+   "formula": "C13H14O3",
+   "cid": 12629821,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q82359730",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/12629821",
+   "sinonimos": [
+    "5-Acetyl-2-(1-hydroxy-1-methylethyl)benzofuran",
+    "1-[2-(2-hydroxypropan-2-yl)-1-benzofuran-5-yl]ethanone",
+    "1-(2-(2-hydroxypropan-2-yl)-1-benzofuran-5-yl)ethanone",
+    "Ethanone, 1-[2-(1-hydroxy-1-methylethyl)-5-benzofuranyl]-",
+    "1-(2-(2-Hydroxypropan-2-yl)benzofuran-5-yl)ethanone",
+    "1-[2-(2-Hydroxypropan-2-yl)-1-benzofuran-5-yl]ethan-1-one",
+    "1-[2-(2-hydroxypropan-2-yl)-1-benzouran-5-yl]ethanone",
+    "1-[2-(1-hydroxy-1-methyl-ethyl)benzofuran-5-yl]ethanone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q421964",
+   "nombre": "Ácido clorogénico",
+   "nombre_en": "(E)-chlorogenic acid",
+   "formula": "C16H18O9",
+   "cid": 1794427,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q421964",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1794427",
+   "sinonimos": [
+    "CHLOROGENIC ACID",
+    "Heriguard",
+    "3-Caffeoylquinic acid",
+    "3-(3,4-Dihydroxycinnamoyl)quinic acid",
+    "Caffeoyl quinic acid",
+    "CP chlorogenic acid",
+    "5-CQA",
+    "5-O-(3,4-Dihydroxycinnamoyl)-L-quinic acid"
+   ],
+   "pmids_confirmacion": [
+    "27261850",
+    "36613290",
+    "28161878",
+    "31327308",
+    "10552877",
+    "14601830",
+    "22953898",
+    "26041224",
+    "26263984",
+    "29287348",
+    "29168734",
+    "12537459",
+    "17316020",
+    "24009874",
+    "39803296",
+    "20184030"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105128960",
+   "nombre": "(3aS,4S,5S,11aR)-5-(acetyloxy)-6-(methoxycarbonyl)-10-methyl-3-methylidene-2-oxo-3aH,4H,5H,8H,9H,11aH-cyclodeca[b]furan-4-yl (2R,3R)-2,3-dimethyloxirane-2-carboxylate",
+   "nombre_en": "(3aS,4S,5S,11aR)-5-(acetyloxy)-6-(methoxycarbonyl)-10-methyl-3-methylidene-2-oxo-3aH,4H,5H,8H,9H,11aH-cyclodeca[b]furan-4-yl (2R,3R)-2,3-dimethyloxirane-2-carboxylate",
+   "formula": "C23H28O9",
+   "cid": 73353398,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q105128960",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73353398",
+   "sinonimos": [
+    "UVEDALIN"
+   ],
+   "pmids_confirmacion": [
+    "40437877",
+    "26125943",
+    "18239309",
+    "29132413",
+    "26576855",
+    "14586103",
+    "36838901",
+    "23840260",
+    "32640580",
+    "24042494",
+    "21787849"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105347902",
+   "nombre": "(5-Acetyloxy-6-formyl-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-4-yl) 2-methylbut-2-enoate",
+   "nombre_en": "(5-Acetyloxy-6-formyl-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-4-yl) 2-methylbut-2-enoate",
+   "formula": "C22H26O7",
+   "cid": 162866274,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q105347902",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162866274",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q115951796",
+   "nombre": "(5-Ethoxy-6-formyl-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-4-yl) 2,3-dimethyloxirane-2-carboxylate",
+   "nombre_en": "(5-Ethoxy-6-formyl-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-4-yl) 2,3-dimethyloxirane-2-carboxylate",
+   "formula": "C22H28O7",
+   "cid": 74323761,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q115951796",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74323761",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q115952174",
+   "nombre": "(5-Ethoxy-6-formyl-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-4-yl) 2-methylbut-2-enoate",
+   "nombre_en": "(5-Ethoxy-6-formyl-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-4-yl) 2-methylbut-2-enoate",
+   "formula": "C22H28O6",
+   "cid": 74323762,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q115952174",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74323762",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105153482",
+   "nombre": "(6-Formyl-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-4-yl) 2-methylbut-2-enoate",
+   "nombre_en": "(6-Formyl-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-4-yl) 2-methylbut-2-enoate",
+   "formula": "C20H24O5",
+   "cid": 162865788,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q105153482",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162865788",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104973384",
+   "nombre": "4-Hydroxy-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carbaldehyde",
+   "nombre_en": "4-Hydroxy-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carbaldehyde",
+   "formula": "C15H18O4",
+   "cid": 73207605,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q104973384",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73207605",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27106482",
+   "nombre": "Enhydrin",
+   "nombre_en": "Enhydrin",
+   "formula": "C23H28O10",
+   "cid": 146014731,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q27106482",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/146014731",
+   "sinonimos": [],
+   "pmids_confirmacion": [
+    "28161878",
+    "40437877",
+    "26125943",
+    "18239309",
+    "29132413",
+    "26576855",
+    "14586103",
+    "36838901",
+    "23840260",
+    "32640580",
+    "24042494",
+    "21787849",
+    "32325177",
+    "23000115",
+    "20211156",
+    "21375130",
+    "15997848",
+    "42651849"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q110185251",
+   "nombre": "Fluctuanin",
+   "nombre_en": "Fluctuanin",
+   "formula": "C23H28O9",
+   "cid": 101250074,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q110185251",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101250074",
+   "sinonimos": [
+    "Fluctuanin"
+   ],
+   "pmids_confirmacion": [
+    "26125943",
+    "18239309",
+    "14586103"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104396016",
+   "nombre": "Longipilin acetate",
+   "nombre_en": "Longipilin acetate",
+   "formula": "C23H28O9",
+   "cid": 134692058,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q104396016",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/134692058",
+   "sinonimos": [
+    "longipilin acetate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104974783",
+   "nombre": "methyl (3aR,4R,6E,10E,11aR)-10-methyl-4-[(E)-2-methylbut-2-enoyl]oxy-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "nombre_en": "methyl (3aR,4R,6E,10E,11aR)-10-methyl-4-[(E)-2-methylbut-2-enoyl]oxy-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "formula": "C21H26O6",
+   "cid": 162858165,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q104974783",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162858165",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104974785",
+   "nombre": "methyl (3aR,4R,6E,10E,11aR)-10-methyl-4-[(Z)-2-methylbut-2-enoyl]oxy-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "nombre_en": "methyl (3aR,4R,6E,10E,11aR)-10-methyl-4-[(Z)-2-methylbut-2-enoyl]oxy-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "formula": "C21H26O6",
+   "cid": 10339382,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q104974785",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10339382",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104399172",
+   "nombre": "methyl (3aS,4S,5S,6E,10Z,11aR)-5-acetyloxy-4-[(2S,3S)-2,3-dimethyloxirane-2-carbonyl]oxy-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "nombre_en": "methyl (3aS,4S,5S,6E,10Z,11aR)-5-acetyloxy-4-[(2S,3S)-2,3-dimethyloxirane-2-carbonyl]oxy-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "formula": "C23H28O9",
+   "cid": 138404361,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q104399172",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/138404361",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104974787",
+   "nombre": "Methyl 10-methyl-4-(2-methylbut-2-enoyloxy)-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "nombre_en": "Methyl 10-methyl-4-(2-methylbut-2-enoyloxy)-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "formula": "C21H26O6",
+   "cid": 85114969,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q104974787",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/85114969",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105273126",
+   "nombre": "Methyl 5-acetyloxy-10-methyl-4-(2-methylbut-2-enoyloxy)-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "nombre_en": "Methyl 5-acetyloxy-10-methyl-4-(2-methylbut-2-enoyloxy)-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "formula": "C23H28O8",
+   "cid": 71440096,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q105273126",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/71440096",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104169562",
+   "nombre": "Methyl 5-acetyloxy-4-(2,3-dimethyloxirane-2-carbonyl)oxy-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "nombre_en": "Methyl 5-acetyloxy-4-(2,3-dimethyloxirane-2-carbonyl)oxy-10-methyl-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "formula": "C23H28O9",
+   "cid": 74155557,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q104169562",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74155557",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105015004",
+   "nombre": "Methyl 5-hydroxy-10-methyl-4-(2-methylbut-2-enoyloxy)-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "nombre_en": "Methyl 5-hydroxy-10-methyl-4-(2-methylbut-2-enoyloxy)-3-methylidene-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "formula": "C21H26O7",
+   "cid": 71440095,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q105015004",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/71440095",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105273125",
+   "nombre": "Polymatin B",
+   "nombre_en": "Polymatin B",
+   "formula": "C23H28O8",
+   "cid": 101324862,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q105273125",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101324862",
+   "sinonimos": [],
+   "pmids_confirmacion": [
+    "40437877",
+    "26125943",
+    "18239309",
+    "29132413",
+    "23840260",
+    "21375130",
+    "39803296"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104399237",
+   "nombre": "Sonchifolin",
+   "nombre_en": "Sonchifolin",
+   "formula": "C21H26O6",
+   "cid": 131753040,
+   "familia": "Lactonas sesquiterpénicas",
+   "wikidata": "https://www.wikidata.org/wiki/Q104399237",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/131753040",
+   "sinonimos": [
+    "Sonchifolin"
+   ],
+   "pmids_confirmacion": [
+    "26125943",
+    "18239309",
+    "26576855",
+    "14586103",
+    "21787849"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105251857",
+   "nombre": "(2S,3R,4S,5S)-2-[(2R,3R,4S,5S,6R)-2-[(Z)-hex-3-enoxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]oxyoxane-3,4,5-triol",
+   "nombre_en": "(2S,3R,4S,5S)-2-[(2R,3R,4S,5S,6R)-2-[(Z)-hex-3-enoxy]-4,5-dihydroxy-6-(hydroxymethyl)oxan-3-yl]oxyoxane-3,4,5-triol",
+   "formula": "C17H30O10",
+   "cid": 162983298,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105251857",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162983298",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105283597",
+   "nombre": "methyl (1S,2R,4R,7E,9R,10S,11R)-9-acetyloxy-10-[(2R,3R)-2,3-dimethyloxirane-2-carbonyl]oxy-4-methyl-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "nombre_en": "methyl (1S,2R,4R,7E,9R,10S,11R)-9-acetyloxy-10-[(2R,3R)-2,3-dimethyloxirane-2-carbonyl]oxy-4-methyl-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "formula": "C23H28O10",
+   "cid": 162930277,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105283597",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162930277",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105000199",
+   "nombre": "methyl (1S,2R,4R,7E,9R,10S,11R)-9-acetyloxy-4-methyl-10-[(Z)-2-methylbut-2-enoyl]oxy-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "nombre_en": "methyl (1S,2R,4R,7E,9R,10S,11R)-9-acetyloxy-4-methyl-10-[(Z)-2-methylbut-2-enoyl]oxy-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "formula": "C23H28O9",
+   "cid": 162931371,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105000199",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162931371",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105283599",
+   "nombre": "methyl (1S,2R,4R,7E,9S,10S,11R)-9-(acetyloxy)-10-[(2S,3S)-2,3-dimethyloxirane-2-carbonyloxy]-4-methyl-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.0²,⁴]tetradec-7-ene-8-carboxylate",
+   "nombre_en": "methyl (1S,2R,4R,7E,9S,10S,11R)-9-(acetyloxy)-10-[(2S,3S)-2,3-dimethyloxirane-2-carbonyloxy]-4-methyl-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.0²,⁴]tetradec-7-ene-8-carboxylate",
+   "formula": "C23H28O10",
+   "cid": 44409570,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105283599",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44409570",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104950324",
+   "nombre": "methyl (3aR,4R,6E,10E,11aR)-10-methyl-3-methylidene-4-(2-methylprop-2-enoyloxy)-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "nombre_en": "methyl (3aR,4R,6E,10E,11aR)-10-methyl-3-methylidene-4-(2-methylprop-2-enoyloxy)-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "formula": "C20H24O6",
+   "cid": 163037170,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q104950324",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163037170",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104950325",
+   "nombre": "Methyl 10-methyl-3-methylidene-4-(2-methylprop-2-enoyloxy)-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "nombre_en": "Methyl 10-methyl-3-methylidene-4-(2-methylprop-2-enoyloxy)-2-oxo-3a,4,5,8,9,11a-hexahydrocyclodeca[b]furan-6-carboxylate",
+   "formula": "C20H24O6",
+   "cid": 163037169,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q104950325",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163037169",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104199211",
+   "nombre": "Methyl 9-acetyloxy-10-(2,3-dimethyloxirane-2-carbonyl)oxy-4-methyl-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "nombre_en": "Methyl 9-acetyloxy-10-(2,3-dimethyloxirane-2-carbonyl)oxy-4-methyl-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "formula": "C23H28O10",
+   "cid": 494216,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q104199211",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/494216",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105000201",
+   "nombre": "Methyl 9-acetyloxy-4-methyl-10-(2-methylbut-2-enoyloxy)-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "nombre_en": "Methyl 9-acetyloxy-4-methyl-10-(2-methylbut-2-enoyloxy)-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "formula": "C23H28O9",
+   "cid": 74177097,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105000201",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74177097",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105021162",
+   "nombre": "(1R,4S,5R,9S,10S,13R,15S)-15-Hydroxy-5,9-dimethyl-14-methylidenetetracyclo[11.2.1.01,10.04,9]hexadecane-5-carboxylic acid",
+   "nombre_en": "(1R,4S,5R,9S,10S,13R,15S)-15-Hydroxy-5,9-dimethyl-14-methylidenetetracyclo[11.2.1.01,10.04,9]hexadecane-5-carboxylic acid",
+   "formula": "C20H30O3",
+   "cid": 159930,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105021162",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/159930",
+   "sinonimos": [
+    "Grandifloric acid",
+    "15 alpha-hydroxy-ent-kaur-16-en-19-oic acid",
+    "15alpha-Hydroxy-ent-kaur-16-en-19-oic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104986995",
+   "nombre": "(1S,4S,5R,9S,10R,13R)-5-(hydroxymethyl)-9-methyl-14-methylidenetetracyclo[11.2.1.01,10.04,9]hexadecane-5-carboxylic acid",
+   "nombre_en": "(1S,4S,5R,9S,10R,13R)-5-(hydroxymethyl)-9-methyl-14-methylidenetetracyclo[11.2.1.01,10.04,9]hexadecane-5-carboxylic acid",
+   "formula": "C20H30O3",
+   "cid": 162895688,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104986995",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162895688",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105182900",
+   "nombre": "(1S,4S,5S,6R,9S,10R,13R,14R)-5,14-bis(hydroxymethyl)-5,9-dimethyltetracyclo[11.2.1.01,10.04,9]hexadecane-6,14-diol",
+   "nombre_en": "(1S,4S,5S,6R,9S,10R,13R,14R)-5,14-bis(hydroxymethyl)-5,9-dimethyltetracyclo[11.2.1.01,10.04,9]hexadecane-6,14-diol",
+   "formula": "C20H34O4",
+   "cid": 163039619,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105182900",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163039619",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105134003",
+   "nombre": "(1S,4S,6R,9S,10R,13R,14R)-14-(hydroxymethyl)-5,5,9-trimethyltetracyclo[11.2.1.01,10.04,9]hexadecane-6,14-diol",
+   "nombre_en": "(1S,4S,6R,9S,10R,13R,14R)-14-(hydroxymethyl)-5,5,9-trimethyltetracyclo[11.2.1.01,10.04,9]hexadecane-6,14-diol",
+   "formula": "C20H34O3",
+   "cid": 26196128,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105134003",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/26196128",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105198800",
+   "nombre": "(1S,4S,9S,10R,13R,14R)-5,5,14-tris(hydroxymethyl)-9-methyltetracyclo[11.2.1.01,10.04,9]hexadecan-14-ol",
+   "nombre_en": "(1S,4S,9S,10R,13R,14R)-5,5,14-tris(hydroxymethyl)-9-methyltetracyclo[11.2.1.01,10.04,9]hexadecan-14-ol",
+   "formula": "C20H34O4",
+   "cid": 163017568,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105198800",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163017568",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27147823",
+   "nombre": "1-pentacosanol",
+   "nombre_en": "1-pentacosanol",
+   "formula": "C25H52O",
+   "cid": 92247,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27147823",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/92247",
+   "sinonimos": [
+    "1-Pentacosanol",
+    "pentacosan-1-ol",
+    "Pentacosyl alcohol",
+    "n-pentacosanol",
+    "NA66I0JFTI",
+    "IACKKVBKKNJZGN-UHFFFAOYSA-N",
+    "n-Pentakosylalkohol",
+    "n-pentacosyl alcohol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104937413",
+   "nombre": "15alpha-(Angeloyloxy)kaura-16-ene-18-oic acid",
+   "nombre_en": "15alpha-(Angeloyloxy)kaura-16-ene-18-oic acid",
+   "formula": "C25H36O4",
+   "cid": 13969122,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104937413",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/13969122",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105145917",
+   "nombre": "15alpha-Angeloyloxy-16alpha,17-epoxykauran-18-oic acid",
+   "nombre_en": "15alpha-Angeloyloxy-16alpha,17-epoxykauran-18-oic acid",
+   "formula": "C25H36O5",
+   "cid": 101637242,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105145917",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101637242",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105245788",
+   "nombre": "19-(Angeloyloxy)kaur-16-en-18-oic acid",
+   "nombre_en": "19-(Angeloyloxy)kaur-16-en-18-oic acid",
+   "formula": "C25H36O4",
+   "cid": 101676153,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105245788",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101676153",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27106432",
+   "nombre": "Diterpenoid SP-II",
+   "nombre_en": "Diterpenoid SP-II",
+   "formula": "C20H32O4",
+   "cid": 442023,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27106432",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/442023",
+   "sinonimos": [
+    "Diterpenoid SP-II",
+    "ent-16beta,17-Dihydroxykauran-19-oic acid",
+    "ent-16beta,17-Dihydroxy-19-kauraic acid",
+    "ent-16|A,17-Dihydroxykauran-19-oic acid",
+    "ent-16beta,17-Dihydroxy-19-kauranoic acid",
+    "ent-16beta17-Dihydroxykauran-19-oic Acid",
+    "Kauran-18-oic acid, 16,17-dihydroxy-",
+    "E-16.alpha.,17-Dihydroxykauran-19-oic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27089430",
+   "nombre": "ent-kaur-16-en-19-oic acid",
+   "nombre_en": "ent-kaur-16-en-19-oic acid",
+   "formula": "C20H30O2",
+   "cid": 73062,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27089430",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73062",
+   "sinonimos": [
+    "Kaurenoic acid",
+    "Ent-kaurenoic acid",
+    "Kaurenic acid",
+    "Cunabic acid",
+    "Kaur-16-en-18-oic acid",
+    "ent-Kaur-16(17)-en-19-oic acid",
+    "Kauren-19-oic acid",
+    "ent-Kaur-16-en-19-oic acid"
+   ],
+   "pmids_confirmacion": [
+    "20981618",
+    "20954086"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q415945",
+   "nombre": "Fitol",
+   "nombre_en": "phytol",
+   "formula": "C20H40O",
+   "cid": 5280435,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q415945",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5280435",
+   "sinonimos": [
+    "Phytol",
+    "trans-Phytol",
+    "(E,7R,11R)-3,7,11,15-tetramethylhexadec-2-en-1-ol",
+    "(2E,7R,11R)-3,7,11,15-tetramethyl-2-hexadecen-1-ol",
+    "MZQ4XE15TP",
+    "PHYTOL, (E)-",
+    "3R,7R,11R,15-tetramethyl-2E-hexadecen-1-ol",
+    "2-Hexadecen-1-ol, 3,7,11,15-tetramethyl-, (7R,11R)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105282786",
+   "nombre": "Kaurane-16alpha,17,19-triol",
+   "nombre_en": "Kaurane-16alpha,17,19-triol",
+   "formula": "C20H34O3",
+   "cid": 101625119,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105282786",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101625119",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  }
+ ],
+ "terminos_alternativos": [
+  "Helianthus esculentus",
+  "Polymnia edulis",
+  "Polymnia sonchifolia",
+  "Silphium edule"
+ ],
+ "papers": {
+  "total": 144,
+  "consulta": "(\"Smallanthus sonchifolius\"[tiab] OR \"Smallanthus sonchifolius\"[mh] OR \"Helianthus esculentus\"[tiab] OR \"Polymnia edulis\"[tiab] OR \"Polymnia sonchifolia\"[tiab] OR \"Silphium edule\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [
+   {
+    "pmid": "40616434",
+    "titulo": "New sesquiterpene derivatives from stems and leaves of Smallanthus sonchifolius.",
+    "autores": [
+     "Huong PTM",
+     "Anh DH",
+     "Vien LT",
+     "Hanh TTH",
+     "Cuong NT",
+     "Cuong NX",
+     "Nam NH"
+    ],
+    "revista": "Natural product research",
+    "revista_abrev": "Nat Prod Res",
+    "volumen": "40",
+    "numero": "15",
+    "paginas": "4526-4532",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Sesquiterpenes",
+     "Asteraceae",
+     "Plant Leaves",
+     "Plant Stems",
+     "Molecular Structure",
+     "Glycoside Hydrolase Inhibitors",
+     "Glycosides"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "From the MeOH residue of Smallanthus sonchifolius stems and leaves, three new sesquiterpene derivatives, namely smallantholides A - C (1 - 3), and two know phenyl propanoid glycosides (4 and 5), were isolated using various chromatographic techniques. The structural elucidation was confirmed by spectroscopic methods including 1D, 2D NMR, CD and HR-TOF-MS. Moreover, the in vitro α-glucosidase inhibitory activity of 1 - 5 was also evaluated.",
+    "doi": "10.1080/14786419.2025.2528154",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40616434/",
+    "url_doi": "https://doi.org/10.1080/14786419.2025.2528154",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "42511298",
+    "titulo": "Sensory Profile and Preliminary Acceptability of Fructose Syrup Produced from Yacon Extract (Smallanthus sonchifolius) via Enzymatic Hydrolysis.",
+    "autores": [
+     "Castillo A",
+     "Domínguez J",
+     "Córdova-Chang A",
+     "Rodríguez-Yparraguirre AJ"
+    ],
+    "revista": "Foods (Basel, Switzerland)",
+    "revista_abrev": "Foods",
+    "volumen": "15",
+    "numero": "14",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "This study reports the psychometric-multivariate characterization of the sensory space of a Smallanthus sonchifolius fructose syrup obtained via enzymatic hydrolysis, addressing the need for robust evaluation of novel functional sweeteners. A 12-member selected analytical panel (selected from 38 candidates; 31.6% retention) evaluated the matrix using a 16-item, four-dimensional psychometric instrument. Content validity was pre-established by expert consensus (global Aiken's V = 0.824, 95% CI [0.798, 0.852]), and panel reliability was confirmed through Friedman's test across three replicates (p > 0.05 for D2, D3, D4). Results from Principal Component Analysis (PCA) explained 90.17% of the total variance, identifying two primary axes: somatic-emotional integration (PC1: 64.15%) and contextual-cognitive differentiation (PC2: 26.02%). Hierarchical Cluster Analysis (HCA) segmented three distinct perceptual archetypes within the panel (k = 3), with the \"Temporally Driven\" segment (C3) emerging as the dominant profile (50%). The findings demonstrate that yacon syrup perception is characterized by statistical score homogeneity across oral body-mapping and experiential familiarity dimensions. This psychometric approach provides a high-fidelity map of the sensory experience, offering a reproducible baseline for the quality control and standardization of functional yacon-derived products.",
+    "doi": "10.3390/foods15142553",
+    "pmcid": "PMC13408084",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42511298/",
+    "url_doi": "https://doi.org/10.3390/foods15142553",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13408084/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "40666806",
+    "titulo": "Antifungal and biodegradable nanoencapsulation of Smallanthus Sonchifolius essential oil for improved stability and sustained release.",
+    "autores": [
+     "Wang J",
+     "Wang F",
+     "Zhang Y",
+     "Li X"
+    ],
+    "revista": "Frontiers in microbiology",
+    "revista_abrev": "Front Microbiol",
+    "volumen": "16",
+    "numero": "",
+    "paginas": "1626646",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "INTRODUCTION: Phytopathogenic fungi pose a serious threat to global crop productivity, necessitating sustainable alternatives to chemical fungicides.\nMETHODS: This study developed poly-ε-caprolactone (PCL) nanospheres encapsulating essential oil extracted from Smallanthus sonchifolius tubers (SsEO) to enhance antifungal stability and efficacy.\nRESULTS: The nanospheres exhibited a high encapsulation efficiency of 98%, significantly improved the photostability of SsEO by protecting it from UV-induced degradation, and provided a sustained-release profile that extended its functional longevity. In vitro assays showed that the nanoencapsulated SsEO inhibited Sclerotinia sclerotiorum and Valsa mali by 93.6% and 56.9%, respectively, while in vivo inhibition rates reached 94.45% and 92.5%.\nCONCLUSION: These findings demonstrate that biodegradable, photoprotective PCL nanospheres offer a promising eco-friendly strategy for plant pathogen management, reducing reliance on chemical fungicides, and minimizing environmental impact.environmental impact.",
+    "doi": "10.3389/fmicb.2025.1626646",
+    "pmcid": "PMC12261442",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40666806/",
+    "url_doi": "https://doi.org/10.3389/fmicb.2025.1626646",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261442/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "38794228",
+    "titulo": "Effects of Smallanthus sonchifolius Flour on Metabolic Parameters: A Systematic Review.",
+    "autores": [
+     "Silva IFD",
+     "Bragante WR",
+     "Junior RCM",
+     "Laurindo LF",
+     "Guiguer EL",
+     "Araújo AC",
+     "Fiorini AMR",
+     "Nicolau CCT",
+     "Oshiiwa M",
+     "Lima EP",
+     "Barbalho SM",
+     "Silva LR"
+    ],
+    "revista": "Pharmaceuticals (Basel, Switzerland)",
+    "revista_abrev": "Pharmaceuticals (Basel)",
+    "volumen": "17",
+    "numero": "5",
+    "paginas": "",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "Smallanthus sonchifolius, popularly known as yacon, is a member of the Asteraceae family. Due to its medicinal and edible value, yacon is consumed by different populations. Yacon is unique due to its high fructo-oligosaccharide and inulin content, as well as flavonoids, sesquiterpene lactones, and phenolic acids. Roots can be used to produce flour, which is less perishable and can be applied in various industrial products. This systematic review focuses on the effects of yacon flour on metabolic parameters. PubMed, Cochrane, Embase, Science Direct, Scopus, Web of Science, and Google Scholar databases were consulted, and PRISMA guidelines were followed in the selection of the studies. In total, 526 articles were found in the databases, and of these, only 28 full texts were eligible for inclusion. After applying the inclusion and exclusion criteria, seven studies were finally included. The results showed that the use of yacon flour can reduce glycemia, HbA1c, advanced glycation ends, plasma lipids, body fat mass, body weight, and waist circumference and improve intestinal microbiota and the antioxidant status. Further exploration of the effects of yacon flour is warranted, and additional clinical trials are necessary to determine the optimal daily consumption levels required to assist in improving metabolic parameters.",
+    "doi": "10.3390/ph17050658",
+    "pmcid": "PMC11125133",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38794228/",
+    "url_doi": "https://doi.org/10.3390/ph17050658",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11125133/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "36469689",
+    "titulo": "Chemical profile and toxicogenetic safety assessment of Smallanthus sonchifolius (yacon) organic extracts.",
+    "autores": [
+     "Moreira Szokalo RA",
+     "Ulloa J",
+     "Tulino MS",
+     "Redko F",
+     "Flor S",
+     "Muschietti L",
+     "Carballo MA"
+    ],
+    "revista": "Natural product research",
+    "revista_abrev": "Nat Prod Res",
+    "volumen": "37",
+    "numero": "22",
+    "paginas": "3868-3872",
+    "anio": 2023,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "The interest in Smallanthus sonchifolius (yacon) has strongly resurfaced due to its multiple beneficial effects on human health. This study aimed at determining the toxicity and the chemical profile of an ethanol extract (EE) and a crude lactone mixture (CLM) of yacon leaves. Cytotoxicity and genotoxicity tests were performed by the MTT assay and the alkaline version of the comet assay respectively. The phytochemical analysis, performed by chromatographic and spectroscopy techniques, revealed the presence of nine sesquiterpene lactones (STLs) and two acyclic diterpene acids. In all cases, cell viability was inversely proportional to the extract concentration employed. The effects obtained with the highest dose of EE were significantly different from those obtained with the negative and solvent controls. Conversely, no significant differences were observed between the lowest doses of EE and controls. As for CLM, all tested doses showed statistically significant increases, as compared to negative and solvent controls.",
+    "doi": "10.1080/14786419.2022.2153361",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36469689/",
+    "url_doi": "https://doi.org/10.1080/14786419.2022.2153361",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "37740322",
+    "titulo": "Functional effects of yacon (Smallanthus sonchifolius) and kefir on systemic inflammation, antioxidant activity, and intestinal microbiome in rats with induced colorectal cancer.",
+    "autores": [
+     "Zanardi KR",
+     "Grancieri M",
+     "Silva CW",
+     "Trivillin LO",
+     "Viana ML",
+     "Costa AGV",
+     "Costa NMB"
+    ],
+    "revista": "Food & function",
+    "revista_abrev": "Food Funct",
+    "volumen": "14",
+    "numero": "19",
+    "paginas": "9000-9017",
+    "anio": 2023,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Animals",
+     "Rats",
+     "Antioxidants",
+     "Asteraceae",
+     "Carcinogenesis",
+     "Carcinogens",
+     "Colorectal Neoplasms",
+     "Gastrointestinal Microbiome",
+     "Inflammation",
+     "Kefir",
+     "Rats, Wistar",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "Colorectal cancer (CRC) is one of the most common cancers with high morbidity and mortality. The modulation of intestinal health through the administration of pro- and prebiotics may be a viable alternative to reduce the risk of CRC. This study aimed to evaluate the functional effects of yacon and kefir, isolated or associated, in rats with colorectal cancer. Adult Wistar rats were divided into five groups (n = 8): HC (healthy control AIN-93M diet), CC (CCR + AIN-93M diet), Y (CCR + AIN-93 M + yacon diet), K (CCR + AIN-93-M + kefir diet) and YK (CCR + AIN-93 M + yacon + kefir diet). Colorectal carcinogenesis was induced in groups CC, Y, K, and YK with 1,2-dimethylhydrazine (55 mg kg-1, subcutaneously) for 5 weeks. From the 6th week onwards, the experimental groups were fed the respective diets. In the 15th week, urine was collected for analysis of intestinal permeability and then the animals were euthanized. Yacon increased acetate levels, reduced pH and carcinogenic neoplastic lesions, and increased the abundance of bacteria related to the fermentation of non-digestible carbohydrates, such as the genera Dorea, Collinsela, and Bifidobacteria. On the other hand, kefir increased macroscopic neoplastic lesions and increased the abundance of Firmicutes and Clostridium. The association of yacon + kefir increased the number of carcinogenic lesions, despite a reduction in pH and beneficial bacteria prevalence. Thus, it is concluded that yacon, unlikely kefir, is a promising alternative to mitigate the manifestations of induced carcinogenesis in rats.",
+    "doi": "10.1039/d3fo02599c",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37740322/",
+    "url_doi": "https://doi.org/10.1039/d3fo02599c",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34668149",
+    "titulo": "Investigation of Yacon Leaves (Smallanthus sonchifolius) for α-Glucosidase Inhibitors Using Metabolomics and In Silico Approach.",
+    "autores": [
+     "Aziz Z",
+     "Yuliana ND",
+     "Simanjuntak P",
+     "Rafi M",
+     "Mulatsari E",
+     "Abdillah S"
+    ],
+    "revista": "Plant foods for human nutrition (Dordrecht, Netherlands)",
+    "revista_abrev": "Plant Foods Hum Nutr",
+    "volumen": "76",
+    "numero": "4",
+    "paginas": "487-493",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Asteraceae",
+     "Chromatography, Liquid",
+     "Glycoside Hydrolase Inhibitors",
+     "Metabolomics",
+     "Plant Extracts",
+     "Plant Leaves",
+     "Tandem Mass Spectrometry"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Yacon (Smallanthus sonchifolius (Poepp.) H. Robinson) leaves is traditionally consumed as herbal tea in many countries including Indonesia. This plant's antidiabetic properties have been extensively researched, but studies on the responsible active compound identification are scarce. Information on the active compounds is critical for the consistency of Yacon herbal tea quality. The aim of this study was to identify α-glucosidase inhibitors in Indonesian Yacon leaves grown in two different locations using FTIR- and LC-MS/MS-based metabolomics in combination with in silico technique. Yacon leaves ethanol (50 and 95%) and water extracts were tested for α-glucosidase inhibitory activity, with the 95% ethanol extract being the most active. Geographical origins were found to have no major impact on the activity. In parallel, chemical profile of Yacon leaves extract was determined using FTIR and LC-MS/MS. Orthogonal Projection to Latent Structure (OPLS) was used to analyze both sets of data. OPLS analysis of FTIR data showed that compounds associated to α-glucosidase inhibitor activity included those with functional groups -OH, stretched CH, carbonyl, and alkene. It was consistent with the result of OPLS analysis of LC-MS/MS data, which revealed that based on their VIP and Y-related coefficient value, nystose, 1-kestose, luteolin-3'-7-di-O-glucoside, and 1,3-O-dicaffeoilquinic acid isomers, strongly linked to Yacon's α-glucosidase inhibitor activity. In silico study supported these findings, revealing that the four compounds were potent α-glucosidase inhibitors with docking score in the range of - 100.216 to - 115.657 kcal/mol, which are similar to acarbose (- 115.774 kcal/mol) as a reference drug.",
+    "doi": "10.1007/s11130-021-00926-3",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34668149/",
+    "url_doi": "https://doi.org/10.1007/s11130-021-00926-3",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "31443460",
+    "titulo": "Anticancer Activity of Smallanthus sonchifolius Methanol Extract against Human Hepatocellular Carcinoma Cells.",
+    "autores": [
+     "Myint PP",
+     "Dao TTP",
+     "Kim YS"
+    ],
+    "revista": "Molecules (Basel, Switzerland)",
+    "revista_abrev": "Molecules",
+    "volumen": "24",
+    "numero": "17",
+    "paginas": "",
+    "anio": 2019,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Antineoplastic Agents, Phytogenic",
+     "Antioxidants",
+     "Apoptosis",
+     "Asteraceae",
+     "Carcinoma, Hepatocellular",
+     "Cell Cycle Checkpoints",
+     "Cell Line, Tumor",
+     "Cell Survival",
+     "Chromatography",
+     "Humans",
+     "Liquid-Liquid Extraction",
+     "Liver Neoplasms",
+     "Methanol",
+     "Plant Extracts",
+     "Plant Leaves",
+     "Wound Healing"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Background: This research aimed to investigate the cytotoxicity of methanol extract of Smallanthus sonchifolius leaf (YLE) against a human hepatocellular carcinoma cell line (HepG2). This plant is currently used as a traditional herbal remedy in the treatment of liver diseases in some rural parts of Myanmar. Methods: The cytotoxic activity of the plant extract against the cancerous cell line was assessed using an MTT assay. YLE demonstrated a significant effect (IC50 = 58.2 ± 1.9 μg/mL) on anti-cancer activity, which was further investigated using various assays including an in vitro cell migration assay, a colony formation assay, cell cycle analysis, western blot analysis, and a ROS assay. The significance of the phytochemical constituents of YLE could be identified using LC/Q-TOF-MS techniques. Results: We putatively identified the active components in YLE, which were possibly melampolide-type sesquiterpenoids. YLE showed an inhibitory effect on HepG2 cell proliferation and cell migration. YLE also induced cell cycle arrest and necrosis in a dose-dependent manner. Additionally, YLE significantly suppressed ROS formation in HepG2 cells. Conclusions: These findings suggest that YLE is sufficient for application as a promising anti-liver drug in herbal medicine.",
+    "doi": "10.3390/molecules24173054",
+    "pmcid": "PMC6749242",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/31443460/",
+    "url_doi": "https://doi.org/10.3390/molecules24173054",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6749242/",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Smallanthus+sonchifolius%22%5Btiab%5D+OR+%22Smallanthus+sonchifolius%22%5Bmh%5D+OR+%22Helianthus+esculentus%22%5Btiab%5D+OR+%22Polymnia+edulis%22%5Btiab%5D+OR+%22Polymnia+sonchifolia%22%5Btiab%5D+OR+%22Silphium+edule%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "papers_recientes": 77,
+ "corpus_total": 162,
+ "papers_por_anio": {
+  "1993": 1,
+  "1999": 1,
+  "2003": 6,
+  "2004": 1,
+  "2005": 4,
+  "2006": 1,
+  "2007": 5,
+  "2008": 4,
+  "2009": 2,
+  "2010": 9,
+  "2011": 4,
+  "2012": 8,
+  "2013": 11,
+  "2014": 2,
+  "2015": 11,
+  "2016": 4,
+  "2017": 12,
+  "2018": 10,
+  "2019": 7,
+  "2020": 12,
+  "2021": 7,
+  "2022": 4,
+  "2023": 9,
+  "2024": 5,
+  "2025": 9,
+  "2026": 13
+ },
+ "ia_modelo_real": "gemini-3.6-flash",
+ "ia_avisos": [],
+ "sin_evidencia": false,
+ "principio": {
+  "nombre": "enhidrina",
+  "nombre_ingles": "enhydrin",
+  "motivo": "Es la lactona sesquiterpénica más citada en la literatura científica para esta especie (confirmada en 18 publicaciones), constituyendo un marcador fitoquímico característico de sus hojas.",
+  "pmids": [
+   "28161878",
+   "40437877",
+   "26125943",
+   "18239309",
+   "29132413",
+   "26576855",
+   "14586103",
+   "36838901",
+   "23840260",
+   "32640580"
+  ],
+  "cid": 146014731,
+  "en_lotus": true,
+  "verificacion": "Confirmado en papers",
+  "pubchem": {
+   "cid": 146014731,
+   "nombre": "methyl (1S,2R,4R,7E,9R,10R,11S)-9-acetyloxy-10-[(2S,3S)-2,3-dimethyloxirane-2-carbonyl]oxy-4-methyl-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "formula": "C23H28O10",
+   "peso_molecular": 464.5,
+   "masa_exacta": 464.16824709,
+   "xlogp": 1.4,
+   "tpsa": 130.0,
+   "donadores_h": 0,
+   "aceptores_h": 10,
+   "enlaces_rotables": 7,
+   "iupac": "methyl (1S,2R,4R,7E,9R,10R,11S)-9-acetyloxy-10-[(2S,3S)-2,3-dimethyloxirane-2-carbonyl]oxy-4-methyl-12-methylidene-13-oxo-3,14-dioxatricyclo[9.3.0.02,4]tetradec-7-ene-8-carboxylate",
+   "smiles": "C[C@H]1[C@@](O1)(C)C(=O)O[C@@H]2[C@H]3[C@@H]([C@@H]4[C@](O4)(CC/C=C(\\[C@H]2OC(=O)C)/C(=O)OC)C)OC(=O)C3=C",
+   "smiles_conectividad": "CC1C(O1)(C)C(=O)OC2C3C(C4C(O4)(CCC=C(C2OC(=O)C)C(=O)OC)C)OC(=O)C3=C",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/146014731",
+   "imagen_2d": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/146014731/PNG?image_size=500x500",
+   "lipinski": {
+    "cumple": true,
+    "violaciones": 0,
+    "detalle": [
+     {
+      "regla": "Peso molecular ≤ 500 g/mol",
+      "valor": 464.5,
+      "cumple": true
+     },
+     {
+      "regla": "XLogP ≤ 5",
+      "valor": 1.4,
+      "cumple": true
+     },
+     {
+      "regla": "Donadores de H ≤ 5",
+      "valor": 0,
+      "cumple": true
+     },
+     {
+      "regla": "Aceptores de H ≤ 10",
+      "valor": 10,
+      "cumple": true
+     }
+    ]
+   }
+  },
+  "sdf_3d": "146014731\n  -OEChem-12102619043D\n\n 61 64  0     1  0  0  0  0  0999 V2000\n    0.6389    2.6930   -2.8548 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.5124    2.8299   -0.5143 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.3027   -0.2959   -0.1785 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.2051   -2.3775    0.0326 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.8696   -2.1948    0.2156 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.0310    3.2588    1.1574 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.6978   -2.1779    1.1063 O   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8390    0.5120    2.6182 O   0  0  0  0  0  0  0  0  0  0  0  0\n    2.5947   -1.7863    2.4875 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.9489   -2.6991   -1.7667 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4160    1.5098   -2.6149 C   0  0  2  0  0  0  0  0  0  0  0  0\n    0.0822    1.7562   -1.9164 C   0  0  1  0  0  0  0  0  0  0  0  0\n   -0.1377    2.3835   -0.5775 C   0  0  2  0  0  0  0  0  0  0  0  0\n    0.0870    1.5205    0.6648 C   0  0  2  0  0  0  0  0  0  0  0  0\n    2.7402    1.7916   -1.9460 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.1243   -0.0121    0.5803 C   0  0  2  0  0  0  0  0  0  0  0  0\n    1.4343    0.6191   -3.8283 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9351    2.1374    1.5708 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.5003    0.5237   -1.5303 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0655   -0.7954   -0.0235 C   0  0  1  0  0  0  0  0  0  0  0  0\n   -1.9668    2.8142    0.7683 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.1912   -1.6216   -0.6440 C   0  0  1  0  0  0  0  0  0  0  0  0\n    2.3960   -0.4125    0.5661 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.4187    0.1843   -0.0687 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.5015   -1.0014   -0.2197 C   0  0  2  0  0  0  0  0  0  0  0  0\n   -1.9868   -1.4107    0.1992 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9522    2.1540    2.9060 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.0013   -2.0135   -2.0704 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.6571   -0.1701    1.0042 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.6180   -0.6725    1.9993 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.3650   -3.0233   -0.7425 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.1151   -4.4485   -0.4074 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.0735    0.4249    4.0275 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.7662    1.1685   -2.2477 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.4721    3.2948   -0.4957 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0807    1.7429    1.0645 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.6242    2.4705   -1.0935 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.3573    2.3324   -2.6758 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2665   -0.3745    1.6094 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.5347    0.7516   -4.4401 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4757   -0.4344   -3.5375 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.2998    0.8412   -4.4608 H   0  0  0  0  0  0  0  0  0  0  0  0\n    4.5650    0.6928   -1.7435 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.2321   -0.3490   -2.1317 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0444   -0.6298   -1.1020 H   0  0  0  0  0  0  0  0  0  0  0  0\n    4.3231    0.4223    0.4909 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.2397   -0.7688   -0.9762 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.1686    1.6638    3.4743 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.7390    2.6511    3.4628 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.9516   -2.2455   -2.5632 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.3616   -2.8993   -2.1420 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5236   -1.2015   -2.6281 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.9924   -0.4804    1.8162 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.6860   -0.2366    1.3717 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.4496    0.8778    0.7713 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0391   -4.6306   -0.3455 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.5315   -5.0914   -1.1883 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.5998   -4.6967    0.5402 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.2368    1.4369    4.4076 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.2006   -0.0023    4.5305 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.9672   -0.1741    4.2269 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1 11  1  0  0  0  0\n  1 12  1  0  0  0  0\n  2 13  1  0  0  0  0\n  2 21  1  0  0  0  0\n  3 16  1  0  0  0  0\n  3 26  1  0  0  0  0\n  4 22  1  0  0  0  0\n  4 25  1  0  0  0  0\n  5 20  1  0  0  0  0\n  5 31  1  0  0  0  0\n  6 21  2  0  0  0  0\n  7 26  2  0  0  0  0\n  8 30  1  0  0  0  0\n  8 33  1  0  0  0  0\n  9 30  2  0  0  0  0\n 10 31  2  0  0  0  0\n 11 12  1  0  0  0  0\n 11 15  1  0  0  0  0\n 11 17  1  0  0  0  0\n 12 13  1  0  0  0  0\n 12 34  1  0  0  0  0\n 13 14  1  0  0  0  0\n 13 35  1  0  0  0  0\n 14 16  1  0  0  0  0\n 14 18  1  0  0  0  0\n 14 36  1  0  0  0  0\n 15 19  1  0  0  0  0\n 15 37  1  0  0  0  0\n 15 38  1  0  0  0  0\n 16 20  1  0  0  0  0\n 16 39  1  0  0  0  0\n 17 40  1  0  0  0  0\n 17 41  1  0  0  0  0\n 17 42  1  0  0  0  0\n 18 21  1  0  0  0  0\n 18 27  2  0  0  0  0\n 19 24  1  0  0  0  0\n 19 43  1  0  0  0  0\n 19 44  1  0  0  0  0\n 20 23  1  0  0  0  0\n 20 45  1  0  0  0  0\n 22 25  1  0  0  0  0\n 22 26  1  0  0  0  0\n 22 28  1  0  0  0  0\n 23 24  2  0  0  0  0\n 23 30  1  0  0  0  0\n 24 46  1  0  0  0  0\n 25 29  1  0  0  0  0\n 25 47  1  0  0  0  0\n 27 48  1  0  0  0  0\n 27 49  1  0  0  0  0\n 28 50  1  0  0  0  0\n 28 51  1  0  0  0  0\n 28 52  1  0  0  0  0\n 29 53  1  0  0  0  0\n 29 54  1  0  0  0  0\n 29 55  1  0  0  0  0\n 31 32  1  0  0  0  0\n 32 56  1  0  0  0  0\n 32 57  1  0  0  0  0\n 32 58  1  0  0  0  0\n 33 59  1  0  0  0  0\n 33 60  1  0  0  0  0\n 33 61  1  0  0  0  0\nM  END\n> <PUBCHEM_COMPOUND_CID>\n146014731\n\n> <PUBCHEM_CONFORMER_RMSD>\n1\n\n> <PUBCHEM_CONFORMER_DIVERSEORDER>\n1\n6\n13\n12\n5\n16\n10\n11\n8\n3\n9\n17\n2\n15\n14\n4\n7\n\n> <PUBCHEM_MMFF94_PARTIAL_CHARGES>\n38\n1 -0.3\n10 -0.57\n11 -0.04\n12 -0.05\n13 0.38\n14 0.14\n15 0.09\n16 0.28\n17 0.09\n18 -0.12\n19 0.14\n2 -0.43\n20 0.42\n21 0.71\n22 0.05\n23 -0.12\n24 -0.29\n25 -0.05\n26 0.72\n27 -0.3\n28 0.09\n29 0.09\n3 -0.43\n30 0.71\n31 0.66\n32 0.06\n33 0.28\n34 0.1\n4 -0.3\n46 0.15\n47 0.1\n48 0.15\n49 0.15\n5 -0.43\n6 -0.57\n7 -0.57\n8 -0.43\n9 -0.57\n\n> <PUBCHEM_EFFECTIVE_ROTOR_COUNT>\n8.8\n\n> <PUBCHEM_PHARMACOPHORE_FEATURES>\n7\n1 1 acceptor\n1 10 acceptor\n1 4 acceptor\n1 6 acceptor\n1 7 acceptor\n1 9 acceptor\n5 2 13 14 18 21 rings\n\n> <PUBCHEM_HEAVY_ATOM_COUNT>\n33\n\n> <PUBCHEM_ATOM_DEF_STEREO_COUNT>\n8\n\n> <PUBCHEM_ATOM_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_DEF_STEREO_COUNT>\n1\n\n> <PUBCHEM_BOND_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ISOTOPIC_ATOM_COUNT>\n0\n\n> <PUBCHEM_COMPONENT_COUNT>\n1\n\n> <PUBCHEM_CACTVS_TAUTO_COUNT>\n-1\n\n> <PUBCHEM_CONFORMER_ID>\n08B4020B00000001\n\n> <PUBCHEM_MMFF94_ENERGY>\n77.6873\n\n> <PUBCHEM_FEATURE_SELFOVERLAP>\n35.532\n\n> <PUBCHEM_SHAPE_FINGERPRINT>\n11244481 83 16629977516133433110\n11421498 54 18194147276545793363\n11578080 2 17488487215950404208\n12035759 4 18190202211381960181\n12156800 1 18271812302101473472\n12553582 1 18341327898813681379\n12788726 201 17982767286665560741\n133893 2 17386022679517716476\n13583140 156 17416668164490846768\n15219462 58 17773018774904084432\n15297060 5 18270700730231573288\n23419403 2 17400299885122713056\n23559900 14 18200871760548579816\n238 59 16299239075601573524\n35225 105 18129378207180304333\n394222 165 17606126327306593336\n513532 50 17132121225981699509\n57527452 28 18117552045348985914\n81228 2 18118116979366580403\n\n> <PUBCHEM_SHAPE_MULTIPOLES>\n620.43\n6.26\n4.29\n3.58\n5.36\n1.72\n0.09\n1.85\n1.18\n1.41\n-0.17\n-3.95\n-1.79\n-1.33\n\n> <PUBCHEM_SHAPE_SELFOVERLAP>\n1310.055\n\n> <PUBCHEM_SHAPE_VOLUME>\n348.5\n\n> <PUBCHEM_COORDINATE_TYPE>\n2\n5\n10\n\n$$$$\n"
+ },
+ "resumenes_es": {
+  "40616434": "El estudio aisló tres nuevos derivados sesquiterpénicos (smallantholides A-C) y dos glucósidos fenilpropanoides a partir de tallos y hojas de *Smallanthus sonchifolius*. La estructura celular de los compuestos aislados fue confirmada mediante técnicas de RMN, CD y HR-TOF-MS. Las moléculas obtenidas mostraron capacidad inhibidora in vitro de la enzima α-glucosidasa.",
+  "42511298": "Se evaluó el perfil sensorial y la aceptabilidad de un jarabe de fructosa obtenido de extracto de *Smallanthus sonchifolius* mediante hidrólisis enzimática. Mediante un panel entrenado de 12 evaluadores y análisis multivariado (PCA y HCA), se determinó que la percepción organoléptica del producto es homogénea y reproducible para aplicaciones funcionales.",
+  "40666806": "Investigadores desarrollaron nanoesferas biodegradables de poli-ε-caprolactona para encapsular el aceite esencial del tubérculo de *Smallanthus sonchifolius*. Las nanoesferas lograron una eficiencia de encapsulamiento del 98%, protegiendo el aceite de la degradación UV y demostrando una alta inhibición in vivo contra *Sclerotinia sclerotiorum* y *Valsa mali*.",
+  "38794228": "Una revisión sistemática analizó 7 estudios clínicos y experimentales sobre el consumo de harina de *Smallanthus sonchifolius*. Se concluyó que el uso de la harina contribuye a disminuir la glucemia, la HbA1c, los lípidos en plasma, el peso corporal y la circunferencia de la cintura, promoviendo mejoras en la microbiota intestinal.",
+  "36469689": "Este estudio evaluó la toxicidad y composición fitoquímica de un extracto etanólico y una mezcla de lactonas crudas de hojas de *Smallanthus sonchifolius*. Mediante los ensayos MTT y de cometa, se halló que las dosis elevadas del extracto etanólico y la mezcla de lactonas mostraron citotoxicidad y alteraron la viabilidad celular de forma proporcional a la concentración empleada.",
+  "37740322": "Se evaluó el efecto de *Smallanthus sonchifolius* y kéfir en ratas *Wistar* con cáncer colorrectal inducido por 1,2-dimetilhidrazina. La dieta suplementada con yacón redujo las lesiones neoplásicas cancerígenas y el pH intestinal, aumentando los niveles de acetato y estimulando la presencia de *Bifidobacteria*, a diferencia de la combinación con kéfir.",
+  "34668149": "Mediante análisis metabolómico por FTIR y LC-MS/MS acoplado a técnicas in silico, se identificaron inhibidores de α-glucosidasa en hojas de *Smallanthus sonchifolius*. Los resultados confirmaron que los extractos etanólicos concentrados al 95% presentaron la mayor actividad, destacando metabolitos como nistosa, 1-kestosa y derivados del ácido cafeoilquínico.",
+  "31443460": "Se evaluó la actividad citotóxica in vitro de un extracto metanólico de hojas de *Smallanthus sonchifolius* sobre células de carcinoma hepatocelular humano (HepG2). El extracto inhibió la proliferación y migración de células cancerosas, indujo arresto en el ciclo celular, necrosis y suprimió la formación de especies reactivas de oxígeno."
+ },
+ "kpi": {
+  "papers": 144,
+  "mejor_nivel": "Alta",
+  "compuestos": 52,
+  "compuestos_confirmados": 10,
+  "registros_peru": 77,
+  "altitud": "26–3 800 m"
+ },
+ "enlaces_extra": {
+  "google_academico": "https://scholar.google.com/scholar?q=%22Smallanthus+sonchifolius%22",
+  "scielo": "https://search.scielo.org/?q=Smallanthus+sonchifolius&lang=es",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Smallanthus+sonchifolius%22%5Btiab%5D+OR+%22Smallanthus+sonchifolius%22%5Bmh%5D+OR+%22Helianthus+esculentus%22%5Btiab%5D+OR+%22Polymnia+edulis%22%5Btiab%5D+OR+%22Polymnia+sonchifolia%22%5Btiab%5D+OR+%22Silphium+edule%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "en_cache": true
+}

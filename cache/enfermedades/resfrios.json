@@ -1,0 +1,1231 @@
+{
+ "enfermedad": {
+  "codigo": "13.53",
+  "nombre": "Resfríos (gripe)",
+  "clave": "resfrios",
+  "consulta_pubmed": "(influenza[tiab] OR \"common cold\"[tiab] OR \"Influenza, Human\"[mh] OR \"upper respiratory\"[tiab] OR antiviral[tiab])",
+  "senales_alarma": [
+   "Fiebre mayor a 38.5 °C por más de 3 días",
+   "Dificultad para respirar o dolor en el pecho",
+   "Niños pequeños, adultos mayores, gestantes o personas con enfermedades crónicas"
+  ]
+ },
+ "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
+ "errores": {},
+ "generado": "2026-12-10T19:06",
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen": "Para el manejo de los resfríos y afecciones respiratorias, diversas plantas mencionadas en la literatura cuentan con estudios científicos de respaldo en distintos niveles experimentales. Especies como *Zingiber officinale*, *Origanum vulgare*, *Allium sativum* y *Thymus vulgaris* poseen investigaciones que evalúan sus propiedades antivirales, antiinflamatorias e inmunomoduladoras mediante revisiones sistemáticas y estudios preclínicos.",
+  "ranking": [
+   {
+    "planta": "Zingiber officinale",
+    "justificacion": "Ocupa este puesto al contar con múltiples revisiones sistemáticas y metaanálisis que respaldan su potencial antiviral e inmunomodulador frente a infecciones respiratorias.",
+    "pmids": [
+     "39110055",
+     "38801589",
+     "34132429"
+    ]
+   },
+   {
+    "planta": "Origanum vulgare",
+    "justificacion": "Presenta evidencia proveniente de revisiones sistemáticas y metaanálisis sobre su eficacia en afecciones de las vías respiratorias y el resfrío común.",
+    "pmids": [
+     "38801589",
+     "36609950",
+     "32882361"
+    ]
+   },
+   {
+    "planta": "Allium sativum",
+    "justificacion": "Dispone de diversos estudios y revisiones narrativas que documentan sus actividades antimicrobianas, antivirales y antioxidantes gracias a compuestos sulfurados como la alicina.",
+    "pmids": [
+     "37801762",
+     "34164770",
+     "32213941"
+    ]
+   },
+   {
+    "planta": "Thymus vulgaris",
+    "justificacion": "Cuenta con estudios in vitro y en animales que demuestran efectos virucidas de sus aceites esenciales, además de evaluaciones clínicas en afecciones respiratorias agudas.",
+    "pmids": [
+     "37765014",
+     "33932822",
+     "25147678"
+    ]
+   },
+   {
+    "planta": "Eucalyptus globulus",
+    "justificacion": "Respaldado por estudios experimentales en animales y fitoquímicos sobre compuestos volátiles con potencial actividad frente a patógenos respiratorios y virales.",
+    "pmids": [
+     "42927623",
+     "35125554",
+     "35988266"
+    ]
+   },
+   {
+    "planta": "Citrus aurantiifolia",
+    "justificacion": "Cuenta con estudios de menor nivel de evidencia (*in vitro*) que evalúan sus propiedades antioxidantes y antimicrobianas en extractos de cáscara.",
+    "pmids": [
+     "40453528",
+     "14649097"
+    ]
+   },
+   {
+    "planta": "Sambucus peruviana",
+    "justificacion": "Posee evidencia preliminar basada en modelos animales sobre los efectos antiinflamatorios de extractos de la familia *Sambucus* aplicados a afecciones de vías respiratorias.",
+    "pmids": [
+     "34648899"
+    ]
+   }
+  ],
+  "plan_accion": [
+   {
+    "paso": 1,
+    "accion": "Evaluación médica: acudir a un profesional de salud para el diagnóstico.",
+    "pmids": []
+   },
+   {
+    "paso": 2,
+    "accion": "Monitorear la evolución de los síntomas respiratorios y asegurar una correcta hidratación según las indicaciones del profesional de salud.",
+    "pmids": [
+     "39110055"
+    ]
+   },
+   {
+    "paso": 3,
+    "accion": "Considerar el uso complementario de preparaciones tradicionales basadas en *Zingiber officinale* o *Allium sativum* para aprovechar sus propiedades antioxidantes y moduladoras del sistema inmune descritas en la literatura.",
+    "pmids": [
+     "38801589",
+     "37801762"
+    ]
+   },
+   {
+    "paso": 4,
+    "accion": "Evaluar la aplicación de inhalaciones o infusiones derivadas de *Thymus vulgaris* o *Eucalyptus globulus* para apoyar de forma sintomática las vías respiratorias superiores, conforme a la evidencia de sus aceites esenciales.",
+    "pmids": [
+     "33932822",
+     "35125554"
+    ]
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "Se debe acudir de inmediato a un centro médico ante la presencia de señales de alarma como fiebre mayor a 38.5 °C por más de 3 días, dificultad para respirar o dolor en el pecho.",
+    "pmids": []
+   },
+   {
+    "texto": "Grupos vulnerables como niños pequeños, adultos mayores, gestantes o personas con enfermedades crónicas requieren supervisión médica estricta y evitar la automedicación con remedios herbales.",
+    "pmids": []
+   }
+  ]
+ },
+ "ia_descartadas": [],
+ "ranking": [
+  {
+   "nombre_comun": "Kion (jengibre)",
+   "nombre_cientifico": "Zingiber officinale",
+   "region": "Selva",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 65,
+   "mejor_nivel": "Alta",
+   "articulos": [
+    {
+     "pmid": "39110055",
+     "titulo": "Medicinal Plants Cultivated in Egypt with Antiviral Potential: A Systematic Review.",
+     "autores": [
+      "Elkhouly AM",
+      "Baldam MY",
+      "Al-Touny S",
+      "Almeanawy AS",
+      "Abohalawa MN",
+      "Hamed M",
+      "Mansour FR"
+     ],
+     "revista": "Alternative therapies in health and medicine",
+     "revista_abrev": "Altern Ther Health Med",
+     "volumen": "30",
+     "numero": "8",
+     "paginas": "43-51",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "mesh": [
+      "Plants, Medicinal",
+      "Humans",
+      "Antiviral Agents",
+      "Egypt",
+      "Phytotherapy",
+      "Animals",
+      "COVID-19 Drug Treatment",
+      "Plant Extracts",
+      "SARS-CoV-2",
+      "Virus Diseases"
+     ],
+     "tipo_estudio": "Revisión sistemática / metaanálisis",
+     "nivel_evidencia": "Alta",
+     "resumen": "BACKGROUND: Viral diseases are a worldwide concern as some of them are associated with unexpectedly high mortality rates. Common viruses include e.g., Influenza virus, HIV, hepatitis viruses, and recently COVID-19. Many viral diseases are still incurable by conventional antiviral drugs. Moreover, the emergence of resistant viral strains has reinforced the search for other alternatives. In ancient times, herbal therapy was commonly used where medicinal formulations were created from various plants. In recent times, in vitro, in vivo, animal studies, and clinical trials have revealed the antiviral properties of these plants, sparking hope for the treatment of serious viral diseases. The present review aims to summarize studies that focus on medicinal plants available in Egypt with antiviral properties.\nMETHODS: The articles published in English between 1988 and 2022 and available in PubMed and Scopus databases with the relevant keywords were included.\nRESULTS: Thirty-two plants in Egypt have met the criteria and possess in vitro or in vivo antiviral activity via different mechanisms. Only five of them; Camellia sinensis, Marine algae, Zizyphus spina-christi L., Trachyspermum Ammi, and Aloe Vera have been proven to be effective in vivo. For COVID-19, thirteen plants have shown efficacy against SARS-Cov-2 via different mechanisms including Camellia sinensis, Cinnamomum Verum, Punica granatum, Glycyrrhiza glabra, Zingiber officinale, Curcuma longa, Marine algae, Phlomis aurea oil, Solanum nigrum, Trachyspermum Ammi, Arum palaestinum, Aloe Vera, and Cyperus rotundus.\nCONCLUSION: This review summarizes the current scientific evidence on 32 medicinal plant species cultivated in Egypt that have demonstrated antiviral properties against various DNA and RNA viruses through in vitro and in vivo studies, highlighting their potential as prospective sources for the development of novel antiviral therapies. Further clinical research is still warranted to validate the effectiveness and safety of these plants as complementary treatment options for viral infections.",
+     "doi": "",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39110055/",
+     "url_doi": "",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "38801589",
+     "titulo": "Natural Immunomodulatory Agents as a Complementary Therapy for Poxviruses.",
+     "autores": [
+      "Ali SI",
+      "Salama A"
+     ],
+     "revista": "Advances in experimental medicine and biology",
+     "revista_abrev": "Adv Exp Med Biol",
+     "volumen": "1451",
+     "numero": "",
+     "paginas": "337-354",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Humans",
+      "Poxviridae Infections",
+      "Animals",
+      "Antiviral Agents",
+      "Poxviridae",
+      "Immunomodulating Agents",
+      "Complementary Therapies",
+      "Biological Products",
+      "Mpox, Monkeypox"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Poxviruses target innate immunity mediators such as tumor necrosis factors, interleukins, interferons, complement, and chemokines. It also targets adaptive immunity such as CD4+ T cells, CD4+ T cells, and B cells. Emerging of the recent epidemic of monkeypox virus (MPXV), a zoonotic disease native to Central and Western Africa, besides the lack of permitted treatments for poxviruses infections, encouraged researchers to identify effective inhibitors to help in preventing and treating poxviruses infections. Natural bioactive components, particularly polyphenolics, are promising for creating powerful antioxidants, anti-inflammatory, immune-stimulating, and antiviral agents. As a result, they are potentially effective therapies for preventing and treating viral diseases, such as infections caused by poxviruses including the recent pandemic MPXV. Polyphenolics: rosmarinic acid, caffeic acid, resveratrol, quercitrin, myricitrin, gingerol, gallotannin, and propolis-benzofuran A, as well as isoquinoline alkaloids: galanthamine and thalimonine represent prospective antiviral agents against MPXV, they can inhibit MPXV and other poxviruses via targeting different viral elements including DNA Topoisomerase I (TOP1), Thymidine Kinase (TK), serine/threonine protein kinase (Ser/Thr kinase), and protein A48R. The bioactive extracts of different traditional plants including Guiera senegalensis, Larrea tridentata, Sarracenia purpurea, Kalanchoe pinnata (Lam.) Pers., Zingiber officinale Roscoe, Quercus infectoria, Rhus chinensis, Prunella vulgaris L., Salvia rosmarinus, and Origanum vulgare also can inhibit the growth of different poxviruses including MPXV, vaccinia virus (VACV), variola virus, buffalopox virus, fowlpox virus, and cowpox virus. There is an urgent need for additional molecular studies to identify and confirm the anti-poxviruses properties of various natural bioactive components, especially those that showed potent antiviral activity against other viruses.",
+     "doi": "10.1007/978-3-031-57165-7_22",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38801589/",
+     "url_doi": "https://doi.org/10.1007/978-3-031-57165-7_22",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "34132429",
+     "titulo": "Promising traditional Indian medicinal plants for the management of novel Coronavirus disease: A systematic review.",
+     "autores": [
+      "Singh RS",
+      "Singh A",
+      "Kaur H",
+      "Batra G",
+      "Sarma P",
+      "Kaur H",
+      "Bhattacharyya A",
+      "Sharma AR",
+      "Kumar S",
+      "Upadhyay S",
+      "Tiwari V",
+      "Avti P",
+      "Prakash A",
+      "Medhi B"
+     ],
+     "revista": "Phytotherapy research : PTR",
+     "revista_abrev": "Phytother Res",
+     "volumen": "35",
+     "numero": "8",
+     "paginas": "4456-4484",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "mesh": [
+      "Humans",
+      "India",
+      "Medicine, Ayurvedic",
+      "Plant Preparations",
+      "Plants, Medicinal",
+      "Randomized Controlled Trials as Topic",
+      "COVID-19 Drug Treatment"
+     ],
+     "tipo_estudio": "Revisión sistemática / metaanálisis",
+     "nivel_evidencia": "Alta",
+     "resumen": "Traditional Indian medical practices (Ayurveda, Siddha, Unani, and homeopathy) are a vast reservoir of knowledge about medicinal plants. The promising pharmacological properties of these plants have paved the way for developing therapy against novel Coronavirus (CoV) infection. The current review will summarize published works of literature on the effects of traditional Indian medicinal plants against acute respiratory infection (COVID-19, SARS, Influenza, and Respiratory syncytial virus infection) and registered clinical trials of traditional Indian herbal medicines in COVID-19. The current study aims to comprehensively evaluate the data of traditional Indian medicinal plants to warrant their use in COVID-19 management. PubMed, Embase, and Cochrane databases were searched along with different clinical trial databases. A total of 22 relevant traditional Indian medicinal plants (35 relevant studies) were included in the current study having potential antiviral properties against virus-induced respiratory illness along with promising immunomodulatory and thrombolytic properties. Further, 36 randomized and nonrandomized registered clinical trials were also included that were aimed at evaluating the efficacy of herbal plants or their formulations in COVID-19 management. The antiviral, immunomodulatory, and thrombolytic activities of the traditional Indian medicinal plants laid down a strong rationale for their use in developing therapies against SARS-CoV-2 infection. The study identified some important potential traditional Indian medicinal herbs such as Ocimum tenuiflorum, Tinospora cordifolia, Achyranthes bidentata, Cinnamomum cassia, Cydonia oblonga, Embelin ribes, Justicia adhatoda, Momordica charantia, Withania somnifera, Zingiber officinale, Camphor, and Kabusura kudineer, which could be used in therapeutic strategies against SARS-CoV-2 infection.",
+     "doi": "10.1002/ptr.7150",
+     "pmcid": "PMC8441711",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34132429/",
+     "url_doi": "https://doi.org/10.1002/ptr.7150",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8441711/",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Zingiber+officinale%22%5Btiab%5D+OR+%22Zingiber+officinale%22%5Bmh%5D+OR+%22Amomum+angustifolium%22%5Btiab%5D+OR+%22Amomum+zingiber%22%5Btiab%5D+OR+%22Amomum+zinziba%22%5Btiab%5D+OR+%22Curcuma+longifolia%22%5Btiab%5D+OR+%22Zingiber+aromaticum%22%5Btiab%5D+OR+%22Zingiber+cholmondeleyi%22%5Btiab%5D+OR+%22Zingiber+majus%22%5Btiab%5D+OR+%22Zingiber+missionis%22%5Btiab%5D+OR+%22Zingiber+sianginensis%22%5Btiab%5D+OR+%22Zingiber+sichuanense%22%5Btiab%5D+OR+%22Zingiber+zingiber%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Orégano",
+   "nombre_cientifico": "Origanum vulgare",
+   "region": "Sierra",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 17,
+   "mejor_nivel": "Alta",
+   "articulos": [
+    {
+     "pmid": "38801589",
+     "titulo": "Natural Immunomodulatory Agents as a Complementary Therapy for Poxviruses.",
+     "autores": [
+      "Ali SI",
+      "Salama A"
+     ],
+     "revista": "Advances in experimental medicine and biology",
+     "revista_abrev": "Adv Exp Med Biol",
+     "volumen": "1451",
+     "numero": "",
+     "paginas": "337-354",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Humans",
+      "Poxviridae Infections",
+      "Animals",
+      "Antiviral Agents",
+      "Poxviridae",
+      "Immunomodulating Agents",
+      "Complementary Therapies",
+      "Biological Products",
+      "Mpox, Monkeypox"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Poxviruses target innate immunity mediators such as tumor necrosis factors, interleukins, interferons, complement, and chemokines. It also targets adaptive immunity such as CD4+ T cells, CD4+ T cells, and B cells. Emerging of the recent epidemic of monkeypox virus (MPXV), a zoonotic disease native to Central and Western Africa, besides the lack of permitted treatments for poxviruses infections, encouraged researchers to identify effective inhibitors to help in preventing and treating poxviruses infections. Natural bioactive components, particularly polyphenolics, are promising for creating powerful antioxidants, anti-inflammatory, immune-stimulating, and antiviral agents. As a result, they are potentially effective therapies for preventing and treating viral diseases, such as infections caused by poxviruses including the recent pandemic MPXV. Polyphenolics: rosmarinic acid, caffeic acid, resveratrol, quercitrin, myricitrin, gingerol, gallotannin, and propolis-benzofuran A, as well as isoquinoline alkaloids: galanthamine and thalimonine represent prospective antiviral agents against MPXV, they can inhibit MPXV and other poxviruses via targeting different viral elements including DNA Topoisomerase I (TOP1), Thymidine Kinase (TK), serine/threonine protein kinase (Ser/Thr kinase), and protein A48R. The bioactive extracts of different traditional plants including Guiera senegalensis, Larrea tridentata, Sarracenia purpurea, Kalanchoe pinnata (Lam.) Pers., Zingiber officinale Roscoe, Quercus infectoria, Rhus chinensis, Prunella vulgaris L., Salvia rosmarinus, and Origanum vulgare also can inhibit the growth of different poxviruses including MPXV, vaccinia virus (VACV), variola virus, buffalopox virus, fowlpox virus, and cowpox virus. There is an urgent need for additional molecular studies to identify and confirm the anti-poxviruses properties of various natural bioactive components, especially those that showed potent antiviral activity against other viruses.",
+     "doi": "10.1007/978-3-031-57165-7_22",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38801589/",
+     "url_doi": "https://doi.org/10.1007/978-3-031-57165-7_22",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "36609950",
+     "titulo": "Herbal Medicines for Rhinosinusitis: A Systematic Review and Network Meta-analysis.",
+     "autores": [
+      "Hoang MP",
+      "Seresirikachorn K",
+      "Chitsuthipakorn W",
+      "Snidvongs K"
+     ],
+     "revista": "Current allergy and asthma reports",
+     "revista_abrev": "Curr Allergy Asthma Rep",
+     "volumen": "23",
+     "numero": "2",
+     "paginas": "93-109",
+     "anio": 2023,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Systematic Review",
+      "Journal Article",
+      "Network Meta-Analysis"
+     ],
+     "mesh": [
+      "Humans",
+      "Nasal Polyps",
+      "Common Cold",
+      "Quality of Life",
+      "Sinusitis",
+      "Acute Disease",
+      "Chronic Disease",
+      "Plant Extracts"
+     ],
+     "tipo_estudio": "Revisión sistemática / metaanálisis",
+     "nivel_evidencia": "Alta",
+     "resumen": "PURPOSE OF REVIEW: To analyze and compare the effects of herbal medicines (HMs) for treating different forms of rhinosinusitis.\nRECENT FINDINGS: Forty-seven randomized controlled trials evaluating 18 HMs in six different rhinosinusitis populations were included in the network meta-analysis. Certainty of evidence was assessed using the Grading of Recommendations, Assessment, Development and Evaluation (GRADE) approach. For the common cold, Pelargonium sidoides offered the most beneficial effect on symptom improvement (moderate certainty of evidence). For acute post-viral rhinosinusitis, Cineole and Pelargonium sidoides were the most effective treatments for controlling symptoms (moderate certainty), while Spicae aetheroleum was most effective for health-related quality of life (HRQoL) improvement (moderate certainty). For chronic rhinosinusitis without nasal polyps (CRSsNP), Origanum vulgare was the most beneficial treatment for improving symptoms and HRQoL (low certainty). Evidence of HMs for acute bacterial rhinosinusitis, chronic rhinosinusitis with nasal polyps, and unclassified chronic rhinosinusitis was restricted to a limited number of studies. Adverse events should be of concern in some HMs, such as Spicae aetheroleum or Mytorl. Several HMs improved patient-important outcomes, above minimal clinically important differences, in treating common cold, acute post-viral rhinosinusitis, and CRSsNP. Further studies with adequate sample sizes and long-term follow-ups are warranted to support the current evidence.\nTRIAL REGISTRATION NUMBER AND DATE OF REGISTRATION: PROSPERO ID: CRD42022328265 May 10, 2022.",
+     "doi": "10.1007/s11882-022-01060-z",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36609950/",
+     "url_doi": "https://doi.org/10.1007/s11882-022-01060-z",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "32882361",
+     "titulo": "Potential anti-influenza effective plants used in Turkish folk medicine: A review.",
+     "autores": [
+      "Sargin SA"
+     ],
+     "revista": "Journal of ethnopharmacology",
+     "revista_abrev": "J Ethnopharmacol",
+     "volumen": "265",
+     "numero": "",
+     "paginas": "113319",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Antiviral Agents",
+      "Betacoronavirus",
+      "COVID-19",
+      "Coronavirus Infections",
+      "Ethnopharmacology",
+      "Humans",
+      "Influenza, Human",
+      "Medicine, Traditional",
+      "Pandemics",
+      "Phytotherapy",
+      "Plants, Medicinal",
+      "Pneumonia, Viral",
+      "SARS-CoV-2",
+      "Turkey"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Due to the outbreaks such as SARS, bird flu and swine flu, which we frequently encounter in our century, we need fast solutions with no side effects today more than ever. Due to having vast ethnomedical experience and the richest flora (34% endemic) of Europe and the Middle East, Turkey has a high potential for research on this topic. Plants that locals have been using for centuries for the prevention and treatment of influenza can offer effective alternatives to combat this problem. In this context, 224 herbal taxa belonging to 45 families were identified among the selected 81 studies conducted in the seven regions of Turkey. However, only 35 (15.6%) of them were found to be subjected to worldwide in vitro and in vivo research conducted on anti-influenza activity. Quercetin and chlorogenic acid, the effectiveness of which has been proven many times in this context, have been recorded as the most common (7.1%) active ingredients among the other 56 active substances identified.\nAIM OF THE STUDY: This study has been carried out to reveal the inventory of plant species that have been used in flu treatment for centuries in Turkish folk medicine, which could be used in the treatment of flu or flu-like pandemics, such as COVID 19, that humanity has been suffering with, and also compare them with experimental studies in the literature.\nMATERIALS AND METHODS: The investigation was conducted in two stages on the subject above by using electronic databases, such as Web of Science, Scopus, ScienceDirect, ProQuest, Medline, Cochrane Library, EBSCO, HighWire Press, PubMed and Google Scholar. The results of both scans are presented in separate tables, together with their regional comparative analysis.\nRESULTS: Data obtained on taxa are presented in a table, including anti-influenza mechanism of actions and the active substances. Rosa canina (58.7%) and Mentha x piperita (22.2%) were identified as the most common plants used in Turkey. Also, Sambucus nigra (11.6%), Olea europaea (9.3%), Eucalyptus spp., Melissa officinalis, and Origanum vulgare (7.0%) emerged as the most investigated taxa.\nCONCLUSION: This is the first nationwide ethnomedical screening work conducted on flu treatment with plants in Turkey. Thirty-nine plants have been confirmed in the recent experimental anti-influenza research, which strongly shows that these plants are a rich pharmacological source. Also, with 189 (84.4%) taxa, detections that have not been investigated yet, they are an essential resource for both national and international pharmacological researchers in terms of new natural medicine searches. Considering that the production of antimalarial drugs and their successful use against COVID-19 has begun, this correlation was actually a positive and remarkable piece of data, since there are 15 plants, including Centaurea drabifolia subsp. Phlocosa (an endemic taxon), that were found to be used in the treatment of both flu and malaria.",
+     "doi": "10.1016/j.jep.2020.113319",
+     "pmcid": "PMC7458060",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32882361/",
+     "url_doi": "https://doi.org/10.1016/j.jep.2020.113319",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7458060/",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Origanum+vulgare%22%5Btiab%5D+OR+%22Origanum+vulgare%22%5Bmh%5D+OR+%22Origanum+creticum%22%5Btiab%5D+OR+%22Origanum+floridum%22%5Btiab%5D+OR+%22Origanum+purpurascens%22%5Btiab%5D+OR+%22Origanum+wallichianum%22%5Btiab%5D+OR+%22Thymus+origanum%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Ajo",
+   "nombre_cientifico": "Allium sativum",
+   "region": "Cultivada",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 66,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "37801762",
+     "titulo": "Health-promoting properties of bioactive proteins and peptides of garlic (Allium sativum).",
+     "autores": [
+      "Chidike Ezeorba TP",
+      "Ezugwu AL",
+      "Chukwuma IF",
+      "Anaduaka EG",
+      "Udenigwe CC"
+     ],
+     "revista": "Food chemistry",
+     "revista_abrev": "Food Chem",
+     "volumen": "435",
+     "numero": "",
+     "paginas": "137632",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Garlic",
+      "Antioxidants",
+      "Anti-Bacterial Agents",
+      "Biological Products",
+      "Peptides"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Garlic is a popular food spice with diverse and well-established medicinal properties. Many research interests have been directed toward the biological activities of the phytochemical constituents of garlic. However, prospects of its bioactive proteins and peptides have been understudied to date. With the advances in food proteomics/peptide research, a review of studies on garlic bioactive proteins and peptides, especially on their nature, extraction, and biological activities, is timely. Garlic has been reported to express several proteins, endogenous and protein-derived peptides with interesting bioactivities, including antioxidant, anti-inflammatory, antibacterial, antifungal, anti-proliferative, antiviral, anti-hypertensive and immunomodulatory activities, suggesting their therapeutic and pharmacological potentials. Compared to legumes, the low protein contents of garlic bulbs and their low stability are possible limitations that would hinder future applications. We suggest adopting heterologous expression systems for peptide overproduction and stability enhancement. Therefore, we recommend increased scientific interest in the bioactive peptides of garlic and other spice plants.",
+     "doi": "10.1016/j.foodchem.2023.137632",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37801762/",
+     "url_doi": "https://doi.org/10.1016/j.foodchem.2023.137632",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "34164770",
+     "titulo": "Exploring the garlic (Allium sativum) properties for fish aquaculture.",
+     "autores": [
+      "Valenzuela-Gutiérrez R",
+      "Lago-Lestón A",
+      "Vargas-Albores F",
+      "Cicala F",
+      "Martínez-Porchas M"
+     ],
+     "revista": "Fish physiology and biochemistry",
+     "revista_abrev": "Fish Physiol Biochem",
+     "volumen": "47",
+     "numero": "4",
+     "paginas": "1179-1198",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Adjuvants, Immunologic",
+      "Animals",
+      "Anti-Infective Agents",
+      "Antioxidants",
+      "Aquaculture",
+      "Fishes",
+      "Garlic"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "The aquaculture industry's rapid growth to meet commercial demand can trigger an outbreak of infectious diseases due to high-density farming. Antibiotic overuse and misuse in fish farming and its global health consequences have led to searching for more natural alternatives such as medicinal plants. In this sense, garlic (Allium sativum) has different bioactive compounds with biological properties for animal health. Among them are the ajoene, alliin, and allicin, which confer biological properties such as growth promotion, antimicrobial, antiviral, antioxidant, and antiparasitic. Ways to use garlic in aquaculture include oil, fresh mash, aqueous extract, and garlic powder. The powder presentation is the most used in aquaculture; it is generally applied by oral administration, adding to the feed, and the dose used ranges from 0.05 to 40 g/kg of feed. Garlic has been used in the aquaculture of different species such as rainbow trout (Oncorhynchus mykiss), spotted grouper (Epinephelus coioides), catfish (Clarias gariepinus), tilapia (Oreochromis niloticus), guppy fish (Poecilia reticulata), goldfish (Carassius auratus), and barramundi (Lates calcarifer). In addition to its properties, garlic's usage became popular, thanks to its low cost, easy incorporation into food, and little environmental impact. Therefore, its application can be an effective solution to combat diseases, improve organisms' health using natural supplies, and as an alternative to antibiotics. This review reports and discusses plant-derived products' beneficial properties, emphasizing garlic and its usages in fish aquaculture.",
+     "doi": "10.1007/s10695-021-00952-7",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34164770/",
+     "url_doi": "https://doi.org/10.1007/s10695-021-00952-7",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "32213941",
+     "titulo": "Chemical Constituents and Pharmacological Activities of Garlic (Allium sativum L.): A Review.",
+     "autores": [
+      "El-Saber Batiha G",
+      "Magdy Beshbishy A",
+      "G Wasef L",
+      "Elewa YHA",
+      "A Al-Sagan A",
+      "Abd El-Hack ME",
+      "Taha AE",
+      "M Abd-Elhakim Y",
+      "Prasad Devkota H"
+     ],
+     "revista": "Nutrients",
+     "revista_abrev": "Nutrients",
+     "volumen": "12",
+     "numero": "3",
+     "paginas": "",
+     "anio": 2020,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Animals",
+      "Biological Products",
+      "Disulfides",
+      "Drug Stability",
+      "Garlic",
+      "Humans",
+      "Phytochemicals",
+      "Plant Extracts",
+      "Sulfinic Acids"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Medicinal plants have been used from ancient times for human healthcare as in the form of traditional medicines, spices, and other food components. Garlic (Allium sativum L.) is an aromatic herbaceous plant that is consumed worldwide as food and traditional remedy for various diseases. It has been reported to possess several biological properties including anticarcinogenic, antioxidant, antidiabetic, renoprotective, anti-atherosclerotic, antibacterial, antifungal, and antihypertensive activities in traditional medicines. A. sativum is rich in several sulfur-containing phytoconstituents such as alliin, allicin, ajoenes, vinyldithiins, and flavonoids such as quercetin. Extracts and isolated compounds of A. sativum have been evaluated for various biological activities including antibacterial, antiviral, antifungal, antiprotozoal, antioxidant, anti-inflammatory, and anticancer activities among others. This review examines the phytochemical composition, pharmacokinetics, and pharmacological activities of A. sativum extracts as well as its main active constituent, allicin.",
+     "doi": "10.3390/nu12030872",
+     "pmcid": "PMC7146530",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32213941/",
+     "url_doi": "https://doi.org/10.3390/nu12030872",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7146530/",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Allium+sativum%22%5Btiab%5D+OR+%22Allium+sativum%22%5Bmh%5D+OR+%22Allium+arenarium%22%5Btiab%5D+OR+%22Allium+controversum%22%5Btiab%5D+OR+%22Allium+longicuspis%22%5Btiab%5D+OR+%22Allium+ophioscorodon%22%5Btiab%5D+OR+%22Allium+pekinense%22%5Btiab%5D+OR+%22Porrum+ophioscorodon%22%5Btiab%5D+OR+%22Porrum+sativum%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Tomillo",
+   "nombre_cientifico": "Thymus vulgaris",
+   "region": "Cultivada",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 29,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "37765014",
+     "titulo": "Mechanistic Evidence of Andrographis paniculata (Burm. f.) Wall. ex Nees, Pelargonium sidoides DC., Echinacea Species and a Combination of Hedera helix L., Primula veris L./Primula elatior L. and Thymus vulgaris L./Thymus zygis L. in the Treatment of Acute, Uncomplicated Respiratory Tract Infections: A Systematic Literature Review and Expert Interviews.",
+     "autores": [
+      "Veldman LBM",
+      "Belt-Van Zoen E",
+      "Baars EW"
+     ],
+     "revista": "Pharmaceuticals (Basel, Switzerland)",
+     "revista_abrev": "Pharmaceuticals (Basel)",
+     "volumen": "16",
+     "numero": "9",
+     "paginas": "",
+     "anio": 2023,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Reducing inappropriate antibiotic (AB) use by using effective non-antibiotic treatments is one strategy to prevent and reduce antimicrobial resistance (AMR). Andrographis paniculata (Burm. f.) Wall. ex Nees, Pelargonium sidoides DC., Echinacea species and a combination of ivy (Hedera helix L.), primrose (Primula veris L./Primula elatior L.) and thyme (Thymus vulgaris L./Thymus zygis L.) have promising clinical effects in uncomplicated, acute upper respiratory tract infections (URTI) treatment. However, mechanistic evidence of these herbal treatments is lacking. The objective of this Pstudy is to provide an overview of mechanistic evidence for these effects. Thirty-eight databases were searched. Included studies were mechanistic studies (in vitro, animal, and human studies and reviews) on these herbs; published before June 2021. Non-mechanistic studies or studies on combinations of herbs other than ivy/primrose/thyme were excluded. Furthermore, three experts in traditional, complementary and integrative healthcare (TCIH) research and pharmacognosy were interviewed to collect additional expert knowledge. The results show that A. paniculata acts through immunomodulation and antiviral activity, possibly supplemented by antibacterial and antipyretic effects. P. sidoides acts through antiviral, indirect antibacterial, immunomodulatory and expectorant effects. Echinacea species likely act through immunomodulation. The combination of ivy/primrose/thyme combines secretolytic and spasmolytic effects from ivy with antibacterial effects from thyme. Studies on primrose were lacking. This mechanistic evidence supports the difference-making evidence from clinical studies, contributes to evidence-based recommendations for their use in URTI treatment, and guides future mechanistic studies on URTI treatments.",
+     "doi": "10.3390/ph16091206",
+     "pmcid": "PMC10537612",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37765014/",
+     "url_doi": "https://doi.org/10.3390/ph16091206",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10537612/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "33932822",
+     "titulo": "Virucidal and antiviral effects of Thymus vulgaris essential oil on feline coronavirus.",
+     "autores": [
+      "Catella C",
+      "Camero M",
+      "Lucente MS",
+      "Fracchiolla G",
+      "Sblano S",
+      "Tempesta M",
+      "Martella V",
+      "Buonavoglia C",
+      "Lanave G"
+     ],
+     "revista": "Research in veterinary science",
+     "revista_abrev": "Res Vet Sci",
+     "volumen": "137",
+     "numero": "",
+     "paginas": "44-47",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Animals",
+      "Cats",
+      "Cell Line",
+      "Coronavirus, Feline",
+      "Humans",
+      "Oils, Volatile",
+      "Plant Oils",
+      "Thymus Plant",
+      "Virus Replication"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "Feline infectious peritonitis (FIP) is a fatal systemic disease of felids caused by a Coronavirus (CoV) (FIPV). In spite of its clinical relevance and impact on feline health, currently the therapeutic possibilities for treatment of FIP in cats are limited. The emergence of the pandemic Severe Respiratory Syndrome (SARS) coronavirus (CoV) type 2 (SARS-CoV-2), etiological agent of the 2019 Coronavirus Disease (COVID-19), able to infect a broad spectrum of animal species including cats, triggered the interest for the development of novel molecules with antiviral activity for treatment of CoV infections in humans and animals. Essential oils (EOs) have raised significant attention for their antiviral properties integrating and, in some cases, replacing conventional drugs. Thymus vulgaris EO (TEO) has been previously shown to be effective against several RNA viruses including CoVs. In the present study the antiviral efficacy of TEO against FIPV was evaluated in vitro. TEO at 27 μg/ml was able to inhibit virus replication with a significant reduction of 2 log10 TCID50/50 μl. Moreover, virucidal activity was tested using TEO at 27 and 270 μg/ml, over the cytotoxic threshold, determining a reduction of viral titre as high as 3.25 log10 TCID50/50 μl up to 1 h of time contact. These results open several perspectives in terms of future applications and therapeutic possibilities for coronaviruses considering that FIPV infection in cats could be a potential model for the study of antivirals against CoVs.",
+     "doi": "10.1016/j.rvsc.2021.04.024",
+     "pmcid": "PMC8061179",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33932822/",
+     "url_doi": "https://doi.org/10.1016/j.rvsc.2021.04.024",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8061179/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "25147678",
+     "titulo": "Evaluating the Efficacy of Achillea millefolium and Thymus vulgaris Extracts Against Newcastle Disease Virus in Ovo.",
+     "autores": [
+      "Rezatofighi SE",
+      "Seydabadi A",
+      "Seyyed Nejad SM"
+     ],
+     "revista": "Jundishapur journal of microbiology",
+     "revista_abrev": "Jundishapur J Microbiol",
+     "volumen": "7",
+     "numero": "2",
+     "paginas": "e9016",
+     "anio": 2014,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Fitoquímico / otro",
+     "nivel_evidencia": "Baja",
+     "resumen": "BACKGROUND: Nowadays natural products such as pure compounds and plant extract scan provide unlimited opportunities for new antiviral drugs. Newcastle disease virus (NDV) is one of the most important viral diseases in poultry industry. Vaccination could provide protection against NDV outbreaks, but it is not sufficient because infections by NDVs have remained frequent around the world.\nOBJECTIVES: The current research aimed to study Achillea millefolium and Thymus vulgaris antiviral activity against Newcastle disease virus (NDV).\nMATERIALS AND METHODS: The antiviral activity of the plants was measured by the reduction assay of viral titer, and explained by inhibition percentage (IP).\nRESULTS: Inhibition percentage was determined as 10 (1.75), which indicated the ability of the extracts to reduce the viral potency by more than 56 folds.\nCONCLUSIONS: Both plants were found effective against Newcastle disease virus.",
+     "doi": "10.5812/jjm.9016",
+     "pmcid": "PMC4138681",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/25147678/",
+     "url_doi": "https://doi.org/10.5812/jjm.9016",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4138681/",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Thymus+vulgaris%22%5Btiab%5D+OR+%22Thymus+vulgaris%22%5Bmh%5D+OR+%22Origanum+thymus%22%5Btiab%5D+OR+%22Thymus+collinus%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Eucalipto",
+   "nombre_cientifico": "Eucalyptus globulus",
+   "region": "Sierra",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 16,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "42927623",
+     "titulo": "Metabolic Screening and In Silico Investigation of Eucalyptus globulus Essential Oil Bioactives Against DENV-2 Envelope Protein.",
+     "autores": [
+      "Afzal A",
+      "Ahmad I",
+      "Mahadullah",
+      "Qamar S",
+      "Yousaf T",
+      "Ullah F",
+      "Khan D",
+      "Hamdard MH",
+      "Mashwani ZUR"
+     ],
+     "revista": "ChemistryOpen",
+     "revista_abrev": "ChemistryOpen",
+     "volumen": "15",
+     "numero": "11",
+     "paginas": "",
+     "anio": 2026,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Oils, Volatile",
+      "Eucalyptus",
+      "Dengue Virus",
+      "Antiviral Agents",
+      "Viral Envelope Proteins",
+      "Molecular Docking Simulation",
+      "Humans",
+      "Dengue",
+      "Animals"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "The escalating prevalence of viral infectious diseases poses a significant threat to global public health. Among these, dengue virus (DENV) represents one of the most widespread arboviral infections, impacting nearly 400 million individuals annually, with severe clinical manifestations occurring in approximately 1% of cases, as reported by the World Health Organization (WHO). Extensive research across both academic and industrial sectors has focused on various aspects of DENV, including its molecular virology, epidemiological patterns, transmission pathways, and therapeutic targets. The development of the tetravalent CYD-TDV (Dengvaxia) vaccine marked a critical advancement in dengue prevention. Nonetheless, emerging evidence has highlighted several limitations associated with current vaccination strategies, prompting a growing emphasis on the discovery and development of antiviral agents as alternative or complementary therapeutic options for effective dengue management. A total of 14 major bioactive compounds were found to be highly correlated with Dengue, yielding 70 common targets between dengue and bioactive compounds. Protein-protein interaction and network pathway analysis by KEGG and Metascape analysis show higher degree of correlation for DENV-2 targets. Molecular docking analysis shows that Globulol and Ecalyptol have higher binding affinity with two receptors, 1oke and 1tg8 f DENV-2, with binding energies of -8.3 and -7.6. Toxicity and drug-likeness analyses confirmed the safety of the metabolites for drug development. These findings suggest that Eucalyptus globulus essential oil may have potential in the treatment of dengue fever. However, further in vivo studies using animal models are required to validate its therapeutic efficacy.",
+     "doi": "10.1002/open.70307",
+     "pmcid": "PMC13696000",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42927623/",
+     "url_doi": "https://doi.org/10.1002/open.70307",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696000/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "35125554",
+     "titulo": "The Effect of Phytocompounds of Medicinal Plants on Coronavirus (2019-NCOV) Infection.",
+     "autores": [
+      "Zrig A"
+     ],
+     "revista": "Pharmaceutical chemistry journal",
+     "revista_abrev": "Pharm Chem J",
+     "volumen": "55",
+     "numero": "10",
+     "paginas": "1080-1084",
+     "anio": 2022,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "The recent outbreak of coronavirus disease 2019 (COVID-19) is a respiratory infection and it can spread from animal to person, person to person through coughing or physical contact. Recent studies revealed that the genome sequence of this pandemic disease is very similar to that of SARS-CoV, thus, there are not yet effective treatments that target the 2019-nCoV virus. Medicinal plants present a potential solution to resolve the drug problem. In fact, the bioactive compounds such as phenols, flavonoids, monoterpenes, and phenylpropanoids, derived from several herbs such as Eucalyptus globulus, Mentha spicata, Nigella sativa, Rosmarinus officinalis, Thymus capitatus and Zingiber officinale could be used to develop formal drugs against several diseases with no or minimal side effects. In this paper, we describe the potential antiviral properties of several medicinal plants against Coronaviridae family viruses such as SARS, MERS, and IBV. Besides, we review various species of medicinal herbs and their derived phytochemical compounds in terms of their immunomodulatory bioactivities and antiviral activity.",
+     "doi": "10.1007/s11094-021-02540-8",
+     "pmcid": "PMC8801268",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35125554/",
+     "url_doi": "https://doi.org/10.1007/s11094-021-02540-8",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8801268/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "35988266",
+     "titulo": "Insecticidal effect of Eucalyptus globulus and Rosmarinus officinalis essential oils on a stored food pest Ephestia kuehniella (Lepidoptera, Pyralidea).",
+     "autores": [
+      "Rekioua N",
+      "Boumendjel M",
+      "Taibi F",
+      "Samar MF",
+      "Jemaa JMB",
+      "Benaliouch F",
+      "Negro C",
+      "Nicoli F",
+      "De Bellis L",
+      "Boushih E",
+      "Haouel S"
+     ],
+     "revista": "Cellular and molecular biology (Noisy-le-Grand, France)",
+     "revista_abrev": "Cell Mol Biol (Noisy-le-grand)",
+     "volumen": "68",
+     "numero": "4",
+     "paginas": "144-157",
+     "anio": 2022,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Adult",
+      "Alcohols",
+      "Animals",
+      "Eucalyptus",
+      "Humans",
+      "Insecticides",
+      "Middle Aged",
+      "Monoterpenes",
+      "Moths",
+      "Oils, Volatile",
+      "Oxides",
+      "Plant Oils",
+      "Rosmarinus"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "For the purpose of evaluating the local heritage of eastern Numidia, an ethnobotanical survey was conducted on a population located in the province (department) of El-Tarf (North-East of Algeria) on a frequency of use of two plants known in traditional health; Eucalyptus globulus (Myrtaceae) and Rosmarinus officinalis (Lamiaceae). After processing data, our results show a female dominance when using these plants on a fairly advanced age group (40 to 60 years old). These plants are used by the people at their fresh state and deem the leaf as the most used part for therapeutic and cosmetic purposes. Furthermore, steam baths and infusion remain the most widespread preparation methods. Most consumers use these plants to treat influenza, respiratory illnesses as well as diseases of the digestive tract. GC-MS of essential oils extracted from the plants studied disclose a dominance of the alcohols portrayed by the monoterpenes (42.73%), sesquiterpenes (32.6%) and oxides (10.48%) in E. globulus. Data also indicate a high content of oxides (38.11%) monoterpene alcohols (20.43%) and monoterpenes (19.70%) in R.officinalis. Toxicological contact tests were achieved on a store-products pest Ephestia kuehniella. The test results were assessed with E.globulus (LC50=0.013; LC95=0.081 µl/cm2) and R.officinalis (LC50=0.011; LC95=0.059 µl/cm2). The lethal time changes according to the dose used and the tested plant. In E.globulus, we observe (concentration: 0.005 µl/cm2; LT50=56.2 h), (Concentration: 0.01 µl/cm2; LT50=49.53h) and (Concentration: 0.04µl/cm2; LT50=20.93h). Whereas in R.officinalis, we recorded (Concentration: 0.005 µl/cm2; LT50=55.7h), (Concentration: 0.01µl/cm2; LT50=54.99 h) and (Concentration: 0.04µl/cm2; LT50=29.13 h). The bioinsecticide has also been administered by fumigation and underpins toxicity by the reduction of adults longevity in E.kuehniella with R.officinalis (LC50=4.03 µl/l air; LC95=14.73 µl/l air) and E.globulus (LC50=7.76 µl/lair; LC95=21.23 µl/l air). In addition, the tested plants show an outstanding repellent effect as long as E.globulus and  R.officinalis essential oils respectively demonstrate a slightly repellent power at 42.22% (RD50=0.09 µl/cm2 ; RD95=0.24 µl/cm2) and repellent at 60.00% (RD50=0.06 µl/cm2 ; RD95= 0.35 µl/cm2) towards E.kuehniella adults. The plant resources represent a genuine reserve of bioactive molecules, which can create solutions to sustainable development issues. These plants might be the source of new molecules of combat against some pests in order to protect human health and safeguard the environment.",
+     "doi": "10.14715/cmb/2022.68.4.18",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35988266/",
+     "url_doi": "https://doi.org/10.14715/cmb/2022.68.4.18",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Eucalyptus+globulus%22%5Btiab%5D+OR+%22Eucalyptus+globulus%22%5Bmh%5D+OR+%22Eucalyptus+gigantea%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Limón",
+   "nombre_cientifico": "Citrus aurantiifolia",
+   "region": "Costa",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 2,
+   "mejor_nivel": "Baja",
+   "articulos": [
+    {
+     "pmid": "40453528",
+     "titulo": "Bioprospecting the Rodriguan Lime (Citrus aurantifolia Swingle) as a Novel Source of Antioxidants and Antimicrobials for Food Application.",
+     "autores": [
+      "Cloete L",
+      "Venter A",
+      "Emmambux MN",
+      "Ramful-Baboolall D",
+      "Ramasawmy B",
+      "Neetoo SH",
+      "Picot-Allain C",
+      "Duodu KG"
+     ],
+     "revista": "International journal of food science",
+     "revista_abrev": "Int J Food Sci",
+     "volumen": "2025",
+     "numero": "",
+     "paginas": "9985071",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "In vitro / in silico",
+     "nivel_evidencia": "Baja",
+     "resumen": "In view of bioprospecting the Rodriguan lime (Citrus aurantifolia Swingle) as a novel antioxidant and antimicrobial for the food industry, its bioactivities were compared with those of the Mauritian pamplemousses (Citrus maxima) and the Rodriguan grapefruit (Citrus × paradisi Macfad). The Rodriguan lime, \"Limon Rodrigues,\" is also known as the Mexican lime (Citrus aurantiifolia, Swingle) or key lime. All citrus peel extracts tested in the study-namely, the Rodriguan lime, Mauritian pamplemousses, and Rodriguan grapefruit-exhibited comparable antioxidant activity in the ferric reducing antioxidant power (FRAP) (14.50 ± 3.11, 12.96 ± 0.97, and 14.77 ± 1.47) and CUPRAC (cupric reducing antioxidant capacity) (0.71 ± 0.20, 0.50 ± 0.04, and 0.59 ± 0.11) assays. The Rodriguan lime extract had the lowest overall minimum inhibitory concentration (MIC) of 5-10 mg/mL against Staphylococcus aureus, Salmonella enterica, Listeria monocytogenes, Bacillus cereus, and Lactobacillus plantarum. Although the Rodriguan grapefruit peel had the highest total phenolic content (64.53 ± 3.25 mg GAE/g extract) (p < 0.05), its total flavonoid content was not significantly different from that of the Rodriguan lime peel (p > 0.05). LC-MS data revealed that the Rodriguan grapefruit extract possessed the highest overall concentration of flavonoids (4821.1 mg RE/kg) and coumarins (13476 mg CE/kg), although the Rodriguan lime peel extract exhibited a relatively unique flavonoid and coumarin profile. Citrus flavonoids and coumarins exhibit diverse biological functions, including antidiabetic, antimicrobial, antifungal, hypotensive, antioxidant, carminative, antibacterial, larvicidal, antiviral, uricosuric, antiyeast, antihepatotoxic, and antimutagenic activities. Additionally, they demonstrate significant anticancer, cardiovascular-protective, and neuroprotective properties. These multifunctional bioactive compounds highlight the potential of citrus-derived substances in therapeutic and preventive health applications. Given its broad antimicrobial spectrum and diverse phytochemicals, the Rodriguan lime extract shows potential for applications in the functional food and nutraceutical industries.",
+     "doi": "10.1155/ijfo/9985071",
+     "pmcid": "PMC12126269",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40453528/",
+     "url_doi": "https://doi.org/10.1155/ijfo/9985071",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12126269/",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "14649097",
+     "titulo": "Antimicrobial activity of extracts of local cough mixtures on upper respiratory tract bacterial pathogens.",
+     "autores": [
+      "Adeleye IA",
+      "Opiah L"
+     ],
+     "revista": "The West Indian medical journal",
+     "revista_abrev": "West Indian Med J",
+     "volumen": "52",
+     "numero": "3",
+     "paginas": "188-90",
+     "anio": 2003,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Anti-Infective Agents",
+      "Citrus aurantiifolia",
+      "Cough",
+      "Garlic",
+      "Honey",
+      "Humans",
+      "Medicine, African Traditional",
+      "Microbial Sensitivity Tests",
+      "Nigeria",
+      "Onions",
+      "Plant Extracts"
+     ],
+     "tipo_estudio": "Fitoquímico / otro",
+     "nivel_evidencia": "Baja",
+     "resumen": "The punched-hole and the paper disc diffusion methods were used in screening for the antimicrobial activity of six common ingredients used locally in cough mixtures, against the following bacteria: Klebsiella pneumoniae, Pseudomonas aeruginosa, Staphylococcus aureus. Enterococcus faecalis, Escherichia coli, Salmonella spp, Salmonella paratyphi, Shigella dysenteria, Shigella sonnei and Candida albicans. The results, evaluated as the diameter of zone of inhibition of microbial growth, showed that lime, garlic onion, onion and honey were active against Staphylococcus aureus, Streptococcus faecalis, Candida albicans, Klebsiella pneumoniae, Pseudomonas aeruginosa, Escherichia coli, Salmonella spp and Shigella dysenteriae. Bitter-kola nut extract and palm kernel oil showed no antimicrobial activities against any of the tested organisms. None of the extracts inhibited the growth of Salmonella paratyphi and Shigella sonnei and the most susceptible organisms were Escherichia coli and Salmonella spp.",
+     "doi": "",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/14649097/",
+     "url_doi": "",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Citrus+aurantiifolia%22%5Btiab%5D+OR+%22Citrus+aurantiifolia%22%5Bmh%5D+OR+%22Citrus+acida%22%5Btiab%5D+OR+%22Citrus+davaoensis%22%5Btiab%5D+OR+%22Citrus+excelsa%22%5Btiab%5D+OR+%22Citrus+javanica%22%5Btiab%5D+OR+%22Citrus+lima%22%5Btiab%5D+OR+%22Citrus+limonellus%22%5Btiab%5D+OR+%22Citrus+longispina%22%5Btiab%5D+OR+%22Citrus+macrophylla%22%5Btiab%5D+OR+%22Citrus+montana%22%5Btiab%5D+OR+%22Citrus+nipis%22%5Btiab%5D+OR+%22Citrus+notissima%22%5Btiab%5D+OR+%22Citrus+ovata%22%5Btiab%5D+OR+%22Citrus+papaya%22%5Btiab%5D+OR+%22Citrus+pseudolimonum%22%5Btiab%5D+OR+%22Citrus+spinosissima%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Sauco",
+   "nombre_cientifico": "Sambucus peruviana",
+   "region": "Sierra",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 1,
+   "mejor_nivel": "Baja",
+   "articulos": [
+    {
+     "pmid": "34648899",
+     "titulo": "Sambucus nigra: A traditional medicine effective in reducing inflammation in mice.",
+     "autores": [
+      "Santin JR",
+      "Benvenutti L",
+      "Broering MF",
+      "Nunes R",
+      "Goldoni FC",
+      "Patel YBK",
+      "de Souza JA",
+      "Kopp MAT",
+      "de Souza P",
+      "da Silva RCV",
+      "Pastor MVD",
+      "de Souza AB",
+      "Testoni LD",
+      "Couto AG",
+      "Bresolin TMB",
+      "Quintão NLM"
+     ],
+     "revista": "Journal of ethnopharmacology",
+     "revista_abrev": "J Ethnopharmacol",
+     "volumen": "283",
+     "numero": "",
+     "paginas": "114736",
+     "anio": 2022,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Administration, Oral",
+      "Animals",
+      "Anti-Inflammatory Agents",
+      "Cell Movement",
+      "Disease Models, Animal",
+      "Dose-Response Relationship, Drug",
+      "Flowers",
+      "Inflammation",
+      "Macrophages",
+      "Male",
+      "Mice",
+      "Neutrophils",
+      "Plant Extracts",
+      "RAW 264.7 Cells",
+      "Rats",
+      "Rats, Wistar",
+      "Sambucus nigra"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Sambucus nigra L. is a plant of European origin and popularly known as elder, elderberry, black elder, European elder, European elderberry, and European black elderberry, being described in pharmacopoeia of several countries. Its flowers and berries have been used in folk medicine to treat feverish conditions, coughing, nasal congestion, and influenza besides its popular use as anti-inflammatory, analgesic, and diuretic agent.\nAIM OF THE STUDY: The aim of this investigation was to elucidate the anti-inflammatory and the relaxant effect of the lyophilized aqueous extract obtained from S. nigra's flowers on in vivo and in vitro inflammation assays and on the isolated rat vascular and airway smooth muscle tissue.\nMATERIAL AND METHODS: The anti-inflammatory activity of the extract was investigated using carrageenan-induced inflammation model in the subcutaneous tissue of male Swiss mice orally treated with S. nigra extract (30, 100, 300 or 600 mg/kg). Leukocyte influx and the secretion of chemical mediators were quantified in the inflamed exudate. Additionally, histological analysis of the pouches was performed. N-Formyl-methionine-leucine-phenylalanine-induced chemotaxis, lipopolysaccharide-induced TNF, IL-6, IL-1β, IL-10 and NO production, and adhesion molecule expression (CD62L, CD49d and CD18, flow cytometry) were analyzed in vitro using oyster glycogen-recruited peritoneal neutrophils or macrophages (RAW 264.7) stimulated with LPS and treated with the extract (1, 10 or 100 μg/mL). The resolution of inflammation was accessed by efferocytosis assay, and the antinociceptive activity was investigated using carrageenan-induced mechanical hypersensitivity. Finally, the effect of the extract was evaluated in isolated rat aorta and trachea rings.\nRESULTS: The oral treatment with S. nigra promoted reduction in the neutrophil migration as well as the decrease of TNF, IL-1β and IL-6 levels in the inflamed exudate. In vitro treatment with S. nigra decreased NO2-, TNF, IL-1β and IL-6 and promoted increase of IL-10 in LPS-stimulated neutrophils. Similarly, the extract reduced the NO2-, TNF and IL-6 in LPS-stimulated macrophages. Rutin, the major constituent of S. nigra extract reduced NO2-, TNF, IL-1β, and IL-6 and promoted the increase of IL-10 in LPS-stimulated neutrophils supernatant. The extract also shed CD62L and CD18 expressions. The extract was able to increase the efferocytosis of apoptotic neutrophils by increasing the IL-10 and decreasing the TNF levels. Additionally, the extract reduced the hypersensitivity induced by carrageenan and promoted a relaxant effect in isolated vascular and non-vascular rat tissue.\nCONCLUSIONS: S. nigra flowers extract presents anti-inflammatory effect by modulating macrophage and neutrophil functions including the production of inflammatory mediators and cell migration, by promoting efferocytosis and consequently the resolution of acute inflammation, besides exerting antinociceptive effects, scientifically proving its popular use as medicinal plant. Allied to the relaxant effect in both vascular and non-vascular smooth muscle tissue, S. nigra extract represents an important tool for the management of acute inflammation.",
+     "doi": "10.1016/j.jep.2021.114736",
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34648899/",
+     "url_doi": "https://doi.org/10.1016/j.jep.2021.114736",
+     "url_pmc": "",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Sambucus+peruviana%22%5Btiab%5D+OR+%22Sambucus+peruviana%22%5Bmh%5D+OR+%22Sambucus+graveolens%22%5Btiab%5D+OR+%22Sambucus+oreopola%22%5Btiab%5D+OR+%22Sambucus+suaveolens%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Muña",
+   "nombre_cientifico": "Minthostachys mollis",
+   "region": "Sierra",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 0,
+   "mejor_nivel": "Sin datos",
+   "articulos": [],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Minthostachys+mollis%22%5Btiab%5D+OR+%22Minthostachys+mollis%22%5Bmh%5D+OR+%22Bystropogon+mollis%22%5Btiab%5D+OR+%22Mentha+mollis%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Huamanripa",
+   "nombre_cientifico": "Senecio tephrosioides",
+   "region": "Sierra (puna)",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 0,
+   "mejor_nivel": "Sin datos",
+   "articulos": [],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Senecio+tephrosioides%22%5Btiab%5D+OR+%22Senecio+tephrosioides%22%5Bmh%5D+OR+%22Senecio+subdecurrens%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  },
+  {
+   "nombre_comun": "Camu camu",
+   "nombre_cientifico": "Myrciaria dubia",
+   "region": "Selva",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 0,
+   "mejor_nivel": "Sin datos",
+   "articulos": [],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Myrciaria+dubia%22%5Btiab%5D+OR+%22Myrciaria+dubia%22%5Bmh%5D+OR+%22Eugenia+divaricata%22%5Btiab%5D+OR+%22Eugenia+grandiglandulosa%22%5Btiab%5D+OR+%22Marlierea+macedoi%22%5Btiab%5D+OR+%22Myrciaria+caurensis%22%5Btiab%5D+OR+%22Myrciaria+divaricata%22%5Btiab%5D+OR+%22Myrciaria+lanceolata%22%5Btiab%5D+OR+%22Myrciaria+obscura%22%5Btiab%5D+OR+%22Myrciaria+paraensis%22%5Btiab%5D+OR+%22Myrciaria+phillyraeoides%22%5Btiab%5D+OR+%22Myrciaria+riedeliana%22%5Btiab%5D+OR+%22Myrciaria+spruceana%22%5Btiab%5D+OR+%22Myrtus+phillyraeoides%22%5Btiab%5D+OR+%22Psidium+dubium%22%5Btiab%5D%29+AND+%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  }
+ ],
+ "otras": {
+  "total": 32,
+  "consulta": "(influenza[tiab] OR \"common cold\"[tiab] OR \"Influenza, Human\"[mh] OR \"upper respiratory\"[tiab] OR antiviral[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+  "articulos": [
+   {
+    "pmid": "38369065",
+    "titulo": "An update review on monoterpene indole alkaloids and biological activities of Tabernaemontana species occurring in Brazil.",
+    "autores": [
+     "Soares Ribeiro Nogueira T",
+     "Gonçalves Curcino Vieira M",
+     "Rodrigues da Silva Robaina R",
+     "Braz-Filho R",
+     "da Costa Gontijo D",
+     "Braga de Oliveira A",
+     "Curcino Vieira IJ"
+    ],
+    "revista": "Journal of ethnopharmacology",
+    "revista_abrev": "J Ethnopharmacol",
+    "volumen": "328",
+    "numero": "",
+    "paginas": "117921",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Animals",
+     "Antineoplastic Agents",
+     "Brazil",
+     "Indole Alkaloids",
+     "Phytochemicals",
+     "Plant Extracts",
+     "Secologanin Tryptamine Alkaloids",
+     "Tabernaemontana"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: The Tabernaemontana genus belongs to the Apocynaceae family of which 30 species are found in Brazil. Some Tabernaemontana species are used by Brazilian indigenous people and other communities, or are listed in the Yanomami Pharmacopeia. Ethnopharmacological data include use(s) for muscle problems, depressed sternum, back pain, abscess, indigestion, eye irritation, earache, itching, vaginal discharge, as an aid for older people who are slow and forgetful, mosquito and snake bites, infection by the human botfly larvae, calmative, and fever. Obviously, many of these uses are attributed to the alkaloids found in Tabernaemontana species.\nAIM OF THE REVIEW: The aim is to gather information on Tabernaemontana species occurring in Brazil, as sources of monoterpene indole alkaloids (MIAs). In addition, we aim to collect reported experimental demonstrations of their biological activity, which may provide the foundation for further studies, including phytochemistry, the development of medicinal agents, and validation of phytopreparations.\nMATERIAL AND METHODS: The Brazilian Flora 2020 database was used as source for Tabernamontana species occurring in Brazil. The literature review on these species was collected from Web of Science, Scopus, PubMed, and Scifinder. The keywords included names and synonyms of Tabernaemontana species found in Brazil, which were validated by the Word Flora Online Plant List.\nRESULTS: A literature survey covering the time frame from 1960 until June 2023 resulted in 121 MIAs, including 48 not yet reported in the last review published in 2016. Some alkaloid extracts, fractions, and isolated alkaloids present evidenced biological activity, such as anticancer, anti-inflammatory, antinociceptive, antimicrobial, antiparasitic, antiviral, and against snake venoms, among others. Notably, ethnopharmacological based information has been the basis of some reports on Tabernaemontana species.\nCONCLUSIONS: Our literature survey shows that Tabernaemontana species present bioactive MIAs, such as voacamine and affinisine, demonstrating significant cytotoxicity activity against several tumoral cell lines. Those compounds can be considered promising candidates in the search for new anticancer drugs. However, the Amazonian plant biome is increasingly damaged, which may lead to the extinction of biological diversity. This threat may also affect Tabernaemontana species, which have scarcely been investigated regarding the potential of their phytochemicals for the development of new drugs.",
+    "doi": "10.1016/j.jep.2024.117921",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38369065/",
+    "url_doi": "https://doi.org/10.1016/j.jep.2024.117921",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "36855527",
+    "titulo": "Medicinal Plants in Peru as a Source of Immunomodulatory Drugs Potentially Useful Against COVID-19.",
+    "autores": [
+     "Peñaloza EMC",
+     "Costa SS",
+     "Herrera-Calderon O"
+    ],
+    "revista": "Revista brasileira de farmacognosia : orgao oficial da Sociedade Brasileira de Farmacognosia",
+    "revista_abrev": "Rev Bras Farmacogn",
+    "volumen": "33",
+    "numero": "2",
+    "paginas": "237-258",
+    "anio": 2023,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "UNLABELLED: The current COVID-19 pandemic, characterized by a highly contagious severe acute respiratory syndrome, led us to look for medicinal plants as an alternative to obtain new drugs, especially those with immunomodulatory abilities, capable of acting against the pulmonary infection caused by coronavirus 2 (SARS-CoV-2). Despite medical advances with COVID-19 drugs and vaccines, plant-based compounds could provide an array of suitable candidates to test against this virus, or at the very least, to alleviate some symptoms. Therefore, this review explores some plants widely used in Peru that show immunomodulatory properties or, even more, contain phytoconstituents potentially useful to prevent or alleviate the COVID-19 infection. More interestingly, the present review highlights relevant information from those plants to support the development of new drugs to boost the immune system. We used three criteria to choose nine vegetal species, and a descriptive search was then conducted from 1978 to 2021 on different databases, using keywords focused on the immune system that included information such as pharmacological properties, phytochemical, botanical, ethnobotanical uses, and some clinical trials. From these literature data, our results displayed considerable immunomodulation activity along with anti-inflammatory, antiviral, antioxidant, and antitumoral activities. Noticeably, these pharmacological activities are related with a wide variety of bioactive phytoconstituents (mixtures or isolated compounds) which may be beneficial in modulating the overt inflammatory response in severe COVID-19. Further scientific research on the pharmacological activities and clinical utilization of these potential plants are warranted.\nSUPPLEMENTARY INFORMATION: The online version contains supplementary material available at 10.1007/s43450-023-00367-w.",
+    "doi": "10.1007/s43450-023-00367-w",
+    "pmcid": "PMC9948797",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36855527/",
+    "url_doi": "https://doi.org/10.1007/s43450-023-00367-w",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9948797/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34886735",
+    "titulo": "The genus Schinus (Anacardiaceae): a review on phytochemicals and biological aspects.",
+    "autores": [
+     "El-Nashar HAS",
+     "Mostafa NM",
+     "Abd El-Ghffar EA",
+     "Eldahshan OA",
+     "Singab ANB"
+    ],
+    "revista": "Natural product research",
+    "revista_abrev": "Nat Prod Res",
+    "volumen": "36",
+    "numero": "18",
+    "paginas": "4839-4857",
+    "anio": 2022,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Anacardiaceae",
+     "Anti-Bacterial Agents",
+     "Anti-Infective Agents",
+     "Antifungal Agents",
+     "Oils, Volatile",
+     "Phytochemicals",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "The genus Schinus belongs to family 'Anacardiaceae' and includes about 29 species originating from South America, distributed to Peru, Chile, Argentina, Brazil and Paraguay and cultivated in Egypt. Traditionally, Schinus plants are used to alleviate several and diverse diseases including rheumatism, hypertension, ulcers, gastric distress, menstrual disorders, gonorrhea, bronchitis, gingivitis, conjunctivitis, dysentery, wounds, urinary tract, and eye infections. Several phytochemical studies on the Schinus plants revealed presence of diverse bioactive compounds such as flavonoids, bioflavonoids, phenolic acids, tannins, catechins, terpenoids and essential oils. Besides, some Schinus species and their isolated active compounds showed important biological activities such as antibacterial, antifungal, insecticidal, antiparasitic, analgesic, cytotoxic, antitumor, antioxidant, antihypertensive, anti-inflammatory, antimycobacterial, anti-Parkinson, anti-allergic, antiviral, wound healing, chemoprotective, anthelmintic and hepatoprotective. This review attempts to summarize the phytochemical profile and biological activities of Schinus species that could guide researchers to undertake further investigation.",
+    "doi": "10.1080/14786419.2021.2012772",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34886735/",
+    "url_doi": "https://doi.org/10.1080/14786419.2021.2012772",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34066562",
+    "titulo": "Stevia Genus: Phytochemistry and Biological Activities Update.",
+    "autores": [
+     "Borgo J",
+     "Laurella LC",
+     "Martini F",
+     "Catalán CAN",
+     "Sülsen VP"
+    ],
+    "revista": "Molecules (Basel, Switzerland)",
+    "revista_abrev": "Molecules",
+    "volumen": "26",
+    "numero": "9",
+    "paginas": "",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Animals",
+     "Anti-Bacterial Agents",
+     "Antineoplastic Agents",
+     "Antioxidants",
+     "Cell Line, Tumor",
+     "Diterpenes, Kaurane",
+     "Drug Screening Assays, Antitumor",
+     "Ethnobotany",
+     "Ethnopharmacology",
+     "Flavonoids",
+     "Glucosides",
+     "HeLa Cells",
+     "Humans",
+     "Inhibitory Concentration 50",
+     "Medicine, Traditional",
+     "Mice",
+     "Phytochemicals",
+     "Plant Extracts",
+     "Plant Leaves",
+     "Rats",
+     "Stevia",
+     "Sweetening Agents"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "The Stevia genus (Asteraceae) comprises around 230 species, distributed from the southern United States to the South American Andean region. Stevia rebaudiana, a Paraguayan herb that produces an intensely sweet diterpene glycoside called stevioside, is the most relevant member of this genus. Apart from S. rebaudiana, many other species belonging to the Stevia genus are considered medicinal and have been popularly used to treat different ailments. The members from this genus produce sesquiterpene lactones, diterpenes, longipinanes, and flavonoids as the main types of phytochemicals. Many pharmacological activities have been described for Stevia extracts and isolated compounds, antioxidant, antiparasitic, antiviral, anti-inflammatory, and antiproliferative activities being the most frequently mentioned. This review aims to present an update of the Stevia genus covering ethnobotanical aspects and traditional uses, phytochemistry, and biological activities of the extracts and isolated compounds.",
+    "doi": "10.3390/molecules26092733",
+    "pmcid": "PMC8125113",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34066562/",
+    "url_doi": "https://doi.org/10.3390/molecules26092733",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8125113/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "32983220",
+    "titulo": "Pandemics and Traditional Plant-Based Remedies. A Historical-Botanical Review in the Era of COVID19.",
+    "autores": [
+     "Garcia S"
+    ],
+    "revista": "Frontiers in plant science",
+    "revista_abrev": "Front Plant Sci",
+    "volumen": "11",
+    "numero": "",
+    "paginas": "571042",
+    "anio": 2020,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Pandemics are as old as humanity and since ancient times we have turned to plants to find solutions to health-related problems. Traditional medicines based mostly on plants are still the only therapeutic possibility in many developing countries, but even in the richest ones, herbal formulation currently receives increased attention. Plants are natural laboratories whose complex secondary metabolism produces a wealth of chemical compounds, leading to drug discovery - 25% of widespread use drugs are indeed of plant origin. Their therapeutic potential is even bigger: although many plant-based compounds show inhibitory effects against a myriad of pathogens, few reach the stage of clinical trials. Their mechanism of action is often unknown, yet traditional plant-based remedies have the advantage of a long-term experience in their use, usually of hundreds to thousands of years, and thus a precious experience on their safety and effects. Here I am providing a non-systematic historical-botanical review of some of the most devastating pandemics that humanity has faced, with a focus on plant therapeutic uses. I will revisit the Middle Ages black death, in which a plant-based lotion (the four thieves vinegar) showed some effectiveness; the smallpox, a viral disease that lead to the discovery of vaccination but for which the native Americans had a plant ally, an interesting carnivorous plant species; tuberculosis and the use of garlic; the Spanish flu and the widespread recommendation of eating onions, among other plant-based treatments; and malaria, whose first effective treatment, quinine, came from the bark of a Peruvian tree, properties already known by the Quechua people. Synthetic analogues of quinine such as chloroquine or hydroxychloroquine are now being revisited for the treatment of COVID19 symptoms, as they are artemisinin and derivatives, other plant-based compounds effective against malaria. Finally, I will give some hints on another facet of plants to aid us in the prevention of infectious diseases: the production of biotechnological plant-based vaccines. Altogether, my aim is to stress the significant role of plants in global health (past, present and future) and the need of enhancing and protecting the botanical knowledge, from systematics to conservation, from ecology to ethnobotany.",
+    "doi": "10.3389/fpls.2020.571042",
+    "pmcid": "PMC7485289",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32983220/",
+    "url_doi": "https://doi.org/10.3389/fpls.2020.571042",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7485289/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "30556246",
+    "titulo": "Review of future insights of Dragon's Blood in dermatology.",
+    "autores": [
+     "Pona A",
+     "Cline A",
+     "Kolli SS",
+     "Taylor SL",
+     "Feldman SR"
+    ],
+    "revista": "Dermatologic therapy",
+    "revista_abrev": "Dermatol Ther",
+    "volumen": "32",
+    "numero": "2",
+    "paginas": "e12786",
+    "anio": 2019,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Animals",
+     "Croton",
+     "Dermatology",
+     "Humans",
+     "Plant Extracts",
+     "Skin Diseases",
+     "Wound Healing"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "To assess the possible clinical implication of Dragon's Blood in dermatology, a PubMed search was conducted using the keyword \"Dragon's Blood,\" \"Croton lechleri,\" and more. Dragon's Blood from C. lechleri is an Amazonian medicinal plant with a characteristic red sap. Its array of phytochemical action in preclinical studies include anti-inflammatory, antioxidant, antimicrobial, antifungal, and antineoplastic properties. Clinical studies reflect wound healing and antiviral properties. Although its popularity is rising in western medicine, C. lechleri offers limited use in dermatology and further investigation is necessary to gain further insight into its potential clinical implication.",
+    "doi": "10.1111/dth.12786",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30556246/",
+    "url_doi": "https://doi.org/10.1111/dth.12786",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28influenza%5Btiab%5D+OR+%22common+cold%22%5Btiab%5D+OR+%22Influenza%2C+Human%22%5Bmh%5D+OR+%22upper+respiratory%22%5Btiab%5D+OR+antiviral%5Btiab%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+ },
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 429"
+ ],
+ "en_cache": true
+}

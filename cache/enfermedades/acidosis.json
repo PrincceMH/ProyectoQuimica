@@ -1,0 +1,23 @@
+{
+ "enfermedad": {
+  "codigo": "13.1",
+  "nombre": "Acidosis",
+  "clave": "acidosis",
+  "consulta_pubmed": "(acidosis[tiab] OR \"Acidosis\"[mh])",
+  "senales_alarma": []
+ },
+ "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
+ "errores": {},
+ "generado": "2026-12-10T21:50",
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {},
+ "ia_descartadas": [],
+ "ranking": [],
+ "otras": {
+  "total": 0,
+  "consulta": "(acidosis[tiab] OR \"Acidosis\"[mh]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+  "articulos": [],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28acidosis%5Btiab%5D+OR+%22Acidosis%22%5Bmh%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+ },
+ "en_cache": true
+}

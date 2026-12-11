@@ -1,0 +1,1687 @@
+{
+ "nombre_cientifico": "Passiflora ligularis",
+ "nombre_consultado": "Passiflora ligularis",
+ "parametros": {
+  "n_papers": 8,
+  "anios_recientes": 10
+ },
+ "generado": "2026-12-10T19:12",
+ "catalogo": null,
+ "errores": {},
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen_ejecutivo": "*Passiflora ligularis*, conocida comúnmente como granadilla, es una especie frutal perteneciente a la familia Passifloraceae. En el Perú, su presencia se registra principalmente en regiones andinas y de ceja de selva como Cusco, Pasco, Lima y Junín, abarcando altitudes entre los 64 y 3100 msnm. La evidencia científica acumulada se basa en investigaciones preclínicas in vitro y en modelos animales con un nivel de evidencia bajo, las cuales destacan propiedades antioxidantes, antidiabéticas, hipolipemiantes y antiinflamatorias.",
+  "evaluacion_evidencia": "Se identificaron 20 publicaciones en PubMed enfocadas en *Passiflora ligularis*, correspondientes a estudios fitoquímicos, evaluativos in vitro y ensayos en modelos animales con nivel de evidencia bajo. No se encontraron ensayos clínicos en humanos que evalúen sus efectos terapéuticos.",
+  "habitat": "En el territorio peruano, *Passiflora ligularis* cuenta con 213 registros en GBIF, distribuidos principalmente en los departamentos de Cusco (86 registros), Pasco (25), Lima (17) y Junín (10), además de reportes menores en Cajamarca, Huánuco, La Libertad, Amazonas, entre otros. Crece en un rango altitudinal que va desde los 64 hasta los 3100 msnm, con una mediana de 2000 msnm, desarrollándose de forma óptima en valles interandinos y zonas de yunga o ceja de selva. A nivel internacional, la especie presenta abundantes registros en Colombia y Ecuador.",
+  "grupos_quimicos": [
+   {
+    "grupo": "Compuestos fenólicos",
+    "compuestos": [
+     "ácido gálico",
+     "ácido ferúlico",
+     "resveratrol",
+     "quercetina",
+     "rutina"
+    ],
+    "comentario": "Fenoles y flavonoides identificados en cáscara, semillas y hojas que contribuyen a la actividad antioxidante de la planta.",
+    "fuente": "LOTUS/Wikidata"
+   }
+  ],
+  "principio_prioritario": {
+   "nombre": "ácido gálico",
+   "nombre_ingles": "gallic acid",
+   "motivo": "Es un compuesto fenólico cuya presencia y capacidad antioxidante en extractos de la planta están confirmadas en la literatura científica.",
+   "pmids": [
+    "42577649"
+   ]
+  },
+  "propiedades": [
+   {
+    "propiedad": "Antidiabética e hipoglucemiante",
+    "descripcion": "Los extractos foliares y la pulpa de *Passiflora ligularis* redujeron la glucemia en ayunas, disminuyeron el índice HOMA-IR y preservaron la histología del tejido pancreático en modelos animales de diabetes y sobrepeso.",
+    "tipo_estudio": "animales",
+    "pmids": [
+     "40574043",
+     "38892601",
+     "37110785"
+    ]
+   },
+   {
+    "propiedad": "Antiinflamatoria y reguladora del peso corporal",
+    "descripcion": "La administración de extractos ricos en polifenoles disminuyó la concentración plasmática del mediador proinflamatorio TNF-α y redujo la ganancia de peso en ratas con sobrepeso inducido por dieta.",
+    "tipo_estudio": "animales",
+    "pmids": [
+     "34092047"
+    ]
+   },
+   {
+    "propiedad": "Antioxidante",
+    "descripcion": "Extractos de frutos y hojas mostraron capacidad para neutralizar radicales libres in vitro y promovieron la actividad de enzimas protectoras como superóxido dismutasa y catalasa en tejidos animales.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "42577649",
+     "38892601",
+     "40574043"
+    ]
+   },
+   {
+    "propiedad": "Neuroprotectora (vía nanopartículas de oro)",
+    "descripcion": "Nanopartículas de oro sintetizadas mediante extracto acuoso de *Passiflora ligularis* atenuaron la ansiedad, el estrés oxidativo cerebral y los déficits conductuales en un modelo de autismo en ratas.",
+    "tipo_estudio": "animales",
+    "pmids": [
+     "38283153"
+    ]
+   }
+  ],
+  "resumenes": [
+   {
+    "pmid": "42577649",
+    "resumen_es": "Estudio in vitro que evaluó el efecto del etanol y metanol en la extracción asistida por ultrasonido de compuestos fenólicos de la cáscara y semillas de *Passiflora ligularis*. El metanol fue el solvente más eficiente, destacando las semillas con mayor contenido fenólico y elevada capacidad antioxidante en ensayos FRAP y ABTS; además, se identificaron compuestos como ácido gálico, rutina, quercetina y resveratrol."
+   },
+   {
+    "pmid": "42176023",
+    "resumen_es": "Investigación destinada a identificar levaduras autóctonas de *Passiflora ligularis* para la elaboración de vino. Se aislaron 30 cepas, entre las cuales *Saccharomyces cerevisiae* FSQ-1, cepas de *Pichia kluyveri* y *Hanseniaspora uvarum* mostraron alta tolerancia a variaciones de temperatura, pH y etanol, posicionando a *S. cerevisiae* FSQ-1 como la principal candidata para fermentación."
+   },
+   {
+    "pmid": "40574043",
+    "resumen_es": "Estudio en ratones diabéticos para evaluar un sistema autoemulsionante de liberación de fármacos (SEDDS) cargado con extracto de hojas de *Passiflora ligularis*. La formulación PLE-SEDDS redujo significativamente la glucemia durante la prueba de tolerancia a la glucosa, incrementó la actividad de las enzimas antioxidantes superóxido dismutasa y catalasa, y disminuyó la peroxidación lipídica en órganos clave."
+   },
+   {
+    "pmid": "40076773",
+    "resumen_es": "Análisis metabolómico y metagenómico del jugo de *Passiflora ligularis* durante tres etapas de maduración. Se identificaron 1490 OTUs bacterianas y 1158 fúngicas, junto a metabolitos volátiles y no volátiles, estableciéndose correlaciones directas entre la sucesión de microorganismos endófitos y la biosíntesis del perfil del sabor del fruto."
+   },
+   {
+    "pmid": "38892601",
+    "resumen_es": "Evaluación del efecto antidiabético de extractos foliares de *Passiflora ligularis* en ratones con diabetes inducida por dieta y estreptozotocina. Durante 21 días de tratamiento, el extracto redujo la glucemia en ayunas hasta un 41%, disminuyó el índice HOMA-IR un 59%, preservó el tejido pancreático y mejoró los parámetros del perfil lipídico y estrés oxidativo."
+   },
+   {
+    "pmid": "38283153",
+    "resumen_es": "Investigación en ratas Wistar que evaluó la síntesis verde de nanopartículas de oro utilizando un extracto acuoso de *Passiflora ligularis* para tratar el autismo inducido por ácido propiónico. El tratamiento con nanopartículas atenuó la ansiedad y los déficits neuroconductuales, redujo marcadores de inflamación y estrés oxidativo cerebral, y suprimió la expresión de genes apoptóticos."
+   },
+   {
+    "pmid": "37110785",
+    "resumen_es": "Estudio comparativo en ratas con sobrepeso tratadas con extractos ricos en polifenoles de *Passiflora ligularis* y *Camellia sinensis*. Las dosis de 2,5 y 3,0 g/L de extracto de *P. ligularis* redujeron la glucemia en un 16% y los triglicéridos en más de un 17%, mostrando un efecto hipoglucemiante y antilipémico comparable al del té verde."
+   },
+   {
+    "pmid": "34092047",
+    "resumen_es": "Evaluación del efecto de un extracto de polifenoles de *Passiflora ligularis* (con ácido ferúlico como compuesto predominante) sobre la inflamación subclínica y la masa corporal en ratas con sobrepeso. La suplementación con 2,5 g/L redujo los niveles del marcador proinflamatorio TNF-α en suero y frenó la ganancia de peso corporal en los animales."
+   }
+  ],
+  "precauciones": []
+ },
+ "ia_descartadas": [],
+ "taxonomia": {
+  "clave_gbif": 2874198,
+  "clave_coincidencia": 2874198,
+  "nombre_cientifico": "Passiflora ligularis",
+  "nombre_con_autor": "Passiflora ligularis Juss.",
+  "autor": "Juss.",
+  "estado": "ACCEPTED",
+  "nombre_aceptado": "Passiflora ligularis",
+  "rango": "SPECIES",
+  "tipo_coincidencia": "EXACT",
+  "confianza": 100,
+  "reino": "Plantae",
+  "filo": "Tracheophyta",
+  "clase": "Magnoliopsida",
+  "orden": "Malpighiales",
+  "familia": "Passifloraceae",
+  "genero": "Passiflora",
+  "especie": "Passiflora ligularis",
+  "basionimo": "",
+  "url": "https://www.gbif.org/species/2874198"
+ },
+ "nombres_comunes": {
+  "Español": [
+   "Cranix",
+   "Granada china",
+   "Granada-china",
+   "Granadilla",
+   "Granadilla de China",
+   "Parchita",
+   "Parchita amarilla"
+  ],
+  "Inglés": [
+   "Sweet granadilla",
+   "Yellow passionfruit"
+  ],
+  "Portugués": [
+   "Granadilha",
+   "Maracujá",
+   "Maracujá-doce"
+  ]
+ },
+ "imagenes": {
+  "taxon_id": 166208,
+  "nombre_inat": "Passiflora ligularis",
+  "nombre_comun_es": "Granada china",
+  "url_taxon": "https://www.inaturalist.org/taxa/166208",
+  "observaciones": 1989,
+  "foto_principal": null,
+  "fotos": [
+   {
+    "id": 18739779,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/18739779/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/18739779/medium.jpg",
+    "autor": "(c) chioOlalde, some rights reserved (CC BY-NC), uploaded by chioOlalde",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/18739779",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 66125115,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/66125115/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/66125115/medium.jpg",
+    "autor": "(c) rosamiragliotta, some rights reserved (CC BY-NC), uploaded by rosamiragliotta",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/66125115",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 31086117,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086117/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/31086117/medium.jpg",
+    "autor": "(c) Tony Rebelo, some rights reserved (CC BY-SA), uploaded by Tony Rebelo",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/photos/31086117",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 103287039,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/103287039/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/103287039/medium.jpeg",
+    "autor": "(c) Johan Chiliquinga, some rights reserved (CC BY-NC), uploaded by Johan Chiliquinga",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/103287039",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 389614456,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389614456/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/389614456/medium.jpg",
+    "autor": "(c) Ad Konings, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/389614456",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 389614854,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/389614854/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/389614854/medium.jpg",
+    "autor": "(c) Ad Konings, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/389614854",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 175693841,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/175693841/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/175693841/medium.jpg",
+    "autor": "(c) Marco Grandis, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/175693841",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 177565791,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/177565791/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/177565791/medium.jpeg",
+    "autor": "(c) Marco Grandis, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/177565791",
+    "fuente": "iNaturalist"
+   }
+  ]
+ },
+ "habitat": {
+  "total_peru": 213,
+  "total_mundo": 1802,
+  "departamentos": {
+   "Cusco": 86,
+   "Pasco": 25,
+   "Lima": 17,
+   "Junín": 10,
+   "Cajamarca": 7,
+   "Huánuco": 6,
+   "La Libertad": 6,
+   "Amazonas": 6,
+   "Áncash": 3,
+   "Arequipa": 3,
+   "Madre de Dios": 2,
+   "Ayacucho": 2,
+   "Moquegua": 1,
+   "Piura": 1,
+   "Puno": 1,
+   "Ucayali": 1,
+   "Callao": 1
+  },
+  "puntos": [
+   {
+    "lat": -13.085995,
+    "lon": -72.932973,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.203902,
+    "lon": -72.631403,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.158808,
+    "lon": -75.231737,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -12.158836,
+    "lon": -75.231742,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -8.063906,
+    "lon": -74.450468,
+    "departamento": "Ucayali"
+   },
+   {
+    "lat": -11.96843,
+    "lon": -76.78235,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.257187,
+    "lon": -72.63808,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.265828,
+    "lon": -72.181403,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.218003,
+    "lon": -72.552414,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.519365,
+    "lon": -71.987229,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.148415,
+    "lon": -77.02385,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.277597,
+    "lon": -72.645928,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -11.51833,
+    "lon": -74.820913,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -13.165642,
+    "lon": -72.544197,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -6.032239,
+    "lon": -77.893722,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -5.610983,
+    "lon": -78.348862,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -9.059505,
+    "lon": -77.06738,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -7.23872,
+    "lon": -78.342693,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -13.178428,
+    "lon": -71.605957,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.177843,
+    "lon": -71.6056,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.070411,
+    "lon": -77.103311,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.165872,
+    "lon": -72.543113,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.185586,
+    "lon": -72.580998,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.300056,
+    "lon": -72.1268,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -10.585469,
+    "lon": -75.381364,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -13.163661,
+    "lon": -72.545228,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -9.590206,
+    "lon": -77.17276,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -11.97884,
+    "lon": -74.936272,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -13.157047,
+    "lon": -72.545611,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.290929,
+    "lon": -72.143007,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.026479,
+    "lon": -74.853958,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -13.304481,
+    "lon": -72.11422,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.262232,
+    "lon": -72.270397,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.064355,
+    "lon": -72.933509,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.16026,
+    "lon": -71.786924,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.197304,
+    "lon": -72.47505,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.028783,
+    "lon": -72.49959,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.167665,
+    "lon": -72.538776,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.269099,
+    "lon": -72.186412,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.319078,
+    "lon": -71.954042,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -9.665647,
+    "lon": -76.072067,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -9.607612,
+    "lon": -76.060805,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -13.075741,
+    "lon": -72.397834,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -6.796667,
+    "lon": -77.890278,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -13.157084,
+    "lon": -72.545702,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.297724,
+    "lon": -72.651386,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.297347,
+    "lon": -72.650313,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -8.878758,
+    "lon": -78.519622,
+    "departamento": "Áncash"
+   },
+   {
+    "lat": -13.165615,
+    "lon": -72.544235,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.675283,
+    "lon": -71.679788,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.184383,
+    "lon": -72.48105,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.163645,
+    "lon": -72.545167,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.162847,
+    "lon": -72.544834,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.165873,
+    "lon": -72.543226,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.062663,
+    "lon": -77.099594,
+    "departamento": "Callao"
+   },
+   {
+    "lat": -12.06196,
+    "lon": -77.075793,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.297347,
+    "lon": -72.650438,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.163199,
+    "lon": -72.545262,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.221375,
+    "lon": -72.622413,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.895201,
+    "lon": -71.362051,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -7.197954,
+    "lon": -78.31859,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -13.21757,
+    "lon": -72.34238,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -7.156485,
+    "lon": -78.507159,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -13.290593,
+    "lon": -72.643411,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.299333,
+    "lon": -72.650292,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -5.571738,
+    "lon": -79.525159,
+    "departamento": "Piura"
+   },
+   {
+    "lat": -13.274255,
+    "lon": -72.643692,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -15.596652,
+    "lon": -71.975353,
+    "departamento": "Arequipa"
+   },
+   {
+    "lat": -13.508381,
+    "lon": -72.529835,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -16.405243,
+    "lon": -71.550533,
+    "departamento": "Arequipa"
+   },
+   {
+    "lat": -13.163653,
+    "lon": -72.545212,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.161134,
+    "lon": -72.489371,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.163636,
+    "lon": -72.545188,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -17.082611,
+    "lon": -70.849844,
+    "departamento": "Moquegua"
+   },
+   {
+    "lat": -6.479684,
+    "lon": -77.860119,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -12.063198,
+    "lon": -77.062385,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.222005,
+    "lon": -72.449438,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.098343,
+    "lon": -76.778231,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -7.162386,
+    "lon": -78.508255,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -12.087698,
+    "lon": -76.950299,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -8.102061,
+    "lon": -79.029247,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -12.129892,
+    "lon": -77.019417,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.586991,
+    "lon": -76.658782,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.262889,
+    "lon": -76.878255,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.086078,
+    "lon": -76.995506,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -11.42962,
+    "lon": -75.69268,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -13.1637,
+    "lon": -72.545114,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.176018,
+    "lon": -72.561592,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.056174,
+    "lon": -77.074862,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.162768,
+    "lon": -72.544816,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.162267,
+    "lon": -72.544953,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.08963,
+    "lon": -75.210696,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -13.240766,
+    "lon": -72.535761,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.170057,
+    "lon": -72.552575,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.162602,
+    "lon": -72.544592,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.093925,
+    "lon": -76.386651,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.165681,
+    "lon": -72.543518,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.163745,
+    "lon": -72.544696,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.162792,
+    "lon": -72.545952,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.795778,
+    "lon": -70.47338,
+    "departamento": "Puno"
+   },
+   {
+    "lat": -8.428811,
+    "lon": -78.746182,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -6.528772,
+    "lon": -78.67371,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -7.215335,
+    "lon": -78.485185,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -13.162238,
+    "lon": -72.545576,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.163916,
+    "lon": -72.544759,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.226321,
+    "lon": -72.497322,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.862488,
+    "lon": -76.045595,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.162668,
+    "lon": -72.545102,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.161855,
+    "lon": -72.545688,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -16.443083,
+    "lon": -71.530484,
+    "departamento": "Arequipa"
+   },
+   {
+    "lat": -13.229129,
+    "lon": -72.629149,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.19546,
+    "lon": -72.60162,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.163639,
+    "lon": -72.545222,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.163587,
+    "lon": -72.545861,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.163282,
+    "lon": -72.54377,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -13.226945,
+    "lon": -72.628491,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.270036,
+    "lon": -72.643809,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -13.332816,
+    "lon": -72.084465,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -7.007833,
+    "lon": -77.852767,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "departamento": "La Libertad"
+   },
+   {
+    "lat": -10.275278,
+    "lon": -75.527222,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.275278,
+    "lon": -75.527222,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.275278,
+    "lon": -75.527222,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.276667,
+    "lon": -75.523611,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.276667,
+    "lon": -75.523611,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.5,
+    "lon": -75.25,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.276667,
+    "lon": -75.523611,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.276667,
+    "lon": -75.523611,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.276667,
+    "lon": -75.523611,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.276667,
+    "lon": -75.523611,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.445833,
+    "lon": -75.438055,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.445833,
+    "lon": -75.438055,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.445833,
+    "lon": -75.438055,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -13.163141,
+    "lon": -72.544963,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.083333,
+    "lon": -72.383333,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.083333,
+    "lon": -72.383333,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -10.4,
+    "lon": -75.183333,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.4,
+    "lon": -75.183333,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.4,
+    "lon": -75.183333,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -12.91083,
+    "lon": -72.62361,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.91083,
+    "lon": -72.62361,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.91083,
+    "lon": -72.62361,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.205278,
+    "lon": -72.387222,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.05,
+    "lon": -72.93333,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.05,
+    "lon": -72.93333,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.066667,
+    "lon": -73.083333,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -13.066667,
+    "lon": -73.083333,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.996944,
+    "lon": -72.525556,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.996944,
+    "lon": -72.525556,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -6.0,
+    "lon": -79.16666,
+    "departamento": "Cajamarca"
+   },
+   {
+    "lat": -10.5667,
+    "lon": -75.4,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.58,
+    "lon": -75.58,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -12.83333,
+    "lon": -69.33333,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -12.83,
+    "lon": -69.33,
+    "departamento": "Madre de Dios"
+   },
+   {
+    "lat": -10.516667,
+    "lon": -75.5,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.385278,
+    "lon": -75.543333,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.385278,
+    "lon": -75.543333,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.516667,
+    "lon": -75.5,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.63333,
+    "lon": -75.43333,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -10.666667,
+    "lon": -75.333333,
+    "departamento": "Pasco"
+   },
+   {
+    "lat": -9.58333,
+    "lon": -76.03333,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -5.91666,
+    "lon": -78.0,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -5.91666,
+    "lon": -78.0,
+    "departamento": "Amazonas"
+   },
+   {
+    "lat": -9.653056,
+    "lon": -75.987778,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -13.152778,
+    "lon": -72.522222,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -11.419722,
+    "lon": -75.690833,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.233333,
+    "lon": -75.483333,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -11.233333,
+    "lon": -75.483333,
+    "departamento": "Junín"
+   },
+   {
+    "lat": -9.5,
+    "lon": -75.85,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -9.916667,
+    "lon": -76.233333,
+    "departamento": "Huánuco"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.05,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -13.199444,
+    "lon": -72.444722,
+    "departamento": "Cusco"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.05,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.65,
+    "lon": -73.916667,
+    "departamento": "Ayacucho"
+   },
+   {
+    "lat": -12.05,
+    "lon": -77.05,
+    "departamento": "Lima"
+   },
+   {
+    "lat": -12.65,
+    "lon": -73.916667,
+    "departamento": "Ayacucho"
+   }
+  ],
+  "altitud": {
+   "min": 64,
+   "max": 3100,
+   "mediana": 2000,
+   "n": 53
+  },
+  "paises": [
+   {
+    "pais": "CO",
+    "registros": 424
+   },
+   {
+    "pais": "EC",
+    "registros": 308
+   },
+   {
+    "pais": "PE",
+    "registros": 213
+   },
+   {
+    "pais": "US",
+    "registros": 151
+   },
+   {
+    "pais": "MX",
+    "registros": 144
+   },
+   {
+    "pais": "CR",
+    "registros": 93
+   },
+   {
+    "pais": "BO",
+    "registros": 81
+   },
+   {
+    "pais": "GT",
+    "registros": 58
+   }
+  ],
+  "url": "https://www.gbif.org/occurrence/search?taxon_key=2874198&country=PE"
+ },
+ "compuestos": [
+  {
+   "qid": "Q2217000",
+   "nombre": "sambunigrin",
+   "nombre_en": "sambunigrin",
+   "formula": "C14H17NO6",
+   "cid": 91434,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q2217000",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91434",
+   "sinonimos": [
+    "Sambunigrin",
+    "(S)-prunasin",
+    "(S)-Mandelonitrile beta-D-glucoside",
+    "9UZJ2ZO1HS",
+    "(2S)-(beta-D-glucopyranosyloxy)(phenyl)acetonitrile",
+    "L-Prunasin",
+    "(2S)-Sambunigrin",
+    "Sambunigrin ((S)-Prunasin)"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q375837",
+   "nombre": "Ácido gálico",
+   "nombre_en": "gallic acid",
+   "formula": "C7H6O5",
+   "cid": 370,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q375837",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/370",
+   "sinonimos": [
+    "Gallic acid",
+    "3,4,5-Trihydroxybenzoic acid",
+    "Benzoic acid, 3,4,5-trihydroxy-",
+    "Gallic acid, tech.",
+    "Kyselina gallova",
+    "Pyrogallol-5-carboxylic acid",
+    "Acid, Gallic",
+    "3,4,5-hydroxybenzoic acid"
+   ],
+   "pmids_confirmacion": [
+    "32772707"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104375600",
+   "nombre": "Citrusin C",
+   "nombre_en": "Citrusin C",
+   "formula": "C16H22O7",
+   "cid": 9945189,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q104375600",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9945189",
+   "sinonimos": [
+    "Eugenol glucoside",
+    "Citrusin [M+H]+",
+    "eugenol beta-d-glucopyranoside"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  }
+ ],
+ "terminos_alternativos": [
+  "Passiflora lowei",
+  "Passiflora serratistipula"
+ ],
+ "papers": {
+  "total": 20,
+  "consulta": "(\"Passiflora ligularis\"[tiab] OR \"Passiflora ligularis\"[mh] OR \"Passiflora lowei\"[tiab] OR \"Passiflora serratistipula\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [
+   {
+    "pmid": "42577649",
+    "titulo": "Revaluation of Granadilla (Passiflora ligularis): Analysis of Phenolic Compounds and Their Antioxidant Activity.",
+    "autores": [
+     "Cuyo-Jallasi FN",
+     "Yucra-Condori HR",
+     "Hubinger MD",
+     "Rodríguez-Díaz JC"
+    ],
+    "revista": "International journal of food science",
+    "revista_abrev": "Int J Food Sci",
+    "volumen": "2026",
+    "numero": "",
+    "paginas": "7032985",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "This study is aimed at evaluating the effect of solvents such as ethanol and methanol on the extraction of phenolic compounds with antioxidant capacity from granadilla (Passiflora ligularis). Extraction was assisted with ultrasound (40 kHz, 30°C). The sample-to-solvent ratio was 1:14, and extraction was performed separately for seeds and peels. The proximate composition of peel and pulp stood out for their high carbohydrate content (52.12 and 90.99 g/100 g d.m., respectively), whereas the seeds showed values of fiber, protein, and fat of 29.48, 26.33, and 23.77 g/100 g d.m., respectively. Methanol was the most effective solvent for the extraction of phenolic compounds, and seeds were the highest source of these compounds, reaching a value of 36.26 mg GAE/g extract. The in vitro antioxidant capacity had similar behavior, with values of 7816.9 μmol Fe (II)/g d.m. extract for the FRAP assay and 1161.507 mmol TE/100 g extract for ABTS assay. The HPLC-MS analysis identified some phenolic compounds present in the peel extracts such as epigallocatechin gallate, quercetin and resveratrol and additionally to them, rutin for the seed extracts.",
+    "doi": "10.1155/ijfo/7032985",
+    "pmcid": "PMC13454785",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42577649/",
+    "url_doi": "https://doi.org/10.1155/ijfo/7032985",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13454785/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "42176023",
+    "titulo": "Evaluation of fermentation performance of yeast strains isolated from Passiflora ligularis.",
+    "autores": [
+     "Feng S",
+     "Zhu Q",
+     "Cai J",
+     "Xu Q",
+     "Li J",
+     "Sun Q",
+     "Mao Y",
+     "Zhu L"
+    ],
+    "revista": "Archives of microbiology",
+    "revista_abrev": "Arch Microbiol",
+    "volumen": "208",
+    "numero": "8",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Fermentation",
+     "Ethanol",
+     "Passiflora",
+     "Saccharomyces cerevisiae",
+     "Wine",
+     "Pichia",
+     "Hanseniaspora",
+     "Hydrogen Sulfide",
+     "Yeasts",
+     "Carbon Dioxide"
+    ],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "This study aimed to identify high-performing yeast strains suitable for the fermentation of Passiflora ligularis wine (PLW). A total of thirty indigenous yeast isolates were obtained from spontaneous fermentation samples of P. ligularis fruit. Strain selection was conducted through systematic evaluation of key oenological traits, including CO₂ evolution rate, ethanol yield, ester synthesis capacity, hydrogen sulfide (H₂S) production, and antagonistic activity against common spoilage microorganisms. Based on these criteria, several strains with excellent fermentation performance have been selected. Molecular identification confirmed that one isolate belonged to Saccharomyces cerevisiae (designated FSQ-1), while the remaining seven were non-Saccharomyces yeasts, six strains of Pichia kluyveri and one strain of Hanseniaspora uvarum. Comprehensive stress tolerance profiling revealed that all eight strains exhibited robust growth under challenging enological conditions: temperature range 4-40 °C, pH 2.5, high osmolarity (400 g/L sucrose), elevated ethanol concentration (12% v/v), and high SO₂ levels (400 mg/L). Furthermore, all strains efficiently assimilated standard carbon sources and nitrogen sources. Collectively, S. cerevisiae FSQ-1 demonstrated the most favorable combination of fermentation efficiency, metabolic stability, and stress resilience, positioning it as the leading candidate starter culture for PLW production. This work contributes to the development of regionally adapted, functionally characterized yeast resources for PLW manufacturing.",
+    "doi": "10.1007/s00203-026-04959-7",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42176023/",
+    "url_doi": "https://doi.org/10.1007/s00203-026-04959-7",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "40574043",
+    "titulo": "Self-Emulsifying Drug Delivery System Enhances the Antidiabetic Activity of Passiflora ligularis Leaf Extract.",
+    "autores": [
+     "Echeverry SM",
+     "Rey DP",
+     "Valderrama IH",
+     "Rodriguez IA",
+     "Sepúlveda PM",
+     "Araujo BV",
+     "Silva FRMB",
+     "Aragón DM"
+    ],
+    "revista": "Pharmaceutics",
+    "revista_abrev": "Pharmaceutics",
+    "volumen": "17",
+    "numero": "6",
+    "paginas": "",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "Background/Objectives: Previous studies have shown that unformulated extracts of Passiflora ligularis leaves exhibit promising antidiabetic activity. This research aimed to demonstrate that formulating the extract into a self-emulsifying drug delivery system (PLE-SEDDS) enhanced its antidiabetic activity in a high-fat-diet/streptozotocin-induced diabetic mouse model. Methods: Blood glucose levels (BGLs) of diabetic mice were monitored during 21 days of oral administration of P. ligularis extract (PLE) and PLE-SEDDS. Control groups included metformin (positive control), vehicle, and SEDDS vehicle (negative controls). The animals underwent an oral glucose tolerance test (OGTT). The oxidative stress markers superoxide dismutase (SOD), catalase (CAT), and lipid peroxidation quantified by malondialdehyde (MDA) levels were measured in the kidney, liver, and pancreas, complemented with histopathological analysis. Additionally, plasma lipid profile parameters were evaluated. Results: The PLE-SEDDS formulation demonstrated superior efficacy compared to the PLE extract in improving antidiabetic outcomes. Animals treated with PLE-SEDDS exhibited a minimal increase in blood glucose levels (11.5%) during the OGTT, compared to 27.4% with PLE and over 77% in the vehicle groups. PLE-SEDDS also showed greater enhancement of SOD and CAT activity, along with a more pronounced reduction in MDA levels, indicating stronger protection against oxidative stress. Histological analysis revealed significant preservation of pancreatic islets, and lipid profile analysis showed greater reductions in triglycerides, cholesterol, and LDL-C, alongside increased HDL-C levels. Conclusions: Altogether, these findings suggest that PLE-SEDDS exhibits superior antihyperglycemic, hypolipidemic, and antioxidant effects compared to the unformulated extract, making this novel formulation a promising option for treating type 2 diabetes mellitus.",
+    "doi": "10.3390/pharmaceutics17060730",
+    "pmcid": "PMC12195957",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40574043/",
+    "url_doi": "https://doi.org/10.3390/pharmaceutics17060730",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12195957/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "40076773",
+    "titulo": "Microbiome and Metabolome Illustrate the Correlations Between Endophytes and Flavor Metabolites in Passiflora ligularis Fruit Juice.",
+    "autores": [
+     "Qi M",
+     "Shi X",
+     "Huang W",
+     "Wei Q",
+     "Zhang Z",
+     "Zhang R",
+     "Dong S",
+     "Anwar S",
+     "Bakhat HF",
+     "Wang B",
+     "Ge Y"
+    ],
+    "revista": "International journal of molecular sciences",
+    "revista_abrev": "Int J Mol Sci",
+    "volumen": "26",
+    "numero": "5",
+    "paginas": "",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Metabolome",
+     "Microbiota",
+     "Fruit and Vegetable Juices",
+     "Passiflora",
+     "Endophytes",
+     "Fruit",
+     "Volatile Organic Compounds",
+     "Metabolomics"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "This study investigates the interplay between volatile and non-volatile flavor metabolites and endophytic microbial communities during three developmental stages of Passiflora ligularis fruit juice. Using bioinformatics and metabolomics, we characterize microbial diversity and metabolic variations to understand flavor development. A total of 1490 bacterial and 1158 fungal operational taxonomic units (OTUs) were identified. Young fruits had higher microbial diversity, dominated by Proteobacteria and Firmicutes (bacteria) and Ascomycota and Basidiomycota (fungi). As the fruit matured, Proteobacteria increased while Firmicutes decreased, indicating that microbial succession is tied to development. Metabolomic profiling identified 87 volatile and 1002 non-volatile metabolites, with distinct chemical classes varying across stages. Saturated hydrocarbons and fatty alcohols were the main volatile metabolites, while organic acids and lipids among non-volatile metabolites showed stage-dependent changes, influencing flavor complexity. Correlation analysis showed microbial-flavor interactions: Proteobacteria negatively correlated with metabolites, while Firmicutes positively correlated with metabolites. Ascomycota positively correlated with volatile metabolites, whereas Basidiomycota showed an inverse relationship, highlighting their differential contributions to flavor biosynthesis. This study enhances understanding of microbial and metabolic factors shaping P. ligularis fruit flavor, highlighting the importance of microbial influence on fruit metabolomics. The findings suggest the potential for microbiome engineering to improve flavor quality, aiding postharvest management and industrial processing in the food and beverage industry.",
+    "doi": "10.3390/ijms26052151",
+    "pmcid": "PMC11900049",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40076773/",
+    "url_doi": "https://doi.org/10.3390/ijms26052151",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11900049/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "38892601",
+    "titulo": "Antidiabetic Effect of Passiflora ligularis Leaves in High Fat-Diet/Streptozotocin-Induced Diabetic Mice.",
+    "autores": [
+     "Rey DP",
+     "Echeverry SM",
+     "Valderrama IH",
+     "Rodriguez IA",
+     "Ospina LF",
+     "Mena Barreto Silva FR",
+     "Aragón M"
+    ],
+    "revista": "Nutrients",
+    "revista_abrev": "Nutrients",
+    "volumen": "16",
+    "numero": "11",
+    "paginas": "",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Animals",
+     "Plant Leaves",
+     "Diabetes Mellitus, Experimental",
+     "Plant Extracts",
+     "Hypoglycemic Agents",
+     "Diet, High-Fat",
+     "Passiflora",
+     "Mice",
+     "Male",
+     "Blood Glucose",
+     "Diabetes Mellitus, Type 2",
+     "Oxidative Stress",
+     "Streptozocin",
+     "Insulin Resistance",
+     "Pancreas",
+     "Antioxidants",
+     "Liver",
+     "Lipids",
+     "Phytotherapy"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "Type 2 diabetes mellitus (T2DM) is a major global public health concern, prompting the ongoing search for new treatment options. Medicinal plants have emerged as one such alternative. Our objective was to evaluate the antidiabetic effect of an extract from the leaves of Passiflora ligularis (P. ligularis). For this purpose, T2DM was first induced in mice using a high-fat diet and low doses of streptozotocin. Subsequently, an aqueous extract or an ethanolic extract of P. ligularis leaves was administered for 21 days. The following relevant results were found: fasting blood glucose levels were reduced by up to 41%, and by 29% after an oral glucose overload. The homeostasis model assessment of insulin resistance (HOMA-IR) was reduced by 59%. Histopathologically, better preservation of pancreatic tissue was observed. Regarding oxidative stress parameters, there was an increase of up to 48% in superoxide dismutase (SOD), an increase in catalase (CAT) activity by 35% to 80%, and a decrease in lipid peroxidation (MDA) by 35% to 80% in the liver, kidney, or pancreas. Lastly, regarding the lipid profile, triglycerides (TG) were reduced by up to 30%, total cholesterol (TC) by 35%, and low-density lipoproteins (LDL) by up to 32%, while treatments increased high-density lipoproteins (HDL) by up to 35%. With all the above, we can conclude that P. ligularis leaves showed antihyperglycemic, hypolipidemic, and antioxidant effects, making this species promising for the treatment of T2DM.",
+    "doi": "10.3390/nu16111669",
+    "pmcid": "PMC11174837",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38892601/",
+    "url_doi": "https://doi.org/10.3390/nu16111669",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11174837/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "38283153",
+    "titulo": "Plant-mediated green synthesis of gold nanoparticles using an aqueous extract of Passiflora ligularis, optimization, characterizations, and their neuroprotective effect on propionic acid-induced autism in Wistar rats.",
+    "autores": [
+     "Al-Radadi NS",
+     "Al-Bishri WM",
+     "Salem NA",
+     "ElShebiney SA"
+    ],
+    "revista": "Saudi pharmaceutical journal : SPJ : the official publication of the Saudi Pharmaceutical Society",
+    "revista_abrev": "Saudi Pharm J",
+    "volumen": "32",
+    "numero": "2",
+    "paginas": "101921",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "The current study was conducted to examine an innovative method for synthesizing gold nanoparticles (AuNPs) from an aqueous sweet granadilla (Passiflora ligularis Juss) P. ligularis. Furthermore, the synthesized AuNPs were used to explore their potential neuroprotective impact against propionic acid (PPA)-induced autism. A sweet granadilla extract was used to achieve the synthesis of AuNPs. The structural and dimensional dispersion of AuNPs were confirmed by different techniques, including UV-Vis spectrophotometer (UV-Vis), X-ray Diffraction (XRD) Pattern, Energy Dispersive X-ray (EDX), Zeta potential, and High-Resolution Transmission Electron Microscopy (HRTEM) analysis. The AuNPs mediated by P. ligularis adopt a spherical shape morphology and the particle size was distributed in the range of 8.43-13 nm without aggregation. Moreover, in vivo, the anti-autistic effects of AuNPs administration were higher than those of P. ligularis extract per second. In addition, the reduced anxiety and neurobehavioral deficits of AuNPs were observed in autistic rats which halted the brain oxidative stress, reduced inflammatory cytokines, ameliorated neurotransmitters, and neurochemical release, and suppressed apoptotic genes (p < 0.05). The alleviated antiapoptotic gene expression and histopathological analysis confirmed that the treatment of AuNPs showed significant neural pathways that aid in reducing tissue damage and necrosis. The results emphasize that the biomedical activity was increased by using the green source synthesis P. ligularis -AuNPs. Additionally, the formulation of AuNPs demonstrates strong neuroprotective effects against PPA-induced autism that were arbitrated by a range of different mechanisms, such as anti-inflammatory, antioxidant, neuromodulator, and antiapoptotic effects.",
+    "doi": "10.1016/j.jsps.2023.101921",
+    "pmcid": "PMC10820356",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38283153/",
+    "url_doi": "https://doi.org/10.1016/j.jsps.2023.101921",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10820356/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "37110785",
+    "titulo": "Potential Hypoglycemic and Antilipidemic Activity of Polyphenols from Passiflora ligularis (Granadilla).",
+    "autores": [
+     "Angel-Isaza J",
+     "Carmona-Hernandez JC",
+     "González-Correa CH",
+     "Narváez-Solarte WV"
+    ],
+    "revista": "Molecules (Basel, Switzerland)",
+    "revista_abrev": "Molecules",
+    "volumen": "28",
+    "numero": "8",
+    "paginas": "",
+    "anio": 2023,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Rats",
+     "Mice",
+     "Animals",
+     "Polyphenols",
+     "Passiflora",
+     "Hypoglycemic Agents",
+     "Metabolic Syndrome",
+     "Rats, Wistar",
+     "Camellia sinensis",
+     "Tea",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "The consumption of fruits or by-products from plants of the Passifloraceae family has been associated with multiple health and nutritional benefits, due to their phenolic compound content. Likewise, the effects of polyphenols from Camellia sinensis (green tea) have been explored and are considered a reference for different biological actions of these bioactive substances. This study compared the hypoglycemic and antilipemic activity of polyphenol-rich extracts of Passiflora ligularis Juss (passion fruit) and Camellia sinensis (green tea) given to a group of Wistar rats induced to be overweight. The individuals were subjected to three doses of supplementation of both sources of polyphenols in the drinking water. An additional group without polyphenol supplementation served as a control group. Water consumption, weight gain, glycemia, cholesterol, serum triglycerides and percentage of fecal ethereal extracts were analyzed. Although Passiflora ligularis Juss had five times less polyphenol content than Camellia sinensis, rats fed doses of 2.5 and 3.0 g/L Passiflora ligularis Juss showed reduced glycemia by 16%, suggesting an antiglycemic activity similar to that of Camellia sinensis. On the other hand, higher doses of polyphenols from Passiflora ligularis Juss and Camellia sinensis significantly reduced triglyceride levels (p = 0.05) by more than 17% compared to the unsupplemented control group. The polyphenol-rich extracts produced effective inhibitory activity of lipemic metabolites with a reduction in the percentage of fecal lipids (p < 0.05), with no side effects on liver tissue. The 3.0 g/L dose produced the best result on signs of metabolic syndrome associated with excess weight. Polyphenols extracted from fresh Colombian passion fruit showed the potential to decrease metabolic syndrome risk factors in a murine model.",
+    "doi": "10.3390/molecules28083551",
+    "pmcid": "PMC10143080",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37110785/",
+    "url_doi": "https://doi.org/10.3390/molecules28083551",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10143080/",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34092047",
+    "titulo": "Polyphenols from Passiflora ligularis Regulate Inflammatory Markers and Weight Gain.",
+    "autores": [
+     "Angel-Isaza J",
+     "Carmona-Hernandez JC",
+     "Narváez-Solarte W",
+     "Gonzalez-Correa CH"
+    ],
+    "revista": "Biomolecular concepts",
+    "revista_abrev": "Biomol Concepts",
+    "volumen": "12",
+    "numero": "1",
+    "paginas": "36-45",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Animals",
+     "Biomarkers",
+     "Dietary Supplements",
+     "Inflammation",
+     "Male",
+     "Passiflora",
+     "Plant Extracts",
+     "Polyphenols",
+     "Rats",
+     "Rats, Wistar",
+     "Weight Gain"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "Weight-related disorders affect more than half of the adult population worldwide; they are also concomitant with a state of chronic low-grade inflammation manifesting in abnormal cytokine production. The present study evaluated the effect of polyphenol and flavonoid extract from Passiflora ligularis (granadilla) on low-grade inflammation and body weight in overweight Wistar rats. To induce weight-gain, rats were fed a chow diet with 30% sucrose water and supplemented with 2.0, 2.5, and 3.0 g/L polyphenol extracts (n = 16). The design was a 3 +1 factorial model performed for 42 days (granadilla polyphenols, 3 levels of supplementation, and 1 control group). In addition to total polyphenol and total flavonoid content, the major identified and quantified polyphenol, via UHPLC, was ferulic acid. Interleukin 6 (IL-6), and cytokine tumor necrosis factor-alpha (TNF-α) were evaluated in serum. A decline in the concentration of TNF-α and in weight-gain was found in P. ligularis (granadilla) groups treated with the 2.5 g/L dose. Consumption of polyphenol extracts from granadilla inhibits interleukin-activity as an indicator of inflammation and aids in body-weight control, considering similar food intake, in overweight Wistar rats.",
+    "doi": "10.1515/bmc-2021-0005",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34092047/",
+    "url_doi": "https://doi.org/10.1515/bmc-2021-0005",
+    "url_pmc": "",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Passiflora+ligularis%22%5Btiab%5D+OR+%22Passiflora+ligularis%22%5Bmh%5D+OR+%22Passiflora+lowei%22%5Btiab%5D+OR+%22Passiflora+serratistipula%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "papers_recientes": 17,
+ "corpus_total": 24,
+ "papers_por_anio": {
+  "2012": 1,
+  "2014": 1,
+  "2015": 1,
+  "2018": 1,
+  "2019": 3,
+  "2020": 2,
+  "2021": 4,
+  "2023": 3,
+  "2024": 2,
+  "2025": 2,
+  "2026": 4
+ },
+ "ia_modelo_real": "gemini-3.6-flash",
+ "ia_avisos": [],
+ "sin_evidencia": false,
+ "principio": {
+  "nombre": "ácido gálico",
+  "nombre_ingles": "gallic acid",
+  "motivo": "Es un compuesto fenólico cuya presencia y capacidad antioxidante en extractos de la planta están confirmadas en la literatura científica.",
+  "pmids": [
+   "32772707"
+  ],
+  "cid": 370,
+  "en_lotus": true,
+  "verificacion": "Confirmado en papers",
+  "pubchem": {
+   "cid": 370,
+   "nombre": "Gallic Acid",
+   "formula": "C7H6O5",
+   "peso_molecular": 170.12,
+   "masa_exacta": 170.02152329,
+   "xlogp": 0.7,
+   "tpsa": 98.0,
+   "donadores_h": 4,
+   "aceptores_h": 5,
+   "enlaces_rotables": 1,
+   "iupac": "3,4,5-trihydroxybenzoic acid",
+   "smiles": "C1=C(C=C(C(=C1O)O)O)C(=O)O",
+   "smiles_conectividad": "C1=C(C=C(C(=C1O)O)O)C(=O)O",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/370",
+   "imagen_2d": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/370/PNG?image_size=500x500",
+   "lipinski": {
+    "cumple": true,
+    "violaciones": 0,
+    "detalle": [
+     {
+      "regla": "Peso molecular ≤ 500 g/mol",
+      "valor": 170.12,
+      "cumple": true
+     },
+     {
+      "regla": "XLogP ≤ 5",
+      "valor": 0.7,
+      "cumple": true
+     },
+     {
+      "regla": "Donadores de H ≤ 5",
+      "valor": 4,
+      "cumple": true
+     },
+     {
+      "regla": "Aceptores de H ≤ 10",
+      "valor": 5,
+      "cumple": true
+     }
+    ]
+   }
+  },
+  "sdf_3d": "370\n  -OEChem-12102619133D\n\n 18 18  0     0  0  0  0  0  0999 V2000\n    3.1158   -0.0411   -0.0006 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.7728    2.3803   -0.0004 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.6770   -2.4076   -0.0008 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.0362   -1.1764   -0.0008 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.1863    1.0917   -0.0004 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.0366    0.0417    0.0005 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.7526   -0.0142    0.0004 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0793    1.2075    0.0001 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0312   -1.2081    0.0008 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.3153    1.2354    0.0002 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.3635   -1.1801    0.0008 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.4908    0.0708    0.0002 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.8342    2.1912   -0.0001 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.8919   -2.1299    0.0007 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.4410    0.8760   -0.0010 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.1431    3.1216   -0.0006 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.6353   -2.2390   -0.0011 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.0167   -1.1460   -0.0016 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1  7  1  0  0  0  0\n  1 15  1  0  0  0  0\n  2  8  1  0  0  0  0\n  2 16  1  0  0  0  0\n  3  9  1  0  0  0  0\n  3 17  1  0  0  0  0\n  4 12  1  0  0  0  0\n  4 18  1  0  0  0  0\n  5 12  2  0  0  0  0\n  6 10  2  0  0  0  0\n  6 11  1  0  0  0  0\n  6 12  1  0  0  0  0\n  7  8  2  0  0  0  0\n  7  9  1  0  0  0  0\n  8 10  1  0  0  0  0\n  9 11  2  0  0  0  0\n 10 13  1  0  0  0  0\n 11 14  1  0  0  0  0\nM  END\n> <PUBCHEM_COMPOUND_CID>\n370\n\n> <PUBCHEM_CONFORMER_RMSD>\n0.4\n\n> <PUBCHEM_CONFORMER_DIVERSEORDER>\n1\n2\n\n> <PUBCHEM_MMFF94_PARTIAL_CHARGES>\n18\n1 -0.53\n10 -0.15\n11 -0.15\n12 0.63\n13 0.15\n14 0.15\n15 0.45\n16 0.45\n17 0.45\n18 0.5\n2 -0.53\n3 -0.53\n4 -0.65\n5 -0.57\n6 0.09\n7 0.08\n8 0.08\n9 0.08\n\n> <PUBCHEM_EFFECTIVE_ROTOR_COUNT>\n1\n\n> <PUBCHEM_PHARMACOPHORE_FEATURES>\n7\n1 1 donor\n1 2 donor\n1 3 donor\n1 4 acceptor\n1 5 acceptor\n3 4 5 12 anion\n6 6 7 8 9 10 11 rings\n\n> <PUBCHEM_HEAVY_ATOM_COUNT>\n12\n\n> <PUBCHEM_ATOM_DEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ATOM_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_DEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ISOTOPIC_ATOM_COUNT>\n0\n\n> <PUBCHEM_COMPONENT_COUNT>\n1\n\n> <PUBCHEM_CACTVS_TAUTO_COUNT>\n14\n\n> <PUBCHEM_CONFORMER_ID>\n0000017200000001\n\n> <PUBCHEM_MMFF94_ENERGY>\n30.8768\n\n> <PUBCHEM_FEATURE_SELFOVERLAP>\n35.587\n\n> <PUBCHEM_SHAPE_FINGERPRINT>\n13380535 76 18051971721354596008\n14325111 11 18338516460028510049\n16945 1 18410855451559378181\n17990270 104 18410011009597330035\n193761 8 17473825503503695104\n19973954 147 18410576176043876937\n20201158 50 18408039593896548051\n20645477 70 18341327877449731991\n20871998 22 17982454793524611246\n21040471 1 18050568748591052992\n23402655 69 18268696231142028549\n23552423 10 18410013251696547239\n241688 4 17906173949585649520\n2748010 2 18121222244747179476\n5084963 1 18202004381836381145\n528886 8 18411413994886858003\n53812653 166 18341888580633831064\n63268167 104 18338802204213028849\n7364860 26 18343019986635823974\n\n> <PUBCHEM_SHAPE_MULTIPOLES>\n217.61\n4.15\n2.08\n0.57\n2.09\n0.04\n0\n-0.07\n0\n-1\n0\n0\n0\n0\n\n> <PUBCHEM_SHAPE_SELFOVERLAP>\n465.41\n\n> <PUBCHEM_SHAPE_VOLUME>\n120.3\n\n> <PUBCHEM_COORDINATE_TYPE>\n2\n5\n10\n\n$$$$\n"
+ },
+ "resumenes_es": {
+  "42577649": "Estudio in vitro que evaluó el efecto del etanol y metanol en la extracción asistida por ultrasonido de compuestos fenólicos de la cáscara y semillas de *Passiflora ligularis*. El metanol fue el solvente más eficiente, destacando las semillas con mayor contenido fenólico y elevada capacidad antioxidante en ensayos FRAP y ABTS; además, se identificaron compuestos como ácido gálico, rutina, quercetina y resveratrol.",
+  "42176023": "Investigación destinada a identificar levaduras autóctonas de *Passiflora ligularis* para la elaboración de vino. Se aislaron 30 cepas, entre las cuales *Saccharomyces cerevisiae* FSQ-1, cepas de *Pichia kluyveri* y *Hanseniaspora uvarum* mostraron alta tolerancia a variaciones de temperatura, pH y etanol, posicionando a *S. cerevisiae* FSQ-1 como la principal candidata para fermentación.",
+  "40574043": "Estudio en ratones diabéticos para evaluar un sistema autoemulsionante de liberación de fármacos (SEDDS) cargado con extracto de hojas de *Passiflora ligularis*. La formulación PLE-SEDDS redujo significativamente la glucemia durante la prueba de tolerancia a la glucosa, incrementó la actividad de las enzimas antioxidantes superóxido dismutasa y catalasa, y disminuyó la peroxidación lipídica en órganos clave.",
+  "40076773": "Análisis metabolómico y metagenómico del jugo de *Passiflora ligularis* durante tres etapas de maduración. Se identificaron 1490 OTUs bacterianas y 1158 fúngicas, junto a metabolitos volátiles y no volátiles, estableciéndose correlaciones directas entre la sucesión de microorganismos endófitos y la biosíntesis del perfil del sabor del fruto.",
+  "38892601": "Evaluación del efecto antidiabético de extractos foliares de *Passiflora ligularis* en ratones con diabetes inducida por dieta y estreptozotocina. Durante 21 días de tratamiento, el extracto redujo la glucemia en ayunas hasta un 41%, disminuyó el índice HOMA-IR un 59%, preservó el tejido pancreático y mejoró los parámetros del perfil lipídico y estrés oxidativo.",
+  "38283153": "Investigación en ratas Wistar que evaluó la síntesis verde de nanopartículas de oro utilizando un extracto acuoso de *Passiflora ligularis* para tratar el autismo inducido por ácido propiónico. El tratamiento con nanopartículas atenuó la ansiedad y los déficits neuroconductuales, redujo marcadores de inflamación y estrés oxidativo cerebral, y suprimió la expresión de genes apoptóticos.",
+  "37110785": "Estudio comparativo en ratas con sobrepeso tratadas con extractos ricos en polifenoles de *Passiflora ligularis* y *Camellia sinensis*. Las dosis de 2,5 y 3,0 g/L de extracto de *P. ligularis* redujeron la glucemia en un 16% y los triglicéridos en más de un 17%, mostrando un efecto hipoglucemiante y antilipémico comparable al del té verde.",
+  "34092047": "Evaluación del efecto de un extracto de polifenoles de *Passiflora ligularis* (con ácido ferúlico como compuesto predominante) sobre la inflamación subclínica y la masa corporal en ratas con sobrepeso. La suplementación con 2,5 g/L redujo los niveles del marcador proinflamatorio TNF-α en suero y frenó la ganancia de peso corporal en los animales."
+ },
+ "kpi": {
+  "papers": 20,
+  "mejor_nivel": "Baja",
+  "compuestos": 3,
+  "compuestos_confirmados": 1,
+  "registros_peru": 213,
+  "altitud": "64–3 100 m"
+ },
+ "enlaces_extra": {
+  "google_academico": "https://scholar.google.com/scholar?q=%22Passiflora+ligularis%22",
+  "scielo": "https://search.scielo.org/?q=Passiflora+ligularis&lang=es",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Passiflora+ligularis%22%5Btiab%5D+OR+%22Passiflora+ligularis%22%5Bmh%5D+OR+%22Passiflora+lowei%22%5Btiab%5D+OR+%22Passiflora+serratistipula%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "en_cache": true
+}

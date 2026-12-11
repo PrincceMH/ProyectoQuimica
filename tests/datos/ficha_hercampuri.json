@@ -1,0 +1,301 @@
+{
+ "nombre_cientifico": "Gentianella alborosea",
+ "nombre_consultado": "Gentianella alborosea",
+ "parametros": {
+  "n_papers": 8,
+  "anios_recientes": 10
+ },
+ "generado": "2026-12-10T19:05",
+ "catalogo": {
+  "nombre_comun": "Hercampuri",
+  "nombre_cientifico": "Gentianella alborosea",
+  "familia": "Gentianaceae",
+  "region_peru": "Sierra (puna)",
+  "origen": "Nativa",
+  "enfermedades": "higado|colesterol|obesidad",
+  "uso_tradicional": "Infusión para hígado y colesterol",
+  "cita_libro": "",
+  "terminos_pubmed": "",
+  "foto_principal": "55725447",
+  "lista_enfermedades": [
+   "higado",
+   "colesterol",
+   "obesidad"
+  ]
+ },
+ "errores": {},
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen_ejecutivo": "*Gentianella alborosea*, conocida popularmente como \"Hercampuri\", es una especie vegetal perteneciente a la familia Gentianaceae utilizada tradicionalmente en el Perú como infusión para el tratamiento de afecciones del hígado y el colesterol. Su distribución geográfica registrada en el país se concentra principalmente en departamentos andinos como Junín y Cusco. La evidencia científica disponible sobre sus propiedades medicinales es de nivel bajo, limitada a un único estudio in vitro que reporta actividad captadora de radicales libres y capacidad proapoptótica en células tumorales (PMID 16814959).",
+  "evaluacion_evidencia": "Existe una evidencia científica sumamente limitada sobre *Gentianella alborosea*, consistente en un único estudio in vitro que explora su capacidad antioxidante e inducción de apoptosis celular (PMID 16814959).",
+  "habitat": "En el Perú, *Gentianella alborosea* cuenta con 17 registros biológicos en la base de datos GBIF, distribuidos principalmente en la región de la sierra, destacando los departamentos de Junín (8 registros) y Cusco (2 registros). No se dispone de datos altitudinales específicos en los registros analizados.",
+  "grupos_quimicos": [
+   {
+    "grupo": "Terpenos y terpenoides",
+    "compuestos": [
+     "(3R,3aS,6R,7aS)-6-[(2R)-4-[(1R,5R)-2-acetil-5-metilciclopent-2-en-1-il]butan-2-il]-7a-metil-3-propan-2-il-1,3,3a,4,6,7-hexahidroindeno-2,5-diona",
+     "(3R,3aS,6R,7aS)-6-[(2R)-4-[(1S,5R)-2-acetil-5-metilciclopent-2-en-1-il]butan-2-il]-7a-metil-3-propan-2-il-1,3,3a,4,6,7-hexahidroindeno-2,5-diona"
+    ],
+    "comentario": "Estructuras terpenoides complejas registradas en la base de datos de productos naturales sin confirmación directa en la literatura científica analizada.",
+    "fuente": "LOTUS/Wikidata"
+   }
+  ],
+  "principio_prioritario": {
+   "nombre": "",
+   "nombre_ingles": "",
+   "motivo": "No existe ningún principio activo con estado 'Confirmado en papers' en la base de datos evaluada.",
+   "pmids": []
+  },
+  "propiedades": [
+   {
+    "propiedad": "Antioxidante (captadora de radicales libres)",
+    "descripcion": "El extracto metanólico de *Gentianella alborosea* mostró una apreciable capacidad captadora de radicales libres mediante la prueba DPPH.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "16814959"
+    ]
+   },
+   {
+    "propiedad": "Inductora de apoptosis",
+    "descripcion": "El extracto metanólico indujo un efecto apoptótico dependiente de la dosis en la línea celular tumoral de cuello uterino humano HeLa.",
+    "tipo_estudio": "in vitro",
+    "pmids": [
+     "16814959"
+    ]
+   }
+  ],
+  "resumenes": [
+   {
+    "pmid": "16814959",
+    "resumen_es": "El estudio evaluó la capacidad captadora de radicales libres (mediante el ensayo DPPH) y la inducción de apoptosis en la línea celular tumoral de útero humano (HeLa) utilizando el extracto metanólico de *Gentianella alborosea*. Los resultados mostraron una notable actividad captadora de radicales libres y un efecto proapoptótico dependiente de la dosis sobre las células tumorales."
+   }
+  ],
+  "precauciones": []
+ },
+ "ia_descartadas": [],
+ "taxonomia": {
+  "clave_gbif": 3844890,
+  "clave_coincidencia": 3844890,
+  "nombre_cientifico": "Gentianella alborosea",
+  "nombre_con_autor": "Gentianella alborosea (Gilg) Fabris",
+  "autor": "(Gilg) Fabris",
+  "estado": "ACCEPTED",
+  "nombre_aceptado": "Gentianella alborosea",
+  "rango": "SPECIES",
+  "tipo_coincidencia": "EXACT",
+  "confianza": 100,
+  "reino": "Plantae",
+  "filo": "Tracheophyta",
+  "clase": "Magnoliopsida",
+  "orden": "Gentianales",
+  "familia": "Gentianaceae",
+  "genero": "Gentianella",
+  "especie": "Gentianella alborosea",
+  "basionimo": "Gentiana alborosea Gilg",
+  "url": "https://www.gbif.org/species/3844890"
+ },
+ "nombres_comunes": {},
+ "imagenes": {
+  "taxon_id": 1062462,
+  "nombre_inat": "Gentianella alborosea",
+  "nombre_comun_es": null,
+  "url_taxon": "https://www.inaturalist.org/taxa/1062462",
+  "observaciones": 2,
+  "foto_principal": 55725447,
+  "fotos": [
+   {
+    "id": 55725447,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/55725447/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/55725447/medium.jpeg",
+    "autor": "(c) Wilder R. Quispe Rojas, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/55725447",
+    "fuente": "iNaturalist"
+   }
+  ]
+ },
+ "habitat": {
+  "total_peru": 17,
+  "total_mundo": 21,
+  "departamentos": {
+   "Junín": 8,
+   "Cusco": 2
+  },
+  "puntos": [
+   {
+    "lat": -11.734513,
+    "lon": -75.090567,
+    "departamento": "Junín"
+   }
+  ],
+  "altitud": null,
+  "paises": [
+   {
+    "pais": "PE",
+    "registros": 17
+   }
+  ],
+  "url": "https://www.gbif.org/occurrence/search?taxon_key=3844890&country=PE"
+ },
+ "compuestos": [
+  {
+   "qid": "Q104920186",
+   "nombre": "(3R,3aS,6R,7aS)-6-[(2R)-4-[(1R,5R)-2-acetyl-5-methylcyclopent-2-en-1-yl]butan-2-yl]-7a-methyl-3-propan-2-yl-1,3,3a,4,6,7-hexahydroindene-2,5-dione",
+   "nombre_en": "(3R,3aS,6R,7aS)-6-[(2R)-4-[(1R,5R)-2-acetyl-5-methylcyclopent-2-en-1-yl]butan-2-yl]-7a-methyl-3-propan-2-yl-1,3,3a,4,6,7-hexahydroindene-2,5-dione",
+   "formula": "C25H38O3",
+   "cid": 162844916,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104920186",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162844916",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104920184",
+   "nombre": "(3R,3aS,6R,7aS)-6-[(2R)-4-[(1S,5R)-2-acetyl-5-methylcyclopent-2-en-1-yl]butan-2-yl]-7a-methyl-3-propan-2-yl-1,3,3a,4,6,7-hexahydroindene-2,5-dione",
+   "nombre_en": "(3R,3aS,6R,7aS)-6-[(2R)-4-[(1S,5R)-2-acetyl-5-methylcyclopent-2-en-1-yl]butan-2-yl]-7a-methyl-3-propan-2-yl-1,3,3a,4,6,7-hexahydroindene-2,5-dione",
+   "formula": "C25H38O3",
+   "cid": 162844917,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104920184",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162844917",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  }
+ ],
+ "terminos_alternativos": [
+  "Gentiana alborosea"
+ ],
+ "papers": {
+  "total": 1,
+  "consulta": "(\"Gentianella alborosea\"[tiab] OR \"Gentianella alborosea\"[mh] OR \"Gentiana alborosea\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [
+   {
+    "pmid": "16814959",
+    "titulo": "Apoptotic and free radical scavenging properties of the methanolic extract of Gentianella alborosea.",
+    "autores": [
+     "Acero N",
+     "Llinares F",
+     "Galán de Mera A",
+     "Oltra B",
+     "Muñoz-Mingarro D"
+    ],
+    "revista": "Fitoterapia",
+    "revista_abrev": "Fitoterapia",
+    "volumen": "77",
+    "numero": "6",
+    "paginas": "475-7",
+    "anio": 2006,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Antineoplastic Agents, Phytogenic",
+     "Apoptosis",
+     "Biphenyl Compounds",
+     "Dose-Response Relationship, Drug",
+     "Female",
+     "Free Radical Scavengers",
+     "Gentianella",
+     "HeLa Cells",
+     "Humans",
+     "Medicine, Traditional",
+     "Peru",
+     "Phytotherapy",
+     "Picrates",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Gentianella alborosea (\"Hercampure\") is a Peruvian species used in folk medicine for the treatment of a variety of health disorders. We tested the free radical scavenging (DPPH) and induction of apoptosis on a human uterus tumor cell line (HeLa) by its methanolic extract. The results showed a noticeable radical scavenging activity and a dose-dependent apoptotic effect.",
+    "doi": "10.1016/j.fitote.2006.05.020",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/16814959/",
+    "url_doi": "https://doi.org/10.1016/j.fitote.2006.05.020",
+    "url_pmc": "",
+    "termino_alternativo": "",
+    "cuartil": "Q1",
+    "bases": [
+     "PubMed"
+    ],
+    "wos": "sin verificar",
+    "issn": []
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Gentianella+alborosea%22%5Btiab%5D+OR+%22Gentianella+alborosea%22%5Bmh%5D+OR+%22Gentiana+alborosea%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "papers_recientes": 0,
+ "corpus_total": 2,
+ "papers_por_anio": {
+  "2000": 1,
+  "2006": 1
+ },
+ "ia_modelo_real": "gemini-3.6-flash",
+ "ia_avisos": [],
+ "sin_evidencia": false,
+ "principio": {
+  "nombre": null,
+  "cid": null,
+  "aviso": "Ningún compuesto reportado en LOTUS aparece en los papers de PubMed de esta planta: no se puede elegir un principio activo con respaldo."
+ },
+ "resumenes_es": {
+  "16814959": "El estudio evaluó la capacidad captadora de radicales libres (mediante el ensayo DPPH) y la inducción de apoptosis en la línea celular tumoral de útero humano (HeLa) utilizando el extracto metanólico de *Gentianella alborosea*. Los resultados mostraron una notable actividad captadora de radicales libres y un efecto proapoptótico dependiente de la dosis sobre las células tumorales."
+ },
+ "kpi": {
+  "papers": 1,
+  "mejor_nivel": "Baja",
+  "compuestos": 2,
+  "compuestos_confirmados": 0,
+  "registros_peru": 17,
+  "altitud": "Sin datos"
+ },
+ "enlaces_extra": {
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Gentianella+alborosea%22%5Btiab%5D+OR+%22Gentianella+alborosea%22%5Bmh%5D+OR+%22Gentiana+alborosea%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "en_cache": true,
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "consulta de prueba",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ],
+  "encontrados": 12,
+  "revisados": 12,
+  "cumplen": 9,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    21
+   ],
+   [
+    "Además en inglés",
+    21
+   ],
+   [
+    "Publicados desde 2019",
+    12
+   ],
+   [
+    "Revista Q1-Q3",
+    9
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ }
+}

@@ -1,0 +1,341 @@
+{
+ "enfermedad": {
+  "codigo": "13.13",
+  "nombre": "Cáncer",
+  "clave": "cancer",
+  "consulta_pubmed": "(cancer[tiab] OR antitumor[tiab] OR antiproliferative[tiab] OR cytotoxic[tiab])",
+  "senales_alarma": []
+ },
+ "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
+ "errores": {},
+ "generado": "2026-12-10T21:50",
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen": "La evidencia científica sobre plantas peruanas en el contexto oncológico se centra principalmente en el manejo de síntomas asociados, como la fatiga relacionada con el cáncer, y en estudios preclínicos sobre potencial citotóxico. Plantas como *Paullinia cupana*, *Uncaria tomentosa* y *Lepidium meyenii* presentan revisiones que analizan sus propiedades biológicas, aunque la evidencia clínica directa para el tratamiento del cáncer es limitada y requiere mayor investigación.",
+  "ranking": [
+   {
+    "planta": "*Lepidium meyenii*",
+    "justificacion": "Cuenta con revisiones que documentan actividades antiinflamatorias, antioxidantes y efectos potenciales contra el cáncer en estudios preclínicos, además de un perfil de seguridad favorable.",
+    "pmids": [
+     "38440178",
+     "31951246"
+    ]
+   },
+   {
+    "planta": "*Paullinia cupana*",
+    "justificacion": "Existe evidencia narrativa sobre su uso en el manejo de la fatiga relacionada con el cáncer, un síntoma debilitante en pacientes oncológicos.",
+    "pmids": [
+     "42878429"
+    ]
+   },
+   {
+    "planta": "*Uncaria tomentosa*",
+    "justificacion": "Se ha documentado su uso en revisiones narrativas enfocadas en el alivio de la fatiga en pacientes con cáncer.",
+    "pmids": [
+     "42878429"
+    ]
+   },
+   {
+    "planta": "*Schinus* spp.",
+    "justificacion": "Estudios reportan actividad citotóxica y antitumoral in vitro, aunque la evidencia es preliminar.",
+    "pmids": [
+     "34886735"
+    ]
+   }
+  ],
+  "plan_accion": [
+   {
+    "paso": 1,
+    "accion": "Evaluación médica: acudir a un profesional de salud para el diagnóstico.",
+    "pmids": []
+   },
+   {
+    "paso": 2,
+    "accion": "Seguir estrictamente el protocolo oncológico prescrito por el oncólogo tratante.",
+    "pmids": []
+   },
+   {
+    "paso": 3,
+    "accion": "Consultar con el equipo médico sobre la integración de terapias complementarias para el manejo de síntomas como la fatiga, considerando el uso de extractos estandarizados.",
+    "pmids": [
+     "42878429"
+    ]
+   },
+   {
+    "paso": 4,
+    "accion": "Mantener una vigilancia estrecha sobre posibles interacciones medicamentosas antes de incorporar cualquier suplemento botánico.",
+    "pmids": [
+     "38440178"
+    ]
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "La evidencia sobre el uso de plantas en pacientes oncológicos es mayormente preclínica o de apoyo sintomático; no deben sustituir los tratamientos médicos convencionales.",
+    "pmids": [
+     "42878429",
+     "38440178"
+    ]
+   },
+   {
+    "texto": "La variabilidad química en plantas como *Lepidium meyenii* debido a factores geográficos y de procesamiento puede influir en su perfil de seguridad y eficacia.",
+    "pmids": [
+     "38440178"
+    ]
+   }
+  ]
+ },
+ "ia_descartadas": [],
+ "ranking": [],
+ "otras": {
+  "total": 160,
+  "consulta": "(cancer[tiab] OR antitumor[tiab] OR antiproliferative[tiab] OR cytotoxic[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+  "articulos": [
+   {
+    "pmid": "42878429",
+    "titulo": "Amazonian and Related Phytotherapy for Cancer-Related Fatigue: A Narrative Review of Clinical and Mechanistic Evidence.",
+    "autores": [
+     "Del Giglio A"
+    ],
+    "revista": "Integrative cancer therapies",
+    "revista_abrev": "Integr Cancer Ther",
+    "volumen": "25",
+    "numero": "",
+    "paginas": "15347354261498229",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Humans",
+     "Phytotherapy",
+     "Fatigue",
+     "Plant Extracts",
+     "Neoplasms",
+     "Paullinia",
+     "Cat's Claw",
+     "Uncaria",
+     "Brazil"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "UNLABELLED: Cancer-related fatigue (CRF) is one of the most debilitating symptoms experienced by cancer patients, with a multifactorial etiology involving inflammatory, metabolic, neuroendocrine, and psychological mechanisms. As pharmacological treatments for CRF remain limited and often ineffective, interest has grown in complementary approaches, including the use of Amazonian and related plant extracts. Plant extracts contain various bioactive compounds with multiple pharmacological activities that may be beneficial in addressing complex multifactorial symptoms such as CRF.\nPURPOSE: This narrative review evaluates the clinical and mechanistic evidence surrounding the use of two Amazonian plants-Paullinia cupana (guaraná) and Uncaria tomentosa (cat's claw)-and one Asian-origin plant naturalized in the Brazilian Amazon-Zingiber zerumbet (bitter ginger)-for the management of CRF.\nMAJOR FINDINGS: We discuss their phytochemical profiles, proposed biological effects, and the findings of preliminary clinical studies. A notable limitation of the available evidence is that ten of the twelve clinical studies reviewed originate from the author's home institution (Faculdade de Medicina da Fundação ABC), raising important questions about generalizability that future multicenter trials should address. Although preliminary results suggest potential benefits in CRF symptom control and quality of life, methodological limitations and heterogeneity across studies warrant caution. Importantly, guaraná was associated with worsening outcomes in patients with head and neck cancer undergoing concurrent chemoradiotherapy, underscoring that treatment-type-specific safety must be carefully considered before clinical use.\nCONCLUSIONS: Further well-powered, placebo-controlled, multicenter trials are essential to validate these findings and support clinical integration.",
+    "doi": "10.1177/15347354261498229",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42878429/",
+    "url_doi": "https://doi.org/10.1177/15347354261498229",
+    "url_pmc": ""
+   },
+   {
+    "pmid": "38440178",
+    "titulo": "Exploring the chemical and pharmacological variability of Lepidium meyenii: a comprehensive review of the effects of maca.",
+    "autores": [
+     "Ulloa Del Carpio N",
+     "Alvarado-Corella D",
+     "Quiñones-Laveriano DM",
+     "Araya-Sibaja A",
+     "Vega-Baudrit J",
+     "Monagas-Juan M",
+     "Navarro-Hoyos M",
+     "Villar-López M"
+    ],
+    "revista": "Frontiers in pharmacology",
+    "revista_abrev": "Front Pharmacol",
+    "volumen": "15",
+    "numero": "",
+    "paginas": "1360422",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Maca (Lepidium meyenii), a biennial herbaceous plant indigenous to the Andes Mountains, has a rich history of traditional use for its purported health benefits. Maca's chemical composition varies due to ecotypes, growth conditions, and post-harvest processing, contributing to its intricate phytochemical profile, including, macamides, macaenes, and glucosinolates, among other components. This review provides an in-depth revision and analysis of Maca's diverse bioactive metabolites, focusing on the pharmacological properties registered in pre-clinical and clinical studies. Maca is generally safe, with rare adverse effects, supported by preclinical studies revealing low toxicity and good human tolerance. Preclinical investigations highlight the benefits attributed to Maca compounds, including neuroprotection, anti-inflammatory properties, immunoregulation, and antioxidant effects. Maca has also shown potential for enhancing fertility, combating fatigue, and exhibiting potential antitumor properties. Maca's versatility extends to metabolic regulation, gastrointestinal health, cardio protection, antihypertensive activity, photoprotection, muscle growth, hepatoprotection, proangiogenic effects, antithrombotic properties, and antiallergic activity. Clinical studies, primarily focused on sexual health, indicate improved sexual desire, erectile function, and subjective wellbeing in men. Maca also shows promise in alleviating menopausal symptoms in women and enhancing physical performance. Further research is essential to uncover the mechanisms and clinical applications of Maca's unique bioactive metabolites, solidifying its place as a subject of growing scientific interest.",
+    "doi": "10.3389/fphar.2024.1360422",
+    "pmcid": "PMC10910417",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38440178/",
+    "url_doi": "https://doi.org/10.3389/fphar.2024.1360422",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910417/"
+   },
+   {
+    "pmid": "34886735",
+    "titulo": "The genus Schinus (Anacardiaceae): a review on phytochemicals and biological aspects.",
+    "autores": [
+     "El-Nashar HAS",
+     "Mostafa NM",
+     "Abd El-Ghffar EA",
+     "Eldahshan OA",
+     "Singab ANB"
+    ],
+    "revista": "Natural product research",
+    "revista_abrev": "Nat Prod Res",
+    "volumen": "36",
+    "numero": "18",
+    "paginas": "4839-4857",
+    "anio": 2022,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Anacardiaceae",
+     "Anti-Bacterial Agents",
+     "Anti-Infective Agents",
+     "Antifungal Agents",
+     "Oils, Volatile",
+     "Phytochemicals",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "The genus Schinus belongs to family 'Anacardiaceae' and includes about 29 species originating from South America, distributed to Peru, Chile, Argentina, Brazil and Paraguay and cultivated in Egypt. Traditionally, Schinus plants are used to alleviate several and diverse diseases including rheumatism, hypertension, ulcers, gastric distress, menstrual disorders, gonorrhea, bronchitis, gingivitis, conjunctivitis, dysentery, wounds, urinary tract, and eye infections. Several phytochemical studies on the Schinus plants revealed presence of diverse bioactive compounds such as flavonoids, bioflavonoids, phenolic acids, tannins, catechins, terpenoids and essential oils. Besides, some Schinus species and their isolated active compounds showed important biological activities such as antibacterial, antifungal, insecticidal, antiparasitic, analgesic, cytotoxic, antitumor, antioxidant, antihypertensive, anti-inflammatory, antimycobacterial, anti-Parkinson, anti-allergic, antiviral, wound healing, chemoprotective, anthelmintic and hepatoprotective. This review attempts to summarize the phytochemical profile and biological activities of Schinus species that could guide researchers to undertake further investigation.",
+    "doi": "10.1080/14786419.2021.2012772",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34886735/",
+    "url_doi": "https://doi.org/10.1080/14786419.2021.2012772",
+    "url_pmc": ""
+   },
+   {
+    "pmid": "33766758",
+    "titulo": "Phytochemical profile and ethnopharmacological applications of Lecythidaceae: An overview.",
+    "autores": [
+     "Leandro de França Ferreira É",
+     "Pereira de Carvalho Oliveira J",
+     "Silva de Araújo MR",
+     "Rai M",
+     "Chaves MH"
+    ],
+    "revista": "Journal of ethnopharmacology",
+    "revista_abrev": "J Ethnopharmacol",
+    "volumen": "274",
+    "numero": "",
+    "paginas": "114049",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Animals",
+     "Ethnopharmacology",
+     "Humans",
+     "Lecythidaceae",
+     "Phytochemicals",
+     "Phytotherapy",
+     "Plant Preparations"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: The family Lecythidaceae has about 25 genera and 400 identified species, which are distributed especially in the pantropical region, mostly found in the tropics of Central and South America, Southeast Asia and Africa. The third most abundant family in Amazonian forests and the genus Eschweilera, with the large number of species in Lecythidaceae.\nAIM OF THE REVIEW: The present review compiles information since the 1934s about of ethnopharmacology, and chemical constituents of species of Lecythidaceae, as well as a summary of the bioactivities shown by the extracts, fractions, and secondary metabolites.\nMATERIALS AND METHODS: All relevant information on ethnopharmacology, and chemical constituents of species of Lecythidaceae were gathered from electronic databases including Web of Science, Science Direct, Elsevier, ResearchGate, and Google Scholar. Information was also obtained from local books, PhD. and MSc. Dissertations.\nRESULTS: The phytochemical diversity of the family was demonstrated with 180 different metabolites that have been reported from 25 species, most of them being triterpenes or flavonoids. The pharmacological studies carried out with the extracts, fractions and compounds showed promising antibacterial, antifungal, anti-inflammatory, antinociceptive, cytotoxic and antioxidant activities.\nCONCLUSION: The present review provides an insight into ethnopharmacology, phytochemistry and pharmacology of species of Lecythidaceae. Based on the pharmacological studies it has been found that different plant species of Lecythidaceae possess a wide range of bioactivities such as anti-arthritic, anti-inflammatory, antileishmanial, antibacterial and antifungal. These activities are due to the presence of bioactive compounds including triterpenoids and their glycosides derivatives, flavonoids, steroids, sesquiterpenoids, alkaloids, and other compounds. However, there are many plants, which have not been assessed pharmacologically and hence warrant further studies.",
+    "doi": "10.1016/j.jep.2021.114049",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33766758/",
+    "url_doi": "https://doi.org/10.1016/j.jep.2021.114049",
+    "url_pmc": ""
+   },
+   {
+    "pmid": "33234091",
+    "titulo": "Ethnopharmacology, Phytochemistry and Biological Activities of Native Chilean Plants.",
+    "autores": [
+     "Salehi B",
+     "Sharifi-Rad J",
+     "Herrera-Bravo J",
+     "Salazar LA",
+     "Delporte C",
+     "Barra GV",
+     "Cazar Ramirez ME",
+     "López MD",
+     "Ramírez-Alarcón K",
+     "Cruz-Martins N",
+     "Martorell M"
+    ],
+    "revista": "Current pharmaceutical design",
+    "revista_abrev": "Curr Pharm Des",
+    "volumen": "27",
+    "numero": "7",
+    "paginas": "953-970",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Review"
+    ],
+    "mesh": [
+     "Berberis",
+     "Chile",
+     "Elaeocarpaceae",
+     "Ethnopharmacology",
+     "Humans",
+     "Phytochemicals",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "The native flora of Chile has unique characteristics due to the geographical situation of the country, with the vast desert in the North, Patagonia in the South, the Andean Mountains on the east and the Pacific Ocean on the west. This exclusivity is reflected in high concentrations of phytochemicals in the fruits and leaves of its native plants. Some examples are Aristotelia chilensis (Molina), Stuntz (maqui), Berberis microphylla G. Forst. (calafate), Peumus boldus Molina (boldo), Ribes magellanicum Poir. (Magellan currant), Ugni molinae Turcz. (murtilla), Rubus geoides Sm. (miñe miñe), Drimys winteri J.R.Forst. & G.Forst. (canelo), Luma apiculata (DC.) Burret (arrayán) distributed throughout the entire Chilean territory. Some of these Chilean plants have been used for centuries in the country's traditional medicine. The most recent studies of phytochemical characterization of parts of Chilean plants show a wide spectrum of antioxidant compounds, phenolic components, terpenoids and alkaloids, which have shown biological activity in both in vitro and in vivo studies. This manuscript covers the entire Chilean territory characterizing the phytochemical profile and reporting some of its biological properties, focusing mainly on antioxidant, anti-inflammatory, antimicrobial, chemopreventive and cytotoxic activity, and potential against diabetes, metabolic syndrome and gastrointestinal disorders.",
+    "doi": "10.2174/1381612826666201124105623",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33234091/",
+    "url_doi": "https://doi.org/10.2174/1381612826666201124105623",
+    "url_pmc": ""
+   },
+   {
+    "pmid": "31951246",
+    "titulo": "Medicinal effects of Peruvian maca (Lepidium meyenii): a review.",
+    "autores": [
+     "da Silva Leitão Peres N",
+     "Cabrera Parra Bortoluzzi L",
+     "Medeiros Marques LL",
+     "Formigoni M",
+     "Fuchs RHB",
+     "Droval AA",
+     "Reitz Cardoso FA"
+    ],
+    "revista": "Food & function",
+    "revista_abrev": "Food Funct",
+    "volumen": "11",
+    "numero": "1",
+    "paginas": "83-92",
+    "anio": 2020,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Animals",
+     "Antioxidants",
+     "Humans",
+     "Hypoglycemia",
+     "Lepidium",
+     "Memory",
+     "Plant Extracts",
+     "Plant Roots",
+     "Polysaccharides"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Peruvian maca (Lepidium meyenii) is a root native to the Andean region, cultivated for at least 2000 years. Maca is rich in fiber, a large number of essential amino acids, fatty acids, and other nutrients, including vitamin C, copper, iron, and calcium. Besides these essential nutrients, this root contains bioactive compounds responsible for benefits to the human body, which has caused a considerable increase in its consumption in the last 20 years worldwide. This review documents the Peruvian maca composition and the recent findings regarding the medicinal effects of this root in sexual dysfunction regulation, neuroprotective effects, action in memory enhancement, antidepressant, antioxidant, anti-cancer, and anti-inflammatory activities, and skin protection.",
+    "doi": "10.1039/c9fo02732g",
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/31951246/",
+    "url_doi": "https://doi.org/10.1039/c9fo02732g",
+    "url_pmc": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28cancer%5Btiab%5D+OR+antitumor%5Btiab%5D+OR+antiproliferative%5Btiab%5D+OR+cytotoxic%5Btiab%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+ },
+ "ia_modelo_real": "gemini-3.1-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 429",
+  "gemini-3.5-flash-lite: HTTP 503"
+ ],
+ "en_cache": true
+}

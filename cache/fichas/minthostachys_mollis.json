@@ -1,0 +1,2206 @@
+{
+ "nombre_cientifico": "Minthostachys mollis",
+ "nombre_consultado": "Minthostachys mollis",
+ "parametros": {
+  "n_papers": 8,
+  "anios_recientes": 7,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ]
+ },
+ "generado": "2026-12-10T23:09",
+ "catalogo": {
+  "nombre_comun": "Muña",
+  "nombre_cientifico": "Minthostachys mollis",
+  "familia": "Lamiaceae",
+  "region_peru": "Sierra",
+  "origen": "Nativa",
+  "enfermedades": "resfrios|indigestion|gastritis|gripe|tos|soroche",
+  "uso_tradicional": "Infusión digestiva y para cólicos; vapores para resfríos",
+  "cita_libro": "",
+  "terminos_pubmed": "",
+  "foto_principal": "710229861",
+  "lista_enfermedades": [
+   "resfrios",
+   "indigestion",
+   "gastritis",
+   "gripe",
+   "tos",
+   "soroche"
+  ]
+ },
+ "errores": {},
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen_ejecutivo": "*Minthostachys mollis*, conocida comúnmente como muña, es una planta aromática de la familia Lamiaceae empleada tradicionalmente en el Perú en infusiones digestivas y para afecciones respiratorias. En el territorio peruano se distribuye ampliamente en zonas altoandinas, con registros en diversos departamentos y un rango altitudinal que alcanza los 4500 m s. n. m. Hasta el momento, las bases de datos consultadas no registran publicaciones científicas indexadas en PubMed que respalden formalmente sus propiedades farmacológicas bajo los criterios actuales.",
+  "evaluacion_evidencia": "No se encontró evidencia científica en las bases consultadas que respalde propiedades curativas de esta planta.",
+  "habitat": "*Minthostachys mollis* es una especie nativa de los Andes que en el Perú cuenta con una amplia representación en GBIF (268 registros). Se encuentra principalmente en departamentos de la región andina y sierra como Cajamarca, Áncash, Cusco, Junín, La Libertad y Amazonas, extendiéndose también a Lima, Huánuco, Piura, Apurímac, Arequipa, Pasco, Puno, Lambayeque y Moquegua. Su rango altitudinal documentado en el país abarca desde los 980 hasta los 4500 m s. n. m., con una mediana de 2767 m s. n. m., lo que confirma su preferencia por climas templados y fríos de altura.",
+  "grupos_quimicos": [
+   {
+    "grupo": "Terpenos y terpenoides",
+    "compuestos": [
+     "pulegona",
+     "mentona",
+     "α-pineno",
+     "β-pineno",
+     "limoneno",
+     "linalol",
+     "carveol"
+    ],
+    "comentario": "Componentes volátiles característicos del aceite esencial reportados en bases de datos fitoquímicas.",
+    "fuente": "LOTUS/Wikidata"
+   }
+  ],
+  "principio_prioritario": {
+   "nombre": "",
+   "nombre_ingles": "",
+   "motivo": "",
+   "pmids": []
+  },
+  "propiedades": [],
+  "resumenes": [],
+  "precauciones": []
+ },
+ "ia_descartadas": [],
+ "taxonomia": {
+  "clave_gbif": 7306778,
+  "clave_coincidencia": 7306778,
+  "nombre_cientifico": "Minthostachys mollis",
+  "nombre_con_autor": "Minthostachys mollis (Benth.) Griseb.",
+  "autor": "(Benth.) Griseb.",
+  "estado": "ACCEPTED",
+  "nombre_aceptado": "Minthostachys mollis",
+  "rango": "SPECIES",
+  "tipo_coincidencia": "EXACT",
+  "confianza": 100,
+  "reino": "Plantae",
+  "filo": "Tracheophyta",
+  "clase": "Magnoliopsida",
+  "orden": "Lamiales",
+  "familia": "Lamiaceae",
+  "genero": "Minthostachys",
+  "especie": "Minthostachys mollis",
+  "basionimo": "Mentha mollis Benth.",
+  "url": "https://www.gbif.org/species/7306778"
+ },
+ "nombres_comunes": {
+  "Español": [
+   "Churana panka",
+   "Menta",
+   "Menta chiquita",
+   "Mishki yaku",
+   "Muña",
+   "Poleo",
+   "Pumín",
+   "Tifo",
+   "Tipo",
+   "Tipo blanco",
+   "Tipu",
+   "Yurak tipu"
+  ]
+ },
+ "imagenes": {
+  "taxon_id": 704436,
+  "nombre_inat": "Minthostachys mollis",
+  "nombre_comun_es": "Menta chiquita",
+  "url_taxon": "https://www.inaturalist.org/taxa/704436",
+  "observaciones": 1413,
+  "foto_principal": 710229861,
+  "fotos": [
+   {
+    "id": 710229861,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/710229861/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/710229861/medium.jpg",
+    "autor": "(c) Noemi Guerrero, some rights reserved (CC BY-SA)",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/photos/710229861",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 271210047,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/271210047/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/271210047/medium.jpeg",
+    "autor": "(c) Mayriliz Coro, some rights reserved (CC BY-NC), uploaded by Mayriliz Coro",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/271210047",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 196249444,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/196249444/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/196249444/medium.jpeg",
+    "autor": "(c) Mayriliz Coro, some rights reserved (CC BY-NC), uploaded by Mayriliz Coro",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/196249444",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 543548682,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543548682/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/543548682/medium.jpg",
+    "autor": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/543548682",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 543548740,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/543548740/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/543548740/medium.jpg",
+    "autor": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/543548740",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 544586390,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544586390/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/544586390/medium.jpg",
+    "autor": "(c) Maria Luisa Bravo Alarcon, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/544586390",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 709399895,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709399895/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/709399895/medium.jpg",
+    "autor": "(c) Alfredo Pichihua Pérez, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/709399895",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 709399929,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/709399929/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/709399929/medium.jpg",
+    "autor": "(c) Alfredo Pichihua Pérez, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/709399929",
+    "fuente": "iNaturalist"
+   }
+  ]
+ },
+ "habitat": {
+  "total_peru": 268,
+  "total_mundo": 1891,
+  "departamentos": {
+   "Cajamarca": 34,
+   "Áncash": 25,
+   "Cusco": 24,
+   "Junín": 19,
+   "La Libertad": 18,
+   "Amazonas": 11,
+   "Lima": 7,
+   "Huánuco": 7,
+   "Piura": 6,
+   "Apurímac": 6,
+   "Arequipa": 3,
+   "Pasco": 3,
+   "Puno": 2,
+   "Lambayeque": 1,
+   "Moquegua": 1
+  },
+  "puntos": [
+   {
+    "lat": -9.514517,
+    "lon": -77.522508,
+    "clave": 6234969339,
+    "departamento": "Áncash",
+    "provincia": "Huaraz",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2026-04-25",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.654792,
+    "lon": -73.317254,
+    "clave": 6479288208,
+    "departamento": "Apurímac",
+    "provincia": "Andahuaylas",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2026-07-31",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.651787,
+    "lon": -73.323407,
+    "clave": 6479619540,
+    "departamento": "Apurímac",
+    "provincia": "Andahuaylas",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2026-07-31",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -11.900364,
+    "lon": -76.437765,
+    "clave": 6479702203,
+    "departamento": "Lima",
+    "provincia": "Huarochiri",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2026-07-29",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.65394,
+    "lon": -73.35115,
+    "clave": 6480767626,
+    "departamento": "Apurímac",
+    "provincia": "Andahuaylas",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2026-07-31",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.636169,
+    "lon": -73.350379,
+    "clave": 6479289579,
+    "departamento": "Apurímac",
+    "provincia": "Andahuaylas",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2026-08-01",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.65388,
+    "lon": -73.322151,
+    "clave": 6481313113,
+    "departamento": "Apurímac",
+    "provincia": "Andahuaylas",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2026-08-01",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.584329,
+    "lon": -70.985438,
+    "clave": 5238042486,
+    "departamento": "Cusco",
+    "provincia": "Quispicanchi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2025-07-26",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.593951,
+    "lon": -70.980434,
+    "clave": 5238358562,
+    "departamento": "Cusco",
+    "provincia": "Quispicanchi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2025-07-27",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.590418,
+    "lon": -70.975027,
+    "clave": 5281800315,
+    "departamento": "Cusco",
+    "provincia": "Quispicanchi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2025-07-28",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.583148,
+    "lon": -70.98909,
+    "clave": 5282245065,
+    "departamento": "Cusco",
+    "provincia": "Quispicanchi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2025-07-26",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.954445,
+    "lon": -78.263099,
+    "clave": 4954289300,
+    "departamento": "Cajamarca",
+    "provincia": "Celendín",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2024-08-02",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -11.915515,
+    "lon": -76.43801,
+    "clave": 4171969922,
+    "departamento": "Lima",
+    "provincia": "Huarochiri",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2023-07-28",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.59361,
+    "lon": -76.76583,
+    "clave": 6516802333,
+    "departamento": "Huánuco",
+    "provincia": "Huamalíes",
+    "localidad": "Huamalies; Llata, Irma Grande - Jagraraj",
+    "altitud": "3912 m",
+    "fecha": "2023-10-22",
+    "institucion": "B"
+   },
+   {
+    "lat": -10.064636,
+    "lon": -76.172082,
+    "clave": 3325531319,
+    "departamento": "Huánuco",
+    "provincia": "Ambo",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2019-06-26",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -9.107774,
+    "lon": -77.685738,
+    "clave": 3773309312,
+    "departamento": "Áncash",
+    "provincia": "Yungay",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2018-06-03",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -15.767,
+    "lon": -74.225,
+    "clave": 4039081448,
+    "departamento": "Arequipa",
+    "provincia": "Caravelí",
+    "localidad": "Lomas de Atiquipa, Lloque",
+    "altitud": "980 m",
+    "fecha": "2018-11-10",
+    "institucion": "Herbarium of South China Botanical Garden"
+   },
+   {
+    "lat": -10.199368,
+    "lon": -77.035125,
+    "clave": 3784873303,
+    "departamento": "Áncash",
+    "provincia": "Bolognesi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2016-05-05",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -6.598611,
+    "lon": -77.791944,
+    "clave": 1258178605,
+    "departamento": "Amazonas",
+    "provincia": "Chachapoyas",
+    "localidad": "Leimebamba, Olan. Bosque montano perturbado.",
+    "altitud": "2746 m",
+    "fecha": "2015-05-26",
+    "institucion": "MO"
+   },
+   {
+    "lat": -6.598611,
+    "lon": -77.791944,
+    "clave": 4061724125,
+    "departamento": "Amazonas",
+    "provincia": "Chachapoyas",
+    "localidad": "Leimebamba, Olan. Bosque montano perturbado.",
+    "altitud": "2746 m",
+    "fecha": "2015-05-26",
+    "institucion": "HAO"
+   },
+   {
+    "lat": -10.12821,
+    "lon": -77.178447,
+    "clave": 3335417306,
+    "departamento": "Áncash",
+    "provincia": "Bolognesi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2015-06-14",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.153408,
+    "lon": -77.160012,
+    "clave": 3335440304,
+    "departamento": "Áncash",
+    "provincia": "Bolognesi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2015-06-11",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.162338,
+    "lon": -77.142047,
+    "clave": 3784734309,
+    "departamento": "Áncash",
+    "provincia": "Bolognesi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2015-06-12",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.12795,
+    "lon": -77.148488,
+    "clave": 3784802309,
+    "departamento": "Áncash",
+    "provincia": "Bolognesi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2015-06-13",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -10.137738,
+    "lon": -77.163208,
+    "clave": 3784981307,
+    "departamento": "Áncash",
+    "provincia": "Bolognesi",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2015-06-10",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -13.49085,
+    "lon": -72.55102,
+    "clave": 4126960552,
+    "departamento": "Cusco",
+    "provincia": "Anta",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2014-09-24",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "clave": 4061660681,
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "localidad": "Purchased at the Mercado Mayorista in Trujillo. Psta. \"Blanquita\" 057E.",
+    "altitud": "",
+    "fecha": "2012-04-24",
+    "institucion": "Tropicos"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "clave": 4061825755,
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "localidad": "Purchased at the Mercado Mayorista in Trujillo, \"La Esquina\" stall.",
+    "altitud": "",
+    "fecha": "2012-04-27",
+    "institucion": "Tropicos"
+   },
+   {
+    "lat": -7.029556,
+    "lon": -77.783917,
+    "clave": 1257748373,
+    "departamento": "La Libertad",
+    "provincia": "Bolívar",
+    "localidad": "District Uchumarca. Curso Las Quinas a Uchumarca. Borde de camino areas rocosas.",
+    "altitud": "2300 m",
+    "fecha": "2011-05-17",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.029444,
+    "lon": -77.783889,
+    "clave": 5028692739,
+    "departamento": "La Libertad",
+    "provincia": "Bolívar",
+    "localidad": "Bolivar; District Uchumarca. Curso Las Quinas a Uchumarca. Borde de camino areas rocosas.",
+    "altitud": "2300 m",
+    "fecha": "2011-05-17",
+    "institucion": "K"
+   },
+   {
+    "lat": -7.030933,
+    "lon": -77.826783,
+    "clave": 1258129498,
+    "departamento": "La Libertad",
+    "provincia": "Bolívar",
+    "localidad": "Distrito Uchumarca. Road from Pusac to Uchumarca, secondary inter-Andean dry forest. Also found in gardens.",
+    "altitud": "2784 m",
+    "fecha": "2010-05-26",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.030883,
+    "lon": -77.826833,
+    "clave": 1257645814,
+    "departamento": "La Libertad",
+    "provincia": "Bolívar",
+    "localidad": "Distrito Uchumarca.",
+    "altitud": "2820 m",
+    "fecha": "2010-07-09",
+    "institucion": "MO"
+   },
+   {
+    "lat": -6.922283,
+    "lon": -77.898983,
+    "clave": 1257657453,
+    "departamento": "Amazonas",
+    "provincia": "Chachapoyas",
+    "localidad": "Dist. Chochabamba, Podocarpus and Hedyosmum dominated forest above town of Cochabamba.",
+    "altitud": "2725 m",
+    "fecha": "2010-07-07",
+    "institucion": "MO"
+   },
+   {
+    "lat": -10.623611,
+    "lon": -75.295278,
+    "clave": 1257755100,
+    "departamento": "Pasco",
+    "provincia": "Oxapampa",
+    "localidad": "Dist. Oxapampa. Localidad de Chacos \"Rincón Chacos\". Proyecto Apícola.",
+    "altitud": "2750 m",
+    "fecha": "2010-07-23",
+    "institucion": "USM"
+   },
+   {
+    "lat": -7.04565,
+    "lon": -77.852683,
+    "clave": 1258130598,
+    "departamento": "La Libertad",
+    "provincia": "Bolívar",
+    "localidad": "Distrito Uchumarca. Chomal.",
+    "altitud": "3212 m",
+    "fecha": "2010-07-14",
+    "institucion": "MO"
+   },
+   {
+    "lat": -10.623611,
+    "lon": -75.295278,
+    "clave": 4032079975,
+    "departamento": "Pasco",
+    "provincia": "Oxapampa",
+    "localidad": "Dist. Oxapampa. Localidad de Chacos \"Rincón Chacos\". Proyecto Apícola.",
+    "altitud": "2750 m",
+    "fecha": "2010-07-23",
+    "institucion": "MO"
+   },
+   {
+    "lat": -6.922222,
+    "lon": -77.898889,
+    "clave": 5028676184,
+    "departamento": "Amazonas",
+    "provincia": "Chachapoyas",
+    "localidad": "Chachapoyas District; Dist. Chochabamba, Podocarpus and Hedyosmum dominated forest above town of Cochabamba.",
+    "altitud": "2725 m",
+    "fecha": "2010-07-07",
+    "institucion": "K"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "clave": 1257580656,
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "localidad": "Purchased at Mercado Mayorista.",
+    "altitud": "",
+    "fecha": "2008-06-23",
+    "institucion": "MO"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "clave": 1257590505,
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "localidad": "Mercado Mayorista - bought plants.",
+    "altitud": "",
+    "fecha": "2008-06-24",
+    "institucion": "MO"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "clave": 1257590572,
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "localidad": "Mercado Mayorista - purchased plants.",
+    "altitud": "",
+    "fecha": "2008-06-26",
+    "institucion": "MO"
+   },
+   {
+    "lat": -11.461111,
+    "lon": -76.6025,
+    "clave": 1936645953,
+    "departamento": "Lima",
+    "provincia": "Canta",
+    "localidad": "Depto. Lima, pr. Canta",
+    "altitud": "",
+    "fecha": "2005-03-25",
+    "institucion": "MA"
+   },
+   {
+    "lat": -9.14,
+    "lon": -77.71,
+    "clave": 5283753415,
+    "departamento": "Áncash",
+    "provincia": "Yungay",
+    "localidad": "Yungay; Yungay-Llanganuco",
+    "altitud": "3400 m",
+    "fecha": "2002-08-14",
+    "institucion": "K"
+   },
+   {
+    "lat": -13.583333,
+    "lon": -70.883334,
+    "clave": 5283753175,
+    "departamento": "Cusco",
+    "provincia": "Quispicanchi",
+    "localidad": "Cuzco/Quispicanchi; Marcapata",
+    "altitud": "",
+    "fecha": "2002-10-22",
+    "institucion": "K"
+   },
+   {
+    "lat": -7.23,
+    "lon": -78.47,
+    "clave": 1228501737,
+    "departamento": "Cajamarca",
+    "provincia": "Cajamarca",
+    "localidad": "1 km abajo del Abra El Gavilán, sobre la carretera a San Juan",
+    "altitud": "",
+    "fecha": "2001-06-29",
+    "institucion": "F"
+   },
+   {
+    "lat": -6.89111,
+    "lon": -78.29416,
+    "clave": 1260195681,
+    "departamento": "Cajamarca",
+    "provincia": "Celendín",
+    "localidad": "Yanacolpa. 5 km from Sorochuco, on the trail Sorochuco-Chugurmayo. Rocky slopes.",
+    "altitud": "3350 m",
+    "fecha": "2000-06-10",
+    "institucion": "MO"
+   },
+   {
+    "lat": -6.89111,
+    "lon": -78.29416,
+    "clave": 4061564767,
+    "departamento": "Cajamarca",
+    "provincia": "Celendín",
+    "localidad": "Yanacolpa. 5 km from Sorochuco, on the trail Sorochuco-Chugurmayo. Rocky slopes.",
+    "altitud": "3350 m",
+    "fecha": "2000-06-10",
+    "institucion": "NY"
+   },
+   {
+    "lat": -7.36416,
+    "lon": -78.79638,
+    "clave": 1260234248,
+    "departamento": "Cajamarca",
+    "provincia": "Contumazá",
+    "localidad": "Trail Contumazá-Salcot, ca. 2 km from Contumazá; near the water tanks. Disturbed area, pastures.",
+    "altitud": "2800 m",
+    "fecha": "2000-11-01",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.36416,
+    "lon": -78.79638,
+    "clave": 4062084771,
+    "departamento": "Cajamarca",
+    "provincia": "Contumazá",
+    "localidad": "Trail Contumazá-Salcot, ca. 2 km from Contumazá; near the water tanks. Disturbed area, pastures.",
+    "altitud": "2800 m",
+    "fecha": "2000-11-01",
+    "institucion": "NY"
+   },
+   {
+    "lat": -5.07805,
+    "lon": -78.91916,
+    "clave": 1258779966,
+    "departamento": "Cajamarca",
+    "provincia": "San Ignacio",
+    "localidad": "Localidad de Crucero Bosque Intervenido",
+    "altitud": "1100 m",
+    "fecha": "1999-06-21",
+    "institucion": "MO"
+   },
+   {
+    "lat": -5.078055,
+    "lon": -78.919167,
+    "clave": 5283755463,
+    "departamento": "Cajamarca",
+    "provincia": "San Ignacio",
+    "localidad": "San Ignacio; Localidad de Crucero Bosque Intervenido",
+    "altitud": "1100 m",
+    "fecha": "1999-06-21",
+    "institucion": "K"
+   },
+   {
+    "lat": -6.0,
+    "lon": -79.16666,
+    "clave": 1262235295,
+    "departamento": "Cajamarca",
+    "provincia": "Jaén",
+    "localidad": "Fundo Los Arrascue, 6 km west of Pucará, Cerro Conga, 1 1/2 hour southeast walk up from hydroelectric plant. Dry thorn scrub. Collected with Dennis Milanowski, Jason Rauscher, and Abdias Vasquez.",
+    "altitud": "1530 m",
+    "fecha": "1993-06-19",
+    "institucion": "MO"
+   },
+   {
+    "lat": -6.0,
+    "lon": -79.16666,
+    "clave": 1262235631,
+    "departamento": "Cajamarca",
+    "provincia": "Jaén",
+    "localidad": "District of Pucará, Caserio Sondor. Medicinal plants collections; guides: Edilberto Carrasco Vera and Omeister Carrasco Carrasco.",
+    "altitud": "1400 m",
+    "fecha": "1993-06-29",
+    "institucion": "MO"
+   },
+   {
+    "lat": -6.25,
+    "lon": -78.8333,
+    "clave": 1228399012,
+    "departamento": "Cajamarca",
+    "provincia": "Cutervo",
+    "localidad": "Cajamarca",
+    "altitud": "",
+    "fecha": "1992-07-24",
+    "institucion": "F"
+   },
+   {
+    "lat": -12.5,
+    "lon": -72.5,
+    "clave": 1228178510,
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "localidad": "Cuzco",
+    "altitud": "",
+    "fecha": "1990-04-30",
+    "institucion": "F"
+   },
+   {
+    "lat": -5.0,
+    "lon": -80.3333,
+    "clave": 1228161991,
+    "departamento": "Piura",
+    "provincia": "Piura",
+    "localidad": "Piura",
+    "altitud": "",
+    "fecha": "1990-05-01",
+    "institucion": "F"
+   },
+   {
+    "lat": -13.416667,
+    "lon": -70.9,
+    "clave": 1262234926,
+    "departamento": "Cusco",
+    "provincia": "Quispicanchi",
+    "localidad": "Entre Abra Walla Walla y Marcapata a 210 km de Cusco.",
+    "altitud": "3700 m",
+    "fecha": "1988-04-21",
+    "institucion": "MO"
+   },
+   {
+    "lat": -5.364722,
+    "lon": -79.5975,
+    "clave": 1261153352,
+    "departamento": "Piura",
+    "provincia": "Huancabamba",
+    "localidad": "Distrito Canchaque - \"Chorro blanco\".",
+    "altitud": "1700 m",
+    "fecha": "1987-04-18",
+    "institucion": "MO"
+   },
+   {
+    "lat": -9.51666,
+    "lon": -77.51666,
+    "clave": 1262238061,
+    "departamento": "Áncash",
+    "provincia": "Huaraz",
+    "localidad": "Plants purchased in the weekly herb market, the Thursday market. All are native species known from the Huascarán National Park, as well as other nearby areas. The majority grow between 3500 and 4500m.",
+    "altitud": "4500 m",
+    "fecha": "1986-06-05",
+    "institucion": "MO"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "clave": 2612106899,
+    "departamento": "Ucayali",
+    "provincia": "Coronel Portillo",
+    "localidad": "Perú",
+    "altitud": "",
+    "fecha": "1986-06-26",
+    "institucion": "F"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "clave": 2612157392,
+    "departamento": "Ucayali",
+    "provincia": "Coronel Portillo",
+    "localidad": "Perú",
+    "altitud": "",
+    "fecha": "1986-06-26",
+    "institucion": "F"
+   },
+   {
+    "lat": -9.516667,
+    "lon": -77.516667,
+    "clave": 5028702644,
+    "departamento": "Áncash",
+    "provincia": "Huaraz",
+    "localidad": "Huaraz Prov, Huaraz",
+    "altitud": "3100 m",
+    "fecha": "1986-06-05",
+    "institucion": "K"
+   },
+   {
+    "lat": -5.78333,
+    "lon": -77.9,
+    "clave": 1262237677,
+    "departamento": "Amazonas",
+    "provincia": "Bongará",
+    "localidad": "Along road between Moyobamba and Chachapoyas. Distrio Pomacocha; vicinity of Km marker 339, E end of Lago Pomacocha, on bluff overlooking lake.",
+    "altitud": "2250 m",
+    "fecha": "1984-04-13",
+    "institucion": "MO"
+   },
+   {
+    "lat": -5.78,
+    "lon": -77.9,
+    "clave": 1843538083,
+    "departamento": "Amazonas",
+    "provincia": "Bongará",
+    "localidad": "Amazonas: Bongará District, Along road between Moyobamba and Chachapoyas, Distrio Pomacocha; vicinity of Km marker 339, E of Lago Pomacocha, on bluff over looking lake.",
+    "altitud": "2250 m",
+    "fecha": "1984-04-13",
+    "institucion": "US"
+   },
+   {
+    "lat": -7.160833,
+    "lon": -78.444167,
+    "clave": 1261153246,
+    "departamento": "Cajamarca",
+    "provincia": "Cajamarca",
+    "localidad": "Cajamarca-Celendín road, between Cajamarca and Pampa de la Culebra.",
+    "altitud": "3000 m",
+    "fecha": "1984-05-31",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.983333,
+    "lon": -78.55,
+    "clave": 1261528166,
+    "departamento": "La Libertad",
+    "provincia": "Otuzco",
+    "localidad": "Desvió a Otuzco - Agallpampa.",
+    "altitud": "2800 m",
+    "fecha": "1984-05-22",
+    "institucion": "MO"
+   },
+   {
+    "lat": -6.8825,
+    "lon": -78.133333,
+    "clave": 1261527069,
+    "departamento": "Cajamarca",
+    "provincia": "Celendín",
+    "localidad": "Gelig (Celendin - Balsas).",
+    "altitud": "2850 m",
+    "fecha": "1984-08-18",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.368,
+    "lon": -78.796,
+    "clave": 1261526217,
+    "departamento": "Cajamarca",
+    "provincia": "Contumazá",
+    "localidad": "Alrededores de Contumazá.",
+    "altitud": "2600 m",
+    "fecha": "1983-06-26",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.03333,
+    "lon": -78.23333,
+    "clave": 1261153475,
+    "departamento": "Cajamarca",
+    "provincia": "Celendín",
+    "localidad": "Cajamarca-Celendin road. Brushfield dominated by Helianthus; massive rock outcrops; NW-facing, steep slopes.",
+    "altitud": "3450 m",
+    "fecha": "1983-07-15",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.033333,
+    "lon": -78.233333,
+    "clave": 5283752983,
+    "departamento": "Cajamarca",
+    "provincia": "Celendín",
+    "localidad": "Celendin Prov, Cajamarca-Celendin road",
+    "altitud": "3450 m",
+    "fecha": "1983-07-15",
+    "institucion": "K"
+   },
+   {
+    "lat": -7.933333,
+    "lon": -78.5,
+    "clave": 1261524442,
+    "departamento": "La Libertad",
+    "provincia": "Otuzco",
+    "localidad": "Chota (Yamobamba - Shorey).",
+    "altitud": "2900 m",
+    "fecha": "1983-11-15",
+    "institucion": "MO"
+   },
+   {
+    "lat": -13.38333,
+    "lon": -72.05,
+    "clave": 1260520305,
+    "departamento": "Cusco",
+    "provincia": "Urubamba",
+    "localidad": "Quebrada above Pojpoj waterfall.",
+    "altitud": "3500 m",
+    "fecha": "1982-01-14",
+    "institucion": "MO"
+   },
+   {
+    "lat": -13.01666,
+    "lon": -76.36666,
+    "clave": 1260522230,
+    "departamento": "Lima",
+    "provincia": "Cañete",
+    "localidad": "San Isidro.",
+    "altitud": "",
+    "fecha": "1979-05-27",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.360556,
+    "lon": -78.793889,
+    "clave": 1262234610,
+    "departamento": "Cajamarca",
+    "provincia": "Contumazá",
+    "localidad": "Shamón (Arriba de Contumazá).",
+    "altitud": "2800 m",
+    "fecha": "1977-07-08",
+    "institucion": "MO"
+   },
+   {
+    "lat": -9.25,
+    "lon": -76.616667,
+    "clave": 1988207725,
+    "departamento": "Huánuco",
+    "provincia": "Huamalíes",
+    "localidad": "Departmento Huanuco, Tantamayo",
+    "altitud": "",
+    "fecha": "1977-09-30",
+    "institucion": "BBM"
+   },
+   {
+    "lat": -9.5,
+    "lon": -76.75,
+    "clave": 1988090625,
+    "departamento": "Huánuco",
+    "provincia": "Huamalíes",
+    "localidad": "Departmento Huanuco, entre de Culquish(rough label) Cuquis(notebook) y Quivilla",
+    "altitud": "",
+    "fecha": "1977-10-01",
+    "institucion": "BBM"
+   },
+   {
+    "lat": -7.078333,
+    "lon": -78.349167,
+    "clave": 1261527313,
+    "departamento": "Cajamarca",
+    "provincia": "Cajamarca",
+    "localidad": "La Encañada - Jalca de Kumulca.",
+    "altitud": "3300 m",
+    "fecha": "1975-06-17",
+    "institucion": "MO"
+   },
+   {
+    "lat": -5.316667,
+    "lon": -79.5,
+    "clave": 1261525730,
+    "departamento": "Piura",
+    "provincia": "Huancabamba",
+    "localidad": "Mitopampa (Huancabamba - Cuello del Indio).",
+    "altitud": "2650 m",
+    "fecha": "1975-07-22",
+    "institucion": "MO"
+   },
+   {
+    "lat": -10.41666,
+    "lon": -76.43333,
+    "clave": 1261153990,
+    "departamento": "Pasco",
+    "provincia": "Daniel Alcides Carrión",
+    "localidad": "13 km NE of Yanahuanca, 0.5 km SE of Yacán, upper edge of Agave-Ophryosporus zone.",
+    "altitud": "3370 m",
+    "fecha": "1965-08-03",
+    "institucion": "MO"
+   },
+   {
+    "lat": -11.5,
+    "lon": -75.0,
+    "clave": 1228586413,
+    "departamento": "Junín",
+    "provincia": "Concepción",
+    "localidad": "Junín",
+    "altitud": "",
+    "fecha": "1964-02-27",
+    "institucion": "F"
+   },
+   {
+    "lat": -6.25,
+    "lon": -78.8333,
+    "clave": 1228304960,
+    "departamento": "Cajamarca",
+    "provincia": "Cutervo",
+    "localidad": "Cajamarca",
+    "altitud": "",
+    "fecha": "1964-05-24",
+    "institucion": "F"
+   },
+   {
+    "lat": -6.78333,
+    "lon": -77.93333,
+    "clave": 1259352288,
+    "departamento": "Amazonas",
+    "provincia": "Chachapoyas",
+    "localidad": "Canyon of the Ríi Marañon above Balsas, 5 km below summit of the road to Celedin.",
+    "altitud": "2930 m",
+    "fecha": "1964-05-24",
+    "institucion": "MO"
+   },
+   {
+    "lat": -9.76666,
+    "lon": -76.08333,
+    "clave": 1261505652,
+    "departamento": "Huánuco",
+    "provincia": "Huenuco",
+    "localidad": "Tumanga, rain-forests of the Cordillera Carpish, north of the Andean village of Acomayo.",
+    "altitud": "2400 m",
+    "fecha": "1963-04",
+    "institucion": "MO"
+   },
+   {
+    "lat": -6.7075,
+    "lon": -77.804167,
+    "clave": 1261504286,
+    "departamento": "Amazonas",
+    "provincia": "Chachapoyas",
+    "localidad": "Leimebamba.",
+    "altitud": "2200 m",
+    "fecha": "1962-12-17",
+    "institucion": "MO"
+   },
+   {
+    "lat": -11.265,
+    "lon": -75.63333,
+    "clave": 1259241524,
+    "departamento": "Junín",
+    "provincia": "Tarma",
+    "localidad": "East of Huasahuasi 2-4 km.",
+    "altitud": "2450 m",
+    "fecha": "1957-08-11",
+    "institucion": "MO"
+   },
+   {
+    "lat": -5.33333,
+    "lon": -79.3,
+    "clave": 1260280927,
+    "departamento": "Cajamarca",
+    "provincia": "San Ignacio",
+    "localidad": "Tabaconas, on Rio Tabaconas, 20 km ESE Huancabamba. Very common in opening in brush gently sloping alluvial fan, somewhat dissected, with grassy pasture, thickets and scattered shrubs.",
+    "altitud": "1900 m",
+    "fecha": "1947-06-11",
+    "institucion": "MO"
+   },
+   {
+    "lat": -10.29777,
+    "lon": -76.13333,
+    "clave": 1260522308,
+    "departamento": "Huánuco",
+    "provincia": "Ambo",
+    "localidad": "Pillao.",
+    "altitud": "2700 m",
+    "fecha": "1946-02-05",
+    "institucion": "MO"
+   },
+   {
+    "lat": -12.5,
+    "lon": -72.5,
+    "clave": 1228422801,
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "localidad": "Cuzco",
+    "altitud": "",
+    "fecha": "1925-05-03",
+    "institucion": "F"
+   },
+   {
+    "lat": -9.1839,
+    "lon": -74.14,
+    "clave": 1424773554,
+    "departamento": "Ucayali",
+    "provincia": "Coronel Portillo",
+    "localidad": "Perú",
+    "altitud": "",
+    "fecha": "",
+    "institucion": "F"
+   },
+   {
+    "lat": -15.6194,
+    "lon": -71.9528,
+    "clave": 1936645830,
+    "departamento": "Arequipa",
+    "provincia": "Caylloma",
+    "localidad": "Depto. Arequipa, pr. Cabanaconde",
+    "altitud": "",
+    "fecha": "",
+    "institucion": "MA"
+   }
+  ],
+  "altitud": {
+   "min": 980,
+   "max": 4500,
+   "mediana": 2767,
+   "n": 46
+  },
+  "paises": [
+   {
+    "pais": "EC",
+    "registros": 765
+   },
+   {
+    "pais": "PE",
+    "registros": 268
+   },
+   {
+    "pais": "CO",
+    "registros": 241
+   },
+   {
+    "pais": "BO",
+    "registros": 101
+   },
+   {
+    "pais": "AR",
+    "registros": 74
+   },
+   {
+    "pais": "VE",
+    "registros": 65
+   },
+   {
+    "pais": "ZZ",
+    "registros": 3
+   },
+   {
+    "pais": "BR",
+    "registros": 2
+   }
+  ],
+  "url": "https://www.gbif.org/occurrence/search?taxon_key=7306778&country=PE"
+ },
+ "compuestos": [
+  {
+   "qid": "Q415563",
+   "nombre": "Etinilestradiol",
+   "nombre_en": "ethinylestradiol",
+   "formula": "C20H24O2",
+   "cid": 5991,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q415563",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5991",
+   "sinonimos": [
+    "ethinyl estradiol",
+    "ETHINYLESTRADIOL",
+    "Ethynylestradiol",
+    "Ethynyl estradiol",
+    "Ethinyloestradiol",
+    "Estinyl",
+    "17-Ethinylestradiol",
+    "17alpha-Ethynylestradiol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Posible error de la base de datos",
+   "motivo_alerta": "Estrógeno sintético de anticonceptivos; no es un producto natural de plantas"
+  },
+  {
+   "qid": "Q27105203",
+   "nombre": "(+)-menthone",
+   "nombre_en": "(+)-menthone",
+   "formula": "C10H18O",
+   "cid": 443159,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27105203",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/443159",
+   "sinonimos": [
+    "(+)-Menthone",
+    "D-menthone",
+    "(1S,4R)-p-menthan-3-one",
+    "Menthone, (+)-",
+    "(2R,5S)-2-isopropyl-5-methylcyclohexanone",
+    "(2R,5S)-5-methyl-2-(propan-2-yl)cyclohexan-1-one",
+    "(+)-(1S,4R)-menthone",
+    "15F1B5K9A5"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27109029",
+   "nombre": "(+)-neoisomenthol",
+   "nombre_en": "(+)-neoisomenthol",
+   "formula": "C10H20O",
+   "cid": 19244,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27109029",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/19244",
+   "sinonimos": [
+    "(+)-neoisomenthol",
+    "(1R,2R,5R)-5-methyl-2-(propan-2-yl)cyclohexan-1-ol",
+    "(R,R,R)-Menthol",
+    "Neoisomenthol, (+)-",
+    "cyclohexanol, 5-methyl-2-(1-methylethyl)-, (1R,2R,5R)-",
+    "90E7IB31QH",
+    "Neoisomenthol",
+    "(1R,2R,5R)-2-isopropyl-5-methylcyclohexanol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27089418",
+   "nombre": "(+)-neomenthol",
+   "nombre_en": "(+)-neomenthol",
+   "formula": "C10H20O",
+   "cid": 439263,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27089418",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/439263",
+   "sinonimos": [
+    "(+)-Neomenthol",
+    "d-Neomenthol",
+    "Neomenthol, (+)-",
+    "(1S,2S,5R)-5-methyl-2-(propan-2-yl)cyclohexan-1-ol",
+    "Menthol, (1R,3S,4S)-(+)-",
+    "(1S,2S,5R)-5-methyl-2-propan-2-ylcyclohexan-1-ol",
+    "42RE7MA7PA",
+    "(+) Neomenthol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27121450",
+   "nombre": "(-)-germacrene D",
+   "nombre_en": "(-)-germacrene D",
+   "formula": "C15H24",
+   "cid": 5317570,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27121450",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5317570",
+   "sinonimos": [
+    "Germacrene D",
+    "V2I9ATG34E",
+    "1-Methyl-5-methylene-8-(1-methylethyl)-1,6-cyclodecadiene",
+    "(1E,5E,7xi)-germacra-1(10),4(15),5-triene",
+    "(-)-Germacrene D",
+    "(1E,5E)-germacra-1(10),4(15),5-triene",
+    "d-germacrene",
+    "germacrene-d"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q63398072",
+   "nombre": "(-)-isomenthol",
+   "nombre_en": "(-)-isomenthol",
+   "formula": "C10H20O",
+   "cid": 6432468,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q63398072",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6432468",
+   "sinonimos": [
+    "Isomenthol",
+    "DL-ISOMENTHOL",
+    "Cyclohexanol, 5-methyl-2-(1-methylethyl)-, (1R,2S,5S)-rel-",
+    "(A+-)-Isomenthol",
+    "(-)-isomenthol",
+    "(+/-)-isomenthol",
+    "Emtricitabine Impurity 28",
+    "(1R,2S,5S)-2-ISOPROPYL-5-METHYLCYCLOHEXANOL"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27116856",
+   "nombre": "(-)-isomenthone",
+   "nombre_en": "(-)-isomenthone",
+   "formula": "C10H18O",
+   "cid": 6432469,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27116856",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6432469",
+   "sinonimos": [
+    "dl-Isomenthone",
+    "P-MENTHAN-3-ONE, CIS",
+    "(+-)-isomenthone",
+    "alpha-ISOMENTHONE",
+    "Isomenthone, (+-)-",
+    "Isomenthone",
+    "(-)-isomenthone",
+    "(+/-)-isomenthone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27089405",
+   "nombre": "(-)-limonene",
+   "nombre_en": "(-)-limonene",
+   "formula": "C10H16",
+   "cid": 439250,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27089405",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/439250",
+   "sinonimos": [
+    "(-)-Limonene",
+    "l-Limonene",
+    "beta-Limonene",
+    "Limonene, (-)-",
+    "Limonene, L-",
+    "P-Mentha-1,8-diene, (S)-(-)-",
+    "47MAJ1Y2NE",
+    "Cyclohexene, 1-methyl-4-(1-methylethenyl)-, (S)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104253249",
+   "nombre": "(1aS,4aS,7S,7aR,7bS)-1,1,7-trimethyl-4-methylidene-1a,2,3,4a,5,6,7a,7b-octahydrocyclopropa[h]azulen-7-ol",
+   "nombre_en": "(1aS,4aS,7S,7aR,7bS)-1,1,7-trimethyl-4-methylidene-1a,2,3,4a,5,6,7a,7b-octahydrocyclopropa[h]azulen-7-ol",
+   "formula": "C15H24O",
+   "cid": 97032059,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104253249",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/97032059",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104947261",
+   "nombre": "(2-isopropyl-5-methylcyclohexyl)acetic acid",
+   "nombre_en": "(2-isopropyl-5-methylcyclohexyl)acetic acid",
+   "formula": "C12H22O2",
+   "cid": 19913496,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104947261",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/19913496",
+   "sinonimos": [
+    "2-[5-methyl-2-(propan-2-yl)cyclohexyl]acetic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q26777012",
+   "nombre": "(3E)-β-ocimene",
+   "nombre_en": "(3E)-β-ocimene",
+   "formula": "C10H16",
+   "cid": 5281553,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q26777012",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281553",
+   "sinonimos": [
+    "trans-beta-Ocimene",
+    "(E)-beta-ocimene",
+    "(3E)-3,7-dimethylocta-1,3,6-triene",
+    "Ocimene trans-beta-form",
+    "1,3,6-Octatriene, 3,7-dimethyl-, (E)-",
+    "3,7-dimethyl-1,3E,6-octatriene",
+    "beta-OCIMENE, (3E)-",
+    "trans-3,7-Dimethyl-1,3,6-Octatriene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q26777005",
+   "nombre": "(3Z)-β-ocimene",
+   "nombre_en": "(3Z)-β-ocimene",
+   "formula": "C10H16",
+   "cid": 5320250,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q26777005",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5320250",
+   "sinonimos": [
+    "cis-beta-Ocimene",
+    "1,3,6-Octatriene, 3,7-dimethyl-, (Z)-",
+    "beta-(Z)-ocimene",
+    "(z)-3,7-dimethyl-1,3,6-octatriene",
+    "beta-Ocimene, (3Z)-",
+    "CIS BETA OCIMENE",
+    "Ocimene, cis-beta-",
+    "OCIMENE CIS-beta-FORM"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q36502089",
+   "nombre": "(S,1Z,6Z)-8-Isopropyl-1-methyl-5-methylenecyclodeca-1,6-diene",
+   "nombre_en": "(S,1Z,6Z)-8-Isopropyl-1-methyl-5-methylenecyclodeca-1,6-diene",
+   "formula": "C15H24",
+   "cid": 91723653,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q36502089",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91723653",
+   "sinonimos": [
+    "germacrene-d",
+    "Isogermacrene D",
+    "(-)-Isogermacrene D",
+    "GAIBLDCXCZKKJE-ACWLMNNXSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27104380",
+   "nombre": "alfa-pineno",
+   "nombre_en": "alpha-pinene",
+   "formula": "C10H16",
+   "cid": 6654,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27104380",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6654",
+   "sinonimos": [
+    "ALPHA-PINENE",
+    "2,6,6-Trimethylbicyclo[3.1.1]hept-2-ene",
+    "Acintene A",
+    "pin-2(3)-ene",
+    "alfa-Pinene",
+    "Sylvapine A",
+    "PINENE, ALPHA",
+    "Leavo-95"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27109437",
+   "nombre": "alfa-terpineol",
+   "nombre_en": "alpha-terpineol",
+   "formula": "C10H18O",
+   "cid": 17100,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27109437",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/17100",
+   "sinonimos": [
+    "alpha-TERPINEOL",
+    "2-(4-methylcyclohex-3-en-1-yl)propan-2-ol",
+    "p-Menth-1-en-8-ol",
+    "alpha-Terpinenol",
+    "1-p-Menthen-8-ol",
+    "1-Menthene-8-ol",
+    "Terpenol",
+    "Terpineol schlechthin"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q300928",
+   "nombre": "beta-pineno",
+   "nombre_en": "β-pinene",
+   "formula": "C10H16",
+   "cid": 14896,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q300928",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14896",
+   "sinonimos": [
+    "BETA-PINENE",
+    "Nopinene",
+    "Terebenthene",
+    "Terbenthene",
+    "2(10)-Pinene",
+    "Pseudopinen",
+    "6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane",
+    "6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27103499",
+   "nombre": "Borneol",
+   "nombre_en": "borneol",
+   "formula": "C10H18O",
+   "cid": null,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27103499",
+   "pubchem": null,
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q780165",
+   "nombre": "bornyl acetate",
+   "nombre_en": "bornyl acetate",
+   "formula": "C12H20O2",
+   "cid": 6448,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q780165",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6448",
+   "sinonimos": [
+    "Acetic acid 1,7,7-trimethyl-bicyclo(2.2.1)hept-2-yl ester",
+    "Acetic acid 1,7,7-trimethyl-bicyclo[2.2.1]hept-2-yl ester",
+    "BORNYL ACETATE",
+    "1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl acetate",
+    "D,L-Isobornyl Acetate",
+    "Borneol, acetate",
+    "Bornyl acetic ether",
+    "2-Camphanol acetate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q416775",
+   "nombre": "Canfeno",
+   "nombre_en": "camphene",
+   "formula": "C10H16",
+   "cid": 6616,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q416775",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6616",
+   "sinonimos": [
+    "CAMPHENE",
+    "Comphene",
+    "DL-Camphene",
+    "2,2-Dimethyl-3-methylenenorbornane",
+    "2,2-Dimethyl-3-methylenebicyclo[2.2.1]heptane",
+    "2,2-dimethyl-3-methylidenebicyclo[2.2.1]heptane",
+    "3,3-Dimethyl-2-methylenenorbornane",
+    "3,3-Dimethyl-2-methylenenorcamphane"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q421614",
+   "nombre": "Cariofileno",
+   "nombre_en": "caryophyllene",
+   "formula": "C15H24",
+   "cid": 5281515,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q421614",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281515",
+   "sinonimos": [
+    "BETA-CARYOPHYLLENE",
+    "Caryophyllene",
+    "(-)-trans-Caryophyllene",
+    "L-Caryophyllene",
+    "trans-beta-caryophyllene",
+    "beta-Caryophyllen",
+    "(-)-Caryophyllene",
+    "(-)-E-Caryophyllene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q1225152",
+   "nombre": "dihydrocarveol",
+   "nombre_en": "dihydrocarveol",
+   "formula": "C10H18O",
+   "cid": 12072,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1225152",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/12072",
+   "sinonimos": [
+    "2-Methyl-5-(1-methylethenyl)cyclohexanol",
+    "2-methyl-5-(1-methylvinyl)cyclohexan-1-ol",
+    "Dihydrocarveol",
+    "1,6-Dihydrocarveol",
+    "2-methyl-5-(prop-1-en-2-yl)cyclohexanol",
+    "8-p-Menthen-2-ol",
+    "Neodihydrocarveol",
+    "Cyclohexanol, 2-methyl-5-(1-methylethenyl)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q1995108",
+   "nombre": "Humuleno",
+   "nombre_en": "humulene",
+   "formula": "C15H24",
+   "cid": 5281520,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1995108",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281520",
+   "sinonimos": [
+    "Humulene",
+    "alpha-Humulene",
+    "ALPHA-CARYOPHYLLENE",
+    "(1E,4E,8E)-2,6,6,9-tetramethylcycloundeca-1,4,8-triene",
+    "1,4,8-Cycloundecatriene, 2,6,6,9-tetramethyl-, (E,E,E)-",
+    "(1E,4E,8E)-2,6,6,9-tetramethyl-1,4,8-cycloundecatriene",
+    "54W56MD2WD",
+    "a-humulene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q67879962",
+   "nombre": "isomenthyl acetate",
+   "nombre_en": "isomenthyl acetate",
+   "formula": "C12H22O2",
+   "cid": 6432225,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q67879962",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6432225",
+   "sinonimos": [
+    "Isomenthyl acetate",
+    "Menthol, acetate, iso-",
+    "Isomenthol acetate",
+    "2-Isopropyl-5-methylcyclohexyl acetate #",
+    "XHXUANMFYXWVNG-JLLWLGSASA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q278809",
+   "nombre": "limoneno",
+   "nombre_en": "(±)-limonene",
+   "formula": "C10H16",
+   "cid": 22311,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q278809",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/22311",
+   "sinonimos": [
+    "1-methyl-4-prop-1-en-2-ylcyclohexene",
+    "LIMONENE",
+    "Dipentene",
+    "Cinene",
+    "Cajeputene",
+    "DL-Limonene",
+    "Kautschin",
+    "Dipenten"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q410932",
+   "nombre": "Linalool",
+   "nombre_en": "linalool",
+   "formula": "C10H18O",
+   "cid": 6549,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q410932",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6549",
+   "sinonimos": [
+    "Linalool",
+    "3,7-Dimethylocta-1,6-dien-3-ol",
+    "Linalol",
+    "LINALYL ALCOHOL",
+    "beta-Linalool",
+    "3,7-Dimethyl-1,6-octadien-3-ol",
+    "allo-Ocimenol",
+    "dl-Linalool"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104251828",
+   "nombre": "menthyl acetate",
+   "nombre_en": "menthyl acetate",
+   "formula": "C12H22O2",
+   "cid": 62335,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104251828",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/62335",
+   "sinonimos": [
+    "(+)-menthyl acetate",
+    "(1S,2R,5S)-2-isopropyl-5-methylcyclohexyl acetate",
+    "(1S)-(+)-Menthyl acetate",
+    "menthol acetate",
+    "[(1S,2R,5S)-5-methyl-2-propan-2-ylcyclohexyl] acetate",
+    "(dl)-Menthyl acetate",
+    "(+-)-Menthol acetate",
+    "(+-)-Menthyl acetate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q424902",
+   "nombre": "Mentona",
+   "nombre_en": "(–)-menthone",
+   "formula": "C10H18O",
+   "cid": 26447,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q424902",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/26447",
+   "sinonimos": [
+    "MENTHONE",
+    "p-Menthone",
+    "trans-Menthone",
+    "trans-Menthan-3-one",
+    "Neomenthone",
+    "Menthone racemic",
+    "trans-p-Menthan-3-one",
+    "p-Menthan-3-one, trans-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q424577",
+   "nombre": "Mirceno",
+   "nombre_en": "myrcene",
+   "formula": "C10H16",
+   "cid": 31253,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q424577",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/31253",
+   "sinonimos": [
+    "MYRCENE",
+    "beta-Myrcene",
+    "7-Methyl-3-methylene-1,6-octadiene",
+    "1,6-Octadiene, 7-methyl-3-methylene-",
+    "7-methyl-3-methylideneocta-1,6-diene",
+    "beta-geraniolene",
+    "3-Methylene-7-methyl-1,6-octadiene",
+    "3M39CZS25B"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27149810",
+   "nombre": "Neomenthyl acetate",
+   "nombre_en": "Neomenthyl acetate",
+   "formula": "C12H22O2",
+   "cid": 75699,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27149810",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/75699",
+   "sinonimos": [
+    "(+)-Neomenthyl acetate",
+    "Neomenthyl acetate",
+    "(1S)-(+)-Neomenthyl acetate",
+    "d-Neomenthyl acetate",
+    "(1S,2S,5R)-2-isopropyl-5-methylcyclohexyl acetate",
+    "(1S,2S,5R)-5-methyl-2-(propan-2-yl)cyclohexyl acetate",
+    "[(1S,2S,5R)-5-methyl-2-propan-2-ylcyclohexyl] acetate",
+    "[(1S,2S,5R)-2-isopropyl-5-methyl-cyclohexyl] acetate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27117020",
+   "nombre": "p-menth-8-en-3-one",
+   "nombre_en": "p-menth-8-en-3-one",
+   "formula": "C10H16O",
+   "cid": 34645,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27117020",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/34645",
+   "sinonimos": [
+    "Cyclohexanone, 5-methyl-2-(1-methylethenyl)-",
+    "5-methyl-2-(prop-1-en-2-yl)cyclohexan-1-one",
+    "p-menth-8-en-3-one",
+    "1-Methyl-4-isopropenyl-3-cyclohexanone",
+    "5-methyl-2-(prop-1-en-2-yl)cyclohexanone",
+    "(-)-trans-Isopulegone",
+    "2-Isopropenyl-5-methylcyclohexanone #",
+    "(-)-trans-p-Menth-8-en-3-one"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27102310",
+   "nombre": "piperitenone",
+   "nombre_en": "piperitenone",
+   "formula": "C10H14O",
+   "cid": 381152,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27102310",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/381152",
+   "sinonimos": [
+    "Piperitenone",
+    "3-Terpinolenone",
+    "Pulespenone",
+    "p-Mentha-1,4(8)-dien-3-one",
+    "2-CYCLOHEXEN-1-ONE, 3-METHYL-6-(1-METHYLETHYLIDENE)-",
+    "3-Methyl-6-(1-methylethylidene)cyclohex-2-en-1-one",
+    "1-Methyl-4-isopropylidene-1-cyclohexen-3-one",
+    "3-Methyl-6-(propan-2-ylidene)cyclohex-2-enone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q2041498",
+   "nombre": "piperitona",
+   "nombre_en": "DL-piperitone",
+   "formula": "C10H16O",
+   "cid": 6987,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q2041498",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6987",
+   "sinonimos": [
+    "PIPERITONE",
+    "3-Carvomenthenone",
+    "2-Cyclohexen-1-one, 3-methyl-6-(1-methylethyl)-",
+    "3-methyl-6-propan-2-ylcyclohex-2-en-1-one",
+    "(+-)-Piperitone",
+    "p-Menth-1-en-3-one",
+    "6-Isopropyl-3-methylcyclohex-2-enone",
+    "DL-Piperitone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q413816",
+   "nombre": "Pulegona",
+   "nombre_en": "pulegone",
+   "formula": "C10H16O",
+   "cid": 442495,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q413816",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/442495",
+   "sinonimos": [
+    "Pulegone",
+    "(+)-Pulegone",
+    "d-Pulegone",
+    "Pulegon",
+    "(+)-(R)-Pulegone",
+    "Pulegone, d-",
+    "(1R)-(+)-p-Menth-4(8)-en-3-one",
+    "3-Methyl-6-isopropylidenecyclohexanone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q421278",
+   "nombre": "sabinena",
+   "nombre_en": "sabinene",
+   "formula": "C10H16",
+   "cid": 18818,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q421278",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/18818",
+   "sinonimos": [
+    "SABINENE",
+    "Sabinen",
+    "1-Isopropyl-4-methylenebicyclo[3.1.0]hexane",
+    "Bicyclo[3.1.0]hexane, 4-methylene-1-(1-methylethyl)-",
+    "THUJENE, 4(10)-",
+    "4-methylidene-1-propan-2-ylbicyclo[3.1.0]hexane",
+    "Bicyclo(3.1.0)hexane, 4-methylene-1-(1-methylethyl)-",
+    "4-methylidene-1-propan-2-ylbicyclo(3.1.0)hexane"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q1376658",
+   "nombre": "spathulenol",
+   "nombre_en": "spathulenol",
+   "formula": "C15H24O",
+   "cid": 92231,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1376658",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/92231",
+   "sinonimos": [
+    "Spathulenol",
+    "(+)-Spathulenol",
+    "7XV9L96SJJ",
+    "espatulenol",
+    "Spatulenol",
+    "sphatulenol",
+    "Spathulenol?",
+    "spathulenol,(+)-spathulenol,espatulenol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q2405051",
+   "nombre": "terpinolene",
+   "nombre_en": "terpinolene",
+   "formula": "C10H16",
+   "cid": 11463,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q2405051",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11463",
+   "sinonimos": [
+    "TERPINOLENE",
+    "Isoterpinene",
+    "Terpinolen",
+    "alpha-Terpinolene",
+    "p-Mentha-1,4(8)-diene",
+    "4-Isopropylidene-1-methylcyclohexene",
+    "1,4(8)-p-Menthadiene",
+    "Nofmer TP"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104249272",
+   "nombre": "α-thujene",
+   "nombre_en": "α-thujene",
+   "formula": "C10H16",
+   "cid": 6451618,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104249272",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6451618",
+   "sinonimos": [
+    "alpha thujene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27136294",
+   "nombre": "β-caryophyllene oxide",
+   "nombre_en": "β-caryophyllene oxide",
+   "formula": "C15H24O",
+   "cid": 1742210,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27136294",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1742210",
+   "sinonimos": [
+    "Caryophyllene oxide",
+    "beta-Caryophyllene oxide",
+    "Caryophylene oxide",
+    "Epoxycaryophyllene",
+    "trans-caryophyllene oxide",
+    "(-)-BETA-CARYOPHYLLENE EPOXIDE",
+    "(-)-Caryophyllene oxide",
+    "(-)Carophyllene oxide"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q423975",
+   "nombre": "γ‑terpineno",
+   "nombre_en": "γ‑terpinene",
+   "formula": "C10H16",
+   "cid": 7461,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q423975",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7461",
+   "sinonimos": [
+    "GAMMA-TERPINENE",
+    "p-Mentha-1,4-diene",
+    "Crithmene",
+    "Moslene",
+    "gamma-Terpinen",
+    "4-Isopropyl-1-methyl-1,4-cyclohexadiene",
+    "1,4-p-Menthadiene",
+    "1-Isopropyl-4-methyl-1,4-cyclohexadiene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q161667",
+   "nombre": "1-octen-3-ol",
+   "nombre_en": "oct-1-en-3-ol",
+   "formula": "C8H16O",
+   "cid": 18827,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q161667",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/18827",
+   "sinonimos": [
+    "1-OCTEN-3-OL",
+    "Oct-1-en-3-ol",
+    "Vinyl amyl carbinol",
+    "Amyl vinyl carbinol",
+    "1-Vinylhexanol",
+    "3-Hydroxy-1-octene",
+    "Matsuica alcohol",
+    "Mushroom alcohol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  }
+ ],
+ "terminos_alternativos": [
+  "Bystropogon mollis",
+  "Mentha mollis"
+ ],
+ "papers": {
+  "total": 0,
+  "consulta": "(\"Minthostachys mollis\"[tiab] OR \"Minthostachys mollis\"[mh] OR \"Bystropogon mollis\"[tiab] OR \"Mentha mollis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Minthostachys+mollis%22%5Btiab%5D+OR+%22Minthostachys+mollis%22%5Bmh%5D+OR+%22Bystropogon+mollis%22%5Btiab%5D+OR+%22Mentha+mollis%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"Minthostachys mollis\"[tiab] OR \"Minthostachys mollis\"[mh] OR \"Bystropogon mollis\"[tiab] OR \"Mentha mollis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2019,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "encontrados": 12,
+   "revisados": 12,
+   "cumplen": 0,
+   "etapas": [
+    [
+     "Coinciden con el nombre de la planta",
+     21
+    ],
+    [
+     "Además con el tema de búsqueda",
+     21
+    ],
+    [
+     "Además en inglés",
+     21
+    ],
+    [
+     "Publicados desde 2019",
+     12
+    ],
+    [
+     "Revista Q1-Q3",
+     0
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": false
+  }
+ },
+ "papers_recientes": 0,
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Minthostachys mollis\"[tiab] OR \"Minthostachys mollis\"[mh] OR \"Bystropogon mollis\"[tiab] OR \"Mentha mollis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ],
+  "encontrados": 12,
+  "revisados": 12,
+  "cumplen": 0,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    21
+   ],
+   [
+    "Además con el tema de búsqueda",
+    21
+   ],
+   [
+    "Además en inglés",
+    21
+   ],
+   [
+    "Publicados desde 2019",
+    12
+   ],
+   [
+    "Revista Q1-Q3",
+    0
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": false
+ },
+ "corpus_total": 0,
+ "papers_por_anio": {},
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 429"
+ ],
+ "referencias": {},
+ "sin_evidencia": true,
+ "principio": {
+  "nombre": null,
+  "cid": null,
+  "aviso": "Ningún compuesto reportado en LOTUS aparece en los papers de PubMed de esta planta: no se puede elegir un principio activo con respaldo."
+ },
+ "composicion_origen": {
+  "muestras": [],
+  "errores": {},
+  "papers_revisados": 0
+ },
+ "resumenes_es": {},
+ "kpi": {
+  "papers": 0,
+  "mejor_nivel": "Sin datos",
+  "compuestos": 40,
+  "compuestos_confirmados": 0,
+  "registros_peru": 268,
+  "altitud": "980–4 500 m"
+ },
+ "enlaces_extra": {
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Minthostachys+mollis%22%5Btiab%5D+OR+%22Minthostachys+mollis%22%5Bmh%5D+OR+%22Bystropogon+mollis%22%5Btiab%5D+OR+%22Mentha+mollis%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "incompleto": false,
+ "en_cache": true
+}

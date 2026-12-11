@@ -1,0 +1,309 @@
+{
+ "enfermedad": {
+  "codigo": "13.10",
+  "nombre": "Asma",
+  "clave": "asma",
+  "consulta_pubmed": "(asthma[tiab] OR bronchodilator[tiab] OR antiasthmatic[tiab])",
+  "senales_alarma": []
+ },
+ "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
+ "errores": {},
+ "generado": "2026-12-10T19:53",
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen": "Para el abordaje del asma en el contexto de la medicina tradicional peruana, se han documentado preparaciones como asmachilca, atribuida a *Aristeguietia gayana*, y el uso etnomedicinal de *Uncaria tomentosa*. Sin embargo, la evidencia científica directa de ensayos clínicos en humanos para estas plantas en el asma es limitada o nula, existiendo estudios sobre fitoquímicos (incluyendo alcaloides potencialmente tóxicos) y revisiones narrativas de sus usos tradicionales.",
+  "ranking": [],
+  "plan_accion": [
+   {
+    "paso": 1,
+    "accion": "Evaluación médica: acudir a un profesional de salud para el diagnóstico y establecimiento de un plan de tratamiento formal para el asma.",
+    "pmids": []
+   },
+   {
+    "paso": 2,
+    "accion": "Considerar la revisión de antecedentes etnobotánicos y fitoquímicos sobre preparaciones tradicionales peruanas para comprender los riesgos asociados, como la presencia de alcaloides de pirrolizidina en mezclas tradicionales como asmachilca.",
+    "pmids": [
+     "26087231"
+    ]
+   },
+   {
+    "paso": 3,
+    "accion": "Evaluar la evidencia general sobre plantas de uso tradicional en Perú, como *Uncaria tomentosa*, cuyos extractos poseen antecedentes de uso en afecciones inflamatorias y respiratorias en la literatura etnobotánica.",
+    "pmids": [
+     "40725012"
+    ]
+   },
+   {
+    "paso": 4,
+    "accion": "Monitorear la exposición ambiental a contaminantes como el material particulado relacionado con el tráfico vehicular, el cual ha demostrado modular la respuesta inflamatoria celular en pacientes pediátricos con asma en poblaciones locales.",
+    "pmids": [
+     "28424616"
+    ]
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "Se ha documentado la presencia de alcaloides de pirrolizidina pro-tóxicos en preparaciones herbales tradicionales peruanas comercializadas para afecciones respiratorias (asmachilca), lo que representa un riesgo toxicológico potencial para el consumidor.",
+    "pmids": [
+     "26087231"
+    ]
+   }
+  ]
+ },
+ "ia_descartadas": [
+  {
+   "seccion": "ranking",
+   "texto": "Senecio tephrosioides",
+   "motivo": "no cita ningún PMID"
+  }
+ ],
+ "ranking": [
+  {
+   "nombre_comun": "Huamanripa",
+   "nombre_cientifico": "Senecio tephrosioides",
+   "region": "Sierra (puna)",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 0,
+   "mejor_nivel": "Sin datos",
+   "articulos": [],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Senecio+tephrosioides%22%5Btiab%5D+OR+%22Senecio+tephrosioides%22%5Bmh%5D+OR+%22Senecio+subdecurrens%22%5Btiab%5D%29+AND+%28asthma%5Btiab%5D+OR+bronchodilator%5Btiab%5D+OR+antiasthmatic%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  }
+ ],
+ "otras": {
+  "total": 7,
+  "consulta": "(asthma[tiab] OR bronchodilator[tiab] OR antiasthmatic[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+  "articulos": [
+   {
+    "pmid": "40725012",
+    "titulo": "Uncaria tomentosa as a Promising Natural Source of Molecules with Multiple Activities: Review of Its Ethnomedicinal Uses, Phytochemistry and Pharmacology.",
+    "autores": [
+     "Marques O",
+     "Figueirinha A",
+     "Pina ME",
+     "Batista MT"
+    ],
+    "revista": "International journal of molecular sciences",
+    "revista_abrev": "Int J Mol Sci",
+    "volumen": "26",
+    "numero": "14",
+    "paginas": "",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Humans",
+     "Phytochemicals",
+     "Medicine, Traditional",
+     "Plant Extracts",
+     "Animals",
+     "Cat's Claw",
+     "Anti-Inflammatory Agents",
+     "Antioxidants",
+     "Uncaria"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Uncaria tomentosa (Ut) is a Rubiaceae widely used in Peru's traditional medicine. It is mainly known by the vernacular name of Cat's claw due to its morphological aspects and is found in tropical low mountain forests of Central and South America. A decoction of Ut bark, root and leaves is used traditionally for different health problems, including arthritis, weakness, viral infections, skin disorders, abscesses, allergies, asthma, cancer, fevers, gastric ulcers, haemorrhages, inflammations, menstrual irregularity, rheumatism, urinary tract inflammation and wounds, among others, which gave rise to scientific and commercial interest. The present paper reviews research progress relating to the ethnobotany, phytochemistry and pharmacology of Ut, and some promising research routes are also discussed. We highlight the centrality of its different biological activities, such as antioxidant, anti-inflammatory, antiproliferative, antiviral, and antinociceptive, among others. Recently, studies of the health effects of this plant suggest that novel nutraceuticals can be obtained from it and applied as a preventive or prophylaxis strategy before the start of conventional drug therapy, especially for patients who are not prone to conventional pharmacological approaches to diseases. The present work emphasizes the current pharmacological properties of Uncaria tomentosa, evidencing its therapeutic benefits and encouraging further research on this medicinal plant.",
+    "doi": "10.3390/ijms26146758",
+    "pmcid": "PMC12296035",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40725012/",
+    "url_doi": "https://doi.org/10.3390/ijms26146758",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12296035/"
+   },
+   {
+    "pmid": "30911350",
+    "titulo": "Antioxidant Properties of Amazonian Fruits: A Mini Review of In Vivo and In Vitro Studies.",
+    "autores": [
+     "Avila-Sosa R",
+     "Montero-Rodríguez AF",
+     "Aguilar-Alonso P",
+     "Vera-López O",
+     "Lazcano-Hernández M",
+     "Morales-Medina JC",
+     "Navarro-Cruz AR"
+    ],
+    "revista": "Oxidative medicine and cellular longevity",
+    "revista_abrev": "Oxid Med Cell Longev",
+    "volumen": "2019",
+    "numero": "",
+    "paginas": "8204129",
+    "anio": 2019,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Antioxidants",
+     "Fruit",
+     "Phytochemicals",
+     "South America"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Brazil, Colombia, Ecuador, Peru, Bolivia, Venezuela, Suriname, Guyana, and French Guiana share an area of 7,295,710 km2 of the Amazon region. It is estimated that the Amazonian forest offers the greatest flora and fauna biodiversity on the planet and on its surface could cohabit 50% of the total existing living species; according to some botanists, it would contain about 16-20% of the species that exist today. This region has native fruit trees in which functional properties are reported as antioxidant and antiproliferative characteristics. Amazon plants offer a great therapeutic potential attributed to the content of bioactive phytochemicals. The aim of this mini review is to examine the state of the art of the main bioactive components of the most studied Amazonian plants. Among the main functional compounds reported were phenolic compounds, unsaturated fatty acids, carotenoids, phytosterols, and tocopherols, with flavonoids and carotenoids being the groups of greatest interest. The main beneficial effect reported has been the antioxidant effect, evaluated in most of the fruits investigated; other reported functional properties were antimicrobial, antimutagenic, antigenotoxic, analgesic, immunomodulatory, anticancer, bronchodilator, antiproliferative, and anti-inflammatory, including hypercholesterolemic effects, leishmanicidal activity, induction of apoptosis, protective action against diabetes, gastroprotective activity, and antidepressant effects.",
+    "doi": "10.1155/2019/8204129",
+    "pmcid": "PMC6398032",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30911350/",
+    "url_doi": "https://doi.org/10.1155/2019/8204129",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6398032/"
+   },
+   {
+    "pmid": "28286602",
+    "titulo": "Climate change, allergy and asthma, and the role of tropical forests.",
+    "autores": [
+     "D'Amato G",
+     "Vitale C",
+     "Rosario N",
+     "Neto HJC",
+     "Chong-Silva DC",
+     "Mendonça F",
+     "Perini J",
+     "Landgraf L",
+     "Solé D",
+     "Sánchez-Borges M",
+     "Ansotegui I",
+     "D'Amato M"
+    ],
+    "revista": "The World Allergy Organization journal",
+    "revista_abrev": "World Allergy Organ J",
+    "volumen": "10",
+    "numero": "1",
+    "paginas": "11",
+    "anio": 2017,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "BACKGROUND: Tropical forests cover less than 10 per cent of all land area (1.8 × 107 km2) and over half of the tropical-forest area (1.1 × 107 Km2) is represented by humid tropical forests (also called tropical rainforests). The Amazon basin contains the largest rainforest on Earth, almost 5.8 million km2, and occupies about 40% of South America; more than 60% of the basin is located in Brazil and the rest in Bolivia, Colombia, Ecuador, French Guiana, Guyana, Peru, Suriname and Venezuela. Over the past decade the positive role of tropical rainforests in capturing large amounts of atmospheric carbon dioxide (CO2) has been demonstrated. In response to the increase in atmospheric CO2 concentration, tropical forests act as a global carbon sink.\nMAIN BODY: Accumulation of carbon in the tropical terrestrial biosphere strongly contributes to slowing the rate of increase of CO2 into the atmosphere, thus resulting in the reduction of greenhouse gas effect. Tropical rainforests have been estimated to account for 32-36% of terrestrial Net Primary Productivity (NPP) that is the difference between total forest photosynthesis and plant respiration. Tropical rainforests have been acting as a strong carbon sink in this way for decades. However, over the past years, increased concentrations of greenhouse gases, and especially CO2, in the atmosphere have significantly affected the net carbon balance of tropical rainforests, and have warmed the planet substantially driving climate changes through more severe and prolonged heat waves, variability in temperature, increased air pollution, forest fires, droughts, and floods. The role of tropical forests in mitigating climate change is therefore critical. Over the past 30 years almost 600,000 km2 have been deforested in Brazil alone due to the rapid development of Amazonia, this is the reason why currently the region is one of the 'hotspots' of global environmental change on the planet.\nCONCLUSION: Deforestation represents the second largest anthropogenic source of CO2 to the atmosphere, after fossil fuel combustion. There are many causes of deforestation, including socioeconomic and natural factors, such as clear-cutting for agriculture, ranching and development, unsustainable logging for timber, as well as droughts, fires and degradation due to climate change. About natural causes of forest degradation, in the context of the Amazon, the major agent of change in the forest ecosystem would most likely be decreased dry-season precipitation. Of the 23 global climate models employed by the Intergovernmental Panel on Climate Change (IPCC) in their 2007 report, 50-70% predict a substantial (above 20%) reduction of dry-season rainfall in eastern Amazonia under mid-range greenhouse gas emissions scenarios, 40% in central Amazonia and 20% in the west. While annual carbon emissions from fossil-fuel combustion have been continually increasing since 1960s, historical trends of deforestation and associated carbon emissions have remained poorly understood.",
+    "doi": "10.1186/s40413-017-0142-7",
+    "pmcid": "PMC5340022",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28286602/",
+    "url_doi": "https://doi.org/10.1186/s40413-017-0142-7",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5340022/"
+   },
+   {
+    "pmid": "28424616",
+    "titulo": "Whole Blood Cytokine Response to Local Traffic-Related Particulate Matter in Peruvian Children With and Without Asthma.",
+    "autores": [
+     "Negherbon JP",
+     "Romero K",
+     "Williams DL",
+     "Guerrero-Preston RE",
+     "Hartung T",
+     "Scott AL",
+     "Breysse PN",
+     "Checkley W",
+     "Hansel NN"
+    ],
+    "revista": "Frontiers in pharmacology",
+    "revista_abrev": "Front Pharmacol",
+    "volumen": "8",
+    "numero": "",
+    "paginas": "157",
+    "anio": 2017,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "This study sought to investigate if acute phase immune responses of whole blood from Peruvian children with controlled and uncontrolled asthma differed from children without asthma, following exposure to traffic-related particulate matter (TRPM). TRPM, including particulate matter from diesel combustion, has been shown to stimulate acute airway inflammation in individuals with and without asthma. For this study, a whole blood assay (WBA) was used to test peripheral whole blood samples from 27 children with asthma, and 12 without asthma. Participant blood samples were stimulated, ex vivo, for 24-h with an aqueous extract of TRPM that was collected near study area highways in Lima, Peru. All participant blood samples were tested against the same TRPM extract, in addition to purified bacterial endotoxin and pyrogen-free water, which served as positive and negative WBA controls, respectively. The innate and adaptive cytokine responses were evaluated in cell-free supernatants of the whole blood incubations. Comparatively similar levels were recorded for nine out of the 10 cytokines measured [e.g., - Interleukin (IL)-1β, IL-6, IL-10], regardless of study participant asthma status. However, IL-8 levels in TRPM-stimulated blood from children with uncontrolled asthma were diminished, compared to subjects without asthma (633 pg/ml vs. 1,023 pg/ml, respectively; p < 0.01); IL-8 responses for subjects with controlled asthma were also reduced, but to a lesser degree (799 pg/ml vs. 1,023 pg/ml, respectively; p = 0.10). These relationships were present before, and after, adjusting for age, sex, obesity/overweight status, C-reactive protein levels, and residential proximity to the study area's major roadway. For tests conducted with endotoxin, there were no discernible differences in cytokine response between groups, for all cytokines measured. The WBA testing conducted for this study highlighted the capacity of the TRPM extract to potently elicit the release of IL-8 from the human whole blood system. Although the small sample size of the study limits the capacity to draw definitive conclusions, the IL-8 responses suggest that that asthma control may be associated with the regulation of a key mediator in neutrophil chemotaxis, at a systemic level, following exposure to PM derived from traffic-related sources.",
+    "doi": "10.3389/fphar.2017.00157",
+    "pmcid": "PMC5371665",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28424616/",
+    "url_doi": "https://doi.org/10.3389/fphar.2017.00157",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5371665/"
+   },
+   {
+    "pmid": "26087231",
+    "titulo": "Pro-toxic dehydropyrrolizidine alkaloids in the traditional Andean herbal medicine \"asmachilca\".",
+    "autores": [
+     "Colegate SM",
+     "Boppré M",
+     "Monzón J",
+     "Betz JM"
+    ],
+    "revista": "Journal of ethnopharmacology",
+    "revista_abrev": "J Ethnopharmacol",
+    "volumen": "172",
+    "numero": "",
+    "paginas": "179-94",
+    "anio": 2015,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Asteraceae",
+     "Ethnobotany",
+     "Humans",
+     "Plants, Medicinal",
+     "Pyrrolizidine Alkaloids",
+     "Tea"
+    ],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Asmachilca is a Peruvian medicinal herb preparation ostensibly derived from Aristeguietia gayana (Wedd.) R.M. King & H. Rob. (Asteraceae: Eupatorieae). Decoctions of the plant have a reported bronchodilation effect that is purported to be useful in the treatment of respiratory allergies, common cold and bronchial asthma. However, its attractiveness to pyrrolizidine alkaloid-pharmacophagous insects indicated a potential for toxicity for human consumers.\nAIM OF THE STUDY: To determine if commercial asmachilca samples, including fully processed herbal teas, contain potentially toxic 1,2-dehydropyrrolizidine alkaloids.\nMATERIALS AND METHODS: Two brands of \"Asmachilca\" herbal tea bags and four other commercial samples of botanical materials for preparing asmachilca medicine were extracted and analyzed using HPLC-esi(+)MS and MS/MS for the characteristic retention times and mass spectra of known dehydropyrrolizidine alkaloids. Other suspected dehydropyrrolizidine alkaloids were tentatively identified based on MS/MS profiles and high resolution molecular weight determinations. Further structure elucidation of isolated alkaloids was based on 1D and 2D NMR spectroscopy.\nRESULTS: Asmachilca attracted many species of moths which are known to pharmacophagously gather dehydropyrrolizidine alkaloids. Analysis of 5 of the asmachilca samples revealed the major presence of the dehydropyrrolizidine alkaloid monoesters rinderine and supinine, and their N-oxides. The 6th sample was very similar but did not contain supinine or its N-oxide. Small quantities of other dehydropyrrolizidine alkaloid monoesters, including echinatine and intermedine, were also detected. In addition, two major metabolites, previously undescribed, were isolated and identified as dehydropyrrolizidine alkaloid monoesters with two \"head-to-tail\" linked viridifloric and/or trachelanthic acids. Estimates of total pyrrolizidine alkaloid and N-oxide content in the botanical components of asmachilca varied from 0.4% to 0.9% (w/dw, dry weight) based on equivalents of lycopsamine. The mean pyrrolizidine alkaloid content of a hot water infusion of a commercial asmachilca herbal tea bag was 2.2±0.5mg lycopsamine equivalents. Morphological and chemical evidence showed that asmachilca is prepared from different plant species.\nCONCLUSIONS: All asmachilca samples and the herbal tea infusions contained toxicologically-relevant concentrations of pro-toxic 1,2-dehydropyrrolizidine alkaloid esters and, therefore, present a risk to the health of humans. This raises questions concerning the ongoing unrestricted availability of such products on the Peruvian and international market. In addition to medical surveys of consumers of asmachilca, in the context of chronic disease potentially associated with ingestion of the dehydropyrrolizidine alkaloids, the botanical origins of asmachilca preparations require detailed elucidation.",
+    "doi": "10.1016/j.jep.2015.06.012",
+    "pmcid": "PMC4523498",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/26087231/",
+    "url_doi": "https://doi.org/10.1016/j.jep.2015.06.012",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4523498/"
+   },
+   {
+    "pmid": "18053260",
+    "titulo": "A quantitative synthesis of the medicinal ethnobotany of the Malinké of Mali and the Asháninka of Peru, with a new theoretical framework.",
+    "autores": [
+     "Bletter N"
+    ],
+    "revista": "Journal of ethnobiology and ethnomedicine",
+    "revista_abrev": "J Ethnobiol Ethnomed",
+    "volumen": "3",
+    "numero": "",
+    "paginas": "36",
+    "anio": 2007,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't",
+     "Research Support, U.S. Gov't, Non-P.H.S."
+    ],
+    "mesh": [
+     "Biometry",
+     "Cultural Diversity",
+     "Databases, Factual",
+     "Ethnicity",
+     "Geography",
+     "Humans",
+     "Mali",
+     "Medicine, Traditional",
+     "Peru"
+    ],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "BACKGROUND: Although ethnomedically and taxonomically guided searches for new medicinal plants can improve the percentage of plants found containing active compounds when compared to random sampling, ethnobotany has fulfilled little of its promise in the last few decades to deliver a bounty of new, laboratory-proven medicinal plants and compounds. It is quite difficult to test, isolate, and elucidate the structure and mechanism of compounds from the plethora of new medicinal plant uses described each year with limited laboratory time and resources and the high cost of clinical trials of new drug candidates.\nMETHODS: A new quantitative theoretical framework of mathematical formulas called \"relational efficacy\" is proposed that should narrow down this search for new plant-derived medicines based on the hypothesis that closely related plants used to treat closely related diseases in distantly related cultures have a higher probability of being effective because they are more likely to be independent discoveries of similar plant compounds and disease mechanisms. A prerequisite to this hypothesis, the idea that empirical testing in traditional medicine will lead to choosing similar medicinal plants and therefore the medicinal flora of two distant cultures will prove to be more similar than their general flora, is tested using resampling statistics on cross-cultural field data of the plants used by the Malinké of Mali and the Asháninka of Peru to treat the diseases malaria, African sleeping sickness, Chagas' disease, leishmaniasis, diabetes, eczema, asthma, and uterine fibroids.\nRESULTS: In this case, the similarity of the medicinal floras is found to be significantly greater than the similarity of the general floras, but only when the diseases in question are grouped into the categories of parasitic and autoimmune diseases.\nCONCLUSION: If the central theoretical framework of this hypothesis is shown to be true, it will allow the synthesis of medicinal plant information from around the world to pinpoint the species with the highest potential efficacy to take into the laboratory and analyze further, ultimately saving much field and laboratory time and resources.",
+    "doi": "10.1186/1746-4269-3-36",
+    "pmcid": "PMC2248176",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/18053260/",
+    "url_doi": "https://doi.org/10.1186/1746-4269-3-36",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2248176/"
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28asthma%5Btiab%5D+OR+bronchodilator%5Btiab%5D+OR+antiasthmatic%5Btiab%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+ },
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 429"
+ ],
+ "en_cache": true
+}

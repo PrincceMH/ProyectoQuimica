@@ -1,0 +1,2221 @@
+{
+ "nombre_cientifico": "Uncaria tomentosa",
+ "nombre_consultado": "Uncaria tomentosa",
+ "parametros": {
+  "n_papers": 8,
+  "anios_recientes": 7,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ]
+ },
+ "generado": "2026-12-10T23:05",
+ "catalogo": {
+  "nombre_comun": "Uña de gato",
+  "nombre_cientifico": "Uncaria tomentosa",
+  "familia": "Rubiaceae",
+  "region_peru": "Selva",
+  "origen": "Nativa",
+  "enfermedades": "inflamacion|artritis|gastritis|gripe|covid19|dolor_muscular",
+  "uso_tradicional": "Corteza antiinflamatoria",
+  "cita_libro": "",
+  "terminos_pubmed": "",
+  "foto_principal": "364255742",
+  "lista_enfermedades": [
+   "inflamacion",
+   "artritis",
+   "gastritis",
+   "gripe",
+   "covid19",
+   "dolor_muscular"
+  ]
+ },
+ "errores": {},
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen_ejecutivo": "*Uncaria tomentosa*, conocida comúnmente como uña de gato, es una planta medicinal perteneciente a la familia Rubiaceae. En el Perú, crece principalmente en departamentos amazónicos como Loreto, San Martín, Amazonas y Ucayali, abarcando un rango altitudinal que llega hasta los 1277 m s. n. m. Actualmente, no se dispone de estudios clínicos en PubMed que respalden formalmente sus propiedades curativas a partir de los datos analizados.",
+  "evaluacion_evidencia": "No se encontró evidencia científica en las bases consultadas que respalde propiedades curativas de esta planta.",
+  "habitat": "En el Perú, la especie *Uncaria tomentosa* se distribuye principalmente en la región amazónica y estribaciones andinas, con registros en departamentos como Loreto, San Martín, Amazonas, Ucayali, Cusco, Madre de Dios, Junín, Huánuco, La Libertad, Lambayeque y Pasco. Los datos de GBIF indican una altitud que varía desde los 26 hasta los 1277 m s. n. m., con una mediana de 325 m s. n. m.",
+  "grupos_quimicos": [
+   {
+    "grupo": "Alcaloides",
+    "compuestos": [
+     "mitrafilina",
+     "pteropodina",
+     "isopteropodina",
+     "rincofilina"
+    ],
+    "comentario": "Alcaloides oxindólicos y tetrahidroisoquinolínicos característicos del género *Uncaria*.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Terpenos y terpenoides",
+    "compuestos": [
+     "ácido ursólico",
+     "ácido oleanólico"
+    ],
+    "comentario": "Triterpenos pentacíclicos reportados en la biomasa de la especie.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Saponinas y glucósidos",
+    "compuestos": [
+     "tomentsido A",
+     "tomentsido B"
+    ],
+    "comentario": "Glucósidos de ácido quinovico y saponinas triterpénicas.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Flavonoides",
+    "compuestos": [
+     "(+)-catequina",
+     "(-)-epicatequina"
+    ],
+    "comentario": "Compuestos fenólicos con actividad antioxidante general.",
+    "fuente": "LOTUS/Wikidata"
+   }
+  ],
+  "principio_prioritario": {
+   "nombre": "",
+   "nombre_ingles": "",
+   "motivo": "",
+   "pmids": []
+  },
+  "propiedades": [],
+  "resumenes": [],
+  "precauciones": []
+ },
+ "ia_descartadas": [],
+ "taxonomia": {
+  "clave_gbif": 5338267,
+  "clave_coincidencia": 5338267,
+  "nombre_cientifico": "Uncaria tomentosa",
+  "nombre_con_autor": "Uncaria tomentosa (Willd. ex Schult.) DC.",
+  "autor": "(Willd. ex Schult.) DC.",
+  "estado": "ACCEPTED",
+  "nombre_aceptado": "Uncaria tomentosa",
+  "rango": "SPECIES",
+  "tipo_coincidencia": "EXACT",
+  "confianza": 100,
+  "reino": "Plantae",
+  "filo": "Tracheophyta",
+  "clase": "Magnoliopsida",
+  "orden": "Gentianales",
+  "familia": "Rubiaceae",
+  "genero": "Uncaria",
+  "especie": "Uncaria tomentosa",
+  "basionimo": "Nauclea tomentosa Willd. ex Schult.",
+  "url": "https://www.gbif.org/species/5338267"
+ },
+ "nombres_comunes": {
+  "Inglés": [
+   "Cat's Claw",
+   "Cat's-claw"
+  ],
+  "Español": [
+   "Eygawe",
+   "Kenkuk",
+   "Uña de gato"
+  ],
+  "Quechua": [
+   "Mullupu waska"
+  ],
+  "Aimara": [
+   "Wilkakora"
+  ],
+  "Portugués": [
+   "Espera-ai",
+   "Unha-de-gato"
+  ]
+ },
+ "imagenes": {
+  "taxon_id": 284469,
+  "nombre_inat": "Uncaria tomentosa",
+  "nombre_comun_es": "Uña de gato",
+  "url_taxon": "https://www.inaturalist.org/taxa/284469",
+  "observaciones": 36,
+  "foto_principal": 364255742,
+  "fotos": [
+   {
+    "id": 364255742,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/364255742/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/364255742/medium.jpg",
+    "autor": "(c) Nils Servientis - Bivouac Naturaliste, some rights reserved (CC BY-NC), uploaded by Nils Servientis - Bivouac Naturaliste",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/364255742",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 248844414,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248844414/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/248844414/medium.jpeg",
+    "autor": "(c) Bayardo Alberto González Ñamendy, some rights reserved (CC BY-NC), uploaded by Bayardo Alberto González Ñamendy",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/248844414",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 248844484,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248844484/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/248844484/medium.jpeg",
+    "autor": "(c) Bayardo Alberto González Ñamendy, some rights reserved (CC BY-NC), uploaded by Bayardo Alberto González Ñamendy",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/248844484",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 248844470,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248844470/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/248844470/medium.jpeg",
+    "autor": "(c) Bayardo Alberto González Ñamendy, some rights reserved (CC BY-NC), uploaded by Bayardo Alberto González Ñamendy",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/248844470",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 248844447,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/248844447/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/248844447/medium.jpeg",
+    "autor": "(c) Bayardo Alberto González Ñamendy, some rights reserved (CC BY-NC), uploaded by Bayardo Alberto González Ñamendy",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/248844447",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 31072866,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/31072866/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/31072866/medium.jpg",
+    "autor": "(c) Tony Rebelo, some rights reserved (CC BY-SA)",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/photos/31072866",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 544217589,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544217589/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/544217589/medium.jpg",
+    "autor": "(c) Alfredo Gutierrez Dipaz, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/544217589",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 544217637,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/544217637/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/544217637/medium.jpg",
+    "autor": "(c) Alfredo Gutierrez Dipaz, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/544217637",
+    "fuente": "iNaturalist"
+   }
+  ]
+ },
+ "habitat": {
+  "total_peru": 80,
+  "total_mundo": 570,
+  "departamentos": {
+   "Loreto": 20,
+   "San Martín": 11,
+   "Amazonas": 6,
+   "Ucayali": 6,
+   "Cusco": 5,
+   "Madre de Dios": 5,
+   "Junín": 4,
+   "Huánuco": 2,
+   "La Libertad": 1,
+   "Lambayeque": 1,
+   "Pasco": 1
+  },
+  "puntos": [
+   {
+    "lat": -12.187269,
+    "lon": -73.972128,
+    "clave": 6251570215,
+    "departamento": "Junín",
+    "provincia": "Satipo",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2025-07-27",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -4.333104,
+    "lon": -73.305763,
+    "clave": 4405255482,
+    "departamento": "Loreto",
+    "provincia": "Maynas",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2022-10-24",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -7.589444,
+    "lon": -76.191389,
+    "clave": 2869177441,
+    "departamento": "San Martín",
+    "provincia": "Bellavista",
+    "localidad": "Distrito Alto Biavo. Sector Las Palmas. Parque Nacional Cordillera Azul. Puesto de Control 20 \"Mojarra\".",
+    "altitud": "800 m",
+    "fecha": "2019-09-15",
+    "institucion": "USM"
+   },
+   {
+    "lat": -7.589444,
+    "lon": -76.191389,
+    "clave": 4031824263,
+    "departamento": "San Martín",
+    "provincia": "Bellavista",
+    "localidad": "Distrito Alto Biavo. Sector Las Palmas. Parque Nacional Cordillera Azul. Puesto de Control 20 \"Mojarra\".",
+    "altitud": "800 m",
+    "fecha": "2019-09-15",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.589444,
+    "lon": -76.191389,
+    "clave": 4061858124,
+    "departamento": "San Martín",
+    "provincia": "Bellavista",
+    "localidad": "Distrito Alto Biavo. Sector Las Palmas. Parque Nacional Cordillera Azul. Puesto de Control 20 \"Mojarra\".",
+    "altitud": "800 m",
+    "fecha": "2019-09-15",
+    "institucion": "HOXA"
+   },
+   {
+    "lat": -7.341667,
+    "lon": -76.008611,
+    "clave": 2558280465,
+    "departamento": "Loreto",
+    "provincia": "Ucayali",
+    "localidad": "Distrito Pampa Hermosa. Parque Nacional Cordilleras Azul. Sector Shanshuico.",
+    "altitud": "479 m",
+    "fecha": "2018-09-08",
+    "institucion": "USM"
+   },
+   {
+    "lat": -7.341667,
+    "lon": -76.008611,
+    "clave": 4031507755,
+    "departamento": "Loreto",
+    "provincia": "Ucayali",
+    "localidad": "Distrito Pampa Hermosa. Parque Nacional Cordilleras Azul. Sector Shanshuico.",
+    "altitud": "479 m",
+    "fecha": "2018-09-08",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.341667,
+    "lon": -76.008611,
+    "clave": 4062049572,
+    "departamento": "Loreto",
+    "provincia": "Ucayali",
+    "localidad": "Distrito Pampa Hermosa. Parque Nacional Cordilleras Azul. Sector Shanshuico.",
+    "altitud": "479 m",
+    "fecha": "2018-09-08",
+    "institucion": "HOXA"
+   },
+   {
+    "lat": -7.924722,
+    "lon": -76.607222,
+    "clave": 2268976548,
+    "departamento": "San Martín",
+    "provincia": "Bellavista",
+    "localidad": "Distrito Pólvora. Sector Buenos Aires. Parque Nacional Cordillera Azul.",
+    "altitud": "1277 m",
+    "fecha": "2017-08-29",
+    "institucion": "USM"
+   },
+   {
+    "lat": -7.924722,
+    "lon": -76.607222,
+    "clave": 4031935870,
+    "departamento": "San Martín",
+    "provincia": "Bellavista",
+    "localidad": "Distrito Pólvora. Sector Buenos Aires. Parque Nacional Cordillera Azul.",
+    "altitud": "1277 m",
+    "fecha": "2017-08-29",
+    "institucion": "MO"
+   },
+   {
+    "lat": -7.924722,
+    "lon": -76.607222,
+    "clave": 4062207277,
+    "departamento": "San Martín",
+    "provincia": "Bellavista",
+    "localidad": "Distrito Pólvora. Sector Buenos Aires. Parque Nacional Cordillera Azul.",
+    "altitud": "1277 m",
+    "fecha": "2017-08-29",
+    "institucion": "HOXA"
+   },
+   {
+    "lat": -12.60687,
+    "lon": -69.07937,
+    "clave": 4126908419,
+    "departamento": "Madre de Dios",
+    "provincia": "Tambopata",
+    "localidad": "",
+    "altitud": "",
+    "fecha": "2014-10-02",
+    "institucion": "iNaturalist"
+   },
+   {
+    "lat": -8.870833,
+    "lon": -75.041944,
+    "clave": 1095339817,
+    "departamento": "Ucayali",
+    "provincia": "Padre Abad",
+    "localidad": "Km 5 de la carretera marginal. Distrito de Irazola",
+    "altitud": "227 m",
+    "fecha": "2012-02-21",
+    "institucion": "UFRGS"
+   },
+   {
+    "lat": -9.135,
+    "lon": -75.008889,
+    "clave": 1095339851,
+    "departamento": "Huánuco",
+    "provincia": "Puerto Inca",
+    "localidad": "Caseiro Nuevo Porvenir Km 36 de la carreta Marginal S/N",
+    "altitud": "250 m",
+    "fecha": "2012-02-19",
+    "institucion": "UFRGS"
+   },
+   {
+    "lat": -8.116667,
+    "lon": -79.016667,
+    "clave": 4061091120,
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "localidad": "Purchased at the Mercado Mayorista in Trujillo. Psta. \"Blanquita\" 057E.",
+    "altitud": "",
+    "fecha": "2012-04-25",
+    "institucion": "Tropicos"
+   },
+   {
+    "lat": -9.017778,
+    "lon": -75.488889,
+    "clave": 1095339812,
+    "departamento": "Ucayali",
+    "provincia": "Padre Abad",
+    "localidad": "Sector Aguaytía - San Alejandro del Km 158, Caserio La Punta, Distrito de Padre Abad",
+    "altitud": "346 m",
+    "fecha": "2012-05-10",
+    "institucion": "UFRGS"
+   },
+   {
+    "lat": -9.145,
+    "lon": -75.777778,
+    "clave": 1095339818,
+    "departamento": "Ucayali",
+    "provincia": "Padre Abad",
+    "localidad": "Caseiro três de Octubre Km 203 de la carretera Federico Basadre",
+    "altitud": "1030 m",
+    "fecha": "2012-05-10",
+    "institucion": "UFRGS"
+   },
+   {
+    "lat": -9.668889,
+    "lon": -75.021944,
+    "clave": 1095339849,
+    "departamento": "Huánuco",
+    "provincia": "Puerto Inca",
+    "localidad": "Estação Experimental La Molina, caserío Dantas, Km 99 ruta hacia Zungáro, Distrito de Yuyapichis",
+    "altitud": "238 m",
+    "fecha": "2012-05-13",
+    "institucion": "UFRGS"
+   },
+   {
+    "lat": -12.607466,
+    "lon": -69.078087,
+    "clave": 5026294358,
+    "departamento": "Madre de Dios",
+    "provincia": "Tambopata",
+    "localidad": "Hacienda Conception mit Ufer des Rio Madre de Dios",
+    "altitud": "",
+    "fecha": "2012-10-31",
+    "institucion": "NABU|naturgucker"
+   },
+   {
+    "lat": -12.607466,
+    "lon": -69.078087,
+    "clave": 5020237307,
+    "departamento": "Madre de Dios",
+    "provincia": "Tambopata",
+    "localidad": "Hacienda Conception mit Ufer des Rio Madre de Dios",
+    "altitud": "",
+    "fecha": "2012-11-01",
+    "institucion": "NABU|naturgucker"
+   },
+   {
+    "lat": -10.18729,
+    "lon": -75.5773,
+    "clave": 3762876523,
+    "departamento": "Pasco",
+    "provincia": "Oxapampa",
+    "localidad": "Huampal; HPL",
+    "altitud": "1040 m",
+    "fecha": "2010-02-09",
+    "institucion": "ASU"
+   },
+   {
+    "lat": -6.766667,
+    "lon": -79.833333,
+    "clave": 1257581119,
+    "departamento": "Lambayeque",
+    "provincia": "Chiclayo",
+    "localidad": "Purchased at Mercado Moshequeque Booth: Herbarios Adriano Cubas.",
+    "altitud": "26 m",
+    "fecha": "2008-07-03",
+    "institucion": "MO"
+   },
+   {
+    "lat": -4.895278,
+    "lon": -74.350556,
+    "clave": 1257658007,
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "altitud": "111 m",
+    "fecha": "2008-11-15",
+    "institucion": "AMAZ"
+   },
+   {
+    "lat": -4.895278,
+    "lon": -74.350556,
+    "clave": 4031676289,
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "altitud": "111 m",
+    "fecha": "2008-11-15",
+    "institucion": "MO"
+   },
+   {
+    "lat": -4.895278,
+    "lon": -74.350556,
+    "clave": 4061084789,
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "altitud": "111 m",
+    "fecha": "2008-11-15",
+    "institucion": "HUT"
+   },
+   {
+    "lat": -4.895278,
+    "lon": -74.350556,
+    "clave": 4061797707,
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "altitud": "111 m",
+    "fecha": "2008-11-15",
+    "institucion": "HOXA"
+   },
+   {
+    "lat": -4.895278,
+    "lon": -74.350556,
+    "clave": 4061822166,
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "altitud": "111 m",
+    "fecha": "2008-11-15",
+    "institucion": "USM"
+   },
+   {
+    "lat": -10.0725,
+    "lon": -75.550556,
+    "clave": 3946794303,
+    "departamento": "Pasco",
+    "provincia": "Oxapampa",
+    "localidad": "Distrito Pozuzo. Fundo de Agustin Egg Schuller.",
+    "altitud": "840 m",
+    "fecha": "2006-05-29",
+    "institucion": "HOXA"
+   },
+   {
+    "lat": -12.72972,
+    "lon": -73.36444,
+    "clave": 1260748340,
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "altitud": "1100 m",
+    "fecha": "2006-08-21",
+    "institucion": "AMAZ"
+   },
+   {
+    "lat": -12.72972,
+    "lon": -73.36444,
+    "clave": 4031615958,
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "altitud": "1100 m",
+    "fecha": "2006-08-21",
+    "institucion": "MO"
+   },
+   {
+    "lat": -12.72972,
+    "lon": -73.36444,
+    "clave": 4060920330,
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "altitud": "1100 m",
+    "fecha": "2006-08-21",
+    "institucion": "USM"
+   },
+   {
+    "lat": -12.72972,
+    "lon": -73.36444,
+    "clave": 4060923707,
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "altitud": "1100 m",
+    "fecha": "2006-08-21",
+    "institucion": "CUZ"
+   },
+   {
+    "lat": -12.72972,
+    "lon": -73.36444,
+    "clave": 4061419708,
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "altitud": "1100 m",
+    "fecha": "2006-08-21",
+    "institucion": "HUT"
+   },
+   {
+    "lat": -12.729722,
+    "lon": -73.364444,
+    "clave": 6115623091,
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "localidad": "La Convención. Echarate, Santa Ana, Kepashiato.",
+    "altitud": "1100 m",
+    "fecha": "2006-08-21",
+    "institucion": "K"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "clave": 3033617263,
+    "departamento": "San Martín",
+    "provincia": "San Martín",
+    "localidad": "Perú. Departament de San Martín. Districte de Chazuta. Llucanayacu",
+    "altitud": "300 m",
+    "fecha": "2005-05-24",
+    "institucion": "BCN"
+   },
+   {
+    "lat": -6.56,
+    "lon": -76.06,
+    "clave": 3033622280,
+    "departamento": "San Martín",
+    "provincia": "San Martín",
+    "localidad": "Perú. Departament de San Martín. Districte de Chazuta. Llucanayacu",
+    "altitud": "300 m",
+    "fecha": "2004-11-03",
+    "institucion": "BCN"
+   },
+   {
+    "lat": -10.2,
+    "lon": -70.95,
+    "clave": 1260295664,
+    "departamento": "Ucayali",
+    "provincia": "Purús",
+    "localidad": "Dtto. Purús. Río la Novia, margen derecha del caserio de la comunidad nativa San José.",
+    "altitud": "189 m",
+    "fecha": "2002-02-26",
+    "institucion": "MO"
+   },
+   {
+    "lat": -4.439167,
+    "lon": -78.002222,
+    "clave": 1258461607,
+    "departamento": "Amazonas",
+    "provincia": "Condorcanqui",
+    "localidad": "Saasa, Río Domingusa. Primary forest",
+    "altitud": "269 m",
+    "fecha": "1998-04-03",
+    "institucion": "MO"
+   },
+   {
+    "lat": -4.439167,
+    "lon": -78.002222,
+    "clave": 1258461640,
+    "departamento": "Amazonas",
+    "provincia": "Condorcanqui",
+    "localidad": "Saasa, Río Domingusa. Primary forest",
+    "altitud": "269 m",
+    "fecha": "1998-04-03",
+    "institucion": "MO"
+   },
+   {
+    "lat": -4.05972,
+    "lon": -78.17611,
+    "clave": 1258372798,
+    "departamento": "Amazonas",
+    "provincia": "Condorcanqui",
+    "localidad": "Distrito El Cenepa, Comunidad de Wawaim. Bosque primario, ribera del río Cenepa.",
+    "altitud": "250 m",
+    "fecha": "1997-02-20",
+    "institucion": "MO"
+   },
+   {
+    "lat": -4.059722,
+    "lon": -78.176111,
+    "clave": 6115644203,
+    "departamento": "Amazonas",
+    "provincia": "Condorcanqui",
+    "localidad": "Condorcanqui Province. Distrito El Cenepa, Comunidad de Wawaim; ribera del río Cenepa.",
+    "altitud": "250 m",
+    "fecha": "1997-02-20",
+    "institucion": "K"
+   },
+   {
+    "lat": -10.06666,
+    "lon": -71.1,
+    "clave": 1260652781,
+    "departamento": "Ucayali",
+    "provincia": "Purús",
+    "localidad": "rio Curanja, Colombiana. Terreno inundable, bosque primario",
+    "altitud": "325 m",
+    "fecha": "1997-10-28",
+    "institucion": "MO"
+   },
+   {
+    "lat": -3.41666,
+    "lon": -72.9,
+    "clave": 4060902263,
+    "departamento": "Loreto",
+    "provincia": "Maynas",
+    "localidad": "Indiana Explorma Lodge Bosque Primario.",
+    "altitud": "110 m",
+    "fecha": "1996-02-09",
+    "institucion": "Tropicos"
+   },
+   {
+    "lat": -4.916667,
+    "lon": -78.316667,
+    "clave": 1258443319,
+    "departamento": "Amazonas",
+    "provincia": "Bagua",
+    "localidad": "Dtto. Imaza. Comunidad Aguaruna de Kusú-Listra. Cerro Apág, margen derecha Quebrada Kusú.",
+    "altitud": "650 m",
+    "fecha": "1996-09-16",
+    "institucion": "MO"
+   },
+   {
+    "lat": -4.75,
+    "lon": -73.7,
+    "clave": 1260654446,
+    "departamento": "Loreto",
+    "provincia": "Requena",
+    "localidad": "Along the lower Ucayali river, approx.. 16km north of the large village Jenaro Herrera, downstream from Iricahua, the channals Huacarayco and Ajuasi toward the lake Ajuasi. Vegetation along channal through flood plain forest, canopy fairly closed above much of the channal. Flooded by a mixture of white water from the Ucayali river abd black water from akes and rivers within the Pacaya-Samiria reserve",
+    "altitud": "120 m",
+    "fecha": "1995-03-27",
+    "institucion": "MO"
+   },
+   {
+    "lat": -3.3,
+    "lon": -74.83333,
+    "clave": 1261253863,
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "localidad": "Reserva Nacional Pacaya-Samiria, Estaø ción Biológica Pithecia, Río Samiø ria. Bosque primario, suelo arcilloso.",
+    "altitud": "130 m",
+    "fecha": "1990-10-19",
+    "institucion": "MO"
+   },
+   {
+    "lat": -8.83333,
+    "lon": -74.75,
+    "clave": 1261234106,
+    "departamento": "Huánuco",
+    "provincia": "Puerto Inca",
+    "localidad": "Road to Tournavista, 30-50 km S of Pucallpa-Aguaytia Highway near Río Pachitea.",
+    "altitud": "200 m",
+    "fecha": "1987-06-15",
+    "institucion": "MO"
+   },
+   {
+    "lat": -11.849152,
+    "lon": -70.639074,
+    "clave": 1228551626,
+    "departamento": "Madre de Dios",
+    "provincia": "Tambopata",
+    "localidad": "Madre de Dios",
+    "altitud": "",
+    "fecha": "1984-10-18",
+    "institucion": "F"
+   },
+   {
+    "lat": -11.849152,
+    "lon": -70.639074,
+    "clave": 1228261684,
+    "departamento": "Madre de Dios",
+    "provincia": "Tambopata",
+    "localidad": "Madre de Dios",
+    "altitud": "",
+    "fecha": "1983-12-09",
+    "institucion": "F"
+   },
+   {
+    "lat": -12.916667,
+    "lon": -71.2,
+    "clave": 1261223755,
+    "departamento": "Madre de Dios",
+    "provincia": "Manu",
+    "localidad": "Atalaya. Vicinity of Hacienda Amazonia, 2-3 km west of village, across Río Alto Madre. Edge of clearing on old floodplain.",
+    "altitud": "500 m",
+    "fecha": "1983-12-09",
+    "institucion": "MO"
+   },
+   {
+    "lat": -4.983333,
+    "lon": -75.583333,
+    "clave": 1261215947,
+    "departamento": "Loreto",
+    "provincia": "Alto Amazonas",
+    "localidad": "Quebrada Nucuray (tributario del Río Marañon), a media hora arriba de la boca de la quebrada en Jonhson 40 Hp.",
+    "altitud": "",
+    "fecha": "1979-01-23",
+    "institucion": "MO"
+   },
+   {
+    "lat": -1.0,
+    "lon": -74.33333,
+    "clave": 1261222330,
+    "departamento": "Loreto",
+    "provincia": "Maynas",
+    "localidad": "Rio Yubineto, tributary of Rio Putumayo. Escuela Vieja. A. Purma.",
+    "altitud": "150 m",
+    "fecha": "1978-03-08",
+    "institucion": "MO"
+   }
+  ],
+  "altitud": {
+   "min": 26,
+   "max": 1277,
+   "mediana": 325,
+   "n": 43
+  },
+  "paises": [
+   {
+    "pais": "CO",
+    "registros": 88
+   },
+   {
+    "pais": "PE",
+    "registros": 80
+   },
+   {
+    "pais": "CR",
+    "registros": 77
+   },
+   {
+    "pais": "BR",
+    "registros": 68
+   },
+   {
+    "pais": "NI",
+    "registros": 39
+   },
+   {
+    "pais": "PA",
+    "registros": 38
+   },
+   {
+    "pais": "EC",
+    "registros": 30
+   },
+   {
+    "pais": "BO",
+    "registros": 20
+   }
+  ],
+  "url": "https://www.gbif.org/occurrence/search?taxon_key=5338267&country=PE"
+ },
+ "compuestos": [
+  {
+   "qid": "Q105151826",
+   "nombre": "(1S,3S)-1-[[(2S,3S,4S)-3-ethenyl-5-methoxycarbonyl-2-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-3,4-dihydro-2H-pyran-4-yl]methyl]-2,3,4,9-tetrahydro-1H-pyrido[3,4-b]indole-3-carboxylic acid",
+   "nombre_en": "(1S,3S)-1-[[(2S,3S,4S)-3-ethenyl-5-methoxycarbonyl-2-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-3,4-dihydro-2H-pyran-4-yl]methyl]-2,3,4,9-tetrahydro-1H-pyrido[3,4-b]indole-3-carboxylic acid",
+   "formula": "C28H34N2O11",
+   "cid": 162916887,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105151826",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162916887",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105151827",
+   "nombre": "(5S)-5-Carboxystrictosidine",
+   "nombre_en": "(5S)-5-Carboxystrictosidine",
+   "formula": "C28H34N2O11",
+   "cid": 10483216,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105151827",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10483216",
+   "sinonimos": [
+    "5-Carboxystrictosidine",
+    "Carboxystrictosidine",
+    "(5S)-5-Carboxystrictosidine",
+    "(-)-5-Carboxystrictosidine",
+    "DD33P75ZZV",
+    "5beta-Carboxystrictosidine",
+    "5beta-Carboxy-3-isovincoside",
+    "Strictosidine, 5beta-carboxy-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105255381",
+   "nombre": "3,4-Dehydro-5S-carboxystrictosidine",
+   "nombre_en": "3,4-Dehydro-5S-carboxystrictosidine",
+   "formula": "C28H32N2O11",
+   "cid": 135415249,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105255381",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/135415249",
+   "sinonimos": [
+    "X8JCY8X4GN",
+    "3,4-Dehydro-5S-carboxystrictosidine"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27252310",
+   "nombre": "akuammigine",
+   "nombre_en": "akuammigine",
+   "formula": "C21H24N2O3",
+   "cid": 1268096,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27252310",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1268096",
+   "sinonimos": [
+    "akuammigine",
+    "1E21YYE0UM",
+    "isotetrahydroalstonine",
+    "GRTOGORTSDXSFK-BMYCAMMWSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27273987",
+   "nombre": "corynantheine",
+   "nombre_en": "corynantheine",
+   "formula": "C22H26N2O3",
+   "cid": 3037997,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27273987",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3037997",
+   "sinonimos": [
+    "Corynantheine",
+    "(+)-Corynantheine",
+    "CORYNANTHEINE [MI]",
+    "Methyl (16E)-17-methoxycoryna-16,18-dien-16-carboxylate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27254211",
+   "nombre": "corynoxeine",
+   "nombre_en": "corynoxeine",
+   "formula": "C22H26N2O4",
+   "cid": 44568160,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27254211",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44568160",
+   "sinonimos": [
+    "Corynoxeine",
+    "27KIC0Q2VA",
+    "CORYNOXEIN",
+    "Corynoxeine (Standard)",
+    ".DELTA.18-RHYNCOPHYLLINE",
+    ".DELTA.18-RHYNCHOPHYLLINE"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q15634135",
+   "nombre": "hirsuteine",
+   "nombre_en": "hirsuteine",
+   "formula": "C22H26N2O3",
+   "cid": 3037151,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q15634135",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3037151",
+   "sinonimos": [
+    "Hirsuteine",
+    "3-Epicorynantheine",
+    "18,19-Didehydrohirsutine",
+    "43X9C2G2W5",
+    "delta(sup 18)-Hirsutine",
+    "hisuteine"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q15614855",
+   "nombre": "hirsutine",
+   "nombre_en": "hirsutine",
+   "formula": "C22H28N2O3",
+   "cid": 3037884,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q15614855",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3037884",
+   "sinonimos": [
+    "Hirsutine",
+    "hirsutine, (16E)-",
+    "hirsutine, (3beta,16E)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27281021",
+   "nombre": "isocorynoxeine",
+   "nombre_en": "isocorynoxeine",
+   "formula": "C22H26N2O4",
+   "cid": 3037448,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27281021",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3037448",
+   "sinonimos": [
+    "Isocorynoxeine",
+    "7-Isocorynoxeine",
+    "Isocorynoxeine (Standard)"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27293881",
+   "nombre": "isomitraphylline",
+   "nombre_en": "isomitraphylline",
+   "formula": "C21H24N2O4",
+   "cid": 11726520,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27293881",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11726520",
+   "sinonimos": [
+    "ISOMITRAPHYLLINE",
+    "Ajmalicine oxindole A",
+    "7-Isomitraphylline",
+    "Isomitraphyllin",
+    "XKC69MV51V",
+    "Isomitraphylline (constituent of cat's claw)",
+    "Isomitraphylline (constituent of cat's claw) [DSC]"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27155150",
+   "nombre": "isopteropodine",
+   "nombre_en": "isopteropodine",
+   "formula": "C21H24N2O4",
+   "cid": 9885603,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27155150",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9885603",
+   "sinonimos": [
+    "Isopteropodine",
+    "allo-Isopteropodine",
+    "Isopteropodin",
+    "UNCARINEE",
+    "7-Isopteropodine",
+    "Isopteropodine (Standard)",
+    "ISOPTEROPODINE [USP-RS]"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27138409",
+   "nombre": "isorhynchophylline",
+   "nombre_en": "isorhynchophylline",
+   "formula": "C22H28N2O4",
+   "cid": 3037048,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27138409",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3037048",
+   "sinonimos": [
+    "Isorhynchophylline",
+    "7-Isorhyncophylline",
+    "7F4P99KHLJ",
+    "Isorhyncophylline",
+    "Isorhychophylline",
+    "C22H28N2O4",
+    "isrhynchophylline",
+    "Isorhynchophylline CRS"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q117835352",
+   "nombre": "lyaline",
+   "nombre_en": "lyaline",
+   "formula": "C27H30N2O9",
+   "cid": null,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q117835352",
+   "pubchem": null,
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104251054",
+   "nombre": "lyaloside",
+   "nombre_en": "lyaloside",
+   "formula": "C27H30N2O9",
+   "cid": 11092621,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104251054",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11092621",
+   "sinonimos": [
+    "Lyaloside",
+    "6LZ8JS4RJN"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105298772",
+   "nombre": "methyl (2R,3S,4S)-3-ethenyl-4-(9H-pyrido[3,4-b]indol-1-ylmethyl)-2-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-3,4-dihydro-2H-pyran-5-carboxylate",
+   "nombre_en": "methyl (2R,3S,4S)-3-ethenyl-4-(9H-pyrido[3,4-b]indol-1-ylmethyl)-2-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy-3,4-dihydro-2H-pyran-5-carboxylate",
+   "formula": "C27H30N2O9",
+   "cid": 95223021,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105298772",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/95223021",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105275911",
+   "nombre": "methyl (3R,4'S,4'aR,10'aS,10'bS)-4'-methyl-2-oxospiro[1H-indole-3,10'-4,4a,5,6,8,9,10a,10b-octahydropyrano[3,4-g]indolizine]-1'-carboxylate",
+   "nombre_en": "methyl (3R,4'S,4'aR,10'aS,10'bS)-4'-methyl-2-oxospiro[1H-indole-3,10'-4,4a,5,6,8,9,10a,10b-octahydropyrano[3,4-g]indolizine]-1'-carboxylate",
+   "formula": "C21H24N2O4",
+   "cid": 134834291,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105275911",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/134834291",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105103547",
+   "nombre": "methyl (E)-2-[(6'S,7'S)-6'-ethyl-2-oxospiro[1H-indole-3,1'-3,5,6,7,8,8a-hexahydro-2H-indolizine]-7'-yl]-3-methoxyprop-2-enoate",
+   "nombre_en": "methyl (E)-2-[(6'S,7'S)-6'-ethyl-2-oxospiro[1H-indole-3,1'-3,5,6,7,8,8a-hexahydro-2H-indolizine]-7'-yl]-3-methoxyprop-2-enoate",
+   "formula": "C22H28N2O4",
+   "cid": 5316104,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105103547",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5316104",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105181850",
+   "nombre": "methyl (Z)-2-[(2S,3R,12bR)-3-ethyl-1,2,3,4,6,7,12,12b-octahydroindolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate",
+   "nombre_en": "methyl (Z)-2-[(2S,3R,12bR)-3-ethyl-1,2,3,4,6,7,12,12b-octahydroindolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate",
+   "formula": "C22H28N2O3",
+   "cid": 5318055,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105181850",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5318055",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105268415",
+   "nombre": "methyl (Z)-2-[(2S,3R,12bS)-3-ethenyl-1,2,3,4,6,7,12,12b-octahydroindolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate",
+   "nombre_en": "methyl (Z)-2-[(2S,3R,12bS)-3-ethenyl-1,2,3,4,6,7,12,12b-octahydroindolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate",
+   "formula": "C22H26N2O3",
+   "cid": 3000320,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105268415",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3000320",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104388276",
+   "nombre": "methyl 2-[(2R,3R,12bS)-3-ethenyl-1,2,3,4,6,7,12,12b-octahydroindolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate",
+   "nombre_en": "methyl 2-[(2R,3R,12bS)-3-ethenyl-1,2,3,4,6,7,12,12b-octahydroindolo[2,3-a]quinolizin-2-yl]-3-methoxyprop-2-enoate",
+   "formula": "C22H26N2O3",
+   "cid": 138108086,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104388276",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/138108086",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q10859059",
+   "nombre": "Mitrafilina",
+   "nombre_en": "mitraphylline",
+   "formula": "C21H24N2O4",
+   "cid": 94160,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q10859059",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/94160",
+   "sinonimos": [
+    "Mitraphylline",
+    "Mitraphilline",
+    "Methyl (19alpha)-19-methyl-2-oxoformosanan-16-carboxylate",
+    "Mitraphyllin",
+    "Methyl 19alpha-methyl-2-oxoformosanan-16-carboxylate",
+    "Ajmalicine oxindole B",
+    "Rubradinin",
+    "Rubradinine"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27155148",
+   "nombre": "pteropodine",
+   "nombre_en": "pteropodine",
+   "formula": "C21H24N2O4",
+   "cid": 10429112,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27155148",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10429112",
+   "sinonimos": [
+    "Pteropodine",
+    "Uncarine c",
+    "W24PZJ9QRZ",
+    "UNCARINEC",
+    "ALLO-PTEROPODINE",
+    "Uncarin C; Uncarine C; allo-Pteropodine",
+    "PTEROPODIN",
+    "UNCARIN C"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q18394240",
+   "nombre": "rhazinilam",
+   "nombre_en": "rhazinilam",
+   "formula": "C19H22N2O",
+   "cid": 11312435,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q18394240",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11312435",
+   "sinonimos": [
+    "Rhazinilam"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q7321711",
+   "nombre": "Rhynchophyllina",
+   "nombre_en": "rhynchophylline",
+   "formula": "C22H28N2O4",
+   "cid": 5281408,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q7321711",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281408",
+   "sinonimos": [
+    "Rhynchophylline",
+    "Rhyncophylline",
+    "Mitrinermine",
+    "Rhynchophyllin",
+    "Mitrinermin",
+    "46BQ79VJ8D",
+    "Rhynocophylline",
+    "C22H28N2O4"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27155149",
+   "nombre": "speciophylline",
+   "nombre_en": "speciophylline",
+   "formula": "C21H24N2O4",
+   "cid": 168985,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27155149",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/168985",
+   "sinonimos": [
+    "Speciophylline",
+    "Uncarine D",
+    "ET6RF2PE1P",
+    "Speciophyllin",
+    "19-Methyl-2-oxoformosanan-16-carboxylic acid, methyl ester",
+    "UNCARIN D"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27108406",
+   "nombre": "Tetrahydroalstonine",
+   "nombre_en": "Tetrahydroalstonine",
+   "formula": "C21H24N2O3",
+   "cid": 72340,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27108406",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/72340",
+   "sinonimos": [
+    "Tetrahydroalstonine",
+    "Alstonine, 3,4,5,6-tetrahydro-",
+    "Alstonine, 3,4,5,6-tetrahydro-, (3alpha)-",
+    "6U62R2Y5Y2",
+    "tetrahydro-alstonine",
+    "Alstonine, tetrahydro-",
+    "(-)-Tetrahydroalstonine",
+    "Alstonine, 3,4,5,6-tetrahydro"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27155146",
+   "nombre": "uncarine A",
+   "nombre_en": "uncarine A",
+   "formula": "C21H24N2O4",
+   "cid": 188999,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27155146",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/188999",
+   "sinonimos": [
+    "Uncarine A",
+    "N27X6B2Q57",
+    "Isoformosanine",
+    "UNCARIN A",
+    "7-ISOFORMOSANINE"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27155151",
+   "nombre": "uncarine f",
+   "nombre_en": "uncarine f",
+   "formula": "C21H24N2O4",
+   "cid": 12304288,
+   "familia": "Alcaloides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27155151",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/12304288",
+   "sinonimos": [
+    "Uncarine F",
+    "Speciofiline",
+    "UNCARINE F (CONSTITUENT OF CAT'S CLAW) [DSC]"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104983749",
+   "nombre": "cinchonain I a",
+   "nombre_en": "cinchonain I a",
+   "formula": "C25H22O8",
+   "cid": 44575965,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104983749",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44575965",
+   "sinonimos": [
+    "cinchonain I a"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104983745",
+   "nombre": "cinchonain I b",
+   "nombre_en": "cinchonain I b",
+   "formula": "C25H22O8",
+   "cid": 44575964,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104983745",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44575964",
+   "sinonimos": [
+    "cinchonain I b"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q15410900",
+   "nombre": "daucosterol",
+   "nombre_en": "sitogluside",
+   "formula": "C35H60O6",
+   "cid": 5742590,
+   "familia": "Esteroides y fitoesteroles",
+   "wikidata": "https://www.wikidata.org/wiki/Q15410900",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5742590",
+   "sinonimos": [
+    "Daucosterol",
+    "Sitogluside",
+    "Eleutheroside A",
+    "Daucosterin",
+    "Alexandrin",
+    "Coriandrinol",
+    "beta-Sitosterol glucoside",
+    "Doursterol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q51617505",
+   "nombre": "(-)-epigallocatechin",
+   "nombre_en": "(-)-epigallocatechin",
+   "formula": "C15H14O7",
+   "cid": 72277,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q51617505",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/72277",
+   "sinonimos": [
+    "(-)-Epigallocatechin",
+    "Epigallocatechin",
+    "Epigallocatechol",
+    "L-Epigallocatechin",
+    "epi-Gallocatechin",
+    "Antiscurvy factor C2",
+    "(-)-Epigallocatechol",
+    "Galloepicatechin"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q23050136",
+   "nombre": "(−)-epicatechin",
+   "nombre_en": "(−)-epicatechin",
+   "formula": "C15H14O6",
+   "cid": 72276,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q23050136",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/72276",
+   "sinonimos": [
+    "(-)-Epicatechin",
+    "Epicatechin",
+    "L-Epicatechin",
+    "Epicatechol",
+    "epi-Catechol",
+    "epi-Catechin",
+    "l-Acacatechin",
+    "(-)-Epicatechol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q51617472",
+   "nombre": "Catechin (no stereochemistry defined)",
+   "nombre_en": "Catechin (no stereochemistry defined)",
+   "formula": "C15H14O6",
+   "cid": 1203,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q51617472",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1203",
+   "sinonimos": [
+    "2-(3,4-Dihydroxyphenyl)chroman-3,5,7-triol",
+    "(+/-)-Epicatechin",
+    "(+/-)-Catechin",
+    "DL-Catechin",
+    "(+/-)-catechol",
+    "Catechin (hydrate)",
+    "2-(3,4-Dihydroxyphenyl)chromane-3,5,7-triol",
+    "(+/-)-Catechin hydrate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q415007",
+   "nombre": "Catechina",
+   "nombre_en": "(+)-catechin",
+   "formula": "C15H14O6",
+   "cid": 9064,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q415007",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9064",
+   "sinonimos": [
+    "Cianidanol",
+    "CATECHIN",
+    "Catechuic acid",
+    "D-Catechin",
+    "Catechinic acid",
+    "Cianidol",
+    "(+)-Catechol",
+    "(+)-Cyanidanol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q393339",
+   "nombre": "epigallocatechin gallate",
+   "nombre_en": "epigallocatechin gallate",
+   "formula": "C22H18O11",
+   "cid": 65064,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q393339",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/65064",
+   "sinonimos": [
+    "(-)-Epigallocatechin gallate",
+    "Epigallocatechin gallate",
+    "Epigallocatechin-3-gallate",
+    "Tea catechin",
+    "(-)-Epigallocatechin-3-o-gallate",
+    "Teavigo",
+    "(-)-Epigallocatechol gallate",
+    "L-Epigallocatechin gallate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q19596786",
+   "nombre": "7-deoxyloganic acid",
+   "nombre_en": "7-deoxyloganic acid",
+   "formula": "C16H24O9",
+   "cid": 443322,
+   "familia": "Iridoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q19596786",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/443322",
+   "sinonimos": [
+    "7-Deoxyloganic acid",
+    "Deoxyloganic acid",
+    "SZ67QWR9D3",
+    "BISDEOXYDIHYDROMONOTROPEIN",
+    "bis-desoxydihydromonotropein"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104950749",
+   "nombre": "3beta-(3-O-beta-D-Glucopyranosyl-alpha-L-rhamnopyranosyloxy)urs-12-ene-27,28-dioic acid",
+   "nombre_en": "3beta-(3-O-beta-D-Glucopyranosyl-alpha-L-rhamnopyranosyloxy)urs-12-ene-27,28-dioic acid",
+   "formula": "C42H66O14",
+   "cid": 101922449,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104950749",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101922449",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105226672",
+   "nombre": "3beta-(beta-D-Fucopyranosyloxy)urs-12-ene-27,28-dioic acid 27-(beta-D-glucopyranosyl) ester",
+   "nombre_en": "3beta-(beta-D-Fucopyranosyloxy)urs-12-ene-27,28-dioic acid 27-(beta-D-glucopyranosyl) ester",
+   "formula": "C42H66O14",
+   "cid": 44567012,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105226672",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44567012",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104916905",
+   "nombre": "3beta-(beta-D-Fucopyranosyloxy)urs-12-ene-27,28-dioic acid 28-beta-D-glucopyranosyl ester",
+   "nombre_en": "3beta-(beta-D-Fucopyranosyloxy)urs-12-ene-27,28-dioic acid 28-beta-D-glucopyranosyl ester",
+   "formula": "C42H66O14",
+   "cid": 44593501,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104916905",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44593501",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105250740",
+   "nombre": "3beta-[(4-O-beta-D-Glucopyranosyl-beta-D-fucopyranosyl)oxy]urs-12-ene-27,28-dioic acid 28-beta-D-glucopyranosyl ester",
+   "nombre_en": "3beta-[(4-O-beta-D-Glucopyranosyl-beta-D-fucopyranosyl)oxy]urs-12-ene-27,28-dioic acid 28-beta-D-glucopyranosyl ester",
+   "formula": "C48H76O19",
+   "cid": 102066408,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105250740",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/102066408",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105113523",
+   "nombre": "Compuesto C42H66O14",
+   "nombre_en": "Compuesto C42H66O14",
+   "formula": "C42H66O14",
+   "cid": 162939514,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105113523",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162939514",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105113531",
+   "nombre": "Compuesto C42H66O14",
+   "nombre_en": "CID 91895455",
+   "formula": "C42H66O14",
+   "cid": 91895455,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105113531",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91895455",
+   "sinonimos": [
+    "Rubelloside B",
+    "quinovic acid-3-O-glucopyranosyl-1-3-fucopyranoside",
+    "(+)-Rubelloside B"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105196497",
+   "nombre": "Compuesto C42H66O14",
+   "nombre_en": "Compuesto C42H66O14",
+   "formula": "C42H66O14",
+   "cid": 11445721,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105196497",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11445721",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105370964",
+   "nombre": "Compuesto C42H66O14",
+   "nombre_en": "Compuesto C42H66O14",
+   "formula": "C42H66O14",
+   "cid": 11479839,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105370964",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11479839",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104950750",
+   "nombre": "Compuesto C42H66O14",
+   "nombre_en": "Compuesto C42H66O14",
+   "formula": "C42H66O14",
+   "cid": 162955479,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104950750",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162955479",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104950752",
+   "nombre": "Compuesto C42H66O14",
+   "nombre_en": "Compuesto C42H66O14",
+   "formula": "C42H66O14",
+   "cid": 162955476,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104950752",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162955476",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105150157",
+   "nombre": "Compuesto C42H66O15",
+   "nombre_en": "Compuesto C42H66O15",
+   "formula": "C42H66O15",
+   "cid": 14194010,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105150157",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14194010",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105205403",
+   "nombre": "Compuesto C42H66O15",
+   "nombre_en": "Compuesto C42H66O15",
+   "formula": "C42H66O15",
+   "cid": 44567120,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105205403",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44567120",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105298998",
+   "nombre": "Compuesto C48H76O19",
+   "nombre_en": "Compuesto C48H76O19",
+   "formula": "C48H76O19",
+   "cid": 11343614,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105298998",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11343614",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105177046",
+   "nombre": "Compuesto C48H76O19",
+   "nombre_en": "Compuesto C48H76O19",
+   "formula": "C48H76O19",
+   "cid": 162896634,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105177046",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162896634",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104921389",
+   "nombre": "Compuesto C48H76O19",
+   "nombre_en": "Compuesto C48H76O19",
+   "formula": "C48H76O19",
+   "cid": 44593499,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104921389",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44593499",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q72505980",
+   "nombre": "Quinovic acid 3-O-(6-deoxy-beta-D-glucopyranoside) 28-O-beta-D-glucopyranosyl ester",
+   "nombre_en": "Quinovic acid 3-O-(6-deoxy-beta-D-glucopyranoside) 28-O-beta-D-glucopyranosyl ester",
+   "formula": "C42H66O14",
+   "cid": 14466231,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q72505980",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14466231",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105177045",
+   "nombre": "Quinovic acid glycoside 1",
+   "nombre_en": "Quinovic acid glycoside 1",
+   "formula": "C48H76O19",
+   "cid": 44593498,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105177045",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44593498",
+   "sinonimos": [
+    "Quinovic acid glycoside 1"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27286355",
+   "nombre": "quinovic acid glycoside 2",
+   "nombre_en": "quinovic acid glycoside 2",
+   "formula": "C42H66O14",
+   "cid": 44593500,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27286355",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44593500",
+   "sinonimos": [
+    "Quinovic acid glycoside 2",
+    "P84Z2WDZ9J"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105289321",
+   "nombre": "Tomentside A",
+   "nombre_en": "Tomentside A",
+   "formula": "C47H76O17",
+   "cid": 21629529,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105289321",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21629529",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105351765",
+   "nombre": "Tomentside B",
+   "nombre_en": "Tomentside B",
+   "formula": "C47H76O17",
+   "cid": 21629530,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105351765",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21629530",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104399646",
+   "nombre": "Zygophyloside B",
+   "nombre_en": "Zygophyloside B",
+   "formula": "C42H66O14",
+   "cid": 44567011,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q104399646",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44567011",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105137488",
+   "nombre": "(1R,2R,4aS,6aS,6aS,6bR,8R,8aR,10S,12aS,14bS)-1,8,10-trihydroxy-12a-(hydroxymethyl)-1,2,6a,6b,9,9-hexamethyl-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "nombre_en": "(1R,2R,4aS,6aS,6aS,6bR,8R,8aR,10S,12aS,14bS)-1,8,10-trihydroxy-12a-(hydroxymethyl)-1,2,6a,6b,9,9-hexamethyl-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "formula": "C30H48O6",
+   "cid": 163079151,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105137488",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163079151",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104935964",
+   "nombre": "(1R,2R,4aS,6aS,6bR,8aR,9S,10S,12aR,12bR,14bS)-9-formyl-1,10-dihydroxy-1,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,7,8a,10,11,12,12b,13,14b-dodecahydro-2H-picene-4a-carboxylic acid",
+   "nombre_en": "(1R,2R,4aS,6aS,6bR,8aR,9S,10S,12aR,12bR,14bS)-9-formyl-1,10-dihydroxy-1,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,7,8a,10,11,12,12b,13,14b-dodecahydro-2H-picene-4a-carboxylic acid",
+   "formula": "C30H44O6",
+   "cid": 15460490,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104935964",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/15460490",
+   "sinonimos": [
+    "3,19-Dihydroxy-6,23-dioxo-12-ursen-28-oic acid",
+    "3|A, 19|A-Dihydroxy-6-oxo-urs-12-en-23-al-28-oic acid",
+    "3|?, 19|  cent-Dihydroxy-6-oxo-urs-12-en-23-al-28-oic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105132714",
+   "nombre": "(1R,2R,4aS,6aS,6bR,8R,8aR,10S,12aR,12bR,14bS)-1,8,10-trihydroxy-1,2,6a,6b,9,9,12a-heptamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "nombre_en": "(1R,2R,4aS,6aS,6bR,8R,8aR,10S,12aR,12bR,14bS)-1,8,10-trihydroxy-1,2,6a,6b,9,9,12a-heptamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "formula": "C30H48O5",
+   "cid": 10838721,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105132714",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10838721",
+   "sinonimos": [
+    "3Beta,6Beta,19Alpha-Trihydroxyurs-12-En-28-Oic Acid",
+    "uncaric acid",
+    "3beta,6beta,19alpha-trihydroxy-urs-12-en-28-oic acid",
+    "6beta,19alpha-Dihydroxyursolic acid",
+    "6,19-Dihydroxyursolic acid",
+    "6|?,19|  cent-Dihydroxyursolic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104992592",
+   "nombre": "(1R,2R,4aS,6aS,6bR,8R,8aR,12aR,12bR,14bS)-1,8-dihydroxy-1,2,6a,6b,9,9,12a-heptamethyl-10-oxo-3,4,5,6,7,8,8a,11,12,12b,13,14b-dodecahydro-2H-picene-4a-carboxylic acid",
+   "nombre_en": "(1R,2R,4aS,6aS,6bR,8R,8aR,12aR,12bR,14bS)-1,8-dihydroxy-1,2,6a,6b,9,9,12a-heptamethyl-10-oxo-3,4,5,6,7,8,8a,11,12,12b,13,14b-dodecahydro-2H-picene-4a-carboxylic acid",
+   "formula": "C30H46O5",
+   "cid": 91895454,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104992592",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91895454",
+   "sinonimos": [
+    "6,19-Dihydroxyurs-12-en-3-oxo-28-oic acid",
+    "6BETA, 19ALPHA-DIHYDROXY-3-OXO-URS-12-EN-28-OIC ACID",
+    "6beta,19-Dihydroxy-3-oxours-12-en-28-oic acid",
+    "6BETA,19ALPHA-DIHYDROXY-3-OXO-URS-12-EN-28-OICACID"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105176812",
+   "nombre": "(1R,2R,4aS,6aS,6bR,8R,8aR,9S,10S,12aR,12bR,14bS)-9-formyl-1,8,10-trihydroxy-1,2,6a,6b,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "nombre_en": "(1R,2R,4aS,6aS,6bR,8R,8aR,9S,10S,12aR,12bR,14bS)-9-formyl-1,8,10-trihydroxy-1,2,6a,6b,9,12a-hexamethyl-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "formula": "C30H46O6",
+   "cid": 21672641,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105176812",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21672641",
+   "sinonimos": [
+    "3,6,19-Trihydroxy-23-oxo-12-ursen-28-oic acid",
+    "3beta,6beta,19alpha-trihydroxy-23-oxo-urs-12-en-28-oic acid",
+    "23-Oxo-uncaric acid",
+    "3beta,6beta,19alpha-Trihydroxy-23-oxours-12-en-28-oic acid",
+    "(3,4,6)-3,6,19-Trihydroxy-23-oxours-12-en-28-oic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105215180",
+   "nombre": "(1S,2R,4aS,6aR,6aR,6bR,8aR,10S,12aR,14bS)-1,2,6b,9,9,12a-hexamethyl-10-[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydro-1H-picene-4a,6a-dicarboxylic acid",
+   "nombre_en": "(1S,2R,4aS,6aR,6aR,6bR,8aR,10S,12aR,14bS)-1,2,6b,9,9,12a-hexamethyl-10-[(2R,3R,4R,5R,6S)-3,4,5-trihydroxy-6-methyloxan-2-yl]oxy-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydro-1H-picene-4a,6a-dicarboxylic acid",
+   "formula": "C36H56O9",
+   "cid": 91668494,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105215180",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91668494",
+   "sinonimos": [
+    "Quinovic acid 3-O-alpha-L-rhamnopyranoside",
+    "Quinovic acid 3-O-|A-L-rhamnopyranoside",
+    "alpha-L-Rhamnoquinovic acid",
+    "Quinovic acid 3-O-|  cent-L-rhamnoside",
+    "Quinovic acid 3-O-|  cent-L-rhamnopyranoside"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104920822",
+   "nombre": "(1S,2R,4aS,6aR,6aR,6bR,8aR,10S,12aR,14bS)-10-hydroxy-1,2,6b,9,9,12a-hexamethyl-6a-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxycarbonyl-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydro-1H-picene-4a-carboxylic acid",
+   "nombre_en": "(1S,2R,4aS,6aR,6aR,6bR,8aR,10S,12aR,14bS)-10-hydroxy-1,2,6b,9,9,12a-hexamethyl-6a-[(2S,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxycarbonyl-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydro-1H-picene-4a-carboxylic acid",
+   "formula": "C36H56O10",
+   "cid": 163019640,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104920822",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163019640",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104920681",
+   "nombre": "(1S,2R,4aS,6aR,6bR,8aR,10S,12aR,12bR,14bS)-1,2,6b,9,9,12a-hexamethyl-10-{[(2R,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1H-picene-4a,6a-dicarboxylic acid",
+   "nombre_en": "(1S,2R,4aS,6aR,6bR,8aR,10S,12aR,12bR,14bS)-1,2,6b,9,9,12a-hexamethyl-10-{[(2R,3R,4S,5S,6R)-3,4,5-trihydroxy-6-(hydroxymethyl)oxan-2-yl]oxy}-2,3,4,5,6,7,8,8a,10,11,12,12b,13,14b-tetradecahydro-1H-picene-4a,6a-dicarboxylic acid",
+   "formula": "C36H56O10",
+   "cid": 14194006,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104920681",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14194006",
+   "sinonimos": [
+    "3-o-beta-d-glucopyranosyl quinovic acid",
+    "Quinovic acid 3-O-beta-D-glucoside",
+    "Cinchonaglycoside C",
+    "Quivic acid 3-O-beta-D-glucoside",
+    "Quinovic acid 3-O-glucoside",
+    "QUINOVIC ACID 3-O-B-D-GLUCOSIDE",
+    "Quinovic acid 3-O--D-glucoside; Quinovin glycoside C"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105330300",
+   "nombre": "(1S,4aR,6aR,6aS,6bR,8aR,9R,10S,12aR,14bS)-1,10-dihydroxy-9-(hydroxymethyl)-2,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,6a,7,8a,10,11,12,13,14b-dodecahydro-1H-picene-4a-carboxylic acid",
+   "nombre_en": "(1S,4aR,6aR,6aS,6bR,8aR,9R,10S,12aR,14bS)-1,10-dihydroxy-9-(hydroxymethyl)-2,2,6a,6b,9,12a-hexamethyl-8-oxo-3,4,5,6,6a,7,8a,10,11,12,13,14b-dodecahydro-1H-picene-4a-carboxylic acid",
+   "formula": "C30H46O6",
+   "cid": 11283471,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105330300",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11283471",
+   "sinonimos": [
+    "3beta,19alpha,23-trihydroxy-6-oxo-olean-12-en-28-oic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q115970897",
+   "nombre": "1,10-dihydroxy-1,2,6a,6b,12a-pentamethyl-9-methylidene-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "nombre_en": "1,10-dihydroxy-1,2,6a,6b,12a-pentamethyl-9-methylidene-2,3,4,5,6,6a,7,8,8a,10,11,12,13,14b-tetradecahydropicene-4a-carboxylic acid",
+   "formula": "C29H44O4",
+   "cid": 75072262,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q115970897",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/75072262",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27139014",
+   "nombre": "23-Aldehydepomolic acid",
+   "nombre_en": "23-Aldehydepomolic acid",
+   "formula": "C30H46O5",
+   "cid": 14314241,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27139014",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14314241",
+   "sinonimos": [
+    "23-Aldehydepomolic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104952786",
+   "nombre": "3beta,19alpha,23-Trihydroxy-6-oxours-12-ene-28-oic acid",
+   "nombre_en": "3beta,19alpha,23-Trihydroxy-6-oxours-12-ene-28-oic acid",
+   "formula": "C30H46O6",
+   "cid": 15460491,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104952786",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/15460491",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105151802",
+   "nombre": "3beta-Hydroxy-7-oxours-12-ene-27,28-dioic acid",
+   "nombre_en": "3beta-Hydroxy-7-oxours-12-ene-27,28-dioic acid",
+   "formula": "C30H44O6",
+   "cid": 101712261,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105151802",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101712261",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104934786",
+   "nombre": "3beta-Methoxy-16alpha-hydroxyurs-12,19(29)-diene-27,28-dioic acid",
+   "nombre_en": "3beta-Methoxy-16alpha-hydroxyurs-12,19(29)-diene-27,28-dioic acid",
+   "formula": "C31H46O6",
+   "cid": 101712262,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104934786",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/101712262",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q115970851",
+   "nombre": "dimethyl 3,5,12-trihydroxy-4,6a,6b,11,12,14b-hexamethyl-1,2,3,4a,5,6,7,8,9,10,11,12a,14,14a-tetradecahydropicene-4,8a-dicarboxylate",
+   "nombre_en": "dimethyl 3,5,12-trihydroxy-4,6a,6b,11,12,14b-hexamethyl-1,2,3,4a,5,6,7,8,9,10,11,12a,14,14a-tetradecahydropicene-4,8a-dicarboxylate",
+   "formula": "C32H50O7",
+   "cid": 75072303,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q115970851",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/75072303",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q418628",
+   "nombre": "ácido oleanólico",
+   "nombre_en": "oleanolic acid",
+   "formula": "C30H48O3",
+   "cid": 10494,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q418628",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10494",
+   "sinonimos": [
+    "OLEANOLIC ACID",
+    "Oleanic acid",
+    "Caryophyllin",
+    "Astrantiagenin C",
+    "Giganteumgenin C",
+    "Virgaureagenin B",
+    "oleonolic acid",
+    "3beta-Hydroxyolean-12-en-28-oic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q416260",
+   "nombre": "ácido ursólico",
+   "nombre_en": "ursolic acid",
+   "formula": "C30H48O3",
+   "cid": 64945,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q416260",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/64945",
+   "sinonimos": [
+    "Ursolic acid",
+    "Prunol",
+    "Malol",
+    "Urson",
+    "Micromerol",
+    "(+)-Ursolic acid",
+    "3 Epiursolic Acid",
+    "3beta-ursolic acid"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  }
+ ],
+ "terminos_alternativos": [
+  "Cinchona globifera",
+  "Nauclea aculeata",
+  "Nauclea polycephala",
+  "Nauclea surinamensis",
+  "Nauclea tomentosa",
+  "Ourouparia polycephala",
+  "Ourouparia tomentosa",
+  "Uncaria surinamensis"
+ ],
+ "papers": {
+  "total": 0,
+  "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Uncaria+tomentosa%22%5Btiab%5D+OR+%22Uncaria+tomentosa%22%5Bmh%5D+OR+%22Cinchona+globifera%22%5Btiab%5D+OR+%22Nauclea+aculeata%22%5Btiab%5D+OR+%22Nauclea+polycephala%22%5Btiab%5D+OR+%22Nauclea+surinamensis%22%5Btiab%5D+OR+%22Nauclea+tomentosa%22%5Btiab%5D+OR+%22Ourouparia+polycephala%22%5Btiab%5D+OR+%22Ourouparia+tomentosa%22%5Btiab%5D+OR+%22Uncaria+surinamensis%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2019,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "encontrados": 74,
+   "revisados": 73,
+   "cumplen": 0,
+   "etapas": [
+    [
+     "Coinciden con el nombre de la planta",
+     247
+    ],
+    [
+     "Además con el tema de búsqueda",
+     231
+    ],
+    [
+     "Además en inglés",
+     225
+    ],
+    [
+     "Publicados desde 2019",
+     74
+    ],
+    [
+     "Revista Q1-Q3",
+     0
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": false
+  }
+ },
+ "papers_recientes": 0,
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ],
+  "encontrados": 74,
+  "revisados": 73,
+  "cumplen": 0,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    247
+   ],
+   [
+    "Además con el tema de búsqueda",
+    231
+   ],
+   [
+    "Además en inglés",
+    225
+   ],
+   [
+    "Publicados desde 2019",
+    74
+   ],
+   [
+    "Revista Q1-Q3",
+    0
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": false
+ },
+ "corpus_total": 0,
+ "papers_por_anio": {},
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 429"
+ ],
+ "referencias": {},
+ "sin_evidencia": true,
+ "principio": {
+  "nombre": null,
+  "cid": null,
+  "aviso": "Ningún compuesto reportado en LOTUS aparece en los papers de PubMed de esta planta: no se puede elegir un principio activo con respaldo."
+ },
+ "composicion_origen": {
+  "muestras": [],
+  "errores": {},
+  "papers_revisados": 0
+ },
+ "resumenes_es": {},
+ "kpi": {
+  "papers": 0,
+  "mejor_nivel": "Sin datos",
+  "compuestos": 75,
+  "compuestos_confirmados": 0,
+  "registros_peru": 80,
+  "altitud": "26–1 277 m"
+ },
+ "enlaces_extra": {
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Uncaria+tomentosa%22%5Btiab%5D+OR+%22Uncaria+tomentosa%22%5Bmh%5D+OR+%22Cinchona+globifera%22%5Btiab%5D+OR+%22Nauclea+aculeata%22%5Btiab%5D+OR+%22Nauclea+polycephala%22%5Btiab%5D+OR+%22Nauclea+surinamensis%22%5Btiab%5D+OR+%22Nauclea+tomentosa%22%5Btiab%5D+OR+%22Ourouparia+polycephala%22%5Btiab%5D+OR+%22Ourouparia+tomentosa%22%5Btiab%5D+OR+%22Uncaria+surinamensis%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "incompleto": false,
+ "en_cache": true
+}

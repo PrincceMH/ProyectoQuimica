@@ -1,0 +1,854 @@
+{
+ "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
+ "enfermedades": [
+  {
+   "codigo": "13.10",
+   "nombre": "Asma",
+   "clave": "asma",
+   "consulta_pubmed": "(asthma[tiab] OR bronchodilator[tiab] OR antiasthmatic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Respiratorio",
+   "terminos_libres": "asthma OR bronchodilator OR antiasthmatic"
+  },
+  {
+   "codigo": "13.11",
+   "nombre": "Bronquitis",
+   "clave": "bronquitis",
+   "consulta_pubmed": "(bronchitis[tiab] OR cough[tiab] OR antitussive[tiab] OR expectorant[tiab])",
+   "senales_alarma": [],
+   "sistema": "Respiratorio",
+   "terminos_libres": "bronchitis OR cough OR antitussive OR expectorant"
+  },
+  {
+   "codigo": "",
+   "nombre": "COVID-19",
+   "clave": "covid19",
+   "consulta_pubmed": "(\"COVID-19\"[tiab] OR \"SARS-CoV-2\"[tiab] OR \"COVID-19\"[mh] OR \"SARS-CoV-2\"[mh] OR coronavirus[tiab])",
+   "senales_alarma": [
+    "Dificultad para respirar",
+    "Saturación de oxígeno baja",
+    "Dolor persistente en el pecho",
+    "Confusión o labios azulados"
+   ],
+   "sistema": "Respiratorio",
+   "terminos_libres": "COVID-19 OR SARS-CoV-2 OR coronavirus"
+  },
+  {
+   "codigo": "",
+   "nombre": "Faringitis y amigdalitis",
+   "clave": "faringitis",
+   "consulta_pubmed": "(pharyngitis[tiab] OR tonsillitis[tiab] OR \"Pharyngitis\"[mh] OR \"Tonsillitis\"[mh] OR \"sore throat\"[tiab])",
+   "senales_alarma": [
+    "Fiebre alta con placas de pus en la garganta (puede ser bacteriana y requerir antibiótico)",
+    "Dificultad para tragar saliva o para respirar",
+    "Dolor que dura más de una semana"
+   ],
+   "sistema": "Respiratorio",
+   "terminos_libres": "pharyngitis OR tonsillitis OR Pharyngitis OR Tonsillitis OR sore throat"
+  },
+  {
+   "codigo": "",
+   "nombre": "Gripe (influenza)",
+   "clave": "gripe",
+   "consulta_pubmed": "(influenza[tiab] OR \"Influenza, Human\"[mh] OR \"influenza virus\"[tiab] OR antiviral[tiab])",
+   "senales_alarma": [
+    "Fiebre alta que dura más de 3 días",
+    "Dificultad para respirar o dolor en el pecho",
+    "Confusión o somnolencia excesiva",
+    "Embarazo, niños pequeños, adultos mayores o enfermedades crónicas"
+   ],
+   "sistema": "Respiratorio",
+   "terminos_libres": "influenza OR Influenza, Human OR influenza virus OR antiviral"
+  },
+  {
+   "codigo": "",
+   "nombre": "Mal de altura (soroche)",
+   "clave": "soroche",
+   "consulta_pubmed": "(\"altitude sickness\"[tiab] OR \"Altitude Sickness\"[mh] OR \"mountain sickness\"[tiab] OR hypoxia[tiab] OR \"high altitude\"[tiab])",
+   "senales_alarma": [
+    "Dificultad intensa para respirar en reposo",
+    "Confusión, falta de coordinación o dolor de cabeza que no cede",
+    "Tos con espuma o sangre",
+    "Descender de altura y acudir a un servicio de salud"
+   ],
+   "sistema": "Respiratorio",
+   "terminos_libres": "altitude sickness OR Altitude Sickness OR mountain sickness OR hypoxia OR high altitude"
+  },
+  {
+   "codigo": "13.42",
+   "nombre": "Neumonía",
+   "clave": "neumonia",
+   "consulta_pubmed": "(pneumonia[tiab] OR \"lung injury\"[tiab] OR \"respiratory infection\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Respiratorio",
+   "terminos_libres": "pneumonia OR lung injury OR respiratory infection"
+  },
+  {
+   "codigo": "13.53",
+   "nombre": "Resfriado común (resfríos)",
+   "clave": "resfrios",
+   "consulta_pubmed": "(\"common cold\"[tiab] OR \"Common Cold\"[mh] OR \"upper respiratory\"[tiab] OR \"Respiratory Tract Infections\"[mh] OR influenza[tiab] OR antiviral[tiab] OR rhinitis[tiab])",
+   "senales_alarma": [
+    "Fiebre mayor a 38.5 °C por más de 3 días",
+    "Dificultad para respirar o dolor en el pecho",
+    "Niños pequeños, adultos mayores, gestantes o personas con enfermedades crónicas"
+   ],
+   "sistema": "Respiratorio",
+   "terminos_libres": "common cold OR Common Cold OR upper respiratory OR Respiratory Tract Infections OR influenza OR antiviral OR rhinitis"
+  },
+  {
+   "codigo": "13.55",
+   "nombre": "Sinusitis",
+   "clave": "sinusitis",
+   "consulta_pubmed": "(sinusitis[tiab] OR rhinosinusitis[tiab] OR rhinitis[tiab])",
+   "senales_alarma": [],
+   "sistema": "Respiratorio",
+   "terminos_libres": "sinusitis OR rhinosinusitis OR rhinitis"
+  },
+  {
+   "codigo": "",
+   "nombre": "Tos",
+   "clave": "tos",
+   "consulta_pubmed": "(cough[tiab] OR \"Cough\"[mh] OR antitussive[tiab] OR expectorant[tiab])",
+   "senales_alarma": [
+    "Tos con sangre",
+    "Tos de más de 3 semanas",
+    "Dificultad para respirar o silbidos",
+    "Fiebre alta persistente"
+   ],
+   "sistema": "Respiratorio",
+   "terminos_libres": "cough OR Cough OR antitussive OR expectorant"
+  },
+  {
+   "codigo": "13.20",
+   "nombre": "Colon irritable",
+   "clave": "colon_irritable",
+   "consulta_pubmed": "(\"irritable bowel\"[tiab] OR antispasmodic[tiab] OR spasmolytic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Digestivo",
+   "terminos_libres": "irritable bowel OR antispasmodic OR spasmolytic"
+  },
+  {
+   "codigo": "",
+   "nombre": "Cálculos biliares (colelitiasis)",
+   "clave": "calculos_biliares",
+   "consulta_pubmed": "(cholelithiasis[tiab] OR gallstone*[tiab] OR \"Gallstones\"[mh] OR choleretic[tiab] OR cholagogue[tiab])",
+   "senales_alarma": [
+    "Dolor intenso en la parte superior derecha del abdomen",
+    "Piel u ojos amarillos",
+    "Fiebre con escalofríos",
+    "Vómitos persistentes"
+   ],
+   "sistema": "Digestivo",
+   "terminos_libres": "cholelithiasis OR gallstone* OR Gallstones OR choleretic OR cholagogue"
+  },
+  {
+   "codigo": "13.24",
+   "nombre": "Diarrea",
+   "clave": "diarrea",
+   "consulta_pubmed": "(diarrhea[tiab] OR diarrhoea[tiab] OR antidiarrheal[tiab])",
+   "senales_alarma": [],
+   "sistema": "Digestivo",
+   "terminos_libres": "diarrhea OR diarrhoea OR antidiarrheal"
+  },
+  {
+   "codigo": "13.28",
+   "nombre": "Estreñimiento",
+   "clave": "estrenimiento",
+   "consulta_pubmed": "(constipation[tiab] OR laxative[tiab])",
+   "senales_alarma": [],
+   "sistema": "Digestivo",
+   "terminos_libres": "constipation OR laxative"
+  },
+  {
+   "codigo": "13.29",
+   "nombre": "Gastritis",
+   "clave": "gastritis",
+   "consulta_pubmed": "(gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab])",
+   "senales_alarma": [
+    "Vómito con sangre o heces negras: ir a emergencia",
+    "Dolor muy intenso o que no mejora",
+    "Uso frecuente de antiinflamatorios (ibuprofeno, aspirina)"
+   ],
+   "sistema": "Digestivo",
+   "terminos_libres": "gastritis OR Gastritis OR gastroprotective OR gastric mucosa OR Helicobacter pylori OR gastric ulcer OR antiulcer"
+  },
+  {
+   "codigo": "13.32",
+   "nombre": "Hígado graso y males del hígado",
+   "clave": "higado",
+   "consulta_pubmed": "(\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab])",
+   "senales_alarma": [
+    "Piel u ojos amarillos (ictericia)",
+    "Dolor intenso en el lado derecho del abdomen",
+    "Algunas plantas pueden dañar el hígado en dosis altas; consultar antes de usarlas"
+   ],
+   "sistema": "Digestivo",
+   "terminos_libres": "fatty liver OR NAFLD OR MASLD OR Non-alcoholic Fatty Liver Disease OR hepatoprotective OR liver injury"
+  },
+  {
+   "codigo": "13.35",
+   "nombre": "Indigestión",
+   "clave": "indigestion",
+   "consulta_pubmed": "(dyspepsia[tiab] OR indigestion[tiab] OR carminative[tiab] OR digestive[tiab])",
+   "senales_alarma": [],
+   "sistema": "Digestivo",
+   "terminos_libres": "dyspepsia OR indigestion OR carminative OR digestive"
+  },
+  {
+   "codigo": "",
+   "nombre": "Parásitos intestinales",
+   "clave": "parasitos",
+   "consulta_pubmed": "(anthelmintic[tiab] OR antiparasitic[tiab] OR \"intestinal parasites\"[tiab] OR helminth*[tiab] OR giardia[tiab] OR \"Intestinal Diseases, Parasitic\"[mh])",
+   "senales_alarma": [
+    "Diarrea con sangre o que dura más de una semana",
+    "Fiebre alta",
+    "Dolor abdominal intenso",
+    "Deshidratación o desnutrición en niños"
+   ],
+   "sistema": "Digestivo",
+   "terminos_libres": "anthelmintic OR antiparasitic OR intestinal parasites OR helminth* OR giardia OR Intestinal Diseases, Parasitic"
+  },
+  {
+   "codigo": "",
+   "nombre": "Reflujo gastroesofágico",
+   "clave": "reflujo",
+   "consulta_pubmed": "(\"gastroesophageal reflux\"[tiab] OR \"Gastroesophageal Reflux\"[mh] OR GERD[tiab] OR heartburn[tiab] OR dyspepsia[tiab])",
+   "senales_alarma": [
+    "Dificultad o dolor al tragar",
+    "Vómitos con sangre o heces negras",
+    "Pérdida de peso sin causa",
+    "Dolor en el pecho"
+   ],
+   "sistema": "Digestivo",
+   "terminos_libres": "gastroesophageal reflux OR Gastroesophageal Reflux OR GERD OR heartburn OR dyspepsia"
+  },
+  {
+   "codigo": "13.58",
+   "nombre": "Úlcera péptica",
+   "clave": "ulcera",
+   "consulta_pubmed": "(\"peptic ulcer\"[tiab] OR \"gastric ulcer\"[tiab] OR \"duodenal ulcer\"[tiab] OR antiulcer[tiab] OR \"anti-ulcer\"[tiab])",
+   "senales_alarma": [
+    "Vómito con sangre o heces negras: ir a emergencia",
+    "Dolor abdominal súbito e intenso"
+   ],
+   "sistema": "Digestivo",
+   "terminos_libres": "peptic ulcer OR gastric ulcer OR duodenal ulcer OR antiulcer OR anti-ulcer"
+  },
+  {
+   "codigo": "13.18",
+   "nombre": "Colesterol alto",
+   "clave": "colesterol",
+   "consulta_pubmed": "(hypercholesterolemia[tiab] OR cholesterol[tiab] OR hypolipidemic[tiab] OR dyslipidemia[tiab])",
+   "senales_alarma": [],
+   "sistema": "Metabólico",
+   "terminos_libres": "hypercholesterolemia OR cholesterol OR hypolipidemic OR dyslipidemia"
+  },
+  {
+   "codigo": "13.23",
+   "nombre": "Diabetes tipo 2",
+   "clave": "diabetes",
+   "consulta_pubmed": "(\"type 2 diabetes\"[tiab] OR diabetes[tiab] OR \"Diabetes Mellitus, Type 2\"[mh] OR \"Diabetes Mellitus\"[mh] OR hypoglycemic[tiab] OR antidiabetic[tiab] OR \"blood glucose\"[tiab])",
+   "senales_alarma": [
+    "No suspender metformina, insulina u otros medicamentos",
+    "Algunas plantas bajan la glucosa y pueden causar hipoglucemia junto con los medicamentos",
+    "Glucosa muy alta, mucha sed, orina frecuente o pérdida de peso sin causa"
+   ],
+   "sistema": "Metabólico",
+   "terminos_libres": "type 2 diabetes OR diabetes OR Diabetes Mellitus, Type 2 OR Diabetes Mellitus OR hypoglycemic OR antidiabetic OR blood glucose"
+  },
+  {
+   "codigo": "13.43",
+   "nombre": "Obesidad",
+   "clave": "obesidad",
+   "consulta_pubmed": "(obesity[tiab] OR \"anti-obesity\"[tiab] OR \"weight loss\"[tiab] OR adipogenesis[tiab])",
+   "senales_alarma": [],
+   "sistema": "Metabólico",
+   "terminos_libres": "obesity OR anti-obesity OR weight loss OR adipogenesis"
+  },
+  {
+   "codigo": "",
+   "nombre": "Triglicéridos altos",
+   "clave": "trigliceridos",
+   "consulta_pubmed": "(hypertriglyceridemia[tiab] OR triglyceride*[tiab] OR \"Hypertriglyceridemia\"[mh] OR dyslipidemia[tiab])",
+   "senales_alarma": [
+    "Dolor abdominal intenso (posible pancreatitis)",
+    "Antecedentes de enfermedad cardiaca",
+    "Valores muy elevados en el laboratorio"
+   ],
+   "sistema": "Metabólico",
+   "terminos_libres": "hypertriglyceridemia OR triglyceride* OR Hypertriglyceridemia OR dyslipidemia"
+  },
+  {
+   "codigo": "13.2",
+   "nombre": "Ácido úrico y gota",
+   "clave": "acido_urico",
+   "consulta_pubmed": "(hyperuricemia[tiab] OR gout[tiab] OR \"uric acid\"[tiab] OR \"xanthine oxidase\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Metabólico",
+   "terminos_libres": "hyperuricemia OR gout OR uric acid OR xanthine oxidase"
+  },
+  {
+   "codigo": "13.31",
+   "nombre": "Hemorroides",
+   "clave": "hemorroides",
+   "consulta_pubmed": "(hemorrhoids[tiab] OR haemorrhoids[tiab] OR venotonic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Cardiovascular",
+   "terminos_libres": "hemorrhoids OR haemorrhoids OR venotonic"
+  },
+  {
+   "codigo": "13.33",
+   "nombre": "Hipertensión arterial",
+   "clave": "hipertension",
+   "consulta_pubmed": "(hypertension[tiab] OR antihypertensive[tiab] OR \"blood pressure\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Cardiovascular",
+   "terminos_libres": "hypertension OR antihypertensive OR blood pressure"
+  },
+  {
+   "codigo": "13.59",
+   "nombre": "Várices",
+   "clave": "varices",
+   "consulta_pubmed": "(\"varicose veins\"[tiab] OR \"venous insufficiency\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Cardiovascular",
+   "terminos_libres": "varicose veins OR venous insufficiency"
+  },
+  {
+   "codigo": "13.12",
+   "nombre": "Cálculos renales y biliares",
+   "clave": "calculos",
+   "consulta_pubmed": "(urolithiasis[tiab] OR \"kidney stones\"[tiab] OR nephrolithiasis[tiab] OR gallstones[tiab] OR cholelithiasis[tiab])",
+   "senales_alarma": [],
+   "sistema": "Renal y urinario",
+   "terminos_libres": "urolithiasis OR kidney stones OR nephrolithiasis OR gallstones OR cholelithiasis"
+  },
+  {
+   "codigo": "",
+   "nombre": "Infección urinaria",
+   "clave": "infeccion_urinaria",
+   "consulta_pubmed": "(\"urinary tract infection\"[tiab] OR \"Urinary Tract Infections\"[mh] OR cystitis[tiab] OR \"Cystitis\"[mh] OR diuretic[tiab])",
+   "senales_alarma": [
+    "Fiebre o escalofríos",
+    "Dolor en la espalda baja o en el costado",
+    "Sangre en la orina",
+    "Embarazo o síntomas que no mejoran en 48 horas"
+   ],
+   "sistema": "Renal y urinario",
+   "terminos_libres": "urinary tract infection OR Urinary Tract Infections OR cystitis OR Cystitis OR diuretic"
+  },
+  {
+   "codigo": "13.50",
+   "nombre": "Próstata",
+   "clave": "prostata",
+   "consulta_pubmed": "(prostate[tiab] OR \"benign prostatic hyperplasia\"[tiab] OR prostatic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Renal y urinario",
+   "terminos_libres": "prostate OR benign prostatic hyperplasia OR prostatic"
+  },
+  {
+   "codigo": "13.8",
+   "nombre": "Artritis",
+   "clave": "artritis",
+   "consulta_pubmed": "(arthritis[tiab] OR rheumatoid[tiab] OR antiarthritic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Dolor e inflamación",
+   "terminos_libres": "arthritis OR rheumatoid OR antiarthritic"
+  },
+  {
+   "codigo": "13.9",
+   "nombre": "Artrosis",
+   "clave": "artrosis",
+   "consulta_pubmed": "(osteoarthritis[tiab] OR chondroprotective[tiab])",
+   "senales_alarma": [],
+   "sistema": "Dolor e inflamación",
+   "terminos_libres": "osteoarthritis OR chondroprotective"
+  },
+  {
+   "codigo": "",
+   "nombre": "Dolor menstrual (dismenorrea)",
+   "clave": "dolor_menstrual",
+   "consulta_pubmed": "(dysmenorrhea[tiab] OR \"Dysmenorrhea\"[mh] OR \"menstrual pain\"[tiab] OR \"menstrual cramps\"[tiab])",
+   "senales_alarma": [
+    "Dolor muy intenso que impide actividades",
+    "Sangrado abundante",
+    "Dolor que empieza de forma nueva después de los 25 años",
+    "Fiebre o flujo anormal"
+   ],
+   "sistema": "Dolor e inflamación",
+   "terminos_libres": "dysmenorrhea OR Dysmenorrhea OR menstrual pain OR menstrual cramps"
+  },
+  {
+   "codigo": "",
+   "nombre": "Dolor muscular",
+   "clave": "dolor_muscular",
+   "consulta_pubmed": "(\"muscle pain\"[tiab] OR myalgia[tiab] OR \"Myalgia\"[mh] OR \"muscle soreness\"[tiab] OR analgesic[tiab])",
+   "senales_alarma": [
+    "Dolor tras un golpe o caída",
+    "Debilidad o pérdida de sensibilidad",
+    "Hinchazón y enrojecimiento de la zona",
+    "Dolor que no cede en una semana"
+   ],
+   "sistema": "Dolor e inflamación",
+   "terminos_libres": "muscle pain OR myalgia OR Myalgia OR muscle soreness OR analgesic"
+  },
+  {
+   "codigo": "",
+   "nombre": "Migraña",
+   "clave": "migrana",
+   "consulta_pubmed": "(migraine[tiab] OR \"Migraine Disorders\"[mh] OR headache[tiab] OR \"Headache\"[mh])",
+   "senales_alarma": [
+    "Dolor de cabeza súbito e intenso",
+    "Dolor de cabeza con fiebre y rigidez de cuello",
+    "Debilidad, alteraciones de la visión o del habla",
+    "Dolor tras un golpe en la cabeza"
+   ],
+   "sistema": "Dolor e inflamación",
+   "terminos_libres": "migraine OR Migraine Disorders OR headache OR Headache"
+  },
+  {
+   "codigo": "",
+   "nombre": "Acné",
+   "clave": "acne",
+   "consulta_pubmed": "(acne[tiab] OR \"Acne Vulgaris\"[mh] OR \"Propionibacterium acnes\"[tiab] OR \"Cutibacterium acnes\"[tiab])",
+   "senales_alarma": [
+    "Acné quístico o con cicatrices",
+    "Dolor intenso o infección de la piel",
+    "Aparición súbita tras iniciar un medicamento"
+   ],
+   "sistema": "Piel",
+   "terminos_libres": "acne OR Acne Vulgaris OR Propionibacterium acnes OR Cutibacterium acnes"
+  },
+  {
+   "codigo": "",
+   "nombre": "Dermatitis",
+   "clave": "dermatitis",
+   "consulta_pubmed": "(dermatitis[tiab] OR \"Dermatitis\"[mh] OR eczema[tiab] OR \"Eczema\"[mh])",
+   "senales_alarma": [
+    "Lesiones extensas o con ampollas",
+    "Signos de infección (pus, fiebre)",
+    "Hinchazón de cara o labios",
+    "Picazón que impide dormir"
+   ],
+   "sistema": "Piel",
+   "terminos_libres": "dermatitis OR Dermatitis OR eczema OR Eczema"
+  },
+  {
+   "codigo": "",
+   "nombre": "Heridas y quemaduras",
+   "clave": "heridas_quemaduras",
+   "consulta_pubmed": "(\"wound healing\"[tiab] OR \"Wound Healing\"[mh] OR burn*[tiab] OR \"Burns\"[mh] OR wound*[tiab])",
+   "senales_alarma": [
+    "Herida profunda o que no deja de sangrar",
+    "Quemadura grande, en cara, manos o genitales",
+    "Pus, mal olor, fiebre o enrojecimiento que se extiende",
+    "Herida por mordedura o con suciedad (tétanos)"
+   ],
+   "sistema": "Piel",
+   "terminos_libres": "wound healing OR Wound Healing OR burn* OR Burns OR wound*"
+  },
+  {
+   "codigo": "",
+   "nombre": "Hongos en la piel",
+   "clave": "hongos_piel",
+   "consulta_pubmed": "(dermatophyt*[tiab] OR tinea[tiab] OR \"Tinea\"[mh] OR antifungal[tiab] OR \"skin fungal infection\"[tiab] OR \"Dermatomycoses\"[mh])",
+   "senales_alarma": [
+    "Lesiones que se extienden o no mejoran en 2 semanas",
+    "Uñas o cuero cabelludo afectados",
+    "Diabetes o defensas bajas",
+    "Dolor, pus o fiebre"
+   ],
+   "sistema": "Piel",
+   "terminos_libres": "dermatophyt* OR tinea OR Tinea OR antifungal OR skin fungal infection OR Dermatomycoses"
+  },
+  {
+   "codigo": "13.48",
+   "nombre": "Piel, problemas de",
+   "clave": "piel",
+   "consulta_pubmed": "(dermatitis[tiab] OR \"wound healing\"[tiab] OR acne[tiab] OR skin[tiab])",
+   "senales_alarma": [],
+   "sistema": "Piel",
+   "terminos_libres": "dermatitis OR wound healing OR acne OR skin"
+  },
+  {
+   "codigo": "",
+   "nombre": "Ansiedad",
+   "clave": "ansiedad",
+   "consulta_pubmed": "(anxiety[tiab] OR \"Anxiety\"[mh] OR anxiolytic[tiab] OR \"Anxiety Disorders\"[mh])",
+   "senales_alarma": [
+    "Pensamientos de hacerse daño",
+    "Ataques de pánico frecuentes",
+    "Síntomas que impiden la vida diaria",
+    "Uso de alcohol o sedantes para calmarse"
+   ],
+   "sistema": "Mental y sueño",
+   "terminos_libres": "anxiety OR Anxiety OR anxiolytic OR Anxiety Disorders"
+  },
+  {
+   "codigo": "13.22",
+   "nombre": "Depresión",
+   "clave": "depresion",
+   "consulta_pubmed": "(depression[tiab] OR antidepressant[tiab] OR \"antidepressant-like\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Mental y sueño",
+   "terminos_libres": "depression OR antidepressant OR antidepressant-like"
+  },
+  {
+   "codigo": "13.56",
+   "nombre": "Estrés",
+   "clave": "stress",
+   "consulta_pubmed": "(stress[tiab] OR adaptogen*[tiab] OR cortisol[tiab])",
+   "senales_alarma": [],
+   "sistema": "Mental y sueño",
+   "terminos_libres": "stress OR adaptogen* OR cortisol"
+  },
+  {
+   "codigo": "13.38",
+   "nombre": "Insomnio",
+   "clave": "insomnio",
+   "consulta_pubmed": "(insomnia[tiab] OR sedative[tiab] OR \"sleep quality\"[tiab] OR hypnotic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Mental y sueño",
+   "terminos_libres": "insomnia OR sedative OR sleep quality OR hypnotic"
+  },
+  {
+   "codigo": "13.6",
+   "nombre": "Anemia",
+   "clave": "anemia",
+   "consulta_pubmed": "(anemia[tiab] OR anaemia[tiab] OR \"iron deficiency\"[tiab] OR hemoglobin[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros",
+   "terminos_libres": "anemia OR anaemia OR iron deficiency OR hemoglobin"
+  },
+  {
+   "codigo": "13.40",
+   "nombre": "Menopausia",
+   "clave": "menopausia",
+   "consulta_pubmed": "(menopause[tiab] OR menopausal[tiab] OR \"hot flashes\"[tiab] OR phytoestrogen*[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros",
+   "terminos_libres": "menopause OR menopausal OR hot flashes OR phytoestrogen*"
+  },
+  {
+   "codigo": "13.5",
+   "nombre": "Alzheimer, mal de",
+   "clave": "alzheimer",
+   "consulta_pubmed": "(alzheimer*[tiab] OR acetylcholinesterase[tiab] OR \"Alzheimer Disease\"[mh])",
+   "senales_alarma": [],
+   "sistema": "Neurológico",
+   "terminos_libres": "alzheimer* OR acetylcholinesterase OR Alzheimer Disease"
+  },
+  {
+   "codigo": "13.16",
+   "nombre": "Cerebro, males del",
+   "clave": "cerebro",
+   "consulta_pubmed": "(neuroprotective[tiab] OR neurodegenerat*[tiab] OR \"brain\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Neurológico",
+   "terminos_libres": "neuroprotective OR neurodegenerat* OR brain"
+  },
+  {
+   "codigo": "13.27",
+   "nombre": "Esclerosis múltiple",
+   "clave": "esclerosis_multiple",
+   "consulta_pubmed": "(\"multiple sclerosis\"[tiab] OR demyelinat*[tiab])",
+   "senales_alarma": [],
+   "sistema": "Neurológico",
+   "terminos_libres": "multiple sclerosis OR demyelinat*"
+  },
+  {
+   "codigo": "13.39",
+   "nombre": "Memoria",
+   "clave": "memoria",
+   "consulta_pubmed": "(memory[tiab] OR cognitive[tiab] OR nootropic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Neurológico",
+   "terminos_libres": "memory OR cognitive OR nootropic"
+  },
+  {
+   "codigo": "13.47",
+   "nombre": "Parkinson, mal de",
+   "clave": "parkinson",
+   "consulta_pubmed": "(parkinson*[tiab] OR dopaminergic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Neurológico",
+   "terminos_libres": "parkinson* OR dopaminergic"
+  },
+  {
+   "codigo": "13.13",
+   "nombre": "Cáncer",
+   "clave": "cancer",
+   "consulta_pubmed": "(cancer[tiab] OR antitumor[tiab] OR antiproliferative[tiab] OR cytotoxic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Infecciones y enfermedades graves",
+   "terminos_libres": "cancer OR antitumor OR antiproliferative OR cytotoxic"
+  },
+  {
+   "codigo": "13.36",
+   "nombre": "Infección",
+   "clave": "infeccion",
+   "consulta_pubmed": "(antibacterial[tiab] OR antimicrobial[tiab] OR antifungal[tiab] OR antiviral[tiab])",
+   "senales_alarma": [],
+   "sistema": "Infecciones y enfermedades graves",
+   "terminos_libres": "antibacterial OR antimicrobial OR antifungal OR antiviral"
+  },
+  {
+   "codigo": "13.54",
+   "nombre": "SIDA",
+   "clave": "sida",
+   "consulta_pubmed": "(HIV[tiab] OR AIDS[tiab] OR \"anti-HIV\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Infecciones y enfermedades graves",
+   "terminos_libres": "HIV OR AIDS OR anti-HIV"
+  },
+  {
+   "codigo": "13.57",
+   "nombre": "Tuberculosis",
+   "clave": "tuberculosis",
+   "consulta_pubmed": "(tuberculosis[tiab] OR \"Mycobacterium tuberculosis\"[tiab] OR antimycobacterial[tiab])",
+   "senales_alarma": [],
+   "sistema": "Infecciones y enfermedades graves",
+   "terminos_libres": "tuberculosis OR Mycobacterium tuberculosis OR antimycobacterial"
+  },
+  {
+   "codigo": "13.1",
+   "nombre": "Acidosis",
+   "clave": "acidosis",
+   "consulta_pubmed": "(acidosis[tiab] OR \"Acidosis\"[mh])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "acidosis OR Acidosis"
+  },
+  {
+   "codigo": "13.3",
+   "nombre": "Alcoholismo",
+   "clave": "alcoholismo",
+   "consulta_pubmed": "(alcoholism[tiab] OR \"alcohol use disorder\"[tiab] OR \"alcohol-induced\"[tiab] OR hangover[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "alcoholism OR alcohol use disorder OR alcohol-induced OR hangover"
+  },
+  {
+   "codigo": "13.4",
+   "nombre": "Alergias",
+   "clave": "alergias",
+   "consulta_pubmed": "(allergy[tiab] OR allergic[tiab] OR antiallergic[tiab] OR \"anti-allergic\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "allergy OR allergic OR antiallergic OR anti-allergic"
+  },
+  {
+   "codigo": "13.7",
+   "nombre": "Arteriosclerosis",
+   "clave": "arteriosclerosis",
+   "consulta_pubmed": "(atherosclerosis[tiab] OR arteriosclerosis[tiab] OR antiatherogenic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "atherosclerosis OR arteriosclerosis OR antiatherogenic"
+  },
+  {
+   "codigo": "13.63",
+   "nombre": "Ayuno",
+   "clave": "ayuno",
+   "consulta_pubmed": "(fasting[tiab] OR \"caloric restriction\"[tiab] OR satiety[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "fasting OR caloric restriction OR satiety"
+  },
+  {
+   "codigo": "13.14",
+   "nombre": "Cataratas",
+   "clave": "cataratas",
+   "consulta_pubmed": "(cataract[tiab] OR cataracts[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "cataract OR cataracts"
+  },
+  {
+   "codigo": "13.15",
+   "nombre": "Celulitis",
+   "clave": "celulitis",
+   "consulta_pubmed": "(cellulite[tiab] OR lipolysis[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "cellulite OR lipolysis"
+  },
+  {
+   "codigo": "13.17",
+   "nombre": "Ciática",
+   "clave": "ciatica",
+   "consulta_pubmed": "(sciatica[tiab] OR \"neuropathic pain\"[tiab] OR antinociceptive[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "sciatica OR neuropathic pain OR antinociceptive"
+  },
+  {
+   "codigo": "13.19",
+   "nombre": "Colitis ulcerosa",
+   "clave": "colitis",
+   "consulta_pubmed": "(\"ulcerative colitis\"[tiab] OR colitis[tiab] OR \"inflammatory bowel\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "ulcerative colitis OR colitis OR inflammatory bowel"
+  },
+  {
+   "codigo": "13.21",
+   "nombre": "Corazón",
+   "clave": "corazon",
+   "consulta_pubmed": "(cardioprotective[tiab] OR cardiovascular[tiab] OR \"heart disease\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "cardioprotective OR cardiovascular OR heart disease"
+  },
+  {
+   "codigo": "13.25",
+   "nombre": "Dientes",
+   "clave": "dientes",
+   "consulta_pubmed": "(dental[tiab] OR \"oral health\"[tiab] OR periodont*[tiab] OR caries[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "dental OR oral health OR periodont* OR caries"
+  },
+  {
+   "codigo": "13.26",
+   "nombre": "Envejecimiento",
+   "clave": "envejecimiento",
+   "consulta_pubmed": "(aging[tiab] OR ageing[tiab] OR \"anti-aging\"[tiab] OR antioxidant[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "aging OR ageing OR anti-aging OR antioxidant"
+  },
+  {
+   "codigo": "13.30",
+   "nombre": "Glaucoma",
+   "clave": "glaucoma",
+   "consulta_pubmed": "(glaucoma[tiab] OR \"intraocular pressure\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "glaucoma OR intraocular pressure"
+  },
+  {
+   "codigo": "13.34",
+   "nombre": "Impotencia sexual",
+   "clave": "impotencia",
+   "consulta_pubmed": "(\"erectile dysfunction\"[tiab] OR aphrodisiac[tiab] OR \"sexual function\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "erectile dysfunction OR aphrodisiac OR sexual function"
+  },
+  {
+   "codigo": "13.37",
+   "nombre": "Inflamación",
+   "clave": "inflamacion",
+   "consulta_pubmed": "(\"anti-inflammatory\"[tiab] OR antiinflammatory[tiab] OR inflammation[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "anti-inflammatory OR antiinflammatory OR inflammation"
+  },
+  {
+   "codigo": "13.41",
+   "nombre": "Nervios",
+   "clave": "nervios",
+   "consulta_pubmed": "(anxiety[tiab] OR anxiolytic[tiab] OR nervousness[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "anxiety OR anxiolytic OR nervousness"
+  },
+  {
+   "codigo": "13.45",
+   "nombre": "Osteoporosis",
+   "clave": "osteoporosis",
+   "consulta_pubmed": "(osteoporosis[tiab] OR \"bone loss\"[tiab] OR \"bone mineral density\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "osteoporosis OR bone loss OR bone mineral density"
+  },
+  {
+   "codigo": "13.46",
+   "nombre": "Ovarios",
+   "clave": "ovarios",
+   "consulta_pubmed": "(\"polycystic ovary\"[tiab] OR ovarian[tiab] OR fertility[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "polycystic ovary OR ovarian OR fertility"
+  },
+  {
+   "codigo": "13.44",
+   "nombre": "Oído, dolor de",
+   "clave": "oido",
+   "consulta_pubmed": "(otitis[tiab] OR \"ear pain\"[tiab] OR earache[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "otitis OR ear pain OR earache"
+  },
+  {
+   "codigo": "13.49",
+   "nombre": "Prolapso del útero",
+   "clave": "prolapso",
+   "consulta_pubmed": "(\"uterine prolapse\"[tiab] OR \"pelvic organ prolapse\"[tiab] OR uterine[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "uterine prolapse OR pelvic organ prolapse OR uterine"
+  },
+  {
+   "codigo": "13.62",
+   "nombre": "Purificación de la sangre",
+   "clave": "purificacion_sangre",
+   "consulta_pubmed": "(detoxification[tiab] OR depurative[tiab] OR antioxidant[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "detoxification OR depurative OR antioxidant"
+  },
+  {
+   "codigo": "13.51",
+   "nombre": "Renal, problemas",
+   "clave": "renal",
+   "consulta_pubmed": "(nephroprotective[tiab] OR \"kidney injury\"[tiab] OR renal[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "nephroprotective OR kidney injury OR renal"
+  },
+  {
+   "codigo": "13.52",
+   "nombre": "Retención de líquidos",
+   "clave": "retencion_liquidos",
+   "consulta_pubmed": "(diuretic[tiab] OR edema[tiab] OR oedema[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "diuretic OR edema OR oedema"
+  },
+  {
+   "codigo": "13.60",
+   "nombre": "Vesícula biliar",
+   "clave": "vesicula",
+   "consulta_pubmed": "(gallbladder[tiab] OR choleretic[tiab] OR cholagogue[tiab] OR \"bile flow\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "gallbladder OR choleretic OR cholagogue OR bile flow"
+  },
+  {
+   "codigo": "13.61",
+   "nombre": "Vista, males de",
+   "clave": "vista",
+   "consulta_pubmed": "(ocular[tiab] OR retina*[tiab] OR \"macular degeneration\"[tiab] OR \"eye disease\"[tiab])",
+   "senales_alarma": [],
+   "sistema": "Otros temas del libro",
+   "terminos_libres": "ocular OR retina* OR macular degeneration OR eye disease"
+  }
+ ],
+ "sistemas": [
+  "Respiratorio",
+  "Digestivo",
+  "Metabólico",
+  "Cardiovascular",
+  "Renal y urinario",
+  "Dolor e inflamación",
+  "Piel",
+  "Mental y sueño",
+  "Otros",
+  "Neurológico",
+  "Infecciones y enfermedades graves",
+  "Otros temas del libro"
+ ]
+}

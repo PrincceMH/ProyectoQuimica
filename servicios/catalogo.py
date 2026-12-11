@@ -71,6 +71,35 @@ def sistemas() -> list[str]:
     return _datos_libro().get("sistemas", [])
 
 
+CATEGORIA_ONCOLOGICA = "Oncológicas"
+
+
+def categorias() -> list[str]:
+    # Categorías del catálogo, en el orden del JSON; solo las que tienen algún tema
+    usadas = {e.get("categoria") for e in cargar_enfermedades()}
+    return [c for c in _datos_libro().get("categorias", []) if c in usadas]
+
+
+def enfermedades_por_categoria(categoria: str | None) -> list[dict]:
+    return [e for e in cargar_enfermedades() if not categoria or e.get("categoria") == categoria]
+
+
+def buscar_enfermedades(texto: str, categoria: str | None = None) -> list[dict]:
+    # Por nombre común, sinónimos o nombre médico en inglés; sin tildes ni mayúsculas
+    q = normalizar(texto)
+    temas = enfermedades_por_categoria(categoria)
+    if not q:
+        return temas
+    return [e for e in temas if any(q in normalizar(n) for n in
+                                    [e["nombre"], e.get("nombre_medico", ""), e["clave"]] + e.get("sinonimos", []))]
+
+
+def es_oncologica(e: dict | None) -> bool:
+    # Se consulta el catálogo actual para que también los resultados guardados lleven el aviso
+    actual = enfermedad((e or {}).get("clave", "")) or e or {}
+    return actual.get("categoria") == CATEGORIA_ONCOLOGICA
+
+
 def nombre_enfermedad(clave: str) -> str:
     e = enfermedad(clave)
     return e["nombre"] if e else clave.replace("_", " ").capitalize()
@@ -103,8 +132,10 @@ def terminos_alternativos(nombre_cientifico: str, clave_gbif: int | None) -> lis
 
 
 def plantas_por_enfermedad(clave: str) -> pd.DataFrame:
+    # Un tema agregado puede evaluar las plantas de temas afines del libro («temas_relacionados»)
+    claves = {clave, *((enfermedad(clave) or {}).get("temas_relacionados") or [])}
     df = cargar_plantas()
-    return df[df["lista_enfermedades"].apply(lambda l: clave in l)]
+    return df[df["lista_enfermedades"].apply(lambda l: bool(claves & set(l)))]
 
 
 def id_foto_principal(fila: dict | None) -> int | None:

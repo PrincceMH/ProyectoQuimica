@@ -14,7 +14,7 @@ PMID inventado se descartan y la app avisa cuántas fueron.
 
 | Página | Contenido |
 |---|---|
-| **Ficha de planta** | Búsqueda por nombre común o científico. Seis pestañas: taxonomía e imagen, hábitat (mapa del Perú), composición química (verificada contra PubMed), estructura 2D/3D del principio activo, propiedades y evidencia científica. Descarga en PDF y Markdown. |
+| **Ficha de planta** | Búsqueda por nombre común o científico. Seis pestañas: taxonomía e imagen, hábitat (mapa interactivo del Perú con registros GBIF documentados o estimados y tabla por departamento), composición química (subpestañas: principios mayoritarios, comparación por departamento y de terpenos, calidad, extracción e instrumentación, cada dato con su frase del artículo), estructura 2D/3D del principio activo, propiedades con nivel de evidencia y evidencia científica. Descarga en PDF y Markdown. |
 | **Catálogo de plantas** | Tarjetas de las 50 plantas del CSV, con filtros por región, origen, enfermedad y texto. «Ver ficha» abre la ficha. |
 | **Plantas por enfermedad** | 81 enfermedades agrupadas por sistema (los 63 temas del cap. 13 del libro más las enfermedades comunes en el Perú), con buscador y accesos rápidos. Ranking de plantas por evidencia, análisis de la IA verificado con PMID, plan de acción educativo (el paso 1 siempre es la evaluación médica), señales de alarma, precauciones y otras plantas peruanas estudiadas. Descarga en PDF y Markdown. |
 
@@ -27,28 +27,49 @@ Sellos y niveles que verás en pantalla:
   papers. Se interpreta con cautela.
 - **Confirmado en papers / Solo LOTUS / Posible error de la base de datos:** verificación cruzada de
   cada compuesto entre Wikidata (LOTUS) y PubMed.
+- **Tipo de evidencia de cada propiedad o actividad:** metaanálisis, revisión sistemática, ensayo clínico en
+  humanos, *in vivo*, *in vitro* o no determinado. Lo que solo tiene estudios *in vitro* o en animales lleva
+  el aviso «Actividad observada en laboratorio/modelo animal — no comprobada en humanos». Cada propiedad cita textualmente el abstract.
 
 ## Criterios de calidad de la evidencia
 
-- **Bases:** PubMed (siempre), ScienceDirect y Web of Science (se activan solas al poner su clave en `.env`).
-  Los resultados se unen sin duplicados por DOI y cada paper muestra sus sellos de origen. Sin clave, los
-  papers con DOI `10.1016/` llevan el sello «ScienceDirect» y los demás «WoS: sin verificar».
-- **Antigüedad:** solo papers de los últimos 7 años (ajustable de 5 a 7 en «Parámetros»).
+- **Bases autorizadas:** PubMed (siempre; `NCBI_API_KEY` opcional), ScienceDirect (`ELSEVIER_API_KEY`) y
+  Web of Science Starter (`WOS_API_KEY`). Cada una se activa sola si su clave está en `.env` o en los
+  *secrets* de Streamlit; no hace falta tocar el código. No se usan otras bases ni se hace *scraping*.
+- Los resultados se unen sin duplicados (DOI, luego PMID, luego título) y cada paper muestra solo las bases
+  que realmente lo devolvieron. Un DOI `10.1016/` sin confirmación de la API de Elsevier lleva el sello
+  «Elsevier — ScienceDirect sin verificar»; sin confirmación de Web of Science, «WoS: sin verificar».
+- **Web of Science:** caché de consultas y tope local diario `WOS_DAILY_LIMIT` (50 por defecto). Al llegar
+  al tope se deja de consultar y se informa «Límite de consultas alcanzado».
+- **Estado de los conectores:** en la barra lateral, «Detalles técnicos» (estado, última consulta exitosa,
+  consultas del día, restantes y caché). Las claves nunca se muestran. Prueba rápida:
+  `python scripts/probar_bases.py`.
+- **Criterios por módulo** (configurables en `config.py`):
+
+  | Módulo | Cuartiles | Antigüedad |
+  |---|---|---|
+  | Composición, origen regional, principios activos, terpenos, aceites, extracción, instrumentación, calidad | Q1-Q3 | 5 años; 7 si no hay suficientes |
+  | Propiedades medicinales y enfermedades | Q1-Q2 | 5 años; 7 si no hay suficientes |
+
+  Los años se calculan con la fecha actual (nunca hay años fijos en el código).
 - **Cuartil de la revista:** se cruza el ISSN (impreso y electrónico) con la lista SJR de SCImago
-  (`data/sjr.csv`, columna «SJR Best Quartile»). Ficha de planta: Q1-Q3; plantas por enfermedad: Q1-Q2
-  (configurable en `config.py`). Las revistas fuera de la lista se excluyen («Sin cuartil»).
-- Si ningún paper cumple, se muestra «Sin publicaciones que cumplan los criterios»; los filtros no se relajan.
+  (`data/sjr.csv`, columna «SJR Best Quartile»; si falta el ISSN, por nombre de revista). SJR solo verifica
+  el cuartil: no es una base de búsqueda. Cada artículo indica cuartil, año de la edición SJR, categoría y
+  fuente («SCImago Journal Rank»). Las revistas sin cuartil verificado se excluyen.
+- Si ningún paper cumple, se muestra «No se encontró evidencia científica suficiente bajo los criterios de
+  búsqueda establecidos» (o el mensaje equivalente por departamento); los filtros no se relajan y no se
+  muestra ninguna cifra que no venga de un artículo.
 - Cada sección con papers muestra el recuadro «Criterios de búsqueda» (bases, consulta, años, cuartiles y
   número de papers encontrados y que cumplen).
 
 ### Lista SJR
 
 ```powershell
-python scripts/descargar_sjr.py
+python scripts/descargar_sjr.py          # o indica la edición: python scripts/descargar_sjr.py 2024
 ```
 
 Si SCImago pide verificación de navegador, abre <https://www.scimagojr.com/journalrank.php?out=xls> en el
-navegador y guarda el archivo como `data/sjr.csv`.
+navegador, guarda el archivo como `data/sjr.csv` y escribe el año de la edición en `data/sjr_anio.txt`.
 
 ## Instalación (Windows)
 
@@ -96,9 +117,14 @@ modo **SinIA**: muestra todos los datos de las fuentes, pero sin resúmenes ni t
 | PubMed | `NCBI_API_KEY` (opcional) | Activa siempre. |
 | ScienceDirect | `ELSEVIER_API_KEY` | Elsevier Search API. |
 | Web of Science | `WOS_API_KEY` | Starter API, plan gratuito de 50 consultas por día; los resultados se guardan en `cache/bases/`. |
+| Web of Science | `WOS_DAILY_LIMIT=50` | Tope local de consultas por día. `.env.example` debe incluir esta línea. |
 
-`python scripts/probar_bases.py` indica para cada base «OK», «Sin clave» o el error. En «Detalles técnicos»
-de la barra lateral se ve el estado de cada una. No se hace scraping de ninguna página web.
+**Sin claves** la app funciona solo con PubMed: ScienceDirect y Web of Science aparecen como «Sin clave»,
+no se consultan y nunca se afirma que se buscó en ellas («Bases consultadas: PubMed»).
+
+`python scripts/probar_bases.py` hace una consulta de prueba y muestra para cada base «OK», «Sin clave» o el
+error, y avisa si falta `data/sjr.csv`. En «Detalles técnicos» de la barra lateral se ve el estado de cada
+una. No se hace scraping de ninguna página web.
 
 ### Seguridad de las claves
 
@@ -134,8 +160,11 @@ python -m pytest
 Las pruebas **no usan internet**: un fixture bloquea toda petición HTTP y las respuestas de GBIF,
 PubMed y Gemini se simulan. Cubren el formato de compuestos y cursivas, el CSV del catálogo, la
 verificación de PMID de la IA y el respaldo entre modelos, la lectura de PubMed, los indicadores y el
-sello «Datos limitados», los criterios de calidad (cuartil, años, duplicados), la verificación de la composición por origen, el análisis por enfermedad, los PDF, el almacenamiento local y las tres páginas
-(catálogo, enfermedades y ficha).
+sello «Datos limitados», los conectores y criterios de calidad (cuartil, años, duplicados, tope de WoS), la
+verificación de la composición por origen, el mapa de hábitat, los niveles de evidencia, el análisis por
+enfermedad, los PDF, el almacenamiento local y las tres páginas (catálogo, enfermedades y ficha).
+`tests/test_integracion.py` arma una ficha y un análisis por enfermedad completos solo con PubMed, con la
+fecha actual simulada, y revisa los mensajes sin evidencia y el contenido del PDF.
 
 ## Fuentes de datos
 
@@ -161,7 +190,12 @@ sello «Datos limitados», los criterios de calidad (cuartil, años, duplicados)
   detectados se marcan como «Posible error de la base de datos» y nunca se eligen como principio activo.
 - La composición por lugar de origen se extrae con IA del abstract y, si es de acceso abierto, del texto
   completo (PMC). Cada dato se acepta solo si su frase textual aparece en el paper; lo demás se descarta.
-  Los terpenos se identifican por el nombre del compuesto.
+  Los terpenos se identifican por el nombre del compuesto. Casi siempre solo se lee el abstract: lo que
+  el artículo informa solo en el texto completo queda como «No reportado en el artículo».
+- Los artículos sin PMID (devueltos solo por ScienceDirect o Web of Science) se listan con su DOI, pero la
+  IA no extrae de ellos composición ni propiedades.
+- Sin `data/sjr.csv` ningún artículo tiene cuartil verificado y los filtros lo excluyen todo: descárgalo con
+  `python scripts/descargar_sjr.py`.
 - La asociación de plantas con las enfermedades agregadas (columna `enfermedades` del CSV) es una propuesta de
   uso tradicional y debe revisarse; la evidencia mostrada sale siempre de los papers.
 - La clasificación por enfermedad usa solo las plantas del catálogo; plantas con pocos papers aparecen

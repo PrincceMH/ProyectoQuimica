@@ -4,15 +4,18 @@ import html
 import json
 import re
 
+import altair as alt
 import pandas as pd
 import pydeck as pdk
 import streamlit as st
 
 import config
 from fuentes import http, pubmed, quimica, taxonomia
-from servicios import cache, catalogo, composicion, formato, informe_pdf
-from servicios.ficha import datos_limitados, ficha_a_markdown, fotos_ordenadas
+from servicios import cache, catalogo, composicion, evidencia, formato, informe_pdf
+from servicios.ficha import ETIQUETAS_PROPIEDAD, datos_limitados, ficha_a_markdown, fotos_ordenadas
+from servicios.ficha import propiedades as propiedades_ficha
 from ui import componentes as ui
+from ui import estilos
 
 PAISES = {
     "PE": "Perú", "EC": "Ecuador", "BO": "Bolivia", "CO": "Colombia", "AR": "Argentina",
@@ -361,50 +364,115 @@ def seccion_taxonomia(f: dict) -> None:
 
 
 def cerrar_registro(clave: str) -> None:
-    sel = st.session_state.pop(f"sel_{clave}", None)
-    st.session_state[f"cerrado_{clave}"] = (sel or {}).get("clave")
+    st.session_state[f"sel_{clave}"] = st.session_state[f"lista_{clave}"] = None
+
+
+def elegir_registro(clave: str) -> None:
+    st.session_state[f"sel_{clave}"] = st.session_state.get(f"lista_{clave}")
 
 
 TOOLTIP_REGISTRO = {
     "html": "<b>{departamento}</b><br>Provincia: {provincia}<br>Localidad: {localidad}<br>"
-            "Altitud: {altitud}<br>Fecha: {fecha}<br>Institución: {institucion}",
+            "Altitud: {altitud}<br>Fecha: {fecha}<br>{presencia}",
     "style": {"backgroundColor": "#0F2A3D", "color": "white", "fontSize": "12px"}}
+COLOR_PRESENCIA = {taxonomia.DOCUMENTADA: (14, 110, 110), taxonomia.ESTIMADA: (217, 130, 30)}
+COLOR_SELECCION = [190, 30, 45, 245]
 
 
-def mapa_peru(puntos: pd.DataFrame, nombre: str) -> None:
-    # Mapa con selección: al hacer clic en un punto se acerca y se muestran los enlaces del registro
+def etiqueta_punto(p: dict) -> str:
+    lugar = " · ".join(x for x in (p["departamento"], p["provincia"], p["distrito"] or p["localidad"]) if x)
+    return f"{lugar or 'Sin ubicación textual'} ({p['lat']:.4f}, {p['lon']:.4f})"
+
+
+def leyenda_presencia(hay_estimada: bool) -> None:
+    items = [(taxonomia.DOCUMENTADA, "registro con coordenadas precisas (espécimen de herbario u observación "
+                                     "verificada)")]
+    if hay_estimada:
+        items.append((taxonomia.ESTIMADA, "coordenadas imprecisas, otro tipo de registro o departamento conocido "
+                                          "solo por el texto de los registros"))
+    st.html("".join(f'<div style="font-size:0.85rem;margin:2px 0"><span style="display:inline-block;width:11px;'
+                    f'height:11px;border-radius:50%;background:rgb{COLOR_PRESENCIA[n]};margin-right:6px"></span>'
+                    f'<b>{n}</b>: {html.escape(d)}</div>' for n, d in items))
+
+
+def detalle_registro(p: dict) -> None:
+    def campo(nombre: str) -> str:
+        if not p[nombre]:
+            return taxonomia.NO_REPORTADO
+        return ui.md(p[nombre]) + (" _(estimado por coordenadas)_" if nombre in p["estimados"] else "")
+
+    inc = f" (incertidumbre ±{ui.numero(round(p['incertidumbre_m']))} m)" if p["incertidumbre_m"] else ""
+    if p["altitud_m"] is not None:
+        altitud = f"{ui.numero(p['altitud_m'])} m s. n. m." + (
+            f" (±{ui.numero(round(p['precision_altitud_m']))} m)" if p["precision_altitud_m"] else "")
+    else:
+        altitud = p["altitud"] or "No reportado en el registro"
+    presencia = p["presencia"] + (f" — {p['motivo_presencia']}" if p["motivo_presencia"] else "")
+    st.markdown("\n".join([
+        f"- **Departamento:** {campo('departamento')}", f"- **Provincia:** {campo('provincia')}",
+        f"- **Distrito:** {campo('distrito')}", f"- **Localidad:** {campo('localidad')}",
+        f"- **Coordenadas:** {p['lat']:.5f}, {p['lon']:.5f}{inc}", f"- **Altitud:** {altitud}",
+        f"- **Hábitat:** {ui.md(p['habitat']) if p['habitat'] else 'No reportado en el registro'}",
+        f"- **Tipo de registro:** {ui.md(p['tipo_registro'])} · **{presencia}**",
+        f"- **Fecha:** {p['fecha'] or taxonomia.NO_REPORTADO} · "
+        f"**Institución:** {ui.md(p['institucion']) if p['institucion'] else taxonomia.NO_REPORTADO}"]))
+
+
+def mapa_peru(puntos: list[dict], deps_registros: dict, nombre: str) -> None:
+    # Mapa con selección: al hacer clic en un punto (o elegirlo en la lista) se centra y acerca en él
     clave = f"mapa_{nombre}"
+    st.session_state.setdefault(f"lista_{clave}", None)
     sel = st.session_state.get(f"sel_{clave}")
-    datos = puntos.assign(color=[[200, 70, 30, 230] if sel is not None and r.clave == sel.get("clave")
-                                 else [14, 110, 110, 190] for r in puntos.itertuples()])
+    sel = sel if isinstance(sel, int) and 0 <= sel < len(puntos) else None
+    datos = pd.DataFrame([{**{k: p[k] or taxonomia.NO_REPORTADO
+                              for k in ("departamento", "provincia", "localidad", "altitud", "fecha")},
+                           "lat": p["lat"], "lon": p["lon"], "idx": i, "presencia": p["presencia"],
+                           "color": COLOR_SELECCION if i == sel else [*COLOR_PRESENCIA[p["presencia"]], 200]}
+                          for i, p in enumerate(puntos)])
     capa = pdk.Layer(
         "ScatterplotLayer", id="registros", data=datos, get_position="[lon, lat]",
-        get_fill_color="color", get_line_color=[255, 255, 255, 220], stroked=True,
-        line_width_min_pixels=1, get_radius=4000, radius_min_pixels=5, radius_max_pixels=11, pickable=True)
-    vista = (pdk.ViewState(latitude=sel["lat"], longitude=sel["lon"], zoom=11) if sel is not None
+        get_fill_color="color", get_line_color=[255, 255, 255, 220], stroked=True, line_width_min_pixels=1,
+        get_radius=4000, radius_min_pixels=5, radius_max_pixels=12, pickable=True)
+    # Departamentos: documentados (con algún punto documentado) o solo estimados / conocidos por texto
+    documentados = {p["departamento"] for p in puntos if p["presencia"] == taxonomia.DOCUMENTADA}
+    estimados = (set(deps_registros) | {p["departamento"] for p in puntos}) - documentados - {""}
+    geo = json.loads((config.DATA / "peru_departamentos.geojson").read_text(encoding="utf-8"))
+    for ft in geo["features"]:
+        dep = taxonomia.normalizar_departamento(ft["properties"]["NOMBDEP"])
+        tipo = taxonomia.DOCUMENTADA if dep in documentados else taxonomia.ESTIMADA if dep in estimados else None
+        ft["properties"]["color"] = [*COLOR_PRESENCIA[tipo], 40] if tipo else [0, 0, 0, 0]
+    capa_dep = pdk.Layer("GeoJsonLayer", id="departamentos", data=geo, get_fill_color="properties.color",
+                         get_line_color=[160, 170, 180, 120], line_width_min_pixels=1, pickable=False)
+    vista = (pdk.ViewState(latitude=puntos[sel]["lat"], longitude=puntos[sel]["lon"], zoom=11) if sel is not None
              else pdk.ViewState(latitude=-9.2, longitude=-75.0, zoom=4.3))
     evento = st.pydeck_chart(
-        pdk.Deck(layers=[capa], initial_view_state=vista, map_provider="carto",
+        pdk.Deck(layers=[capa_dep, capa], initial_view_state=vista, map_provider="carto",
                  map_style=pdk.map_styles.CARTO_LIGHT, tooltip=TOOLTIP_REGISTRO),
         height=520, on_select="rerun", selection_mode="single-object", key=clave,
         alt=f"Mapa del Perú con {len(puntos)} registros georreferenciados de {nombre}")
     objetos = ((evento.selection or {}).get("objects") or {}).get("registros") or []
-    if (objetos and objetos[0].get("clave") != (sel or {}).get("clave")
-            and objetos[0].get("clave") != st.session_state.get(f"cerrado_{clave}")):
-        st.session_state[f"sel_{clave}"] = objetos[0]
-        st.rerun()
+    clic = objetos[0].get("idx") if objetos else None
+    # Solo un clic nuevo cambia la selección (la lista también puede cambiarla)
+    if clic != st.session_state.get(f"clic_{clave}"):
+        st.session_state[f"clic_{clave}"] = clic
+        if clic is not None and int(clic) != sel:
+            st.session_state[f"sel_{clave}"] = st.session_state[f"lista_{clave}"] = int(clic)
+            st.rerun()
+    leyenda_presencia(bool(estimados) or any(p["presencia"] == taxonomia.ESTIMADA for p in puntos))
+    st.selectbox("Elegir un registro de la lista (equivale a hacer clic en el mapa)", list(range(len(puntos))),
+                 key=f"lista_{clave}", format_func=lambda i: etiqueta_punto(puntos[i]),
+                 placeholder="Elija un registro…", on_change=elegir_registro, args=(clave,))
     if sel is not None:
+        p = puntos[sel]
         with st.container(border=True):
-            st.markdown(f"**{ui.md(sel.get('departamento') or 'Sin departamento')}** · "
-                        f"{ui.md(sel.get('provincia') or 'sin provincia')} · "
-                        f"{ui.md(sel.get('localidad') or 'sin localidad')}")
-            st.caption(f"Altitud: {sel.get('altitud') or 'sin dato'} · Fecha: {sel.get('fecha') or 'sin dato'} · "
-                       f"Institución: {ui.md(sel.get('institucion') or 'sin dato')}")
+            detalle_registro(p)
             with st.container(horizontal=True, gap="small"):
-                st.link_button("Ver en Google Maps", f"https://www.google.com/maps?q={sel['lat']},{sel['lon']}",
+                st.link_button("Abrir en Google Maps", taxonomia.url_google_maps(p["lat"], p["lon"]),
                                icon=":material/map:")
-                if sel.get("clave"):
-                    st.link_button("Ver registro en GBIF", f"https://www.gbif.org/occurrence/{sel['clave']}",
+                st.link_button("Abrir en OpenStreetMap", taxonomia.url_openstreetmap(p["lat"], p["lon"]),
+                               icon=":material/public:")
+                if p["clave"]:
+                    st.link_button("Ver registro en GBIF", f"https://www.gbif.org/occurrence/{p['clave']}",
                                    icon=":material/open_in_new:")
                 st.button("Quitar selección", icon=":material/close:", type="tertiary",
                           on_click=cerrar_registro, args=(clave,))
@@ -437,17 +505,29 @@ def seccion_habitat(f: dict) -> None:
         ui.kpi("Origen", cat.get("origen") or "Sin dato", icono=":material/eco:",
                ayuda="Nativa o introducida en el Perú, según el catálogo.")
 
-    puntos = pd.DataFrame(h.get("puntos") or [])
+    puntos = [taxonomia.normalizar_punto(p) for p in h.get("puntos") or []]
     deps = h.get("departamentos") or {}
     izq, der = st.columns([3, 2], gap="large")
     with izq:
         st.markdown("#### Registros georreferenciados en el Perú")
-        if puntos.empty:
+        if not puntos:
             st.caption("Ningún registro del Perú tiene coordenadas.")
         else:
-            mapa_peru(puntos, f["nombre_cientifico"])
-            st.caption(f"Se muestran {len(puntos)} de {ui.numero(h.get('total_peru', 0))} registros (GBIF). "
-                       "Pase el cursor o haga clic en un punto para ver el registro.")
+            mapa_peru(puntos, deps, f["nombre_cientifico"])
+            n_doc = sum(p["presencia"] == taxonomia.DOCUMENTADA for p in puntos)
+            solo_texto = set(deps) - {p["departamento"] for p in puntos}
+            st.caption(f"Se muestran {len(puntos)} de {ui.numero(h.get('total_peru', 0))} registros (GBIF): "
+                       f"{n_doc} con presencia documentada y {len(puntos) - n_doc} estimada. "
+                       "No se usa ningún modelo de distribución: "
+                       + ("solo hay presencia documentada." if n_doc == len(puntos) and not solo_texto
+                          else "lo estimado proviene de los propios registros."))
+        habitats = pd.Series([p["habitat"] for p in puntos if p["habitat"]], dtype=str).value_counts().head(5)
+        st.markdown("#### Hábitat y condiciones según los registros")
+        if habitats.empty:
+            st.caption("Hábitat, clima y condiciones ambientales: No reportado en el registro.")
+        else:
+            st.markdown("\n".join(f"- {ui.md(t)} ({n} registro{'s' if n > 1 else ''})" for t, n in habitats.items()))
+            st.caption("Texto de hábitat tal como figura en los registros de GBIF. El clima no se reporta.")
     with der:
         st.markdown("#### Registros por departamento")
         if deps:
@@ -508,97 +588,161 @@ def referencia_muestra(m: dict) -> str:
     return f"PMID {m['pmid']} · {m['revista']} {m['anio'] or ''} · {m['cuartil'] or 'Sin cuartil'}".strip()
 
 
+# Columnas de referencia: número y enlace directo (DOI o PubMed)
+CONFIG_REF = {"N.º": st.column_config.TextColumn(width="small", help="Número de la referencia (lista al final)"),
+              "Enlace": st.column_config.LinkColumn(
+                  display_text=r"(?:doi\.org/|pubmed\.ncbi\.nlm\.nih\.gov/)([^?#]+?)/?$",
+                  help="DOI o PMID del artículo")}
+
+
+def tabla_comp(filas: list[dict], columnas: dict[str, str], alt: str) -> None:
+    # columnas: clave de la fila → encabezado; siempre se agregan el número y el enlace de la referencia
+    df = pd.DataFrame([{**{t: x.get(k) for k, t in columnas.items()}, "N.º": x.get("ref"),
+                        "Enlace": x.get("enlace")} for x in filas])
+    st.dataframe(df, hide_index=True, alt=alt, column_config=CONFIG_REF)
+
+
+def grafico_departamentos(entradas: list[dict], titulo: str, unidad: str) -> None:
+    df = pd.DataFrame([{"Departamento": e["departamento"], "Valor": e["valor"], "Ref.": e["ref"]} for e in entradas])
+    df = df.groupby("Departamento", as_index=False).agg({"Valor": "max", "Ref.": lambda r: " ".join(sorted(set(r)))})
+    graf = alt.Chart(df).mark_bar(color=estilos.PETROLEO).encode(
+        x=alt.X("Valor:Q", title=f"{titulo} ({unidad})"), y=alt.Y("Departamento:N", sort="-x", title=None),
+        tooltip=["Departamento", "Valor", "Ref."])
+    st.altair_chart(graf, width="stretch")
+
+
 def composicion_por_origen(f: dict) -> None:
     co = f.get("composicion_origen") or {}
-    muestras = co.get("muestras") or []
     principio = f.get("principio") or {}
     en = principio.get("nombre_ingles") or ""
     st.markdown("#### Composición según el lugar de origen")
-    ui.criterios_busqueda(f.get("criterios"), "Criterios de búsqueda (papers analizados)")
-    if not muestras:
+    ui.criterios_busqueda(co.get("criterios") or f.get("criterios"), "Criterios de búsqueda (papers analizados)")
+    if not co.get("muestras"):
         st.info("No se encontraron estudios que reporten la composición por región de origen.",
                 icon=":material/info:")
         return
+    an = composicion.analizar(co["muestras"], en or None)
+    muestras = an["muestras"]
     st.caption(f"{config.ETIQUETA_IA}. Cada dato incluye la frase textual del paper y fue verificado "
-               f"contra el texto ({len(muestras)} muestras en {co.get('papers_revisados', '—')} papers revisados).")
-    res = composicion.resumen(muestras, en)
-    nombre_p = formato.nombre_compuesto(principio.get("nombre") or en, en) if en else ""
+               f"contra el resumen o el texto completo ({len(muestras)} muestras en "
+               f"{co.get('papers_revisados', '—')} papers revisados). «{composicion.NO_REPORTADO}» = el artículo "
+               "no lo informa.")
+    t_pr, t_dep, t_cal, t_ext, t_ins = st.tabs(["Principios mayoritarios", "Por departamento", "Calidad",
+                                                "Tipo de muestra y extracción", "Instrumentación"])
+    with t_pr:
+        st.markdown("##### Principios activos mayoritarios")
+        st.warning(composicion.NOTA_CONCENTRACION, icon=":material/science:")
+        for g in an["principios"]:
+            st.caption(f"Grupo comparable: {ui.md(g['etiqueta'])}" + (" · ★ = compuesto mayoritario del grupo"
+                                                                      if g["comparable"] else ""))
+            filas = [{**x, "compuesto": ("★ " if x["mayoritario"] else "") + x["compuesto"]} for x in g["filas"]]
+            tabla_comp(filas, {"compuesto": "Compuesto", "familia": "Familia química", "concentracion": "Concentración",
+                               "unidad": "Unidad", "parte": "Parte de la planta", "tipo_muestra": "Tipo de muestra",
+                               "origen_dato": "Origen del dato"},
+                       f"Compuestos mayoritarios del grupo {g['etiqueta']}")
+        st.caption("Solo se ordenan por abundancia valores con la misma unidad y el mismo tipo de muestra.")
 
-    if en:
-        st.markdown(f"##### Contenido de {ui.md(nombre_p)} (principio activo mayoritario) por lugar de origen")
-        filas = [x for x in res["filas"] if x["principio"] is not None]
-        if filas:
-            tabla = pd.DataFrame([{
-                "Origen": x["origen"], "Parte": x["muestra"]["parte_planta"], "Muestra": x["muestra"]["tipo_muestra"],
-                f"{nombre_p} (%)": x["principio"], "Referencia": referencia_muestra(x["muestra"])} for x in filas])
-            st.dataframe(tabla.sort_values(f"{nombre_p} (%)", ascending=False), hide_index=True,
-                         alt=f"Contenido de {nombre_p} por lugar de origen según los papers")
-            c1, c2 = st.columns(2, gap="large")
-            with c1:
-                st.caption("Gráfico por muestra")
-                graf = tabla.groupby("Origen")[f"{nombre_p} (%)"].max().sort_values().reset_index()
-                st.echarts_chart(
-                    {"dataset": {"source": graf}, "tooltip": {"trigger": "axis"},
-                     "grid": {"left": 8, "right": 24, "top": 8, "bottom": 8, "containLabel": True},
-                     "xAxis": {"type": "value"}, "yAxis": {"type": "category"},
-                     "series": [{"type": "bar", "encode": {"x": f"{nombre_p} (%)", "y": "Origen"},
-                                 "itemStyle": {"color": "#0E6E6E"}, "label": {"show": True, "position": "right"}}]},
-                    height=80 + 28 * len(graf), alt=f"Contenido de {nombre_p} por origen")
-            with c2:
-                st.caption("Mapa por departamento")
-                if res["principio_por_departamento"]:
-                    mapa_departamentos(res["principio_por_departamento"], "%")
-                else:
-                    st.caption("Ningún estudio indica el departamento de colecta en el Perú.")
+    with t_dep:
+        dep = an["departamentos"]
+        nombre_c = formato.nombre_compuesto(principio.get("nombre") or dep["compuesto"], dep["compuesto"]) \
+            if dep["compuesto"] else ""
+        st.markdown("##### Comparación por departamento del Perú")
+        if dep["filas"]:
+            tabla_comp(dep["filas"], {"departamento": "Departamento", "localidad": "Localidad",
+                                      "compuesto": "Compuesto mayoritario", "concentracion": "Concentración",
+                                      "tipo_muestra": "Tipo de muestra", "tecnica": "Técnica de análisis"},
+                       "Muestras del Perú por departamento")
         else:
-            st.caption(f"Ningún estudio reporta el contenido de {ui.md(nombre_p)} por origen.")
+            st.caption("Ningún estudio indica que la muestra se colectó en el Perú.")
+        if dep["destacado"]:
+            d = dep["destacado"]
+            st.success(f"Mayor concentración documentada de {ui.md(nombre_c)}: **{ui.md(d['departamento'])}** "
+                       f"({d['valor']:g} {ui.md(d['unidad'])}; {ui.md(d['tipo_muestra'])}, método {d['metodo']}) "
+                       f"{d['ref']} — comparación entre {d['n_departamentos']} departamentos.",
+                       icon=":material/trophy:")
+        else:
+            st.info(dep["mensaje"], icon=":material/info:")
+        c1, c2 = st.columns(2, gap="large")
+        with c1:
+            if dep["grafico"]:
+                st.caption(f"{ui.md(nombre_c)} por departamento (solo resultados comparables)")
+                grafico_departamentos(dep["grafico"], nombre_c, dep["grafico"][0]["unidad"])
+        with c2:
+            if dep["mapa"]:
+                st.caption(f"Mapa de departamentos con datos ({ui.md(dep['etiqueta_mapa'])})")
+                mapa_departamentos(dep["mapa"], dep["etiqueta_mapa"])
+        st.markdown("##### Terpenos y terpenoides por departamento")
+        if dep["destacado_terpenos"]:
+            d = dep["destacado_terpenos"]
+            st.success(f"Mayor contenido total de terpenos y terpenoides: **{ui.md(d['departamento'])}** "
+                       f"({d['valor']:g} %; {ui.md(d['tipo_muestra'])}, método {d['metodo']}) {d['ref']}.",
+                       icon=":material/trophy:")
+        else:
+            st.caption(dep["mensaje_terpenos"])
+        if dep["terpenos"]:
+            tabla_comp(dep["terpenos"], {"departamento": "Departamento", "valor": "Terpenos (% suma)",
+                                         "tipo_muestra": "Tipo de muestra", "metodo": "Método"},
+                       "Suma de terpenos y terpenoides por departamento")
+        if dep["factores"]:
+            st.markdown("##### Factores ambientales o de cultivo declarados por los autores")
+            for x in dep["factores"]:
+                st.caption(f"{ui.md(x['departamento'])}: «{ui.md(x['frase'])}» {x['ref']} ({x['origen_dato']})")
+        if dep["otros_paises"]:
+            st.caption("Muestras de otros países: " + "; ".join(
+                f"{composicion.origen_texto(m)} [{an['referencias'][m['pmid']]['n']}]"
+                for m in dep["otros_paises"] if m.get("pmid") in an["referencias"]))
 
-    st.markdown("##### Terpenos y terpenoides por departamento")
-    if res["terpenos_por_departamento"]:
-        dep = pd.DataFrame(sorted(res["terpenos_por_departamento"].items(), key=lambda x: x[1]),
-                           columns=["Departamento", "Terpenos (% promedio)"])
-        refs = {d: sorted({x["muestra"]["pmid"] for x in res["filas"] if x["departamento"] == d and x["terpenos"]})
-                for d in dep["Departamento"]}
-        dep["Papers (PMID)"] = dep["Departamento"].map(lambda d: ", ".join(refs[d]))
-        st.dataframe(dep.sort_values("Terpenos (% promedio)", ascending=False), hide_index=True,
-                     alt="Suma de porcentajes de terpenos y terpenoides por departamento")
-        st.caption("Suma del % de los compuestos terpénicos mayoritarios de cada muestra, promediada por departamento.")
-    else:
-        st.caption("Sin datos de terpenos por departamento en los papers analizados.")
+    with t_cal:
+        st.markdown("##### Calidad según principios activos y criterios declarados")
+        st.caption("Cada dimensión se evalúa por separado. La calidad nunca se deduce solo de la concentración.")
+        for d in an["calidad"]:
+            st.markdown(f"**{d['titulo']}** — criterio: {ui.md(d['criterio'])}")
+            if not d["filas"]:
+                st.caption(d["mensaje"])
+                continue
+            if d["conclusion"]:
+                st.success(ui.md(d["conclusion"]), icon=":material/check_circle:")
+            tabla_comp(d["filas"], {"origen": "Muestra (origen)", "criterio": "Criterio", "resultado": "Resultado",
+                                    "frase": "Frase del artículo"}, d["titulo"])
 
-    if res["otros_paises"]:
-        st.markdown("##### Comparación con muestras de otros países")
-        st.dataframe(pd.DataFrame([{"País": x["pais"], "Origen": x["origen"], f"{nombre_p} (%)": x["principio"],
-                                    "Referencia": referencia_muestra(x["muestra"])} for x in res["otros_paises"]]),
-                     hide_index=True, alt="Contenido del principio activo en muestras de otros países")
-        st.caption("Las diferencias entre orígenes pueden indicar quimiotipos distintos.")
+    with t_ext:
+        ext = an["extraccion"]
+        st.markdown("##### Tipo de muestra y técnicas de extracción")
+        tabla_comp(ext["filas"], {"tipo_muestra": "Tipo de muestra", "tecnica": "Técnica", "equipo": "Equipo",
+                                  "solvente": "Solvente (concentración)", "temperatura": "Temperatura",
+                                  "tiempo": "Tiempo", "rendimiento": "Rendimiento", "parte": "Parte de la planta",
+                                  "principios": "Principios obtenidos", "origen_dato": "Origen del dato"},
+                   "Técnicas de extracción por muestra")
+        st.caption("No se comparan porcentajes medidos sobre bases distintas (aceite, extracto, peso seco).")
+        if ext["comparaciones"]:
+            st.markdown("**Comparaciones entre técnicas hechas por los autores**")
+            for x in ext["comparaciones"]:
+                st.caption(f"{ui.md(x['conclusion'])}: «{ui.md(x['frase'])}» {x['ref']}")
+        else:
+            st.caption("Ningún artículo comparó técnicas de extracción: no se califica ninguna como la mejor.")
 
-    st.markdown("##### Calidad según principios activos mayoritarios")
-    conteo: dict[str, int] = {}
-    for m in muestras:
-        for c in m["compuestos"]:
-            conteo[c["nombre"].lower()] = conteo.get(c["nombre"].lower(), 0) + 1
-    top = [n for n, _ in sorted(conteo.items(), key=lambda x: -x[1])[:5]]
-    elegido = st.segmented_control("Compuesto", top, default=top[0], key=f"comp_{f['nombre_cientifico']}") or top[0]
-    rows = []
-    for m in muestras:
-        for c in m["compuestos"]:
-            if c["nombre"].lower() == elegido:
-                rows.append({"Contenido (%)": c["porcentaje"], "Origen": composicion.origen_texto(m),
-                             "Muestra": m["tipo_muestra"], "Extracción": (m["metodo_extraccion"] or "—") + (
-                                 f" ({m['rendimiento_pct']} %)" if m.get("rendimiento_pct") else ""),
-                             "Técnica": m["tecnica_analitica"] or "—", "Equipo": m["equipo"] or "—",
-                             "Referencia": referencia_muestra(m)})
-    st.dataframe(pd.DataFrame(rows).sort_values("Contenido (%)", ascending=False), hide_index=True,
-                 alt=f"Muestras ordenadas por contenido de {elegido}")
-    with st.expander("Frases textuales de respaldo"):
+    with t_ins:
+        st.markdown("##### Instrumentación analítica")
+        tabla_comp(an["instrumentacion"], {"compuesto": "Compuesto mayoritario", "extraccion": "Técnica de extracción",
+                                           "tipo_muestra": "Tipo de muestra",
+                                           "identificacion": "Técnica de identificación",
+                                           "cuantificacion": "Técnica de cuantificación", "instrumento": "Instrumento",
+                                           "marca_modelo": "Marca / modelo", "resultado": "Resultado",
+                                           "origen_dato": "Origen del dato"},
+                   "Técnicas de identificación y cuantificación por muestra")
+
+    with st.expander("Calidad según principios activos: frases textuales de respaldo y referencias"):
         for m in muestras:
-            st.markdown(f"**{ui.md(composicion.origen_texto(m))}** — {ui.md(referencia_muestra(m))}")
+            r = an["referencias"].get(m.get("pmid") or m.get("doi"), {})
+            st.markdown(f"**[{r.get('n', '')}] {ui.md(composicion.origen_texto(m))}** — {ui.md(referencia_muestra(m))}")
             for c in m["compuestos"]:
-                st.caption(f"«{ui.md(c['frase'])}»")
-            for campo in ("frase_lugar", "frase_metodo", "frase_equipo"):
+                st.caption(f"«{ui.md(c['frase'])}» ({c.get('origen_dato')})")
+            for campo in ("frase_lugar", "frase_muestra", "frase_metodo", "frase_rendimiento", "frase_equipo"):
                 if m.get(campo):
                     st.caption(f"«{ui.md(m[campo])}»")
+        st.markdown("**Referencias de la composición**")
+        for r in an["referencias"].values():
+            st.markdown(f"[{r['n']}] [{ui.md(r['texto'])}]({r['url']})")
 
 
 def seccion_composicion(f: dict) -> None:
@@ -825,10 +969,9 @@ def seccion_propiedades(f: dict) -> None:
         with st.container(border=True):
             st.caption(config.ETIQUETA_IA)
             st.markdown(texto_ia(ia["evaluacion_evidencia"]))
-    ui.criterios_busqueda(f.get("criterios"))
+    ui.criterios_busqueda(f.get("criterios_propiedades") or f.get("criterios"))
     if f.get("sin_evidencia"):
-        st.info("No se encontró evidencia en los papers que cumplen los criterios que respalde propiedades "
-                "curativas de esta planta.", icon=":material/search_off:")
+        st.info(composicion.SIN_EVIDENCIA + ".", icon=":material/search_off:")
 
     descartadas = f.get("ia_descartadas") or []
     if descartadas:
@@ -838,36 +981,38 @@ def seccion_propiedades(f: dict) -> None:
             for d in descartadas:
                 st.markdown(f"- **{ui.md(d.get('texto'))}** ({ui.md(d.get('seccion'))}): {ui.md(d.get('motivo'))}")
 
-    propiedades = ia.get("propiedades") or []
+    propiedades = propiedades_ficha(f)
     if propiedades:
         st.markdown("#### Propiedades respaldadas por papers")
+        st.caption("Solo papers de revistas Q1-Q2; cada referencia estudia la actividad en esta especie y trae "
+                   "una cita textual verificada en su abstract.")
         columnas = st.columns(2)
         for i, pr in enumerate(propiedades):
             with columnas[i % 2].container(border=True):
                 st.markdown(f"**{ui.md(pr.get('propiedad'))}**")
-                niveles = [por_pmid[p]["nivel_evidencia"] for p in pr.get("pmids", []) if p in por_pmid]
                 with st.container(horizontal=True, gap="small"):
-                    if pr.get("tipo_estudio"):
-                        tipo = str(pr["tipo_estudio"])
-                        st.badge(tipo[:1].upper() + tipo[1:], color="blue", icon=":material/science:")
-                    if niveles:
-                        mejor = sorted(niveles, key=lambda n: ["Alta", "Media", "Baja"].index(n))[0]
-                        ui.etiqueta_nivel(mejor)
-                    st.badge(f"Respaldado por {ui.plural(len(pr.get('pmids', [])), 'paper')}", color="primary",
+                    st.badge(pr["nivel"], color="blue", icon=":material/science:")
+                    st.badge(pr["evidencia"], color="green" if pr["evidencia"] == evidencia.CLINICA else "orange",
+                             icon=":material/verified:")
+                    st.badge(f"Respaldado por {ui.plural(len(pr['referencias']), 'paper')}", color="primary",
                              icon=":material/description:")
-                st.markdown(texto_ia(pr.get("descripcion")))
-                if pr.get("fragmento"):
-                    st.markdown(f"> «{ui.md(pr['fragmento'])}»")
-                    if pr.get("fragmento_es"):
-                        st.caption(f"Traducción: {texto_ia(pr['fragmento_es'])}")
-                for pm in pr.get("pmids", []):
-                    ref = por_pmid.get(pm)
+                if pr["aviso"]:
+                    st.caption(f":orange[:material/warning: **{pr['aviso']}**]")
+                for etiqueta, campo in ETIQUETAS_PROPIEDAD:
+                    st.markdown(f"**{etiqueta}:** {texto_ia(pr[campo])}")
+                st.markdown("**Referencias**")
+                for n, r in enumerate(pr["referencias"], 1):
+                    if r.get("fragmento"):
+                        st.markdown(f"> «{ui.md(r['fragmento'])}»")
+                        if r.get("fragmento_es"):
+                            st.caption(f"Traducción: {texto_ia(r['fragmento_es'])}")
+                    ref = por_pmid.get(r["pmid"])
                     if ref:
-                        st.caption(f"{ui.md(pubmed.cita_vancouver(ref))} "
+                        st.caption(f"[{n}] {ui.md(pubmed.cita_vancouver(ref))} "
                                    f"**{ref.get('cuartil') or 'Sin cuartil'}** · {', '.join(ref.get('bases') or [])} · "
-                                   f"[PMID {pm}]({ref.get('url_pubmed')})")
+                                   f"[PMID {r['pmid']}]({ref.get('url_pubmed')}) · {r.get('nivel')}")
                     else:
-                        st.caption(f"Respaldo: {ui.enlaces_pmids([pm])}")
+                        st.caption(f"[{n}] Respaldo: {ui.enlaces_pmids([r['pmid']])} · {r.get('nivel')}")
 
     st.markdown("#### Uso tradicional")
     if cat.get("uso_tradicional"):

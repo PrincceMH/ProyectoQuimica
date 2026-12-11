@@ -8,7 +8,9 @@
    "consulta_pubmed": "(asthma[tiab] OR bronchodilator[tiab] OR antiasthmatic[tiab])",
    "senales_alarma": [],
    "sistema": "Respiratorio",
-   "terminos_libres": "asthma OR bronchodilator OR antiasthmatic"
+   "terminos_libres": "asthma OR bronchodilator OR antiasthmatic",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Asthma"
   },
   {
    "codigo": "13.11",
@@ -17,7 +19,9 @@
    "consulta_pubmed": "(bronchitis[tiab] OR cough[tiab] OR antitussive[tiab] OR expectorant[tiab])",
    "senales_alarma": [],
    "sistema": "Respiratorio",
-   "terminos_libres": "bronchitis OR cough OR antitussive OR expectorant"
+   "terminos_libres": "bronchitis OR cough OR antitussive OR expectorant",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Bronchitis"
   },
   {
    "codigo": "",
@@ -31,7 +35,9 @@
     "Confusión o labios azulados"
    ],
    "sistema": "Respiratorio",
-   "terminos_libres": "COVID-19 OR SARS-CoV-2 OR coronavirus"
+   "terminos_libres": "COVID-19 OR SARS-CoV-2 OR coronavirus",
+   "categoria": "Respiratorias",
+   "nombre_medico": "COVID-19"
   },
   {
    "codigo": "",
@@ -44,7 +50,9 @@
     "Dolor que dura más de una semana"
    ],
    "sistema": "Respiratorio",
-   "terminos_libres": "pharyngitis OR tonsillitis OR Pharyngitis OR Tonsillitis OR sore throat"
+   "terminos_libres": "pharyngitis OR tonsillitis OR Pharyngitis OR Tonsillitis OR sore throat",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Pharyngitis and tonsillitis"
   },
   {
    "codigo": "",
@@ -58,7 +66,9 @@
     "Embarazo, niños pequeños, adultos mayores o enfermedades crónicas"
    ],
    "sistema": "Respiratorio",
-   "terminos_libres": "influenza OR Influenza, Human OR influenza virus OR antiviral"
+   "terminos_libres": "influenza OR Influenza, Human OR influenza virus OR antiviral",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Influenza"
   },
   {
    "codigo": "",
@@ -72,7 +82,9 @@
     "Descender de altura y acudir a un servicio de salud"
    ],
    "sistema": "Respiratorio",
-   "terminos_libres": "altitude sickness OR Altitude Sickness OR mountain sickness OR hypoxia OR high altitude"
+   "terminos_libres": "altitude sickness OR Altitude Sickness OR mountain sickness OR hypoxia OR high altitude",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Acute mountain sickness"
   },
   {
    "codigo": "13.42",
@@ -81,7 +93,9 @@
    "consulta_pubmed": "(pneumonia[tiab] OR \"lung injury\"[tiab] OR \"respiratory infection\"[tiab])",
    "senales_alarma": [],
    "sistema": "Respiratorio",
-   "terminos_libres": "pneumonia OR lung injury OR respiratory infection"
+   "terminos_libres": "pneumonia OR lung injury OR respiratory infection",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Pneumonia"
   },
   {
    "codigo": "13.53",
@@ -94,7 +108,9 @@
     "Niños pequeños, adultos mayores, gestantes o personas con enfermedades crónicas"
    ],
    "sistema": "Respiratorio",
-   "terminos_libres": "common cold OR Common Cold OR upper respiratory OR Respiratory Tract Infections OR influenza OR antiviral OR rhinitis"
+   "terminos_libres": "common cold OR Common Cold OR upper respiratory OR Respiratory Tract Infections OR influenza OR antiviral OR rhinitis",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Common cold"
   },
   {
    "codigo": "13.55",
@@ -103,7 +119,9 @@
    "consulta_pubmed": "(sinusitis[tiab] OR rhinosinusitis[tiab] OR rhinitis[tiab])",
    "senales_alarma": [],
    "sistema": "Respiratorio",
-   "terminos_libres": "sinusitis OR rhinosinusitis OR rhinitis"
+   "terminos_libres": "sinusitis OR rhinosinusitis OR rhinitis",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Sinusitis"
   },
   {
    "codigo": "",
@@ -117,7 +135,9 @@
     "Fiebre alta persistente"
    ],
    "sistema": "Respiratorio",
-   "terminos_libres": "cough OR Cough OR antitussive OR expectorant"
+   "terminos_libres": "cough OR Cough OR antitussive OR expectorant",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Cough"
   },
   {
    "codigo": "13.20",
@@ -126,7 +146,13 @@
    "consulta_pubmed": "(\"irritable bowel\"[tiab] OR antispasmodic[tiab] OR spasmolytic[tiab])",
    "senales_alarma": [],
    "sistema": "Digestivo",
-   "terminos_libres": "irritable bowel OR antispasmodic OR spasmolytic"
+   "terminos_libres": "irritable bowel OR antispasmodic OR spasmolytic",
+   "categoria": "Digestivas",
+   "nombre_medico": "Irritable bowel syndrome",
+   "sinonimos": [
+    "síndrome del intestino irritable",
+    "SII"
+   ]
   },
   {
    "codigo": "",
@@ -140,7 +166,9 @@
     "Vómitos persistentes"
    ],
    "sistema": "Digestivo",
-   "terminos_libres": "cholelithiasis OR gallstone* OR Gallstones OR choleretic OR cholagogue"
+   "terminos_libres": "cholelithiasis OR gallstone* OR Gallstones OR choleretic OR cholagogue",
+   "categoria": "Hepáticas y renales",
+   "nombre_medico": "Cholelithiasis (gallstones)"
   },
   {
    "codigo": "13.24",
@@ -149,7 +177,9 @@
    "consulta_pubmed": "(diarrhea[tiab] OR diarrhoea[tiab] OR antidiarrheal[tiab])",
    "senales_alarma": [],
    "sistema": "Digestivo",
-   "terminos_libres": "diarrhea OR diarrhoea OR antidiarrheal"
+   "terminos_libres": "diarrhea OR diarrhoea OR antidiarrheal",
+   "categoria": "Digestivas",
+   "nombre_medico": "Diarrhea"
   },
   {
    "codigo": "13.28",
@@ -158,7 +188,9 @@
    "consulta_pubmed": "(constipation[tiab] OR laxative[tiab])",
    "senales_alarma": [],
    "sistema": "Digestivo",
-   "terminos_libres": "constipation OR laxative"
+   "terminos_libres": "constipation OR laxative",
+   "categoria": "Digestivas",
+   "nombre_medico": "Constipation"
   },
   {
    "codigo": "13.29",
@@ -171,7 +203,9 @@
     "Uso frecuente de antiinflamatorios (ibuprofeno, aspirina)"
    ],
    "sistema": "Digestivo",
-   "terminos_libres": "gastritis OR Gastritis OR gastroprotective OR gastric mucosa OR Helicobacter pylori OR gastric ulcer OR antiulcer"
+   "terminos_libres": "gastritis OR Gastritis OR gastroprotective OR gastric mucosa OR Helicobacter pylori OR gastric ulcer OR antiulcer",
+   "categoria": "Digestivas",
+   "nombre_medico": "Gastritis"
   },
   {
    "codigo": "13.32",
@@ -184,7 +218,14 @@
     "Algunas plantas pueden dañar el hígado en dosis altas; consultar antes de usarlas"
    ],
    "sistema": "Digestivo",
-   "terminos_libres": "fatty liver OR NAFLD OR MASLD OR Non-alcoholic Fatty Liver Disease OR hepatoprotective OR liver injury"
+   "terminos_libres": "fatty liver OR NAFLD OR MASLD OR Non-alcoholic Fatty Liver Disease OR hepatoprotective OR liver injury",
+   "categoria": "Hepáticas y renales",
+   "nombre_medico": "Liver disease (fatty liver disease)",
+   "sinonimos": [
+    "enfermedad hepática",
+    "hígado graso",
+    "esteatosis hepática"
+   ]
   },
   {
    "codigo": "13.35",
@@ -193,7 +234,12 @@
    "consulta_pubmed": "(dyspepsia[tiab] OR indigestion[tiab] OR carminative[tiab] OR digestive[tiab])",
    "senales_alarma": [],
    "sistema": "Digestivo",
-   "terminos_libres": "dyspepsia OR indigestion OR carminative OR digestive"
+   "terminos_libres": "dyspepsia OR indigestion OR carminative OR digestive",
+   "categoria": "Digestivas",
+   "nombre_medico": "Dyspepsia",
+   "sinonimos": [
+    "dispepsia"
+   ]
   },
   {
    "codigo": "",
@@ -207,7 +253,13 @@
     "Deshidratación o desnutrición en niños"
    ],
    "sistema": "Digestivo",
-   "terminos_libres": "anthelmintic OR antiparasitic OR intestinal parasites OR helminth* OR giardia OR Intestinal Diseases, Parasitic"
+   "terminos_libres": "anthelmintic OR antiparasitic OR intestinal parasites OR helminth* OR giardia OR Intestinal Diseases, Parasitic",
+   "categoria": "Infecciosas",
+   "nombre_medico": "Parasitic infections",
+   "sinonimos": [
+    "infecciones parasitarias",
+    "parasitosis"
+   ]
   },
   {
    "codigo": "",
@@ -221,7 +273,12 @@
     "Dolor en el pecho"
    ],
    "sistema": "Digestivo",
-   "terminos_libres": "gastroesophageal reflux OR Gastroesophageal Reflux OR GERD OR heartburn OR dyspepsia"
+   "terminos_libres": "gastroesophageal reflux OR Gastroesophageal Reflux OR GERD OR heartburn OR dyspepsia",
+   "categoria": "Digestivas",
+   "nombre_medico": "Gastroesophageal reflux disease",
+   "sinonimos": [
+    "ERGE"
+   ]
   },
   {
    "codigo": "13.58",
@@ -233,7 +290,9 @@
     "Dolor abdominal súbito e intenso"
    ],
    "sistema": "Digestivo",
-   "terminos_libres": "peptic ulcer OR gastric ulcer OR duodenal ulcer OR antiulcer OR anti-ulcer"
+   "terminos_libres": "peptic ulcer OR gastric ulcer OR duodenal ulcer OR antiulcer OR anti-ulcer",
+   "categoria": "Digestivas",
+   "nombre_medico": "Peptic ulcer"
   },
   {
    "codigo": "13.18",
@@ -242,7 +301,12 @@
    "consulta_pubmed": "(hypercholesterolemia[tiab] OR cholesterol[tiab] OR hypolipidemic[tiab] OR dyslipidemia[tiab])",
    "senales_alarma": [],
    "sistema": "Metabólico",
-   "terminos_libres": "hypercholesterolemia OR cholesterol OR hypolipidemic OR dyslipidemia"
+   "terminos_libres": "hypercholesterolemia OR cholesterol OR hypolipidemic OR dyslipidemia",
+   "categoria": "Metabólicas",
+   "nombre_medico": "Hypercholesterolemia",
+   "sinonimos": [
+    "hipercolesterolemia"
+   ]
   },
   {
    "codigo": "13.23",
@@ -255,7 +319,9 @@
     "Glucosa muy alta, mucha sed, orina frecuente o pérdida de peso sin causa"
    ],
    "sistema": "Metabólico",
-   "terminos_libres": "type 2 diabetes OR diabetes OR Diabetes Mellitus, Type 2 OR Diabetes Mellitus OR hypoglycemic OR antidiabetic OR blood glucose"
+   "terminos_libres": "type 2 diabetes OR diabetes OR Diabetes Mellitus, Type 2 OR Diabetes Mellitus OR hypoglycemic OR antidiabetic OR blood glucose",
+   "categoria": "Metabólicas",
+   "nombre_medico": "Type 2 diabetes mellitus"
   },
   {
    "codigo": "13.43",
@@ -264,7 +330,9 @@
    "consulta_pubmed": "(obesity[tiab] OR \"anti-obesity\"[tiab] OR \"weight loss\"[tiab] OR adipogenesis[tiab])",
    "senales_alarma": [],
    "sistema": "Metabólico",
-   "terminos_libres": "obesity OR anti-obesity OR weight loss OR adipogenesis"
+   "terminos_libres": "obesity OR anti-obesity OR weight loss OR adipogenesis",
+   "categoria": "Metabólicas",
+   "nombre_medico": "Obesity"
   },
   {
    "codigo": "",
@@ -277,7 +345,9 @@
     "Valores muy elevados en el laboratorio"
    ],
    "sistema": "Metabólico",
-   "terminos_libres": "hypertriglyceridemia OR triglyceride* OR Hypertriglyceridemia OR dyslipidemia"
+   "terminos_libres": "hypertriglyceridemia OR triglyceride* OR Hypertriglyceridemia OR dyslipidemia",
+   "categoria": "Metabólicas",
+   "nombre_medico": "Hypertriglyceridemia"
   },
   {
    "codigo": "13.2",
@@ -286,7 +356,13 @@
    "consulta_pubmed": "(hyperuricemia[tiab] OR gout[tiab] OR \"uric acid\"[tiab] OR \"xanthine oxidase\"[tiab])",
    "senales_alarma": [],
    "sistema": "Metabólico",
-   "terminos_libres": "hyperuricemia OR gout OR uric acid OR xanthine oxidase"
+   "terminos_libres": "hyperuricemia OR gout OR uric acid OR xanthine oxidase",
+   "categoria": "Metabólicas",
+   "nombre_medico": "Hyperuricemia and gout",
+   "sinonimos": [
+    "gota",
+    "hiperuricemia"
+   ]
   },
   {
    "codigo": "13.31",
@@ -295,7 +371,9 @@
    "consulta_pubmed": "(hemorrhoids[tiab] OR haemorrhoids[tiab] OR venotonic[tiab])",
    "senales_alarma": [],
    "sistema": "Cardiovascular",
-   "terminos_libres": "hemorrhoids OR haemorrhoids OR venotonic"
+   "terminos_libres": "hemorrhoids OR haemorrhoids OR venotonic",
+   "categoria": "Cardiovasculares",
+   "nombre_medico": "Hemorrhoids"
   },
   {
    "codigo": "13.33",
@@ -304,7 +382,13 @@
    "consulta_pubmed": "(hypertension[tiab] OR antihypertensive[tiab] OR \"blood pressure\"[tiab])",
    "senales_alarma": [],
    "sistema": "Cardiovascular",
-   "terminos_libres": "hypertension OR antihypertensive OR blood pressure"
+   "terminos_libres": "hypertension OR antihypertensive OR blood pressure",
+   "categoria": "Cardiovasculares",
+   "nombre_medico": "Arterial hypertension",
+   "sinonimos": [
+    "presión alta",
+    "hipertensión"
+   ]
   },
   {
    "codigo": "13.59",
@@ -313,7 +397,9 @@
    "consulta_pubmed": "(\"varicose veins\"[tiab] OR \"venous insufficiency\"[tiab])",
    "senales_alarma": [],
    "sistema": "Cardiovascular",
-   "terminos_libres": "varicose veins OR venous insufficiency"
+   "terminos_libres": "varicose veins OR venous insufficiency",
+   "categoria": "Cardiovasculares",
+   "nombre_medico": "Varicose veins"
   },
   {
    "codigo": "13.12",
@@ -322,7 +408,13 @@
    "consulta_pubmed": "(urolithiasis[tiab] OR \"kidney stones\"[tiab] OR nephrolithiasis[tiab] OR gallstones[tiab] OR cholelithiasis[tiab])",
    "senales_alarma": [],
    "sistema": "Renal y urinario",
-   "terminos_libres": "urolithiasis OR kidney stones OR nephrolithiasis OR gallstones OR cholelithiasis"
+   "terminos_libres": "urolithiasis OR kidney stones OR nephrolithiasis OR gallstones OR cholelithiasis",
+   "categoria": "Hepáticas y renales",
+   "nombre_medico": "Urolithiasis (kidney stones)",
+   "sinonimos": [
+    "cálculos renales",
+    "litiasis renal"
+   ]
   },
   {
    "codigo": "",
@@ -336,7 +428,9 @@
     "Embarazo o síntomas que no mejoran en 48 horas"
    ],
    "sistema": "Renal y urinario",
-   "terminos_libres": "urinary tract infection OR Urinary Tract Infections OR cystitis OR Cystitis OR diuretic"
+   "terminos_libres": "urinary tract infection OR Urinary Tract Infections OR cystitis OR Cystitis OR diuretic",
+   "categoria": "Infecciosas",
+   "nombre_medico": "Urinary tract infection"
   },
   {
    "codigo": "13.50",
@@ -345,7 +439,9 @@
    "consulta_pubmed": "(prostate[tiab] OR \"benign prostatic hyperplasia\"[tiab] OR prostatic[tiab])",
    "senales_alarma": [],
    "sistema": "Renal y urinario",
-   "terminos_libres": "prostate OR benign prostatic hyperplasia OR prostatic"
+   "terminos_libres": "prostate OR benign prostatic hyperplasia OR prostatic",
+   "categoria": "Otras",
+   "nombre_medico": "Benign prostatic hyperplasia"
   },
   {
    "codigo": "13.8",
@@ -354,7 +450,9 @@
    "consulta_pubmed": "(arthritis[tiab] OR rheumatoid[tiab] OR antiarthritic[tiab])",
    "senales_alarma": [],
    "sistema": "Dolor e inflamación",
-   "terminos_libres": "arthritis OR rheumatoid OR antiarthritic"
+   "terminos_libres": "arthritis OR rheumatoid OR antiarthritic",
+   "categoria": "Inflamatorias y dolor",
+   "nombre_medico": "Arthritis"
   },
   {
    "codigo": "13.9",
@@ -363,7 +461,13 @@
    "consulta_pubmed": "(osteoarthritis[tiab] OR chondroprotective[tiab])",
    "senales_alarma": [],
    "sistema": "Dolor e inflamación",
-   "terminos_libres": "osteoarthritis OR chondroprotective"
+   "terminos_libres": "osteoarthritis OR chondroprotective",
+   "categoria": "Inflamatorias y dolor",
+   "nombre_medico": "Osteoarthritis",
+   "sinonimos": [
+    "osteoartritis",
+    "osteoartrosis"
+   ]
   },
   {
    "codigo": "",
@@ -377,7 +481,9 @@
     "Fiebre o flujo anormal"
    ],
    "sistema": "Dolor e inflamación",
-   "terminos_libres": "dysmenorrhea OR Dysmenorrhea OR menstrual pain OR menstrual cramps"
+   "terminos_libres": "dysmenorrhea OR Dysmenorrhea OR menstrual pain OR menstrual cramps",
+   "categoria": "Inflamatorias y dolor",
+   "nombre_medico": "Dysmenorrhea"
   },
   {
    "codigo": "",
@@ -391,7 +497,9 @@
     "Dolor que no cede en una semana"
    ],
    "sistema": "Dolor e inflamación",
-   "terminos_libres": "muscle pain OR myalgia OR Myalgia OR muscle soreness OR analgesic"
+   "terminos_libres": "muscle pain OR myalgia OR Myalgia OR muscle soreness OR analgesic",
+   "categoria": "Inflamatorias y dolor",
+   "nombre_medico": "Myalgia"
   },
   {
    "codigo": "",
@@ -405,7 +513,12 @@
     "Dolor tras un golpe en la cabeza"
    ],
    "sistema": "Dolor e inflamación",
-   "terminos_libres": "migraine OR Migraine Disorders OR headache OR Headache"
+   "terminos_libres": "migraine OR Migraine Disorders OR headache OR Headache",
+   "categoria": "Neurológicas",
+   "nombre_medico": "Migraine",
+   "sinonimos": [
+    "jaqueca"
+   ]
   },
   {
    "codigo": "",
@@ -418,7 +531,9 @@
     "Aparición súbita tras iniciar un medicamento"
    ],
    "sistema": "Piel",
-   "terminos_libres": "acne OR Acne Vulgaris OR Propionibacterium acnes OR Cutibacterium acnes"
+   "terminos_libres": "acne OR Acne Vulgaris OR Propionibacterium acnes OR Cutibacterium acnes",
+   "categoria": "Dermatológicas",
+   "nombre_medico": "Acne vulgaris"
   },
   {
    "codigo": "",
@@ -432,7 +547,12 @@
     "Picazón que impide dormir"
    ],
    "sistema": "Piel",
-   "terminos_libres": "dermatitis OR Dermatitis OR eczema OR Eczema"
+   "terminos_libres": "dermatitis OR Dermatitis OR eczema OR Eczema",
+   "categoria": "Dermatológicas",
+   "nombre_medico": "Dermatitis",
+   "sinonimos": [
+    "eccema"
+   ]
   },
   {
    "codigo": "",
@@ -446,7 +566,9 @@
     "Herida por mordedura o con suciedad (tétanos)"
    ],
    "sistema": "Piel",
-   "terminos_libres": "wound healing OR Wound Healing OR burn* OR Burns OR wound*"
+   "terminos_libres": "wound healing OR Wound Healing OR burn* OR Burns OR wound*",
+   "categoria": "Dermatológicas",
+   "nombre_medico": "Wounds and burns"
   },
   {
    "codigo": "",
@@ -460,7 +582,9 @@
     "Dolor, pus o fiebre"
    ],
    "sistema": "Piel",
-   "terminos_libres": "dermatophyt* OR tinea OR Tinea OR antifungal OR skin fungal infection OR Dermatomycoses"
+   "terminos_libres": "dermatophyt* OR tinea OR Tinea OR antifungal OR skin fungal infection OR Dermatomycoses",
+   "categoria": "Dermatológicas",
+   "nombre_medico": "Dermatophytosis (skin fungal infection)"
   },
   {
    "codigo": "13.48",
@@ -469,7 +593,9 @@
    "consulta_pubmed": "(dermatitis[tiab] OR \"wound healing\"[tiab] OR acne[tiab] OR skin[tiab])",
    "senales_alarma": [],
    "sistema": "Piel",
-   "terminos_libres": "dermatitis OR wound healing OR acne OR skin"
+   "terminos_libres": "dermatitis OR wound healing OR acne OR skin",
+   "categoria": "Dermatológicas",
+   "nombre_medico": "Skin disorders"
   },
   {
    "codigo": "",
@@ -483,7 +609,9 @@
     "Uso de alcohol o sedantes para calmarse"
    ],
    "sistema": "Mental y sueño",
-   "terminos_libres": "anxiety OR Anxiety OR anxiolytic OR Anxiety Disorders"
+   "terminos_libres": "anxiety OR Anxiety OR anxiolytic OR Anxiety Disorders",
+   "categoria": "Sueño y salud mental",
+   "nombre_medico": "Anxiety"
   },
   {
    "codigo": "13.22",
@@ -492,7 +620,9 @@
    "consulta_pubmed": "(depression[tiab] OR antidepressant[tiab] OR \"antidepressant-like\"[tiab])",
    "senales_alarma": [],
    "sistema": "Mental y sueño",
-   "terminos_libres": "depression OR antidepressant OR antidepressant-like"
+   "terminos_libres": "depression OR antidepressant OR antidepressant-like",
+   "categoria": "Sueño y salud mental",
+   "nombre_medico": "Depression"
   },
   {
    "codigo": "13.56",
@@ -501,7 +631,9 @@
    "consulta_pubmed": "(stress[tiab] OR adaptogen*[tiab] OR cortisol[tiab])",
    "senales_alarma": [],
    "sistema": "Mental y sueño",
-   "terminos_libres": "stress OR adaptogen* OR cortisol"
+   "terminos_libres": "stress OR adaptogen* OR cortisol",
+   "categoria": "Sueño y salud mental",
+   "nombre_medico": "Stress"
   },
   {
    "codigo": "13.38",
@@ -510,7 +642,9 @@
    "consulta_pubmed": "(insomnia[tiab] OR sedative[tiab] OR \"sleep quality\"[tiab] OR hypnotic[tiab])",
    "senales_alarma": [],
    "sistema": "Mental y sueño",
-   "terminos_libres": "insomnia OR sedative OR sleep quality OR hypnotic"
+   "terminos_libres": "insomnia OR sedative OR sleep quality OR hypnotic",
+   "categoria": "Sueño y salud mental",
+   "nombre_medico": "Insomnia"
   },
   {
    "codigo": "13.6",
@@ -519,7 +653,9 @@
    "consulta_pubmed": "(anemia[tiab] OR anaemia[tiab] OR \"iron deficiency\"[tiab] OR hemoglobin[tiab])",
    "senales_alarma": [],
    "sistema": "Otros",
-   "terminos_libres": "anemia OR anaemia OR iron deficiency OR hemoglobin"
+   "terminos_libres": "anemia OR anaemia OR iron deficiency OR hemoglobin",
+   "categoria": "Otras",
+   "nombre_medico": "Anemia"
   },
   {
    "codigo": "13.40",
@@ -528,7 +664,9 @@
    "consulta_pubmed": "(menopause[tiab] OR menopausal[tiab] OR \"hot flashes\"[tiab] OR phytoestrogen*[tiab])",
    "senales_alarma": [],
    "sistema": "Otros",
-   "terminos_libres": "menopause OR menopausal OR hot flashes OR phytoestrogen*"
+   "terminos_libres": "menopause OR menopausal OR hot flashes OR phytoestrogen*",
+   "categoria": "Otras",
+   "nombre_medico": "Menopause"
   },
   {
    "codigo": "13.5",
@@ -537,7 +675,9 @@
    "consulta_pubmed": "(alzheimer*[tiab] OR acetylcholinesterase[tiab] OR \"Alzheimer Disease\"[mh])",
    "senales_alarma": [],
    "sistema": "Neurológico",
-   "terminos_libres": "alzheimer* OR acetylcholinesterase OR Alzheimer Disease"
+   "terminos_libres": "alzheimer* OR acetylcholinesterase OR Alzheimer Disease",
+   "categoria": "Neurológicas",
+   "nombre_medico": "Alzheimer's disease"
   },
   {
    "codigo": "13.16",
@@ -546,7 +686,9 @@
    "consulta_pubmed": "(neuroprotective[tiab] OR neurodegenerat*[tiab] OR \"brain\"[tiab])",
    "senales_alarma": [],
    "sistema": "Neurológico",
-   "terminos_libres": "neuroprotective OR neurodegenerat* OR brain"
+   "terminos_libres": "neuroprotective OR neurodegenerat* OR brain",
+   "categoria": "Neurológicas",
+   "nombre_medico": "Brain disorders"
   },
   {
    "codigo": "13.27",
@@ -555,7 +697,9 @@
    "consulta_pubmed": "(\"multiple sclerosis\"[tiab] OR demyelinat*[tiab])",
    "senales_alarma": [],
    "sistema": "Neurológico",
-   "terminos_libres": "multiple sclerosis OR demyelinat*"
+   "terminos_libres": "multiple sclerosis OR demyelinat*",
+   "categoria": "Neurológicas",
+   "nombre_medico": "Multiple sclerosis"
   },
   {
    "codigo": "13.39",
@@ -564,7 +708,9 @@
    "consulta_pubmed": "(memory[tiab] OR cognitive[tiab] OR nootropic[tiab])",
    "senales_alarma": [],
    "sistema": "Neurológico",
-   "terminos_libres": "memory OR cognitive OR nootropic"
+   "terminos_libres": "memory OR cognitive OR nootropic",
+   "categoria": "Neurológicas",
+   "nombre_medico": "Memory impairment"
   },
   {
    "codigo": "13.47",
@@ -573,7 +719,9 @@
    "consulta_pubmed": "(parkinson*[tiab] OR dopaminergic[tiab])",
    "senales_alarma": [],
    "sistema": "Neurológico",
-   "terminos_libres": "parkinson* OR dopaminergic"
+   "terminos_libres": "parkinson* OR dopaminergic",
+   "categoria": "Neurológicas",
+   "nombre_medico": "Parkinson's disease"
   },
   {
    "codigo": "13.13",
@@ -582,7 +730,14 @@
    "consulta_pubmed": "(cancer[tiab] OR antitumor[tiab] OR antiproliferative[tiab] OR cytotoxic[tiab])",
    "senales_alarma": [],
    "sistema": "Infecciones y enfermedades graves",
-   "terminos_libres": "cancer OR antitumor OR antiproliferative OR cytotoxic"
+   "terminos_libres": "cancer OR antitumor OR antiproliferative OR cytotoxic",
+   "categoria": "Oncológicas",
+   "nombre_medico": "Cancer",
+   "sinonimos": [
+    "oncología",
+    "tumores",
+    "neoplasias"
+   ]
   },
   {
    "codigo": "13.36",
@@ -591,7 +746,9 @@
    "consulta_pubmed": "(antibacterial[tiab] OR antimicrobial[tiab] OR antifungal[tiab] OR antiviral[tiab])",
    "senales_alarma": [],
    "sistema": "Infecciones y enfermedades graves",
-   "terminos_libres": "antibacterial OR antimicrobial OR antifungal OR antiviral"
+   "terminos_libres": "antibacterial OR antimicrobial OR antifungal OR antiviral",
+   "categoria": "Infecciosas",
+   "nombre_medico": "Infection"
   },
   {
    "codigo": "13.54",
@@ -600,7 +757,12 @@
    "consulta_pubmed": "(HIV[tiab] OR AIDS[tiab] OR \"anti-HIV\"[tiab])",
    "senales_alarma": [],
    "sistema": "Infecciones y enfermedades graves",
-   "terminos_libres": "HIV OR AIDS OR anti-HIV"
+   "terminos_libres": "HIV OR AIDS OR anti-HIV",
+   "categoria": "Infecciosas",
+   "nombre_medico": "HIV/AIDS",
+   "sinonimos": [
+    "VIH"
+   ]
   },
   {
    "codigo": "13.57",
@@ -609,7 +771,9 @@
    "consulta_pubmed": "(tuberculosis[tiab] OR \"Mycobacterium tuberculosis\"[tiab] OR antimycobacterial[tiab])",
    "senales_alarma": [],
    "sistema": "Infecciones y enfermedades graves",
-   "terminos_libres": "tuberculosis OR Mycobacterium tuberculosis OR antimycobacterial"
+   "terminos_libres": "tuberculosis OR Mycobacterium tuberculosis OR antimycobacterial",
+   "categoria": "Infecciosas",
+   "nombre_medico": "Tuberculosis"
   },
   {
    "codigo": "13.1",
@@ -618,7 +782,9 @@
    "consulta_pubmed": "(acidosis[tiab] OR \"Acidosis\"[mh])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "acidosis OR Acidosis"
+   "terminos_libres": "acidosis OR Acidosis",
+   "categoria": "Metabólicas",
+   "nombre_medico": "Acidosis"
   },
   {
    "codigo": "13.3",
@@ -627,7 +793,9 @@
    "consulta_pubmed": "(alcoholism[tiab] OR \"alcohol use disorder\"[tiab] OR \"alcohol-induced\"[tiab] OR hangover[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "alcoholism OR alcohol use disorder OR alcohol-induced OR hangover"
+   "terminos_libres": "alcoholism OR alcohol use disorder OR alcohol-induced OR hangover",
+   "categoria": "Sueño y salud mental",
+   "nombre_medico": "Alcohol use disorder"
   },
   {
    "codigo": "13.4",
@@ -636,7 +804,9 @@
    "consulta_pubmed": "(allergy[tiab] OR allergic[tiab] OR antiallergic[tiab] OR \"anti-allergic\"[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "allergy OR allergic OR antiallergic OR anti-allergic"
+   "terminos_libres": "allergy OR allergic OR antiallergic OR anti-allergic",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Allergy"
   },
   {
    "codigo": "13.7",
@@ -645,7 +815,13 @@
    "consulta_pubmed": "(atherosclerosis[tiab] OR arteriosclerosis[tiab] OR antiatherogenic[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "atherosclerosis OR arteriosclerosis OR antiatherogenic"
+   "terminos_libres": "atherosclerosis OR arteriosclerosis OR antiatherogenic",
+   "categoria": "Cardiovasculares",
+   "nombre_medico": "Atherosclerosis",
+   "sinonimos": [
+    "aterosclerosis",
+    "arterioesclerosis"
+   ]
   },
   {
    "codigo": "13.63",
@@ -654,7 +830,9 @@
    "consulta_pubmed": "(fasting[tiab] OR \"caloric restriction\"[tiab] OR satiety[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "fasting OR caloric restriction OR satiety"
+   "terminos_libres": "fasting OR caloric restriction OR satiety",
+   "categoria": "Otras",
+   "nombre_medico": "Fasting"
   },
   {
    "codigo": "13.14",
@@ -663,7 +841,9 @@
    "consulta_pubmed": "(cataract[tiab] OR cataracts[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "cataract OR cataracts"
+   "terminos_libres": "cataract OR cataracts",
+   "categoria": "Otras",
+   "nombre_medico": "Cataract"
   },
   {
    "codigo": "13.15",
@@ -672,7 +852,9 @@
    "consulta_pubmed": "(cellulite[tiab] OR lipolysis[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "cellulite OR lipolysis"
+   "terminos_libres": "cellulite OR lipolysis",
+   "categoria": "Dermatológicas",
+   "nombre_medico": "Cellulite"
   },
   {
    "codigo": "13.17",
@@ -681,7 +863,9 @@
    "consulta_pubmed": "(sciatica[tiab] OR \"neuropathic pain\"[tiab] OR antinociceptive[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "sciatica OR neuropathic pain OR antinociceptive"
+   "terminos_libres": "sciatica OR neuropathic pain OR antinociceptive",
+   "categoria": "Inflamatorias y dolor",
+   "nombre_medico": "Sciatica"
   },
   {
    "codigo": "13.19",
@@ -690,7 +874,9 @@
    "consulta_pubmed": "(\"ulcerative colitis\"[tiab] OR colitis[tiab] OR \"inflammatory bowel\"[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "ulcerative colitis OR colitis OR inflammatory bowel"
+   "terminos_libres": "ulcerative colitis OR colitis OR inflammatory bowel",
+   "categoria": "Digestivas",
+   "nombre_medico": "Ulcerative colitis"
   },
   {
    "codigo": "13.21",
@@ -699,7 +885,9 @@
    "consulta_pubmed": "(cardioprotective[tiab] OR cardiovascular[tiab] OR \"heart disease\"[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "cardioprotective OR cardiovascular OR heart disease"
+   "terminos_libres": "cardioprotective OR cardiovascular OR heart disease",
+   "categoria": "Cardiovasculares",
+   "nombre_medico": "Heart disease"
   },
   {
    "codigo": "13.25",
@@ -708,7 +896,9 @@
    "consulta_pubmed": "(dental[tiab] OR \"oral health\"[tiab] OR periodont*[tiab] OR caries[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "dental OR oral health OR periodont* OR caries"
+   "terminos_libres": "dental OR oral health OR periodont* OR caries",
+   "categoria": "Otras",
+   "nombre_medico": "Dental and oral diseases"
   },
   {
    "codigo": "13.26",
@@ -717,7 +907,9 @@
    "consulta_pubmed": "(aging[tiab] OR ageing[tiab] OR \"anti-aging\"[tiab] OR antioxidant[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "aging OR ageing OR anti-aging OR antioxidant"
+   "terminos_libres": "aging OR ageing OR anti-aging OR antioxidant",
+   "categoria": "Otras",
+   "nombre_medico": "Aging"
   },
   {
    "codigo": "13.30",
@@ -726,7 +918,9 @@
    "consulta_pubmed": "(glaucoma[tiab] OR \"intraocular pressure\"[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "glaucoma OR intraocular pressure"
+   "terminos_libres": "glaucoma OR intraocular pressure",
+   "categoria": "Otras",
+   "nombre_medico": "Glaucoma"
   },
   {
    "codigo": "13.34",
@@ -735,7 +929,9 @@
    "consulta_pubmed": "(\"erectile dysfunction\"[tiab] OR aphrodisiac[tiab] OR \"sexual function\"[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "erectile dysfunction OR aphrodisiac OR sexual function"
+   "terminos_libres": "erectile dysfunction OR aphrodisiac OR sexual function",
+   "categoria": "Otras",
+   "nombre_medico": "Erectile dysfunction"
   },
   {
    "codigo": "13.37",
@@ -744,7 +940,9 @@
    "consulta_pubmed": "(\"anti-inflammatory\"[tiab] OR antiinflammatory[tiab] OR inflammation[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "anti-inflammatory OR antiinflammatory OR inflammation"
+   "terminos_libres": "anti-inflammatory OR antiinflammatory OR inflammation",
+   "categoria": "Inflamatorias y dolor",
+   "nombre_medico": "Inflammation"
   },
   {
    "codigo": "13.41",
@@ -753,7 +951,9 @@
    "consulta_pubmed": "(anxiety[tiab] OR anxiolytic[tiab] OR nervousness[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "anxiety OR anxiolytic OR nervousness"
+   "terminos_libres": "anxiety OR anxiolytic OR nervousness",
+   "categoria": "Sueño y salud mental",
+   "nombre_medico": "Nervous tension"
   },
   {
    "codigo": "13.45",
@@ -762,7 +962,9 @@
    "consulta_pubmed": "(osteoporosis[tiab] OR \"bone loss\"[tiab] OR \"bone mineral density\"[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "osteoporosis OR bone loss OR bone mineral density"
+   "terminos_libres": "osteoporosis OR bone loss OR bone mineral density",
+   "categoria": "Otras",
+   "nombre_medico": "Osteoporosis"
   },
   {
    "codigo": "13.46",
@@ -771,7 +973,9 @@
    "consulta_pubmed": "(\"polycystic ovary\"[tiab] OR ovarian[tiab] OR fertility[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "polycystic ovary OR ovarian OR fertility"
+   "terminos_libres": "polycystic ovary OR ovarian OR fertility",
+   "categoria": "Otras",
+   "nombre_medico": "Ovarian disorders"
   },
   {
    "codigo": "13.44",
@@ -780,7 +984,9 @@
    "consulta_pubmed": "(otitis[tiab] OR \"ear pain\"[tiab] OR earache[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "otitis OR ear pain OR earache"
+   "terminos_libres": "otitis OR ear pain OR earache",
+   "categoria": "Otras",
+   "nombre_medico": "Otalgia (ear pain)"
   },
   {
    "codigo": "13.49",
@@ -789,7 +995,9 @@
    "consulta_pubmed": "(\"uterine prolapse\"[tiab] OR \"pelvic organ prolapse\"[tiab] OR uterine[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "uterine prolapse OR pelvic organ prolapse OR uterine"
+   "terminos_libres": "uterine prolapse OR pelvic organ prolapse OR uterine",
+   "categoria": "Otras",
+   "nombre_medico": "Uterine prolapse"
   },
   {
    "codigo": "13.62",
@@ -798,7 +1006,9 @@
    "consulta_pubmed": "(detoxification[tiab] OR depurative[tiab] OR antioxidant[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "detoxification OR depurative OR antioxidant"
+   "terminos_libres": "detoxification OR depurative OR antioxidant",
+   "categoria": "Otras",
+   "nombre_medico": "Depurative (blood purification)"
   },
   {
    "codigo": "13.51",
@@ -807,7 +1017,13 @@
    "consulta_pubmed": "(nephroprotective[tiab] OR \"kidney injury\"[tiab] OR renal[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "nephroprotective OR kidney injury OR renal"
+   "terminos_libres": "nephroprotective OR kidney injury OR renal",
+   "categoria": "Hepáticas y renales",
+   "nombre_medico": "Kidney disease",
+   "sinonimos": [
+    "enfermedad renal",
+    "insuficiencia renal"
+   ]
   },
   {
    "codigo": "13.52",
@@ -816,7 +1032,9 @@
    "consulta_pubmed": "(diuretic[tiab] OR edema[tiab] OR oedema[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "diuretic OR edema OR oedema"
+   "terminos_libres": "diuretic OR edema OR oedema",
+   "categoria": "Hepáticas y renales",
+   "nombre_medico": "Fluid retention (edema)"
   },
   {
    "codigo": "13.60",
@@ -825,7 +1043,9 @@
    "consulta_pubmed": "(gallbladder[tiab] OR choleretic[tiab] OR cholagogue[tiab] OR \"bile flow\"[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "gallbladder OR choleretic OR cholagogue OR bile flow"
+   "terminos_libres": "gallbladder OR choleretic OR cholagogue OR bile flow",
+   "categoria": "Hepáticas y renales",
+   "nombre_medico": "Gallbladder disorders"
   },
   {
    "codigo": "13.61",
@@ -834,7 +1054,123 @@
    "consulta_pubmed": "(ocular[tiab] OR retina*[tiab] OR \"macular degeneration\"[tiab] OR \"eye disease\"[tiab])",
    "senales_alarma": [],
    "sistema": "Otros temas del libro",
-   "terminos_libres": "ocular OR retina* OR macular degeneration OR eye disease"
+   "terminos_libres": "ocular OR retina* OR macular degeneration OR eye disease",
+   "categoria": "Otras",
+   "nombre_medico": "Eye disorders"
+  },
+  {
+   "codigo": "",
+   "nombre": "Dislipidemia",
+   "clave": "dislipidemia",
+   "consulta_pubmed": "(dyslipidemia[tiab] OR hyperlipidemia[tiab] OR hypolipidemic[tiab] OR \"Dyslipidemias\"[mh])",
+   "senales_alarma": [],
+   "sistema": "Metabólico",
+   "terminos_libres": "dyslipidemia OR hyperlipidemia OR hypolipidemic",
+   "categoria": "Metabólicas",
+   "nombre_medico": "Dyslipidemia",
+   "sinonimos": [
+    "hiperlipidemia",
+    "lípidos altos"
+   ],
+   "temas_relacionados": [
+    "colesterol",
+    "trigliceridos"
+   ]
+  },
+  {
+   "codigo": "",
+   "nombre": "Rinitis alérgica",
+   "clave": "rinitis_alergica",
+   "consulta_pubmed": "(\"allergic rhinitis\"[tiab] OR \"Rhinitis, Allergic\"[mh] OR antiallergic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Respiratorio",
+   "terminos_libres": "allergic rhinitis OR antiallergic",
+   "categoria": "Respiratorias",
+   "nombre_medico": "Allergic rhinitis",
+   "sinonimos": [
+    "rinitis"
+   ],
+   "temas_relacionados": [
+    "alergias",
+    "sinusitis"
+   ]
+  },
+  {
+   "codigo": "",
+   "nombre": "Psoriasis",
+   "clave": "psoriasis",
+   "consulta_pubmed": "(psoriasis[tiab] OR \"Psoriasis\"[mh] OR antipsoriatic[tiab])",
+   "senales_alarma": [],
+   "sistema": "Piel",
+   "terminos_libres": "psoriasis OR antipsoriatic",
+   "categoria": "Dermatológicas",
+   "nombre_medico": "Psoriasis",
+   "sinonimos": [],
+   "temas_relacionados": [
+    "piel",
+    "dermatitis"
+   ]
+  },
+  {
+   "codigo": "",
+   "nombre": "Infecciones bacterianas",
+   "clave": "infecciones_bacterianas",
+   "consulta_pubmed": "(antibacterial[tiab] OR \"bacterial infection\"[tiab] OR \"Bacterial Infections\"[mh] OR \"Staphylococcus aureus\"[tiab] OR \"Escherichia coli\"[tiab])",
+   "senales_alarma": [
+    "Fiebre alta persistente",
+    "Dificultad para respirar",
+    "Confusión o somnolencia excesiva"
+   ],
+   "sistema": "Infecciones y enfermedades graves",
+   "terminos_libres": "antibacterial OR bacterial infection",
+   "categoria": "Infecciosas",
+   "nombre_medico": "Bacterial infections",
+   "sinonimos": [
+    "bacterias"
+   ],
+   "temas_relacionados": [
+    "infeccion",
+    "infeccion_urinaria",
+    "tuberculosis"
+   ]
+  },
+  {
+   "codigo": "",
+   "nombre": "Infecciones fúngicas",
+   "clave": "infecciones_fungicas",
+   "consulta_pubmed": "(antifungal[tiab] OR \"fungal infection\"[tiab] OR \"Mycoses\"[mh] OR Candida[tiab])",
+   "senales_alarma": [],
+   "sistema": "Infecciones y enfermedades graves",
+   "terminos_libres": "antifungal OR fungal infection OR Candida",
+   "categoria": "Infecciosas",
+   "nombre_medico": "Fungal infections (mycoses)",
+   "sinonimos": [
+    "micosis",
+    "hongos"
+   ],
+   "temas_relacionados": [
+    "hongos_piel"
+   ]
+  },
+  {
+   "codigo": "",
+   "nombre": "Infecciones virales",
+   "clave": "infecciones_virales",
+   "consulta_pubmed": "(antiviral[tiab] OR \"viral infection\"[tiab] OR \"Virus Diseases\"[mh])",
+   "senales_alarma": [],
+   "sistema": "Infecciones y enfermedades graves",
+   "terminos_libres": "antiviral OR viral infection",
+   "categoria": "Infecciosas",
+   "nombre_medico": "Viral infections",
+   "sinonimos": [
+    "virus"
+   ],
+   "temas_relacionados": [
+    "gripe",
+    "covid19",
+    "sida",
+    "resfrios"
+   ]
   }
  ],
  "sistemas": [
@@ -850,5 +1186,19 @@
   "Neurológico",
   "Infecciones y enfermedades graves",
   "Otros temas del libro"
+ ],
+ "categorias": [
+  "Metabólicas",
+  "Cardiovasculares",
+  "Digestivas",
+  "Respiratorias",
+  "Dermatológicas",
+  "Inflamatorias y dolor",
+  "Infecciosas",
+  "Neurológicas",
+  "Sueño y salud mental",
+  "Hepáticas y renales",
+  "Oncológicas",
+  "Otras"
  ]
 }

@@ -1,7 +1,10 @@
 """GBIF e iNaturalist: taxonomía, nombres comunes y registros en el Perú."""
+import functools
+import json
 import statistics
 import unicodedata
 
+import config
 from fuentes import http
 
 GBIF = "https://api.gbif.org/v1"
@@ -154,6 +157,118 @@ def nombres_comunes(clave_gbif: int) -> dict[str, list[str]]:
     return {k: sorted({n.lower(): n for n in v}.values()) for k, v in grupos.items()}
 
 
+# Ubicación de cada registro: solo lo que el registro informa; el departamento puede estimarse por coordenadas
+NO_REPORTADO = "No reportado"
+DOCUMENTADA = "Presencia documentada"
+ESTIMADA = "Presencia estimada"
+INCERTIDUMBRE_MAX_M = 10_000
+BASES_DOCUMENTADAS = {"HUMAN_OBSERVATION", "PRESERVED_SPECIMEN", "OBSERVATION"}
+TIPOS_REGISTRO = {
+    "HUMAN_OBSERVATION": "Observación (iNaturalist: grado de investigación)",
+    "PRESERVED_SPECIMEN": "Espécimen de herbario", "OBSERVATION": "Observación",
+    "MATERIAL_SAMPLE": "Muestra de material", "LIVING_SPECIMEN": "Espécimen vivo (cultivado)",
+    "MACHINE_OBSERVATION": "Observación automática", "MATERIAL_CITATION": "Cita de material publicado",
+    "FOSSIL_SPECIMEN": "Fósil", "OCCURRENCE": "Registro sin tipo especificado",
+}
+
+
+@functools.cache
+def _poligonos_departamentos() -> list[tuple[str, list]]:
+    geo = json.loads((config.DATA / "peru_departamentos.geojson").read_text(encoding="utf-8"))
+    salida = []
+    for ft in geo["features"]:
+        g = ft["geometry"]
+        salida.append((normalizar_departamento(ft["properties"]["NOMBDEP"]),
+                       [g["coordinates"]] if g["type"] == "Polygon" else g["coordinates"]))
+    return salida
+
+
+def _dentro(lon: float, lat: float, anillo: list) -> bool:
+    # Ray casting: cuenta los cruces de un rayo horizontal con los lados del anillo
+    dentro, j = False, len(anillo) - 1
+    for i in range(len(anillo)):
+        (xi, yi), (xj, yj) = anillo[i][:2], anillo[j][:2]
+        if (yi > lat) != (yj > lat) and lon < (xj - xi) * (lat - yi) / (yj - yi) + xi:
+            dentro = not dentro
+        j = i
+    return dentro
+
+
+def departamento_por_coordenadas(lat: float, lon: float) -> str | None:
+    for nombre, poligonos in _poligonos_departamentos():
+        for anillos in poligonos:
+            if _dentro(lon, lat, anillos[0]) and not any(_dentro(lon, lat, h) for h in anillos[1:]):
+                return nombre
+    return None
+
+
+def url_google_maps(lat: float, lon: float) -> str:
+    return f"https://www.google.com/maps/search/?api=1&query={lat},{lon}"
+
+
+def url_openstreetmap(lat: float, lon: float) -> str:
+    return f"https://www.openstreetmap.org/?mlat={lat}&mlon={lon}#map=13/{lat}/{lon}"
+
+
+def _decimales(x: float) -> int:
+    texto = repr(float(x))
+    return len(texto.split(".")[1].rstrip("0")) if "." in texto and "e" not in texto else 6
+
+
+def clasificar_presencia(p: dict) -> tuple[str, str]:
+    inc = p.get("incertidumbre_m")
+    if isinstance(inc, (int, float)) and inc > INCERTIDUMBRE_MAX_M:
+        return ESTIMADA, f"incertidumbre de ±{inc / 1000:.0f} km"
+    if max(_decimales(p["lat"]), _decimales(p["lon"])) <= 1:
+        return ESTIMADA, "coordenadas de baja precisión (un decimal o menos)"
+    base = p.get("base_registro")
+    if base and base not in BASES_DOCUMENTADAS:
+        return ESTIMADA, f"tipo de registro: {TIPOS_REGISTRO.get(base, base).lower()}"
+    return DOCUMENTADA, "" if base else "tipo de registro no guardado en la caché"
+
+
+def normalizar_punto(p: dict) -> dict:
+    # También sirve para fichas antiguas en caché: lo que falta queda vacío («No reportado» al mostrarse)
+    q = {k: p.get(k) or "" for k in ("departamento", "provincia", "distrito", "localidad", "habitat",
+                                     "base_registro", "fecha", "institucion", "altitud")}
+    q.update(lat=float(p["lat"]), lon=float(p["lon"]), clave=p.get("clave"),
+             incertidumbre_m=p.get("incertidumbre_m"), altitud_m=p.get("altitud_m"),
+             precision_altitud_m=p.get("precision_altitud_m"), estimados=list(p.get("estimados") or []))
+    if not q["departamento"]:
+        q["departamento"] = departamento_por_coordenadas(q["lat"], q["lon"]) or ""
+        if q["departamento"] and "departamento" not in q["estimados"]:
+            q["estimados"].append("departamento")
+    q["tipo_registro"] = TIPOS_REGISTRO.get(q["base_registro"], q["base_registro"]) or NO_REPORTADO
+    q["presencia"], q["motivo_presencia"] = clasificar_presencia(q)
+    return q
+
+
+def punto_registro(r: dict) -> dict | None:
+    # Registro de ocurrencia de GBIF → punto; los de iNaturalist traen su place_guess en verbatimLocality
+    lat, lon = r.get("decimalLatitude"), r.get("decimalLongitude")
+    if lat is None or lon is None:
+        return None
+    estimados = []
+    departamento = normalizar_departamento(r.get("stateProvince") or "")
+    if not departamento:
+        departamento = departamento_gadm(((r.get("gadm") or {}).get("level1") or {}).get("gid", ""))
+        if departamento:
+            estimados.append("departamento")
+    elev, inc, prec = r.get("elevation"), r.get("coordinateUncertaintyInMeters"), r.get("elevationAccuracy")
+    numero = (int, float)
+    return normalizar_punto({
+        "lat": lat, "lon": lon, "clave": r.get("key"), "departamento": departamento or "",
+        "provincia": r.get("county") or "", "distrito": r.get("municipality") or "",
+        "localidad": r.get("locality") or r.get("verbatimLocality") or "",
+        "habitat": (r.get("habitat") or "").strip(), "base_registro": r.get("basisOfRecord") or "",
+        "incertidumbre_m": inc if isinstance(inc, numero) else None,
+        "altitud_m": round(elev) if isinstance(elev, numero) else None,
+        "precision_altitud_m": prec if isinstance(prec, numero) else None,
+        "altitud": f"{round(elev)} m" if isinstance(elev, numero) else "",
+        "fecha": str(r.get("eventDate") or "")[:10], "estimados": estimados,
+        "institucion": r.get("institutionCode") or r.get("datasetName") or r.get("publisher") or ""})
+
+
 def ocurrencias_peru(clave_gbif: int, max_puntos: int = 300) -> dict:
     f = http.get_json(f"{GBIF}/occurrence/search", {
         "taxonKey": clave_gbif, "country": "PE", "limit": 0,
@@ -179,19 +294,9 @@ def ocurrencias_peru(clave_gbif: int, max_puntos: int = 300) -> dict:
             "hasGeospatialIssue": "false", "limit": max_puntos,
         })
         for r in p.get("results", []):
-            lat, lon = r.get("decimalLatitude"), r.get("decimalLongitude")
-            if lat is not None and lon is not None:
-                gid = ((r.get("gadm") or {}).get("level1") or {}).get("gid", "")
-                elev = r.get("elevation")
-                puntos.append({
-                    "lat": lat, "lon": lon, "clave": r.get("key"),
-                    "departamento": departamento_gadm(gid)
-                    or normalizar_departamento(r.get("stateProvince", "")) or "",
-                    "provincia": ((r.get("gadm") or {}).get("level2") or {}).get("name") or r.get("county") or "",
-                    "localidad": r.get("locality") or "",
-                    "altitud": f"{round(elev)} m" if isinstance(elev, (int, float)) else "",
-                    "fecha": str(r.get("eventDate") or "")[:10],
-                    "institucion": r.get("institutionCode") or r.get("datasetName") or r.get("publisher") or ""})
+            punto = punto_registro(r)
+            if punto:
+                puntos.append(punto)
             elev = r.get("elevation")
             if isinstance(elev, (int, float)) and -50 < elev < 6800:
                 altitudes.append(elev)

@@ -1,4 +1,5 @@
 """Páginas de Streamlit con AppTest, sin internet: catálogo, enfermedades y ficha."""
+import json
 from pathlib import Path
 
 import pytest
@@ -91,9 +92,33 @@ def test_enfermedades_selector_agrupado_y_accesos_rapidos(app):
     at = app.switch_page("app_pages/enfermedades.py").run()
     assert not errores(at)
     opciones = at.selectbox(key="enf_clave").options
-    assert len(opciones) == 81 and "Respiratorio · COVID-19" in opciones
-    assert "Metabólico · 13.23 Diabetes tipo 2" in opciones
+    assert len(opciones) == 87 and "Respiratorias · COVID-19" in opciones
+    assert "Metabólicas · 13.23 Diabetes tipo 2" in opciones
     assert [b.label for b in botones(at, "rapido_")][:3] == ["Resfriado común", "Gripe", "Diabetes tipo 2"]
+
+
+def test_enfermedades_filtro_por_categoria_y_busqueda(app):
+    at = app.switch_page("app_pages/enfermedades.py").run()
+    at.selectbox(key="enf_categoria").set_value("Dermatológicas").run()
+    opciones = at.selectbox(key="enf_clave").options
+    assert opciones and all(o.startswith("Dermatológicas · ") for o in opciones)
+    assert any("Psoriasis" in o for o in opciones)
+    at.selectbox(key="enf_categoria").set_value(None).run()
+    at.text_input(key="enf_buscar").set_value("Hypertension").run()  # nombre médico, en inglés
+    assert at.selectbox(key="enf_clave").options == ["Cardiovasculares · 13.33 Hipertensión arterial"]
+    at.text_input(key="enf_buscar").set_value("migrana").run()  # sin tilde
+    assert [o.split(" · ")[0] for o in at.selectbox(key="enf_clave").options] == ["Neurológicas"]
+    assert not errores(at)
+
+
+def test_enfermedades_oncologia_muestra_el_aviso(app, monkeypatch, enfermedad_faringitis):
+    from servicios import enfermedades
+    cancer = {**enfermedad_faringitis, "enfermedad": catalogo.enfermedad("cancer")}
+    monkeypatch.setattr(cache, "obtener_enfermedad", lambda c, *a, **k: (cancer, True))
+    at = app.switch_page("app_pages/enfermedades.py").run()
+    at.selectbox(key="enf_clave").set_value("cancer").run()
+    assert not errores(at)
+    assert any(enfermedades.AVISO_ONCOLOGIA in w.value for w in at.warning)
 
 
 def test_enfermedades_muestra_ranking_plan_y_alarmas(app):
@@ -133,7 +158,7 @@ def test_ficha_muestra_seis_pestanas_y_kpis_cortos(app):
     at = app.switch_page("app_pages/ficha.py").run()
     at.selectbox(key="sel_catalogo").set_value("Minthostachys mollis").run()
     assert not errores(at)
-    assert [t.label for t in at.tabs][:6] == ["1 · Taxonomía e imagen", "2 · Hábitat", "3 · Composición química",
+    assert [t.label for t in at.tabs if t.label[0].isdigit()] == ["1 · Taxonomía e imagen", "2 · Hábitat", "3 · Composición química",
                                               "4 · Estructura", "5 · Propiedades", "6 · Evidencia científica"]
     assert [m.label for m in at.metric][:5] == ["Papers", "Evidencia máx.", "Compuestos", "Registros Perú", "Altitud"]
 
@@ -168,7 +193,26 @@ def test_ficha_muestra_criterios_composicion_por_origen_y_bibliografia(app):
     assert any("Traducción: El extracto mostró" in c.value for c in at.caption)
     assert any("Q1" in c.value and "PubMed" in c.value for c in at.caption)  # referencia con cuartil y base
     assert len(at.get("deck_gl_json_chart")) >= 2  # mapa de registros y mapa de contenido
-    assert not any("Google Académico" in str(b.label) or "SciELO" in str(b.label) for b in at.get("link_button"))
+    # Búsqueda completa solo en bases autorizadas
+    assert [b.label for b in at.get("link_button") if "Búsqueda completa" in str(b.label)] == [
+        "Búsqueda completa en PubMed"]
+
+
+def test_ficha_elegir_registro_de_la_lista_muestra_ubicacion_y_enlaces(app):
+    at = app.switch_page("app_pages/ficha.py").run()
+    at.selectbox(key="sel_catalogo").set_value("Minthostachys mollis").run()
+    lista = next(s for s in at.selectbox if str(s.key).startswith("lista_mapa_"))
+    assert lista.value is None
+    lista.set_value(0).run()
+    assert not errores(at)
+    textos = " ".join(m.value for m in at.markdown)
+    assert "**Departamento:**" in textos and "**Coordenadas:**" in textos and "**Hábitat:**" in textos
+    enlaces = {b.label: b.proto.url for b in at.get("link_button")}
+    assert enlaces["Abrir en Google Maps"].startswith("https://www.google.com/maps/search/?api=1&query=")
+    assert "Abrir en OpenStreetMap" in enlaces
+    assert any('"zoom": 11' in m.proto.json for m in at.get("deck_gl_json_chart"))  # mapa centrado en el punto
+    next(b for b in at.button if b.label == "Quitar selección").click().run()
+    assert not errores(at) and not any("**Coordenadas:**" in m.value for m in at.markdown)
 
 
 def test_ficha_sin_composicion_por_origen_muestra_el_aviso(app, monkeypatch, ficha_hercampuri):
@@ -177,3 +221,21 @@ def test_ficha_sin_composicion_por_origen_muestra_el_aviso(app, monkeypatch, fic
     at.selectbox(key="sel_catalogo").set_value("Gentianella alborosea").run()
     assert not errores(at)
     assert any("No se encontraron estudios que reporten la composición por región" in i.value for i in at.info)
+
+
+def test_enfermedades_muestra_evidencia_por_planta(app, monkeypatch, enfermedad_faringitis):
+    r = json.loads(json.dumps(enfermedad_faringitis))
+    p = next(p for p in r["ranking"] if p["articulos"])
+    r["ia"]["evidencias"] = [{"planta": p["nombre_cientifico"], "actividad": "Antibacteriana",
+                              "principios_activos": "No reportado en el artículo", "mecanismo": "m",
+                              "preparacion": "p", "resultados": "res", "toxicidad": "No reportado en el artículo",
+                              "nivel": "In vitro", "evidencia": "Evidencia preclínica",
+                              "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos",
+                              "referencias": [{"pmid": p["articulos"][0]["pmid"], "fragmento": "frase", "nivel": "In vitro"}]}]
+    monkeypatch.setattr(cache, "obtener_enfermedad", lambda c, *a, **k: (r, True))
+    at = app.switch_page("app_pages/enfermedades.py").run()
+    at.selectbox(key="enf_clave").set_value("faringitis").run()
+    assert not errores(at)
+    textos = " ".join(m.value for m in at.markdown) + " ".join(c.value for c in at.caption)
+    assert "Evidencia por planta" in textos and "Actividad farmacológica estudiada" in textos
+    assert "no comprobada en humanos" in textos

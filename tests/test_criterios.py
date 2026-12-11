@@ -6,6 +6,7 @@ import pytest
 import config
 from fuentes import bases, http, pubmed, sjr
 from servicios import criterios
+from tests.conftest import RespuestaFalsa
 
 HOY = dt.date.today().year
 
@@ -66,23 +67,25 @@ def test_q4_y_sin_cuartil_se_excluyen_en_la_ficha(tabla_sjr):
     assert criterios.filtrar(papers, 7, config.CUARTILES_FICHA) == []
 
 
-def test_duplicados_por_doi_y_sellos_de_origen(monkeypatch):
-    monkeypatch.setattr(bases, "estado", lambda: {"PubMed": "Activa", "ScienceDirect": "Activa",
-                                                  "Web of Science": "Activa"})
+def test_duplicados_por_doi_y_sellos_de_origen():
     pm = [paper("1", ["1542-4863"], doi="10.1016/j.x.2024.01.001")]
     otras = [bases._paper(titulo="x", doi="10.1016/J.X.2024.01.001", bases=[bases.WOS], url_wos="https://wos/1"),
              bases._paper(titulo="y", doi="10.1000/otro", bases=[bases.SCIENCEDIRECT])]
     unidos = bases.marcar_origen(bases.fusionar(pm, otras))
     assert len(unidos) == 2
     primero = unidos[0]
-    assert set(primero["bases"]) == {"PubMed", "Web of Science", "ScienceDirect"} and primero["url_wos"]
+    # El DOI 10.1016/ no basta para sellar ScienceDirect: solo cuenta lo que devolvió cada base
+    assert set(primero["bases"]) == {"PubMed", "Web of Science"} and primero["url_wos"]
+    assert primero["wos"] == "verificado" and primero["sciencedirect"] == "sin verificar"
+    assert unidos[1]["sciencedirect"] == "verificado"
 
 
 def test_sellos_sin_claves(monkeypatch):
     monkeypatch.setattr(config, "ajustes", lambda: {"ELSEVIER_API_KEY": "", "WOS_API_KEY": ""})
     assert bases.estado() == {"PubMed": "Activa", "ScienceDirect": "Sin clave", "Web of Science": "Sin clave"}
     a = bases.marcar_origen([paper("1", [], doi="10.1016/j.x.2024.01.001"), paper("2", [], doi="10.1002/x")])
-    assert "ScienceDirect" in a[0]["bases"] and a[0]["url_sciencedirect"].startswith("https://doi.org/10.1016")
+    assert a[0]["bases"] == ["PubMed"] and not a[0].get("url_sciencedirect")
+    assert a[0]["url_doi"] == "https://doi.org/10.1016/j.x.2024.01.001"
     assert a[1]["bases"] == ["PubMed"] and a[1]["wos"] == "sin verificar"
 
 
@@ -94,15 +97,22 @@ def test_conectores_sin_clave_no_hacen_peticiones(monkeypatch):
 def test_conectores_con_clave_leen_la_respuesta(monkeypatch, tmp_path):
     monkeypatch.setattr(config, "ajustes", lambda: {"ELSEVIER_API_KEY": "k", "WOS_API_KEY": "k"})
     monkeypatch.setattr(bases, "CACHE", tmp_path)
-    monkeypatch.setattr(http, "put_json", lambda url, cuerpo, headers=None: {"results": [
-        {"doi": "10.1016/a", "title": "T1", "authors": [{"name": "A B"}], "sourceTitle": "J",
-         "publicationDate": "2024-05-01", "uri": "https://sd/1"}]})
+    llamadas = []
+
+    def pedir(metodo, url, **kw):
+        llamadas.append(metodo)
+        if metodo == "PUT":
+            return RespuestaFalsa(200, {"results": [
+                {"doi": "10.1016/a", "title": "T1", "authors": [{"name": "A B"}], "sourceTitle": "J",
+                 "publicationDate": "2024-05-01", "uri": "https://sd/1"}]})
+        return RespuestaFalsa(200, {"hits": [
+            {"title": "T2", "source": {"sourceTitle": "J2", "publishYear": 2023}, "identifiers": {
+                "doi": "10.1/b", "issn": "1234-5678"}, "links": {"record": "https://wos/2"}}]})
+
+    monkeypatch.setattr(http, "pedir", pedir)
     sd = bases.buscar_sciencedirect("x", 2019, 2026)
     assert sd[0]["doi"] == "10.1016/a" and sd[0]["anio"] == 2024 and sd[0]["bases"] == ["ScienceDirect"]
-    llamadas = []
-    monkeypatch.setattr(http, "get_json", lambda url, params=None, headers=None: llamadas.append(1) or {"hits": [
-        {"title": "T2", "source": {"sourceTitle": "J2", "publishYear": 2023}, "identifiers": {
-            "doi": "10.1/b", "issn": "1234-5678"}, "links": {"record": "https://wos/2"}}]})
+    llamadas.clear()
     w = bases.buscar_wos("x", 2019, 2026)
     assert w[0]["issn"] == ["1234-5678"] and w[0]["url_wos"] == "https://wos/2"
     bases.buscar_wos("x", 2019, 2026)  # la segunda vez sale de la caché (límite de 50 consultas por día)

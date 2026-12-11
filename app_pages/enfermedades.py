@@ -6,8 +6,8 @@ import pandas as pd
 import streamlit as st
 
 import config
-from fuentes import http
-from servicios import cache, catalogo, enfermedades, formato, informe_pdf
+from fuentes import http, pubmed
+from servicios import cache, catalogo, composicion, enfermedades, evidencia, formato, informe_pdf
 from ui import componentes as ui
 
 PAPERS_POR_PLANTA = 3
@@ -27,7 +27,7 @@ def fotos() -> dict:
 
 def etiqueta(clave: str) -> str:
     e = catalogo.enfermedad(clave)
-    return f"{e.get('sistema', '')} · {catalogo.etiqueta_enfermedad(e)}"
+    return f"{e.get('categoria') or e.get('sistema', '')} · {catalogo.etiqueta_enfermedad(e)}"
 
 
 def elegir(clave: str) -> None:
@@ -73,8 +73,16 @@ def texto_ia(texto, r: dict) -> str:
 
 def selector() -> str | None:
     st.session_state.setdefault("enf_clave", None)
-    claves = [e["clave"] for e in catalogo.cargar_enfermedades()]
-    st.selectbox(f"Enfermedad · {len(claves)} temas agrupados por sistema", claves, format_func=etiqueta,
+    c1, c2 = st.columns([1, 1.4])
+    categoria = c1.selectbox("Categoría", catalogo.categorias(), index=None, placeholder="Todas",
+                             key="enf_categoria")
+    texto = c2.text_input("Buscar por nombre común o científico", key="enf_buscar",
+                          placeholder="Ej.: presión alta, hypertension, migrana")
+    claves = [e["clave"] for e in catalogo.buscar_enfermedades(texto, categoria)]
+    actual = st.session_state.enf_clave
+    if actual and actual not in claves:  # la enfermedad elegida sigue visible aunque no cumpla el filtro
+        claves.insert(0, actual)
+    st.selectbox(f"Enfermedad · {len(claves)} temas agrupados por categoría", claves, format_func=etiqueta,
                  index=None, placeholder="Buscar o elegir una enfermedad", key="enf_clave")
     st.caption("Accesos rápidos")
     with st.container(horizontal=True, gap="small"):
@@ -107,7 +115,12 @@ def aviso_cache(r: dict, de_cache: bool) -> None:
 def cabecera(r: dict) -> None:
     e = r["enfermedad"]
     st.markdown(f"### {ui.md(catalogo.etiqueta_enfermedad(e))}")
+    actual = catalogo.enfermedad(e.get("clave", "")) or e
+    if actual.get("nombre_medico"):
+        st.caption(f"{ui.md(actual.get('categoria', ''))} · Nombre médico: *{ui.md(actual['nombre_medico'])}*")
     st.caption(f":material/menu_book: {ui.md(catalogo.fuente_enfermedad(e, r['libro']))}")
+    if catalogo.es_oncologica(e):
+        st.warning(enfermedades.AVISO_ONCOLOGIA, icon=":material/health_and_safety:")
     ranking = r["ranking"]
     con_evidencia = [p for p in ranking if p["papers"]]
     niveles = sorted((p["mejor_nivel"] for p in con_evidencia), key=lambda n: ["Alta", "Media", "Baja"].index(n)
@@ -141,6 +154,9 @@ def tarjeta_planta(pos: int, p: dict, foto: dict | None) -> None:
             if p["papers"]:
                 st.badge(ui.plural(p["papers"], "paper"), icon=":material/description:", color="primary")
                 ui.etiqueta_nivel(p["mejor_nivel"])
+                if p.get("evidencia"):
+                    st.badge(p["evidencia"], icon=":material/science:",
+                             color="green" if p["evidencia"] == evidencia.CLINICA else "orange")
             else:
                 st.badge("Sin papers que cumplan los criterios", icon=":material/description:", color="gray")
         st.space("stretch")
@@ -168,6 +184,44 @@ def seccion_ranking(r: dict) -> None:
             for i, x in enfermedades.justificaciones(r):
                 st.markdown(f"{i}. {ui.cursiva(x.get('planta'))}: {texto_ia(x.get('justificacion'), r)}  \n"
                             f"Respaldo: {ui.enlaces_pmids(x.get('pmids'))}")
+
+
+def seccion_evidencia_plantas(r: dict) -> None:
+    con_papers = [p for p in r.get("ranking") or [] if p["articulos"]]
+    if not con_papers:
+        if r.get("ranking"):
+            st.info(composicion.SIN_EVIDENCIA + ".", icon=":material/search_off:")
+        return
+    st.markdown("#### Evidencia por planta")
+    st.caption("Solo papers Q1-Q2 de PubMed, ScienceDirect o Web of Science. «Evidencia preclínica»: in vitro o en "
+               "animales, no comprobada en humanos. Ninguna planta se presenta como cura.")
+    detalle = enfermedades.evidencias_por_planta(r)
+    for p in con_papers:
+        titulo = f"{p['nombre_comun']} — *{p['nombre_cientifico']}* · {p.get('evidencia') or p['mejor_nivel']}"
+        with st.expander(titulo):
+            items = detalle.get(p["nombre_cientifico"], [])
+            if not items:
+                st.caption("Sin actividades verificadas con cita textual; se listan los papers que cumplen los criterios.")
+            por_pmid = {a["pmid"]: a for a in p["articulos"] if a.get("pmid")}
+            for x in items:
+                with st.container(horizontal=True, gap="small"):
+                    st.badge(x["nivel"], color="blue", icon=":material/science:")
+                    st.badge(x["evidencia"], color="green" if x["evidencia"] == evidencia.CLINICA else "orange")
+                if x.get("aviso"):
+                    st.caption(f":orange[:material/warning: **{x['aviso']}**]")
+                for et, c in enfermedades.ETIQUETAS_EVIDENCIA:
+                    st.markdown(f"**{et}:** {texto_ia(x.get(c), r)}")
+                for n, ref in enumerate(x["referencias"], 1):
+                    if ref.get("fragmento"):
+                        st.markdown(f"> «{ui.md(ref['fragmento'])}»")
+                    a = por_pmid.get(ref["pmid"])
+                    cita = ui.md(pubmed.cita_vancouver(a)) if a else ""
+                    st.caption(f"[{n}] {cita} {ui.enlace_pmid(ref['pmid'])} · {ref.get('nivel', '')}")
+            if not items:
+                for n, a in enumerate(p["articulos"], 1):
+                    st.caption(f"[{n}] {ui.md(pubmed.cita_vancouver(a))} **{a.get('cuartil') or 'Sin cuartil'}** · "
+                               f"{ui.enlace_pmid(a['pmid']) if a.get('pmid') else ''} · "
+                               f"{evidencia.nivel_articulo(a)}")
 
 
 def seccion_analisis(r: dict) -> None:
@@ -253,6 +307,7 @@ else:
         aviso_cache(r, de_cache)
         cabecera(r)
         seccion_ranking(r)
+        seccion_evidencia_plantas(r)
         seccion_analisis(r)
         seccion_otras(r)
         st.divider()

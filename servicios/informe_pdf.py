@@ -6,10 +6,11 @@ from fpdf import FPDF
 from fpdf.fonts import FontFace
 
 import config
-from fuentes import http, pubmed, quimica
+from fuentes import bases, http, pubmed, quimica, taxonomia
 from servicios import cache, catalogo, composicion, criterios, formato
+from servicios.enfermedades import AVISO_ONCOLOGIA, ETIQUETAS_EVIDENCIA, evidencias_por_planta
 from servicios.enfermedades import justificaciones as enumerate_just
-from servicios.ficha import ORDEN_NIVEL, datos_limitados, fotos_ordenadas
+from servicios.ficha import ETIQUETAS_PROPIEDAD, ORDEN_NIVEL, datos_limitados, fotos_ordenadas, propiedades, referencias_ficha
 
 FUENTES = config.RAIZ / "assets" / "fonts"
 AZUL = (15, 42, 61)
@@ -141,6 +142,26 @@ def _pmids_texto(pmids) -> str:
     return ", ".join(f"PMID {p}" for p in pmids or [])
 
 
+def _cuartil_texto(a: dict) -> str:
+    # Cuartil verificado con su fuente y año (SJR); sin verificación no se afirma ninguno
+    if not a.get("cuartil"):
+        return "Sin cuartil verificado"
+    origen = " ".join(str(x) for x in (a.get("cuartil_fuente"), a.get("cuartil_anio")) if x)
+    return f"{a['cuartil']} ({origen})" if origen else a["cuartil"]
+
+
+def _enlace(a: dict) -> str:
+    return (a.get("enlace") or a.get("url_doi") or a.get("url_pubmed")
+            or (f"https://pubmed.ncbi.nlm.nih.gov/{a['pmid']}/" if a.get("pmid") else ""))
+
+
+def _referencia_vancouver(n: int, a: dict) -> str:
+    # Referencia numerada con cuartil verificado, nivel de evidencia y enlace directo
+    nivel = f" Nivel de evidencia: {a['nivel_evidencia']}." if a.get("nivel_evidencia") else ""
+    enlace = f" Disponible en: {_enlace(a)}" if _enlace(a) else ""
+    return f"{n}. {pubmed.cita_vancouver(a)} Cuartil: {_cuartil_texto(a)}.{nivel}{enlace}"
+
+
 def _portada(pdf: Informe, f: dict):
     t = f.get("taxonomia") or {}
     k = f.get("kpi") or {}
@@ -224,6 +245,39 @@ def _portada(pdf: Informe, f: dict):
     pdf.parrafo(f"Generado el {cache.fecha_legible(f.get('generado'))}. {config.ETIQUETA_IA}.", tam=8, color=GRIS, alto=4.4)
 
 
+def _sin_marcas(texto: str) -> str:
+    # El texto de los registros no debe activar el markdown de fpdf2
+    return re.sub(r"[*_~\-]{2,}|[\[\]]", " ", str(texto or "")).strip()
+
+
+def _localidades(pdf: Informe, h: dict, maximo: int = 40):
+    puntos = [taxonomia.normalizar_punto(p) for p in h.get("puntos") or []]
+    if not puntos:
+        return
+    n_doc = sum(p["presencia"] == taxonomia.DOCUMENTADA for p in puntos)
+    pdf.subtitulo("Localidades con registros georreferenciados (GBIF)")
+    pdf.parrafo(f"{taxonomia.DOCUMENTADA}: {n_doc} registros con coordenadas precisas (espécimen de herbario u "
+                f"observación verificada). {taxonomia.ESTIMADA}: {len(puntos) - n_doc} registros con coordenadas "
+                f"imprecisas (incertidumbre mayor de {taxonomia.INCERTIDUMBRE_MAX_M // 1000} km o un decimal) u "
+                "otro tipo de registro. No se usa ningún modelo de distribución. «Est.» = departamento estimado "
+                "por coordenadas.", tam=8, color=GRIS, alto=4.2)
+    filas = [["Ubicación (dpto. / prov. / distrito / localidad)", "Coordenadas", "Altitud", "Tipo de registro",
+              "Presencia", "Fuente"]]
+    orden = sorted(puntos, key=lambda p: (p["presencia"] != taxonomia.DOCUMENTADA, p["departamento"]))
+    for p in orden[:maximo]:
+        dep = p["departamento"] + (" (est.)" if "departamento" in p["estimados"] else "")
+        lugar = " / ".join(_sin_marcas(x) for x in (dep, p["provincia"], p["distrito"], p["localidad"][:60]) if x)
+        inc = f" ±{p['incertidumbre_m'] / 1000:.1f} km" if p["incertidumbre_m"] else ""
+        altitud = f"{p['altitud_m']} m" if p["altitud_m"] is not None else p["altitud"] or "No reportado"
+        institucion = _sin_marcas(p["institucion"]) or "GBIF"
+        fuente = f"[{institucion}](https://www.gbif.org/occurrence/{p['clave']})" if p["clave"] else institucion
+        filas.append([lugar or taxonomia.NO_REPORTADO, f"{p['lat']:.4f}, {p['lon']:.4f}{inc}", altitud,
+                      p["tipo_registro"], p["presencia"].replace("Presencia ", ""), fuente])
+    pdf.tabla(filas, (54, 30, 17, 30, 20, 23), tam=7, markdown=True)
+    if len(puntos) > maximo:
+        pdf.parrafo(f"Se muestran {maximo} de {len(puntos)} registros georreferenciados.", tam=8, color=GRIS)
+
+
 def _ficha_tecnica(pdf: Informe, f: dict):
     t = f.get("taxonomia") or {}
     ia = f.get("ia") or {}
@@ -265,6 +319,7 @@ def _ficha_tecnica(pdf: Informe, f: dict):
         if deps:
             pdf.subtitulo("Departamentos con más registros (GBIF)")
             pdf.tabla([["Departamento", "Registros"]] + [[d, n] for d, n in deps], (60, 30), ancho_total=90)
+        _localidades(pdf, h)
 
     pdf.seccion("3. Composición química")
     for g in ia.get("grupos_quimicos") or []:
@@ -346,23 +401,16 @@ def _ficha_tecnica(pdf: Informe, f: dict):
     if ia.get("evaluacion_evidencia"):
         pdf.parrafo(ia["evaluacion_evidencia"], tam=9, estilo="I")
         pdf.ln(1)
-    for pr in ia.get("propiedades") or []:
-        pdf.mixto([(f"{pr.get('propiedad')}", "B"), (f"  ·  {pr.get('tipo_estudio', '')}", "")], tam=9.5)
-        pdf.parrafo(pr.get("descripcion"), tam=9)
-        if pr.get("fragmento"):
-            pdf.parrafo(f"«{pr['fragmento']}» — {pr.get('fragmento_es', '')}", tam=8, estilo="I", color=GRIS)
-        refs = {**(f.get("referencias") or {}), **{a["pmid"]: a for a in (f.get("papers") or {}).get("articulos", [])
-                                                    if a.get("pmid")}}
-        for pm in pr.get("pmids") or []:
-            if pm in refs:
-                pdf.parrafo(f"{pubmed.cita_vancouver(refs[pm])} [{refs[pm].get('cuartil') or 'Sin cuartil'}; "
-                            f"{', '.join(refs[pm].get('bases') or [])}]", tam=7.5, color=GRIS, alto=3.8)
-            else:
-                pdf.parrafo("Respaldo: " + _pmids_texto([pm]), tam=8, color=GRIS)
+    refs = referencias_ficha(f)
+    for pr in propiedades(f):
+        pdf.mixto([(f"{pr.get('propiedad')}", "B"), (f"  ·  {pr['nivel']} · {pr['evidencia']}", "")], tam=9.5)
+        if pr["aviso"]:
+            pdf.parrafo(pr["aviso"], tam=8.5, estilo="B", color=COLOR_NIVEL["Media"])
+        _campos(pdf, pr, ETIQUETAS_PROPIEDAD)
+        _referencias_item(pdf, pr, refs)
         pdf.ln(1)
     if f.get("sin_evidencia"):
-        pdf.parrafo("No se encontró evidencia en los papers que cumplen los criterios que respalde "
-                    "propiedades curativas de esta planta.", estilo="B")
+        pdf.parrafo(composicion.SIN_EVIDENCIA + ".", estilo="B")
     if f.get("ia_descartadas"):
         pdf.parrafo(f"La IA propuso {len(f['ia_descartadas'])} afirmaciones sin respaldo y fueron descartadas.",
                     tam=8.5, color=COLOR_NIVEL["Media"])
@@ -391,8 +439,8 @@ def _ficha_tecnica(pdf: Informe, f: dict):
         pdf.ln(1.5)
         pdf.parrafo(f"[{i}] {a.get('titulo')}", tam=9.5, estilo="B")
         pdf.parrafo(f"{a.get('revista_abrev') or a.get('revista')} · {a.get('anio')} · {a.get('tipo_estudio')} · "
-                    f"{'PMID ' + a['pmid'] if a.get('pmid') else ''} · {a.get('cuartil') or 'Sin cuartil'} · "
-                    f"{', '.join(a.get('bases') or [])}", tam=8.5, color=GRIS)
+                    f"{'PMID ' + a['pmid'] if a.get('pmid') else ''} · {_cuartil_texto(a)} · "
+                    f"{', '.join(t for t, _ in bases.sellos(a))}", tam=8.5, color=GRIS)
         pdf.parrafo(f"Nivel de evidencia: {a.get('nivel_evidencia')}", tam=8.5, estilo="B",
                     color=COLOR_NIVEL.get(a.get("nivel_evidencia"), GRIS))
         if a.get("termino_alternativo"):
@@ -400,6 +448,23 @@ def _ficha_tecnica(pdf: Informe, f: dict):
                         color=COLOR_NIVEL["Media"])
         if resumenes.get(a.get("pmid")):
             pdf.parrafo(resumenes[a["pmid"]], tam=9)
+
+
+def _campos(pdf: Informe, item: dict, etiquetas):
+    for etiqueta, campo in etiquetas:
+        pdf.mixto([(f"{etiqueta}: ", "B"), (str(item.get(campo) or ""), "")], tam=8.5)
+
+
+def _referencias_item(pdf: Informe, item: dict, refs: dict):
+    # Referencias numeradas con enlace a PubMed y la cita textual verificada
+    for n, r in enumerate(item.get("referencias") or [], 1):
+        a = refs.get(r["pmid"])
+        cita = (f"{pubmed.cita_vancouver(a)} [{_cuartil_texto(a)}; {', '.join(a.get('bases') or [])}]"
+                if a else f"PMID {r['pmid']}")
+        pdf.parrafo(f"[{n}] {cita} {r.get('nivel', '')}. https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/",
+                    tam=7.5, color=GRIS, alto=3.8)
+        if r.get("fragmento"):
+            pdf.parrafo(f"«{r['fragmento']}» — {r.get('fragmento_es', '')}", tam=7.5, estilo="I", color=GRIS, alto=3.8)
 
 
 def _criterios_pdf(pdf: Informe, c: dict | None):
@@ -420,17 +485,71 @@ def _composicion_origen(pdf: Informe, f: dict):
         pdf.parrafo("No se encontraron estudios que reporten la composición por región de origen.", tam=9)
         return
     en = (f.get("principio") or {}).get("nombre_ingles") or ""
-    filas = [["Origen", "Muestra / extracción", "Técnica / equipo", "Compuestos mayoritarios (%)", "Referencia"]]
-    for m in muestras:
-        comp = "; ".join(f"{c['nombre']} {c['porcentaje']}" for c in m["compuestos"][:4])
-        filas.append([composicion.origen_texto(m), f"{m['tipo_muestra']} {m['metodo_extraccion']}".strip() or "—",
-                      f"{m['tecnica_analitica']} {m['equipo']}".strip() or "—", comp,
-                      f"PMID {m['pmid']} · {m['cuartil'] or 'Sin cuartil'}"])
-    pdf.tabla(filas, (30, 32, 30, 48, 34), tam=7)
-    res = composicion.resumen(muestras, en) if en else {}
-    if res.get("terpenos_por_departamento"):
-        pdf.parrafo("Terpenos y terpenoides por departamento (% promedio): " + "; ".join(
-            f"{d} {v}" for d, v in sorted(res["terpenos_por_departamento"].items(), key=lambda x: -x[1])), tam=8.5)
+    an = composicion.analizar(muestras, en or None)
+    pdf.parrafo(f"Datos extraídos con IA y verificados contra la frase textual del artículo (resumen o texto "
+                f"completo). «{composicion.NO_REPORTADO}» = el artículo no lo informa. "
+                f"{composicion.NOTA_CONCENTRACION}", tam=8, color=GRIS)
+
+    pdf.subtitulo("Principios activos mayoritarios")
+    for g in an["principios"]:
+        pdf.parrafo(f"Grupo: {g['etiqueta']}" + (" (* = mayoritario)" if g["comparable"] else ""), tam=8, color=GRIS)
+        filas = [["Compuesto", "Familia", "Concentración", "Parte", "Tipo de muestra", "Origen dato", "Ref."]]
+        filas += [[("* " if x["mayoritario"] else "") + x["compuesto"], x["familia"],
+                   f"{x['concentracion']:g} {x['unidad']}" if x["concentracion"] is not None else "—", x["parte"],
+                   x["tipo_muestra"], x["origen_dato"], x["ref"]] for x in g["filas"]]
+        pdf.tabla(filas, (34, 24, 24, 20, 28, 26, 12), tam=7)
+
+    dep = an["departamentos"]
+    pdf.subtitulo("Comparación por departamento del Perú")
+    if dep["filas"]:
+        filas = [["Departamento", "Localidad", "Compuesto mayoritario", "Concentración", "Tipo de muestra",
+                  "Técnica de análisis", "Ref."]]
+        filas += [[x["departamento"], x["localidad"], x["compuesto"], x["concentracion"], x["tipo_muestra"],
+                   x["tecnica"], x["ref"]] for x in dep["filas"]]
+        pdf.tabla(filas, (24, 26, 28, 22, 26, 30, 12), tam=7)
+    d = dep["destacado"]
+    pdf.parrafo(f"Mayor concentración documentada de {dep['compuesto']}: {d['departamento']} ({d['valor']:g} "
+                f"{d['unidad']}; {d['tipo_muestra']}, método {d['metodo']}) {d['ref']}, entre "
+                f"{d['n_departamentos']} departamentos comparables." if d else dep["mensaje"] + ".", tam=8.5)
+    t = dep["destacado_terpenos"]
+    pdf.parrafo(f"Mayor contenido total de terpenos y terpenoides: {t['departamento']} ({t['valor']:g} %; "
+                f"{t['tipo_muestra']}, método {t['metodo']}) {t['ref']}." if t else dep["mensaje_terpenos"] + ".",
+                tam=8.5)
+    for x in dep["factores"]:
+        pdf.parrafo(f"Factor declarado ({x['departamento']}): «{x['frase']}» {x['ref']}", tam=8, color=GRIS)
+
+    pdf.subtitulo("Calidad (dimensiones separadas)")
+    for q in an["calidad"]:
+        if not q["filas"]:
+            pdf.parrafo(f"{q['titulo']}: {q['mensaje']}.", tam=8, color=GRIS)
+            continue
+        pdf.parrafo(f"{q['titulo']} — criterio: {q['criterio']}" + (f". Conclusión: {q['conclusion']}"
+                                                                     if q["conclusion"] else ""), tam=8.5)
+        pdf.tabla([["Muestra", "Criterio", "Resultado", "Ref."]] + [
+            [x["origen"], x["criterio"], x["resultado"], x["ref"]] for x in q["filas"]], (50, 60, 42, 12), tam=7)
+
+    pdf.subtitulo("Tipo de muestra y técnicas de extracción")
+    filas = [["Muestra", "Técnica", "Equipo", "Solvente", "Temp. / tiempo", "Rendimiento", "Parte", "Principios",
+              "Ref."]]
+    filas += [[x["tipo_muestra"], x["tecnica"], x["equipo"], x["solvente"], f"{x['temperatura']} / {x['tiempo']}",
+               x["rendimiento"], x["parte"], x["principios"], x["ref"]] for x in an["extraccion"]["filas"]]
+    pdf.tabla(filas, (20, 20, 18, 18, 24, 18, 14, 30, 12), tam=6.5)
+    for x in an["extraccion"]["comparaciones"]:
+        pdf.parrafo(f"Comparación de técnicas ({x['ref']}): «{x['frase']}»", tam=8, color=GRIS)
+    if not an["extraccion"]["comparaciones"]:
+        pdf.parrafo("Ningún artículo comparó técnicas de extracción: no se califica ninguna como la mejor.",
+                    tam=8, color=GRIS)
+
+    pdf.subtitulo("Instrumentación analítica")
+    filas = [["Compuesto", "Extracción", "Muestra", "Identificación", "Cuantificación", "Instrumento",
+              "Marca / modelo", "Resultado", "Ref."]]
+    filas += [[x["compuesto"], x["extraccion"], x["tipo_muestra"], x["identificacion"], x["cuantificacion"],
+               x["instrumento"], x["marca_modelo"], x["resultado"], x["ref"]] for x in an["instrumentacion"]]
+    pdf.tabla(filas, (20, 20, 18, 20, 20, 18, 20, 16, 12), tam=6.5)
+
+    pdf.parrafo("Referencias de la composición:", tam=8.5, estilo="B")
+    for r in an["referencias"].values():
+        pdf.parrafo(f"[{r['n']}] {r['texto']}. {r['url']}", tam=8, alto=4.2)
 
 
 def _referencias(pdf: Informe, f: dict):
@@ -438,7 +557,7 @@ def _referencias(pdf: Informe, f: dict):
     pdf.seccion("Referencias (Vancouver)")
     articulos = (f.get("papers") or {}).get("articulos") or []
     for i, a in enumerate(articulos, 1):
-        pdf.parrafo(f"{i}. {pubmed.cita_vancouver(a)}", tam=8.5, alto=4.4)
+        pdf.parrafo(_referencia_vancouver(i, a), tam=8.5, alto=4.4)
         pdf.ln(1)
     # PMID citados por la IA que no están entre los papers mostrados
     mostrados = {a.get("pmid") for a in articulos}
@@ -457,7 +576,7 @@ def _referencias(pdf: Informe, f: dict):
                    "Wikidata / LOTUS (compuestos reportados en la especie). https://www.wikidata.org",
                    "PubChem, NCBI (propiedades y estructuras). https://pubchem.ncbi.nlm.nih.gov",
                    "PubMed, NCBI (literatura científica). https://pubmed.ncbi.nlm.nih.gov",
-                   "ScienceDirect (Elsevier) y Web of Science (Clarivate). Cuartiles: SCImago Journal Rank.",
+                   "ScienceDirect (Elsevier) y Web of Science (Clarivate), solo si su conector estaba activo (ver «Bases consultadas»). Cuartiles: SCImago Journal Rank.",
                    f"Libro: {catalogo.nombre_libro()}."):
         pdf.parrafo(f"• {fuente}", tam=8.5, alto=4.4)
 
@@ -520,6 +639,8 @@ def generar_pdf_enfermedad(r: dict) -> bytes:
     pdf.set_font("plex", "B", 24)
     pdf.multi_cell(0, 11, catalogo.etiqueta_enfermedad(e), new_x="LMARGIN", new_y="NEXT")
     pdf.parrafo(catalogo.fuente_enfermedad(e, r["libro"]), tam=9.5, color=GRIS)
+    if catalogo.es_oncologica(e):
+        pdf.parrafo(AVISO_ONCOLOGIA, tam=9.5, estilo="B", color=(179, 38, 30))
     pdf.ln(2)
     con_evidencia = [p for p in ranking if p["papers"]]
     niveles = sorted((p["mejor_nivel"] for p in con_evidencia), key=lambda n: ORDEN_NIVEL.get(n, 9))
@@ -543,11 +664,26 @@ def generar_pdf_enfermedad(r: dict) -> bytes:
     pdf.seccion("1. Ranking de plantas por evidencia")
     _criterios_pdf(pdf, r.get("criterios"))
     if ranking:
-        filas = [["#", "Planta", "Papers", "Mejor nivel", "Región"]]
+        filas = [["#", "Planta", "Papers", "Mejor nivel", "Tipo de evidencia"]]
         for i, p in enumerate(ranking, 1):
             filas.append([i, f"{p['nombre_comun']} (__{p['nombre_cientifico']}__)", p["papers"],
-                          p["mejor_nivel"], p["region"]])
+                          p["mejor_nivel"], p.get("evidencia") or p["region"]])
         pdf.tabla(filas, (8, 70, 18, 28, 50), markdown=True)
+        if not con_evidencia:
+            pdf.parrafo(composicion.SIN_EVIDENCIA + ".", estilo="B")
+        detalle = evidencias_por_planta(r)
+        if detalle:
+            pdf.subtitulo("Evidencia por planta")
+            refs = {a["pmid"]: a for p in ranking for a in p["articulos"] if a.get("pmid")}
+            for p in ranking:
+                for x in detalle.get(p["nombre_cientifico"], []):
+                    pdf.mixto([(f"{p['nombre_comun']} (", "B"), (p["nombre_cientifico"], "I"),
+                               (f")  ·  {x['nivel']} · {x['evidencia']}", "")], tam=9.5)
+                    if x.get("aviso"):
+                        pdf.parrafo(x["aviso"], tam=8.5, estilo="B", color=COLOR_NIVEL["Media"])
+                    _campos(pdf, x, ETIQUETAS_EVIDENCIA)
+                    _referencias_item(pdf, x, refs)
+                    pdf.ln(1)
         if ia.get("ranking"):
             pdf.subtitulo("Justificación del ranking")
             for i, x in enumerate_just(r):
@@ -584,7 +720,7 @@ def generar_pdf_enfermedad(r: dict) -> bytes:
             pdf.parrafo(a.get("titulo"), tam=9, estilo="B")
             pdf.parrafo(f"{a.get('revista_abrev') or a.get('revista')} · {a.get('anio')} · "
                         f"{a.get('tipo_estudio')} · evidencia {a.get('nivel_evidencia', '').lower()} · "
-                        f"{a.get('cuartil') or 'Sin cuartil'} · {'PMID ' + a['pmid'] if a.get('pmid') else a.get('doi', '')}",
+                        f"{_cuartil_texto(a)} · {'PMID ' + a['pmid'] if a.get('pmid') else a.get('doi', '')}",
                         tam=8, color=GRIS)
     else:
         pdf.parrafo("Sin papers adicionales que cumplan los criterios.")
@@ -595,11 +731,11 @@ def generar_pdf_enfermedad(r: dict) -> bytes:
     for a in [a for p in ranking for a in p["articulos"]] + otras:
         if (a.get("pmid") or a.get("doi")) not in vistos:
             vistos.add(a.get("pmid") or a.get("doi"))
-            pdf.parrafo(f"{len(vistos)}. {pubmed.cita_vancouver(a)}", tam=8.5, alto=4.4)
+            pdf.parrafo(_referencia_vancouver(len(vistos), a), tam=8.5, alto=4.4)
             pdf.ln(1)
     pdf.subtitulo("Fuentes de datos")
     for fuente in ("PubMed, NCBI (literatura científica). https://pubmed.ncbi.nlm.nih.gov",
-                   "ScienceDirect (Elsevier) y Web of Science (Clarivate). Cuartiles: SCImago Journal Rank.",
+                   "ScienceDirect (Elsevier) y Web of Science (Clarivate), solo si su conector estaba activo (ver «Bases consultadas»). Cuartiles: SCImago Journal Rank.",
                    f"Libro: {r['libro']}, capítulo 13.",
                    "Catálogo de plantas medicinales del Perú."):
         pdf.parrafo(f"• {fuente}", tam=8.5, alto=4.4)

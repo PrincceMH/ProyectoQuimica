@@ -4,13 +4,16 @@ import json
 import re
 
 import config
-from fuentes import http, imagenes, pubmed, quimica, taxonomia
+from fuentes import bases, http, imagenes, pubmed, quimica, taxonomia
 from ia import prompts
 from ia.proveedores import ErrorIA, ProveedorBase, obtener_proveedor
-from servicios import catalogo, composicion, criterios, formato
+from servicios import catalogo, composicion, criterios, evidencia, formato
 
 ORDEN_NIVEL = {"Alta": 0, "Media": 1, "Baja": 2}
 AVISO_MEDICO = "Información educativa. No reemplaza la consulta médica."
+# Versión de la ficha guardada: 2 = propiedades Q1-Q2 con referencias verificadas por cita textual
+VERSION_CACHE = 2
+MAX_PAPERS_PROPIEDADES = 12
 
 
 # Verificación de PMID (regla de oro: la IA no inventa)
@@ -112,7 +115,7 @@ def _papers_para_ia(articulos: list[dict], max_abstract: int = 1500) -> list[dic
              "abstract": a["resumen"][:max_abstract]} for a in articulos]
 
 
-def _contenido_ficha(f: dict) -> str:
+def _contenido_ficha(f: dict, papers_propiedades: list[dict] | None = None) -> str:
     t = f.get("taxonomia") or {}
     h = f.get("habitat") or {}
     datos = {
@@ -132,6 +135,7 @@ def _contenido_ficha(f: dict) -> str:
                                              key=lambda c: -len(c.get("pmids_confirmacion", [])))[:120]],
         "total_papers_en_pubmed": (f.get("papers") or {}).get("total", 0),
         "papers": _papers_para_ia((f.get("papers") or {}).get("articulos", [])),
+        "papers_propiedades": _papers_para_ia(papers_propiedades or []),
     }
     return "DATOS:\n" + json.dumps(datos, ensure_ascii=False)
 
@@ -254,21 +258,37 @@ def construir_ficha(nombre_cientifico: str, n_papers: int = 8, anios_recientes: 
     # PMID válidos = todos los papers realmente descargados de PubMed
     pmids_validos = {a["pmid"] for a in corpus}
 
+    papers_prop = []
+    if proveedor.disponible:
+        # Propiedades: búsqueda especializada y solo papers Q1-Q2 (5→7 años) del módulo «propiedades»
+        avisar("Búsqueda especializada de propiedades medicinales (PubMed, ScienceDirect, Web of Science)")
+        esp_prop = intentar("propiedades_busqueda", lambda: criterios.buscar_secciones(
+            nombre, alternativos, {"propiedades": ("propiedades",)}, modulo="propiedades", minimo=n_papers),
+            {"articulos": [], "criterios": {}})
+        f["criterios_propiedades"] = esp_prop.get("criterios") or {}
+        papers_prop = seleccionar_papers_propiedades(esp_prop["articulos"], corpus)
+        pmids_validos |= {a["pmid"] for a in papers_prop}
+
     if proveedor.disponible and (f["taxonomia"] or articulos or f["compuestos"]):
         avisar(f"Análisis con IA ({proveedor.descripcion()})")
-        crudo = intentar("ia", lambda: proveedor.generar_json(prompts.FICHA, _contenido_ficha(f)), {})
+        crudo = intentar("ia", lambda: proveedor.generar_json(prompts.FICHA, _contenido_ficha(f, papers_prop)), {})
         # Si ningún modelo respondió, no se atribuye la respuesta a ninguno
         f["ia_modelo_real"] = "" if "ia" in f["errores"] else (
             getattr(proveedor, "modelo_real", "") or proveedor.modelo)
         f["ia_avisos"] = list(getattr(proveedor, "avisos", []))
-        f["ia"], f["ia_descartadas"] = verificar_respuesta_ia(crudo, pmids_validos)
-        verificar_fragmentos(f["ia"], {a["pmid"]: a for a in corpus})
+        f["ia"], f["ia_descartadas"] = verificar_respuesta_ia(_pmids_de_referencias(crudo), pmids_validos)
+        nombres = [nombre, f["nombre_consultado"]] + list(alternativos or [])
+        f["ia"]["propiedades"], descartadas = evidencia.verificar_items(
+            f["ia"].get("propiedades"), {a["pmid"]: a for a in papers_prop}, nombres, "propiedades", "propiedad",
+            evidencia.CAMPOS_PROPIEDAD)
+        f["ia_descartadas"] += descartadas
         citados = {p for pr in (f["ia"].get("propiedades") or []) + (f["ia"].get("precauciones") or [])
                    for p in pr.get("pmids", [])}
         f["referencias"] = {a["pmid"]: {k: a.get(k) for k in (
             "pmid", "titulo", "autores", "revista", "revista_abrev", "volumen", "numero", "paginas", "anio", "doi",
-            "cuartil", "bases", "url_pubmed", "url_doi", "url_sciencedirect", "wos", "tipo_estudio",
-            "nivel_evidencia")} for a in corpus if a["pmid"] in citados}
+            "cuartil", "cuartil_fuente", "cuartil_anio", "cuartil_categoria", "issn", "bases", "url_pubmed",
+            "url_doi", "url_sciencedirect", "url_wos", "enlace", "sciencedirect", "wos", "tipo_estudio",
+            "origen_dato", "nivel_evidencia")} for a in corpus + papers_prop if a["pmid"] in citados}
     elif not proveedor.disponible:
         f["errores"].setdefault("ia", "Sin clave de API: se muestran solo los datos de las fuentes.")
     f["sin_evidencia"] = not (f["ia"] or {}).get("propiedades")
@@ -284,19 +304,74 @@ def construir_ficha(nombre_cientifico: str, n_papers: int = 8, anios_recientes: 
         f["principio"]["pubchem"] = intentar("pubchem", lambda: quimica.propiedades(f["principio"]["cid"]))
         f["principio"]["sdf_3d"] = quimica.sdf_3d(f["principio"]["cid"])
 
-    avisar("Composición por lugar de origen (IA)")
-    muestras, err_comp = composicion.extraer(proveedor, composicion.candidatos(corpus), nombre, avisar) \
-        if proveedor.disponible else ([], {})
-    f["composicion_origen"] = {"muestras": muestras, "errores": err_comp,
-                               "papers_revisados": len(composicion.candidatos(corpus))}
+    muestras, err_comp, revisados, crit_comp = [], {}, 0, {}
+    if proveedor.disponible:
+        # Búsqueda especializada por secciones (composición, métodos, geografía) + corpus, con criterios Q1-Q3
+        avisar("Búsqueda especializada de composición química (PubMed, ScienceDirect, Web of Science)")
+        especializada = intentar("composicion_busqueda", lambda: criterios.buscar_secciones(nombre, alternativos),
+                                 {"articulos": [], "criterios": {}})
+        crit_comp = especializada.get("criterios") or {}
+        elegibles, _ = criterios.filtrar_modulo(especializada["articulos"] + corpus, "composicion", 6)
+        papers_comp = composicion.candidatos(elegibles)
+        revisados = len(papers_comp)
+        avisar("Composición por lugar de origen (IA)")
+        muestras, err_comp = composicion.extraer(proveedor, papers_comp, nombre, avisar)
+    f["composicion_origen"] = {"muestras": muestras, "errores": err_comp, "papers_revisados": revisados,
+                               "criterios": crit_comp, "version": composicion.VERSION_CACHE}
 
     # Resúmenes en español indexados por PMID
     f["resumenes_es"] = {r["pmid"]: r.get("resumen_es", "") for r in (f["ia"] or {}).get("resumenes", [])}
     f["kpi"] = calcular_kpi(f)
+    f["version"] = VERSION_CACHE
     f["enlaces_extra"] = {"pubmed": (f["papers"] or {}).get("url_busqueda")}
     # Si alguna fuente esencial falló, la ficha está incompleta y no se guarda
     f["incompleto"] = any(k in f["errores"] for k in ("papers", "corpus", "taxonomia"))
     return f
+
+
+def seleccionar_papers_propiedades(especializados: list[dict], corpus: list[dict],
+                                   maximo: int = MAX_PAPERS_PROPIEDADES) -> list[dict]:
+    # Primero los de la búsqueda especializada; solo Q1-Q2 con PMID y sin repetir
+    elegibles, _ = criterios.filtrar_modulo(especializados + corpus, "propiedades", maximo)
+    salida, vistos = [], set()
+    for a in elegibles:
+        if a.get("pmid") and a["pmid"] not in vistos:
+            vistos.add(a["pmid"])
+            salida.append(a)
+    return salida[:maximo]
+
+
+def _pmids_de_referencias(crudo) -> dict:
+    # Las propiedades citan con «referencias» (PMID + cita textual); «pmids» se deriva de ellas
+    if isinstance(crudo, dict):
+        for p in crudo.get("propiedades") or []:
+            if isinstance(p, dict) and isinstance(p.get("referencias"), list):
+                p["pmids"] = [r.get("pmid") for r in p["referencias"] if isinstance(r, dict)]
+    return crudo if isinstance(crudo, dict) else {}
+
+
+def referencias_ficha(f: dict) -> dict:
+    # Papers mostrados más las referencias citadas por la IA
+    return {**(f.get("referencias") or {}), **{a["pmid"]: a for a in (f.get("papers") or {}).get("articulos", [])
+                                                if a.get("pmid")}}
+
+
+def propiedades(f: dict) -> list[dict]:
+    # Propiedades listas para mostrar; también convierte el formato anterior (caché sin «referencias»)
+    refs, salida = referencias_ficha(f), []
+    for p in (f.get("ia") or {}).get("propiedades") or []:
+        p = dict(p)
+        if not p.get("referencias"):
+            p["referencias"] = []
+            for i, pm in enumerate(p.get("pmids") or []):
+                nivel = evidencia.nivel_articulo(refs.get(pm, {}), p.get("tipo_estudio", ""))
+                p["referencias"].append({"pmid": pm, "fragmento": p.get("fragmento", "") if i == 0 else "",
+                                         "fragmento_es": p.get("fragmento_es", "") if i == 0 else "",
+                                         "nivel": nivel, "en_humanos": evidencia.en_humanos(nivel, refs.get(pm, {}))})
+        for c in evidencia.CAMPOS_PROPIEDAD:
+            p[c] = str(p.get(c) or "").strip() or evidencia.NO_REPORTADO
+        salida.append(evidencia.resumir(p))
+    return salida
 
 
 def calcular_kpi(f: dict) -> dict:
@@ -315,6 +390,9 @@ def calcular_kpi(f: dict) -> dict:
     }
 
 
+ETIQUETAS_PROPIEDAD = (("Descripción", "descripcion"), ("Principio activo asociado", "principio_activo"),
+                      ("Parte de la planta", "parte_planta"), ("Extracto / aceite / preparación", "preparacion"),
+                      ("Método experimental", "metodo"), ("Resultados", "resultados"))
 TEMA_LIBRE = "extract OR activity OR compound OR pharmacological OR therapeutic OR clinical"
 MIN_PAPERS = 5
 MIN_CONFIRMADOS = 3
@@ -407,13 +485,14 @@ def ficha_a_markdown(f: dict) -> str:
     co = f.get("composicion_origen") or {}
     if co.get("muestras"):
         L += ["", "### Composición según el lugar de origen", "",
-              "| Origen | Parte | Muestra | Extracción | Técnica / equipo | Compuestos mayoritarios (%) | Referencia |",
+              "| Origen | Parte | Muestra | Extracción | Técnica / equipo | Compuestos mayoritarios | Referencia |",
               "|---|---|---|---|---|---|---|"]
-        for m in co["muestras"]:
-            comp = "; ".join(f"{c['nombre']} {c['porcentaje']} %" for c in m["compuestos"])
+        for m in map(composicion.normalizar_muestra, co["muestras"]):
+            comp = "; ".join(f"{c['nombre']} {c['concentracion']} {c['unidad']}".strip() for c in m["compuestos"])
             L.append(f"| {composicion.origen_texto(m)} | {m['parte_planta']} | {m['tipo_muestra']} | "
                      f"{m['metodo_extraccion'] or '—'} | {(m['tecnica_analitica'] + ' ' + m['equipo']).strip() or '—'} | "
                      f"{comp} | PMID {m['pmid']}, {m['revista']} {m['anio'] or ''}, {m['cuartil'] or 'Sin cuartil'} |")
+        L += ["", f"> {composicion.NOTA_CONCENTRACION}"]
     else:
         L += ["", "No se encontraron estudios que reporten la composición por región de origen."]
 
@@ -440,18 +519,22 @@ def ficha_a_markdown(f: dict) -> str:
     if ia.get("evaluacion_evidencia"):
         L += [f"> {cur(ia['evaluacion_evidencia'])}", ""]
     if f.get("sin_evidencia"):
-        L.append("No se encontró evidencia verificable en los papers que cumplen los criterios.")
-    refs = {**(f.get("referencias") or {}), **{a["pmid"]: a for a in (f.get("papers") or {}).get("articulos", [])
-                                                if a.get("pmid")}}
-    for p in ia.get("propiedades", []):
-        L.append(f"- **{p.get('propiedad')}** ({p.get('tipo_estudio')}): {cur(p.get('descripcion'))} "
-                 f"[PMID {', '.join(p.get('pmids', []))}]")
-        if p.get("fragmento"):
-            L.append(f"  > «{p['fragmento']}» — {p.get('fragmento_es', '')}")
-        for pm in p.get("pmids", []):
-            if pm in refs:
-                L.append(f"  - {pubmed.cita_vancouver(refs[pm])} ({refs[pm].get('cuartil') or 'Sin cuartil'}; "
-                         f"{', '.join(refs[pm].get('bases') or [])})")
+        L.append(composicion.SIN_EVIDENCIA + ".")
+    refs = referencias_ficha(f)
+    for p in propiedades(f):
+        L.append(f"### {p.get('propiedad')}")
+        L.append(f"**Tipo de evidencia:** {p['nivel']} · {p['evidencia']}" + (f" — **{p['aviso']}**" if p["aviso"] else ""))
+        for etiqueta, campo in ETIQUETAS_PROPIEDAD:
+            L.append(f"- **{etiqueta}:** {cur(p[campo])}")
+        L.append("- **Referencias:**")
+        for i, r in enumerate(p["referencias"], 1):
+            cita = pubmed.cita_vancouver(refs[r["pmid"]]) if r["pmid"] in refs else f"PMID {r['pmid']}"
+            extra = (f" ({refs[r['pmid']].get('cuartil') or 'Sin cuartil'}; {', '.join(refs[r['pmid']].get('bases') or [])})"
+                     if r["pmid"] in refs else "")
+            L.append(f"  {i}. [{cita}](https://pubmed.ncbi.nlm.nih.gov/{r['pmid']}/){extra} — {r.get('nivel')}")
+            if r.get("fragmento"):
+                L.append(f"     > «{r['fragmento']}» — {r.get('fragmento_es', '')}")
+        L.append("")
     if f.get("ia_descartadas"):
         L.append(f"\n> La IA propuso {len(f['ia_descartadas'])} afirmaciones sin respaldo y fueron descartadas.")
 
@@ -461,8 +544,7 @@ def ficha_a_markdown(f: dict) -> str:
         L += [f"### {cur(a['titulo'])}",
               f"{', '.join(a['autores'][:4])}{' et al.' if len(a['autores']) > 4 else ''} · *{a['revista']}* · "
               f"{a['anio']} · {a['idioma']} · {a['tipo_estudio']} · Evidencia **{a['nivel_evidencia']}** · "
-              f"{a.get('cuartil') or 'Sin cuartil'} · {', '.join(a.get('bases') or [])}"
-              + (f" · WoS: {a['wos']}" if a.get("wos") else ""), ""]
+              f"{a.get('cuartil') or 'Sin cuartil'} · {', '.join(t for t, _ in bases.sellos(a))}", ""]
         if a.get("termino_alternativo"):
             L += [f"Encontrado por término alternativo: {cur(a['termino_alternativo'])}", ""]
         if f.get("resumenes_es", {}).get(a.get("pmid")):
@@ -479,5 +561,5 @@ def ficha_a_markdown(f: dict) -> str:
     L += ["", "## Referencias (Vancouver)", ""]
     L += [f"{i}. {pubmed.cita_vancouver(a)}" for i, a in enumerate((f.get("papers") or {}).get("articulos", []), 1)]
     L += ["", f"Cita del libro: {catalogo.cita_libro(cat)}", "",
-          "Fuentes: GBIF, iNaturalist, Wikidata/LOTUS, PubChem, PubMed, ScienceDirect, Web of Science.", "", f"**{AVISO_MEDICO}**"]
+          "Fuentes: GBIF, iNaturalist, Wikidata/LOTUS, PubChem, PubMed; ScienceDirect y Web of Science solo si su conector estaba activo.", "", f"**{AVISO_MEDICO}**"]
     return "\n".join(L)

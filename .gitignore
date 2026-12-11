@@ -14,3 +14,7 @@ venv/
 node_modules/
 dist/
 build/
+
+# Estado y caché locales de los conectores bibliográficos
+cache/estado_bases.json
+cache/bases/

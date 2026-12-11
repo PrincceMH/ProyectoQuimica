@@ -6,9 +6,13 @@ import config
 from fuentes import http, pubmed, taxonomia
 from ia import prompts
 from ia.proveedores import ErrorIA, ProveedorBase, obtener_proveedor
-from servicios import catalogo, criterios, formato
+from servicios import catalogo, criterios, evidencia, formato
 from servicios.ficha import AVISO_MEDICO, ORDEN_NIVEL, _papers_para_ia, verificar_respuesta_ia
 
+# Versión del resultado guardado: 2 = criterios del módulo «enfermedad» y evidencias verificadas por planta
+VERSION_CACHE = 2
+AVISO_ONCOLOGIA = ("Las plantas medicinales no sustituyen el tratamiento médico del cáncer. Solo se lista "
+                   "investigación científica; ninguna planta ha demostrado curar el cáncer. Consulte a su oncólogo.")
 FILTRO_PERU = ("(Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) "
                "AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab])")
 
@@ -27,6 +31,12 @@ def analizar_enfermedad(clave: str, papers_por_planta: int = 3, anios_recientes:
                         "cuartiles": list(cuartiles)},
          "ia_proveedor": proveedor.descripcion(), "ia": {}, "ia_descartadas": []}
 
+    # Estricto: solo Q1-Q2 y la antigüedad del módulo «enfermedad», aunque la búsqueda devuelva otros
+    modulo = criterios.criterio_modulo("enfermedad")
+
+    def cumplen(articulos: list[dict]) -> list[dict]:
+        return criterios.filtrar(articulos, modulo["anios"], modulo["cuartiles"])
+
     ranking, lista_criterios = [], []
     for _, fila in catalogo.plantas_por_enfermedad(clave).iterrows():
         nombre = fila["nombre_cientifico"]
@@ -43,7 +53,10 @@ def analizar_enfermedad(clave: str, papers_por_planta: int = 3, anios_recientes:
             lista_criterios.append(res["criterios"])
         except http.ErrorFuente as e:
             r["errores"][nombre] = str(e)
+            alternativos = []
             res = {"total": 0, "articulos": [], "url_busqueda": ""}
+        res["articulos"] = cumplen(res["articulos"])
+        res["total"] = res["total"] if res["articulos"] else 0
         niveles = sorted((a["nivel_evidencia"] for a in res["articulos"]),
                          key=lambda n: ORDEN_NIVEL.get(n, 9))
         ranking.append({
@@ -52,7 +65,8 @@ def analizar_enfermedad(clave: str, papers_por_planta: int = 3, anios_recientes:
             "cita_libro": catalogo.cita_libro(fila.to_dict()),
             "papers": res["total"], "mejor_nivel": niveles[0] if niveles else "Sin datos",
             "articulos": res["articulos"], "url_busqueda": res.get("url_busqueda", ""),
-            "criterios": res.get("criterios"),
+            "criterios": res.get("criterios"), "sinonimos": alternativos,
+            **nivel_planta(res["articulos"]),
         })
     ranking.sort(key=lambda x: (ORDEN_NIVEL.get(x["mejor_nivel"], 9), -x["papers"]))
     r["ranking"] = ranking
@@ -66,6 +80,7 @@ def analizar_enfermedad(clave: str, papers_por_planta: int = 3, anios_recientes:
     except http.ErrorFuente as e:
         r["errores"]["otras"] = str(e)
         r["otras"] = {"total": 0, "articulos": []}
+    r["otras"]["articulos"] = cumplen(r["otras"]["articulos"])
 
     todos = [a for p in ranking for a in p["articulos"]] + r["otras"]["articulos"]
     if proveedor.disponible and todos:
@@ -81,6 +96,8 @@ def analizar_enfermedad(clave: str, papers_por_planta: int = 3, anios_recientes:
         try:
             crudo = proveedor.generar_json(prompts.ENFERMEDAD, "DATOS:\n" + json.dumps(datos, ensure_ascii=False))
             r["ia"], r["ia_descartadas"] = verificar_respuesta_ia(crudo, [a["pmid"] for a in todos])
+            r["ia"]["evidencias"], descartadas = verificar_evidencias((crudo or {}).get("evidencias"), ranking)
+            r["ia_descartadas"] += descartadas
         except (ErrorIA, http.ErrorFuente) as e:
             r["errores"]["ia"] = str(e)
         # Si ningún modelo respondió, no se atribuye la respuesta a ninguno
@@ -89,7 +106,51 @@ def analizar_enfermedad(clave: str, papers_por_planta: int = 3, anios_recientes:
         r["ia_avisos"] = list(getattr(proveedor, "avisos", []))
     # Si alguna consulta a las fuentes falló, el resultado está incompleto y no se guarda
     r["incompleto"] = any(k != "ia" for k in r["errores"])
+    r["version"] = VERSION_CACHE
     return r
+
+
+def nivel_planta(articulos: list[dict]) -> dict:
+    # Nivel de evidencia de la planta según sus papers: «clínica» solo con estudios en humanos
+    item = evidencia.resumir({"referencias": [
+        {"nivel": (n := evidencia.nivel_articulo(a)), "en_humanos": evidencia.en_humanos(n, a)} for a in articulos]})
+    return {"nivel": item["nivel"] if articulos else "Sin datos",
+            "evidencia": item["evidencia"] if articulos else "Sin evidencia"}
+
+
+def verificar_evidencias(items, ranking: list[dict]) -> tuple[list[dict], list[dict]]:
+    # Cada planta solo puede citar sus propios papers (Q1-Q2) con cita textual verificada
+    conservados, descartadas = [], []
+    por_planta = {p["nombre_cientifico"]: p for p in ranking}
+    for item in items or []:
+        if not isinstance(item, dict):
+            continue
+        p = por_planta.get(item.get("planta"))
+        if not p:
+            descartadas.append({"seccion": "evidencias", "texto": str(item.get("planta", ""))[:80],
+                                "motivo": "planta fuera del análisis"})
+            continue
+        ok, malas = evidencia.verificar_items(
+            [item], {a["pmid"]: a for a in p["articulos"] if a.get("pmid")},
+            [p["nombre_cientifico"]] + list(p.get("sinonimos") or []), "evidencias", "actividad",
+            evidencia.CAMPOS_ENFERMEDAD)
+        conservados += ok
+        descartadas += malas
+    return conservados, descartadas
+
+
+def evidencias_por_planta(r: dict) -> dict[str, list[dict]]:
+    # Resultados guardados sin «evidencias» (versión 1) devuelven un diccionario vacío
+    salida: dict[str, list[dict]] = {}
+    for x in (r.get("ia") or {}).get("evidencias") or []:
+        salida.setdefault(x.get("planta"), []).append(x)
+    return salida
+
+
+ETIQUETAS_EVIDENCIA = (("Actividad farmacológica estudiada", "actividad"),
+                       ("Principios activos relacionados", "principios_activos"),
+                       ("Mecanismo de acción", "mecanismo"), ("Extracto / preparación", "preparacion"),
+                       ("Resultados", "resultados"), ("Contraindicaciones, toxicidad o interacciones", "toxicidad"))
 
 
 def justificaciones(r: dict) -> list[tuple[int, dict]]:
@@ -110,18 +171,38 @@ def informe_a_markdown(r: dict) -> str:
     L = [f"# {catalogo.etiqueta_enfermedad(e)}", "",
          f"*{catalogo.fuente_enfermedad(e, r['libro'])}*  ",
          f"*Generado:* {r['generado']} · {config.ETIQUETA_IA}", ""]
+    if catalogo.es_oncologica(e):
+        L += [f"> **{AVISO_ONCOLOGIA}**", ""]
     if ia.get("resumen"):
         L += ["## Resumen", cur(ia["resumen"]), ""]
     L += ["## Ranking de plantas por evidencia", "",
-          "| # | Planta | Nombre científico | Papers | Mejor nivel | Cita del libro |", "|---|---|---|---|---|---|"]
+          "| # | Planta | Nombre científico | Papers | Mejor nivel | Tipo de evidencia | Cita del libro |",
+          "|---|---|---|---|---|---|---|"]
     for i, p in enumerate(r["ranking"], 1):
         L.append(f"| {i} | {p['nombre_comun']} | *{p['nombre_cientifico']}* | {p['papers']} | "
-                 f"{p['mejor_nivel']} | {p['cita_libro']} |")
+                 f"{p['mejor_nivel']} | {p.get('evidencia') or '—'} | {p['cita_libro']} |")
     L += ["", "Papers que cumplen los criterios (Q1-Q2, últimos años) por planta; cada referencia indica su cuartil."]
     if ia.get("ranking"):
         L += ["", "### Justificación del ranking", ""]
         L += [f"{i}. *{x.get('planta')}*: {cur(x.get('justificacion'))} [PMID {', '.join(x['pmids'])}]"
               for i, x in justificaciones(r)]
+    detalle = evidencias_por_planta(r)
+    if detalle:
+        L += ["", "## Evidencia por planta", ""]
+        refs = {a["pmid"]: a for p in r["ranking"] for a in p["articulos"] if a.get("pmid")}
+        for p in r["ranking"]:
+            for x in detalle.get(p["nombre_cientifico"], []):
+                L += [f"### {p['nombre_comun']} — *{p['nombre_cientifico']}*",
+                      f"**Nivel de evidencia:** {x['nivel']} · {x['evidencia']}"
+                      + (f" — **{x['aviso']}**" if x.get("aviso") else "")]
+                L += [f"- **{et}:** {cur(x.get(c))}" for et, c in ETIQUETAS_EVIDENCIA]
+                L.append("- **Referencias:**")
+                for i, ref in enumerate(x["referencias"], 1):
+                    cita = pubmed.cita_vancouver(refs[ref["pmid"]]) if ref["pmid"] in refs else f"PMID {ref['pmid']}"
+                    L.append(f"  {i}. [{cita}](https://pubmed.ncbi.nlm.nih.gov/{ref['pmid']}/) — {ref.get('nivel')}")
+                    if ref.get("fragmento"):
+                        L.append(f"     > «{ref['fragmento']}»")
+                L.append("")
     if ia.get("plan_accion"):
         L += ["", "## Plan de acción educativo", ""]
         L += [f"{p['paso']}. {cur(p.get('accion'))}" + (f" [PMID {', '.join(p['pmids'])}]" if p.get("pmids") else "")

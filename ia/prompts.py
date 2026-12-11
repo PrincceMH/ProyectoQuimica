@@ -27,7 +27,7 @@ ESTRUCTURA JSON:
 {
   "resumen_ejecutivo": "3 oraciones: qué es la planta, dónde crece en el Perú y qué dice la evidencia (con su nivel).",
   "evaluacion_evidencia": "1-2 oraciones sobre cuánta evidencia hay y de qué tipo. Si ningún paper respalda propiedades curativas, escribe exactamente: 'No se encontró evidencia científica en las bases consultadas que respalde propiedades curativas de esta planta.'",
-  "habitat": "Párrafo sobre hábitat y distribución en el Perú basado en departamentos y altitud de GBIF. Puedes mencionar región natural (costa/sierra/selva) solo si se deduce de los datos.",
+  "habitat": "Párrafo sobre hábitat y distribución en el Perú basado en departamentos y altitud de GBIF. Puedes mencionar región natural (costa/sierra/selva) solo si se deduce de los datos. No menciones clima, temperatura, lluvia ni suelos: no están en los datos.",
   "grupos_quimicos": [
     {"grupo": "Terpenos y terpenoides", "compuestos": ["nombre_es de DATOS, sin (+)/(-)/(E)/(Z)"],
      "comentario": "relevancia breve", "fuente": "LOTUS/Wikidata" o "PMID 12345678"}
@@ -39,10 +39,18 @@ ESTRUCTURA JSON:
     "pmids": ["..."]
   },
   "propiedades": [
-    {"propiedad": "Antiinflamatoria", "descripcion": "1-2 oraciones con el hallazgo",
-     "tipo_estudio": "in vitro | animales | humanos | revisión", "pmids": ["..."],
-     "fragmento": "frase TEXTUAL en inglés copiada del abstract del primer PMID citado que respalda la propiedad",
-     "fragmento_es": "traducción al español de ese fragmento"}
+    {"propiedad": "Antiinflamatoria (nombre de la propiedad o actividad)", "descripcion": "1-2 oraciones con el hallazgo",
+     "principio_activo": "compuesto asociado SOLO si el paper lo identifica; si no, ''",
+     "parte_planta": "hojas, raíz, semillas... según el paper; si no, ''",
+     "preparacion": "tipo de extracto, aceite o preparación (ej. extracto etanólico, aceite esencial); si no, ''",
+     "metodo": "método experimental (modelo celular o animal, ensayo, diseño del estudio); si no, ''",
+     "resultados": "resultado principal tal como lo reporta el paper (con números si los hay); si no, ''",
+     "referencias": [
+       {"pmid": "...", "fragmento": "frase TEXTUAL en inglés copiada del abstract de ESTE paper que nombra la actividad",
+        "fragmento_es": "traducción al español del fragmento",
+        "termino": "palabra o expresión de la actividad tal como aparece dentro del fragmento (ej. anti-inflammatory)",
+        "tipo_evidencia": "in vitro | in vivo | ensayo clínico en humanos | revisión sistemática | metaanálisis | no determinado"}
+     ]}
   ],
   "resumenes": [
     {"pmid": "...", "resumen_es": "Resumen en español de 2-3 oraciones: objetivo, método, resultado principal."}
@@ -61,7 +69,13 @@ ESTRUCTURA JSON:
 - Si mencionas cuántos papers hay, usa "total_papers_en_pubmed" (los de la lista son una muestra).
 - Si hay pocos papers o ninguno trata propiedades curativas, NO completes con conocimiento
   general: deja "propiedades" vacía y dilo en "evaluacion_evidencia".
-- "resumenes": uno por CADA paper de la lista, en el mismo orden.
+- "propiedades": cita SOLO papers de "papers_propiedades" (revistas Q1-Q2). Cada referencia debe estudiar esa
+  actividad en ESTA especie (o un sinónimo); no cites papers que solo mencionan la planta. Una referencia por
+  paper, con su propio fragmento textual. "tipo_evidencia" se decide solo con el abstract de ese paper; si no
+  se puede saber, "no determinado".
+- Una actividad observada solo in vitro o en animales NO es una propiedad medicinal comprobada: descríbela como
+  "actividad observada en laboratorio/modelo animal" y nunca digas que cura o trata una enfermedad.
+- "resumenes": uno por CADA paper de la lista "papers", en el mismo orden.
 - Si no hay papers sobre precauciones, deja la lista vacía.
 """
 
@@ -81,8 +95,29 @@ ESTRUCTURA JSON:
     {"paso": 1, "accion": "Evaluación médica: acudir a un profesional de salud para el diagnóstico.", "pmids": []},
     {"paso": 2, "accion": "medida basada en evidencia (dieta, planta con mejor evidencia como complemento, etc.)", "pmids": ["..."]}
   ],
-  "precauciones": [{"texto": "...", "pmids": ["..."]}]
+  "precauciones": [{"texto": "...", "pmids": ["..."]}],
+  "evidencias": [
+    {"planta": "Nombre científico exacto de DATOS",
+     "actividad": "actividad farmacológica estudiada en relación con la enfermedad",
+     "principios_activos": "compuestos relacionados SOLO si el paper los identifica; si no, ''",
+     "mecanismo": "mecanismo de acción SOLO si el paper lo investigó; si no, ''",
+     "preparacion": "tipo de extracto o preparación; si no, ''",
+     "resultados": "resultado principal tal como lo reporta el paper",
+     "toxicidad": "contraindicaciones, toxicidad o interacciones SOLO si el paper las documenta; si no, ''",
+     "referencias": [
+       {"pmid": "...", "fragmento": "frase TEXTUAL en inglés copiada del abstract de ESTE paper que nombra la actividad",
+        "fragmento_es": "traducción al español",
+        "termino": "palabra o expresión de la actividad tal como aparece dentro del fragmento",
+        "tipo_evidencia": "in vitro | in vivo | ensayo clínico en humanos | revisión sistemática | metaanálisis | no determinado"}
+     ]}
+  ]
 }
+- "evidencias": una entrada por planta y actividad; cada referencia debe ser un paper de ESA planta (su lista
+  "papers") que estudie la actividad; no cites papers que solo mencionan la planta.
+- Nunca escribas que una planta "cura" o "trata" la enfermedad. Usa "evidencia preclínica" (in vitro o animales)
+  o "evidencia clínica" (solo con ensayos en humanos).
+- Si la enfermedad es cáncer u otra oncológica: solo describe la investigación y no sugieras reemplazar el
+  tratamiento médico.
 - El paso 1 del plan SIEMPRE es la evaluación médica.
 - Ordena el ranking de mayor a menor evidencia (humanos > animales > in vitro; más papers primero).
 - Solo incluye plantas que aparezcan en DATOS.
@@ -96,21 +131,43 @@ TAREA: extraer la composición química de cada MUESTRA estudiada en los papers 
 Devuelve SOLO este JSON:
 {"muestras": [{
   "pmid": "...",
-  "lugar_colecta": {"pais": "", "departamento": "", "localidad": "", "altitud": ""},
+  "lugar_colecta": {"pais": "", "departamento": "", "provincia": "", "distrito": "", "localidad": "", "altitud": ""},
   "frase_lugar": "frase TEXTUAL del paper donde se indica el lugar de colecta",
-  "parte_planta": "",
-  "tipo_muestra": "aceite esencial | extracto etanólico | extracto metanólico | extracto acuoso | otro",
-  "metodo_extraccion": "", "rendimiento_pct": null,
-  "frase_metodo": "frase TEXTUAL donde se indica el método de extracción",
-  "tecnica_analitica": "", "equipo": "marca y modelo si se menciona",
-  "frase_equipo": "frase TEXTUAL donde se indica la técnica o el equipo",
-  "compuestos": [{"nombre": "nombre en inglés tal como aparece en el paper", "porcentaje": 0.0,
-                  "frase": "frase TEXTUAL del paper que contiene el nombre y el número"}]
+  "parte_planta": "en español (hojas, flores, raíz, tallo, semillas, fruto, planta entera...)",
+  "tipo_muestra": "aceite esencial | aceite fijo | extracto total/crudo | extracto acuoso | extracto etanólico | extracto metanólico | extracto hidroalcohólico | fracción | compuesto aislado | infusión | solución | otro",
+  "solvente": "solvente tal como aparece en el paper (ej. ethanol)", "concentracion_solvente": "ej. 70%",
+  "frase_muestra": "frase TEXTUAL donde se indica el tipo de muestra o el solvente",
+  "metodo_extraccion": "hidrodestilación | arrastre de vapor | maceración | soxhlet | ultrasonido | microondas | fluidos supercríticos | solventes | prensado en frío | percolación | decocción | infusión | otra",
+  "metodo_texto": "nombre de la técnica tal como aparece en el paper (ej. hydrodistillation)",
+  "equipo_extraccion": "equipo de extracción tal como aparece (ej. Clevenger apparatus)",
+  "temperatura": "ej. 40 °C", "tiempo": "ej. 3 h",
+  "frase_metodo": "frase TEXTUAL donde se indica la técnica, el equipo y las condiciones de extracción",
+  "rendimiento": null, "unidad_rendimiento": "ej. % (v/w)",
+  "frase_rendimiento": "frase TEXTUAL que contiene el rendimiento",
+  "tecnica_identificacion": "ej. GC-MS", "tecnica_cuantificacion": "ej. GC-FID",
+  "instrumento": "instrumento tal como aparece (ej. gas chromatograph)",
+  "equipo": "marca y modelo SOLO si se mencionan (ej. Agilent 7890B)",
+  "frase_equipo": "frase TEXTUAL donde se indican la técnica analítica y el instrumento",
+  "compuestos": [{"nombre": "nombre en inglés tal como aparece en el paper",
+                  "familia": "monoterpeno | sesquiterpeno | terpenoide | terpeno | flavonoide | alcaloide | compuesto fenólico | otro",
+                  "concentracion": 0.0, "unidad": "unidad tal como aparece (%, mg/g, mg GAE/g...)",
+                  "frase": "frase TEXTUAL del paper que contiene el nombre, el número y la unidad"}],
+  "calidad": [{"dimension": "concentracion | rendimiento | pureza | actividad_biologica | otro",
+               "criterio": "criterio que usa el paper (ej. pureza por HPLC, CI50 frente a DPPH)",
+               "resultado": "valor o conclusión del paper", "frase": "frase TEXTUAL que lo respalda"}],
+  "factores": [{"factor": "factor ambiental o de cultivo que el paper asocia a diferencias de composición",
+                "frase": "frase TEXTUAL que lo afirma"}],
+  "comparacion_tecnicas": [{"conclusion": "qué técnica de extracción fue mejor y según qué criterio",
+                            "frase": "frase TEXTUAL donde el paper compara técnicas"}]
 }]}
 REGLAS ADICIONALES:
-- Una entrada por muestra distinta (otro lugar, parte de la planta o tipo de extracto).
-- Solo compuestos mayoritarios con su porcentaje explícito (máximo 6 por muestra).
-- Las frases deben copiarse EXACTAMENTE del texto entregado, sin traducir ni resumir.
-- Si un dato no aparece en el texto, deja "" o null. No lo deduzcas ni lo inventes.
+- Una entrada por muestra distinta (otro lugar, parte de la planta, tipo de extracto o técnica).
+- Solo compuestos mayoritarios con su concentración y unidad explícitas (máximo 6 por muestra).
+- Las frases deben copiarse EXACTAMENTE del texto entregado, sin traducir ni resumir. Cada número, unidad,
+  lugar, solvente, equipo, temperatura o tiempo que escribas debe estar dentro de su frase.
+- Si un dato no aparece en el texto, deja "" o null. No lo deduzcas ni lo inventes (no supongas la marca del
+  equipo, el departamento ni la unidad).
+- "calidad", "factores" y "comparacion_tecnicas": solo si el paper lo afirma explícitamente; si no, listas vacías.
+  No deduzcas calidad a partir de la concentración.
 - Si el paper no reporta composición química por muestra, no devuelvas ninguna entrada para él.
 """

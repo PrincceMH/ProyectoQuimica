@@ -295,7 +295,7 @@ def cita_vancouver(a: dict) -> str:
     pag = f":{a['paginas']}" if a.get("paginas") else ""
     doi = f" doi:{a['doi']}" if a.get("doi") else ""
     return (f"{lista}. {a['titulo'].rstrip('.')}. {a.get('revista_abrev') or a['revista']}. "
-            f"{a['anio'] or 's.f.'}{vol}{num}{pag}.{doi} PMID: {a['pmid']}.")
+            f"{a['anio'] or 's.f.'}{vol}{num}{pag}.{doi}" + (f" PMID: {a['pmid']}." if a.get("pmid") else ""))
 
 
 def cita_apa(a: dict) -> str:

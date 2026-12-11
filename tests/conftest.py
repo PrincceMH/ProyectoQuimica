@@ -22,6 +22,14 @@ def sin_internet(monkeypatch):
     monkeypatch.setattr(requests.Session, "request", bloqueado)
 
 
+@pytest.fixture(autouse=True)
+def estado_bases_temporal(monkeypatch, tmp_path):
+    """El registro de estado y la caché de consultas de las bases van a una carpeta temporal."""
+    from fuentes import bases
+    monkeypatch.setattr(bases, "REGISTRO", tmp_path / "estado_bases.json")
+    monkeypatch.setattr(bases, "CACHE", tmp_path / "bases")
+
+
 @pytest.fixture
 def ficha_muna() -> dict:
     return json.loads((DATOS / "ficha_muna.json").read_text(encoding="utf-8"))
@@ -39,9 +47,11 @@ def enfermedad_faringitis() -> dict:
 
 
 class RespuestaFalsa:
-    """Imita a requests.Response para simular a Gemini."""
-    def __init__(self, codigo: int = 200, datos: dict | None = None, texto: str = ""):
+    """Imita a requests.Response para simular a Gemini y a las bases bibliográficas."""
+    def __init__(self, codigo: int = 200, datos: dict | None = None, texto: str = "",
+                 headers: dict | None = None):
         self.status_code, self._datos, self.text = codigo, datos or {}, texto
+        self.headers = headers or {}
 
     def json(self):
         return self._datos

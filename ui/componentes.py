@@ -5,7 +5,7 @@ import re
 import streamlit as st
 
 import config
-from fuentes import bases, pubmed, quimica
+from fuentes import bases, pubmed, quimica, sjr
 from servicios import cache, formato
 from ui import estilos
 
@@ -134,14 +134,16 @@ COLOR_CUARTIL = {"Q1": "green", "Q2": "green", "Q3": "orange", "Q4": "gray"}
 
 
 def sellos_origen(a: dict) -> None:
-    # Cuartil de la revista, bases de origen y estado en Web of Science
+    # Cuartil de la revista (SJR), bases que devolvieron el artículo y bases sin verificar
+    anio = a.get("cuartil_anio")
+    ayuda = "Cuartil de la revista según SCImago Journal Rank" + (f" ({anio})" if isinstance(anio, int) else "")
+    if a.get("cuartil_categoria") and a["cuartil_categoria"] != "No disponible en SJR":
+        ayuda += f". Categoría: {a['cuartil_categoria']}"
     with st.container(horizontal=True, gap="small"):
         st.badge(a.get("cuartil") or "Sin cuartil", color=COLOR_CUARTIL.get(a.get("cuartil"), "gray"),
-                 icon=":material/workspace_premium:", help="Cuartil SJR de la revista")
-        for base in a.get("bases") or []:
-            st.badge(base, color="blue", icon=":material/database:")
-        if a.get("wos") and "Web of Science" not in (a.get("bases") or []):
-            st.badge(f"WoS: {a['wos']}", color="gray")
+                 icon=":material/workspace_premium:", help=ayuda)
+        for texto, color in bases.sellos(a):
+            st.badge(texto, color=color, icon=":material/database:" if color == "blue" else None)
 
 
 def criterios_busqueda(c: dict | None, titulo: str = "Criterios de búsqueda") -> None:
@@ -169,14 +171,29 @@ def criterios_busqueda(c: dict | None, titulo: str = "Criterios de búsqueda") -
                 st.caption(f":orange[{base}: {md(err)}]")
 
 
+def estado_bases() -> None:
+    # Estado de los conectores bibliográficos (nunca se muestran las claves)
+    for base, e in bases.estado_conectores().items():
+        partes = [f"**{base}:** {e['estado']}" + (f" ({md(e['detalle'])})" if e.get("detalle") else "")]
+        if e.get("ultima_ok"):
+            partes.append(f"última consulta exitosa {cache.fecha_legible(e['ultima_ok'])}")
+        partes.append(f"consultas hoy: {e['consultas']}")
+        if e.get("restantes") is not None and e["estado"] != bases.SIN_CLAVE:
+            partes.append(f"restantes: {e['restantes']}")
+        if e["estado"] != bases.SIN_CLAVE:
+            partes.append(f"caché: {e['cache']}")
+        st.caption(" · ".join(partes))
+    if not sjr.disponible():
+        st.caption(":orange[Sin lista SJR (data/sjr.csv): no se puede verificar el cuartil de las revistas.]")
+
+
 def estado_ia(proveedor) -> None:
     if proveedor.disponible:
         st.badge(f"IA activa: {proveedor.nombre}", icon=":material/smart_toy:", color="green")
     else:
         st.badge("IA desactivada", icon=":material/block:", color="gray")
     with st.expander("Detalles técnicos"):
-        for base, estado in bases.estado().items():
-            st.caption(f"{base}: {estado}")
+        estado_bases()
         if not proveedor.disponible:
             st.caption("Sin clave de API: se muestran solo los datos de las fuentes.")
             return
@@ -222,6 +239,8 @@ def tarjeta_paper(a: dict, resumen_es: str | None, clave: str, binomios=()) -> N
         if a.get("resumen"):
             with st.expander("Abstract original (inglés)"):
                 st.markdown(formato.cursivas(md(a["resumen"]), binomios))
+        with st.expander("Trazabilidad"):
+            st.markdown("\n".join(f"- **{k}:** {md(v)}" for k, v in bases.trazabilidad(a).items()))
         with st.container(horizontal=True, gap="small"):
             if a.get("url_pubmed"):
                 st.link_button("PubMed", a["url_pubmed"], icon=":material/open_in_new:")

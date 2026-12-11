@@ -34,12 +34,45 @@ def test_todas_las_enfermedades_del_csv_existen_en_el_libro():
 
 def test_temas_del_libro_y_temas_agregados():
     temas = catalogo.cargar_enfermedades()
-    assert sum(1 for t in temas if t["codigo"]) == 63 and len(temas) == 81
+    assert sum(1 for t in temas if t["codigo"]) == 63 and len(temas) == 87
     assert catalogo.etiqueta_enfermedad(catalogo.enfermedad("diabetes")) == "13.23 Diabetes tipo 2"
     assert catalogo.etiqueta_enfermedad(catalogo.enfermedad("covid19")) == "COVID-19"
     assert all(t["consulta_pubmed"] and t["sistema"] and t["terminos_libres"] for t in temas)
     assert {"Respiratorio", "Digestivo", "Metabólico", "Cardiovascular", "Renal y urinario",
             "Dolor e inflamación", "Piel", "Mental y sueño", "Otros"} <= set(catalogo.sistemas())
+
+
+def test_categorias_del_catalogo_de_enfermedades():
+    cats = catalogo.categorias()
+    assert {"Metabólicas", "Cardiovasculares", "Digestivas", "Respiratorias", "Dermatológicas",
+            "Inflamatorias y dolor", "Infecciosas", "Neurológicas", "Sueño y salud mental", "Hepáticas y renales",
+            "Oncológicas"} <= set(cats)
+    temas = catalogo.cargar_enfermedades()
+    assert all(t["categoria"] in cats and t["nombre_medico"] for t in temas)
+    assert len({t["clave"] for t in temas}) == len(temas)  # sin duplicados
+    metabolicas = {e["clave"] for e in catalogo.enfermedades_por_categoria("Metabólicas")}
+    assert {"diabetes", "obesidad", "dislipidemia"} <= metabolicas and "asma" not in metabolicas
+    assert len(catalogo.enfermedades_por_categoria(None)) == len(temas)
+
+
+def test_busqueda_de_enfermedad_por_nombre_cientifico_y_sin_tildes():
+    claves = lambda texto, cat=None: [e["clave"] for e in catalogo.buscar_enfermedades(texto, cat)]
+    assert "hipertension" in claves("hypertension") and "hipertension" in claves("HIPERTENSION")
+    assert claves("migrana") == ["migrana"] and "migrana" in claves("Migraine")
+    assert "artrosis" in claves("osteoartritis")  # duplicado unido como sinónimo
+    assert "colon_irritable" in claves("sindrome del intestino irritable")
+    assert claves("psoriasis", "Dermatológicas") == ["psoriasis"] and claves("psoriasis", "Digestivas") == []
+
+
+def test_tema_agregado_evalua_plantas_de_temas_afines():
+    nombres = set(catalogo.plantas_por_enfermedad("dislipidemia")["nombre_cientifico"])
+    assert nombres and nombres >= set(catalogo.plantas_por_enfermedad("colesterol")["nombre_cientifico"])
+
+
+def test_aviso_oncologico_solo_en_cancer():
+    assert catalogo.es_oncologica(catalogo.enfermedad("cancer"))
+    assert catalogo.es_oncologica({"clave": "cancer", "nombre": "Cáncer"})  # resultado guardado sin categoría
+    assert not catalogo.es_oncologica(catalogo.enfermedad("diabetes"))
 
 
 def test_foto_principal_son_numeros():

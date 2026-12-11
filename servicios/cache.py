@@ -44,13 +44,20 @@ def obtener_ficha(nombre_cientifico: str, n_papers: int = 8, anios_recientes: in
     ruta = _ruta("fichas", nombre_cientifico)
     if not forzar:
         datos = _leer(ruta, dias)
-        if datos and datos.get("criterios"):
+        # Una ficha de una versión anterior se sigue leyendo (fotos, listado), pero se regenera al abrirla
+        if datos and datos.get("criterios") and vigente(datos, ficha.VERSION_CACHE):
             return datos, True
     f = ficha.construir_ficha(nombre_cientifico, n_papers, anios_recientes, progreso=progreso)
+    f.setdefault("version", ficha.VERSION_CACHE)
     f["en_cache"] = bool(f.get("taxonomia")) and not ia_fallo(f) and not f.get("incompleto")
     if f["en_cache"]:
         _guardar(ruta, f)
     return f, False
+
+
+def vigente(datos: dict, version: int) -> bool:
+    # Sin «version» = formato 1 (anterior a las referencias verificadas)
+    return (datos.get("version") or 1) >= version
 
 
 def ia_fallo(datos: dict) -> bool:
@@ -62,9 +69,10 @@ def obtener_enfermedad(clave: str, papers_por_planta: int = 3, anios_recientes: 
     ruta = _ruta("enfermedades", clave)
     if not forzar:
         datos = _leer(ruta, dias)
-        if datos and datos.get("criterios"):
+        if datos and datos.get("criterios") and vigente(datos, enfermedades.VERSION_CACHE):
             return datos, True
     r = enfermedades.analizar_enfermedad(clave, papers_por_planta, anios_recientes, progreso=progreso)
+    r.setdefault("version", enfermedades.VERSION_CACHE)
     r["en_cache"] = not ia_fallo(r) and not r.get("incompleto")
     if r["en_cache"]:
         _guardar(ruta, r)

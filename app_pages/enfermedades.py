@@ -144,7 +144,7 @@ def cabecera(r: dict) -> None:
 
 
 def tarjeta_planta(pos: int, p: dict, foto: dict | None) -> None:
-    with st.container(border=True, height="stretch", gap="xsmall"):
+    with st.container(border=True, height="stretch", gap="xsmall", key=f"tarjeta_planta_{pos}"):
         if foto and foto.get("url"):
             alt = f"Fotografía de {p['nombre_comun']} ({p['nombre_cientifico']})"
             st.html(f'<img class="pp-foto-catalogo" src="{html.escape(foto["url"])}" alt="{html.escape(alt)}" '
@@ -179,7 +179,7 @@ def seccion_ranking(r: dict) -> None:
             tarjeta_planta(i, p, fotos_plantas.get(p["nombre_cientifico"]))
     ia = r.get("ia") or {}
     if ia.get("ranking"):
-        with st.container(border=True):
+        with st.container(border=True, key="tarjeta_justificacion"):
             st.markdown("**Justificación del ranking** · " + config.ETIQUETA_IA)
             for i, x in enfermedades.justificaciones(r):
                 st.markdown(f"{i}. {ui.cursiva(x.get('planta'))}: {texto_ia(x.get('justificacion'), r)}  \n"
@@ -231,7 +231,7 @@ def seccion_analisis(r: dict) -> None:
     if not ia:
         st.info("Análisis no disponible para este tema.", icon=":material/smart_toy:")
     if ia.get("resumen"):
-        with st.container(border=True):
+        with st.container(border=True, key="tarjeta_analisis"):
             st.caption(config.ETIQUETA_IA)
             st.markdown(texto_ia(ia["resumen"], r))
     st.markdown("#### Plan de acción educativo")

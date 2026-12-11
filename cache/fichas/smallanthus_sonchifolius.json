@@ -3,9 +3,14 @@
  "nombre_consultado": "Smallanthus sonchifolius",
  "parametros": {
   "n_papers": 8,
-  "anios_recientes": 10
+  "anios_recientes": 7,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ]
  },
- "generado": "2026-12-10T19:03",
+ "generado": "2026-12-11T06:22",
  "catalogo": {
   "nombre_comun": "Yacón",
   "nombre_cientifico": "Smallanthus sonchifolius",
@@ -26,140 +31,158 @@
  "errores": {},
  "ia_proveedor": "Gemini · gemini-3.6-flash",
  "ia": {
-  "resumen_ejecutivo": "*Smallanthus sonchifolius*, conocido comúnmente como yacón, es una especie de la familia Asteraceae nativa de la región andina. En el Perú se distribuye en diversas regiones montañosas entre los 26 y 3800 m s. n. m., con mayor presencia de registros documentados en el departamento de Cajamarca. La evidencia científica de nivel alto (revisiones sistemáticas) respalda el uso de su harina para mejorar parámetros metabólicos y glucémicos, mientras que evidencia de nivel bajo (estudios in vitro y en animales) sugiere actividades citotóxicas, antifúngicas e inhibidoras de la enzima α-glucosidasa.",
-  "evaluacion_evidencia": "Existen 144 publicaciones en PubMed sobre *Smallanthus sonchifolius*. La evidencia disponible abarca desde caracterizaciones fitoquímicas y ensayos in vitro o en modelos animales hasta revisiones sistemáticas sobre sus efectos en parámetros metabólicos.",
-  "habitat": "En el Perú, *Smallanthus sonchifolius* cuenta con 77 registros de presencia en GBIF, concentrándose principalmente en la región andina. Los departamentos con mayor número de observaciones son Cajamarca (17), Áncash (12), Pasco (7), La Libertad (4) y Lima (4). La especie se desarrolla en un amplio rango altitudinal que abarca desde los 26 hasta los 3800 m s. n. m., con una mediana de 2804 m s. n. m.",
+  "resumen_ejecutivo": "*Smallanthus sonchifolius*, conocido comúnmente como yacón, es una planta de la familia Asteraceae cuyas raíces y hojas se emplean tradicionalmente para el manejo de la glucosa. En el Perú, crece principalmente en departamentos altoandinos como Cajamarca, Áncash y Pasco, abarcando un amplio rango altitudinal. La evidencia científica actual, respaldada por estudios en modelos animales y revisiones sistemáticas de nivel de evidencia alto, sugiere efectos positivos sobre parámetros metabólicos y la salud intestinal.",
+  "evaluacion_evidencia": "Existe un cuerpo considerable de evidencia científica, que incluye múltiples estudios preclínicos en animales y revisiones sistemáticas con metaanálisis de nivel de evidencia alta, además de ensayos in vitro y piloto en humanos que respaldan sus efectos metabólicos y prebióticos.",
+  "habitat": "En el Perú, *Smallanthus sonchifolius* registra presencia destacada en departamentos como Cajamarca, Áncash, Pasco, La Libertad, Lima, Ayacucho, Cusco, Lambayeque, Puno y Ucayali. Su distribución altitudinal en el territorio peruano y zonas de registro abarca desde los 26 hasta los 3800 metros sobre el nivel del mar, con una mediana altitudinal de 2804 metros.",
   "grupos_quimicos": [
    {
-    "grupo": "Lactonas sesquiterpénicas",
+    "grupo": "Terpenos y terpenoides",
     "compuestos": [
      "enhidrina",
-     "sonchifolina",
-     "fluctuanina",
-     "polymatin B"
+     "polimatina B"
     ],
-    "comentario": "Abundantes en el tejido foliar de la planta; asociadas a actividades biológicas y citotóxicas.",
+    "comentario": "Lactonas sesquiterpénicas características de la especie.",
     "fuente": "LOTUS/Wikidata"
    },
    {
     "grupo": "Compuestos fenólicos",
     "compuestos": [
-     "ácido (E)-clorogénico",
-     "3,5-dicaffeoylquinic acid"
+     "ácido (E)-clorogénico"
     ],
-    "comentario": "Fenoles involucrados en las propiedades antioxidantes de la planta.",
-    "fuente": "LOTUS/Wikidata"
-   },
-   {
-    "grupo": "Terpenos y terpenoides",
-    "compuestos": [
-     "ent-kaur-16-en-19-oic acid",
-     "fitol"
-    ],
-    "comentario": "Diterpenos y alcoholes terpénicos identificados en la especie.",
-    "fuente": "LOTUS/Wikidata"
-   },
-   {
-    "grupo": "Aminoácidos y péptidos",
-    "compuestos": [
-     "triptófano",
-     "DL-tryptophan"
-    ],
-    "comentario": "Aminoácidos presentes en la composición química reportada.",
+    "comentario": "Ácido fenólico con actividad antioxidante y metabólica.",
     "fuente": "LOTUS/Wikidata"
    }
   ],
   "principio_prioritario": {
    "nombre": "enhidrina",
-   "nombre_ingles": "enhydrin",
-   "motivo": "Es la lactona sesquiterpénica más citada en la literatura científica para esta especie (confirmada en 18 publicaciones), constituyendo un marcador fitoquímico característico de sus hojas.",
+   "nombre_ingles": "Enhydrin",
+   "motivo": "Es una lactona sesquiterpénica confirmada por múltiples fuentes bibliográficas en la base de datos como componente característico de la planta.",
    "pmids": [
-    "36469689",
     "38794228"
    ]
   },
   "propiedades": [
    {
-    "propiedad": "Modulación de parámetros metabólicos y glucemia",
-    "descripcion": "El consumo de harina de la raíz de *Smallanthus sonchifolius* favorece la reducción de la glucemia, la hemoglobina glicosilada (HbA1c), los lípidos plasmáticos, la masa de grasa corporal y el peso corporal, además de mejorar la microbiota intestinal y el perfil antioxidante.",
-    "tipo_estudio": "revisión",
+    "propiedad": "Modulación de la inflamación y parámetros metabólicos",
+    "descripcion": "El consumo de harina de yacón redujo marcadores inflamatorios y mejoró parámetros relacionados con la carcinogénesis colorrectal en roedores.",
+    "principio_activo": "No reportado en el artículo",
+    "parte_planta": "raíz",
+    "preparacion": "harina de yacón",
+    "metodo": "Estudio in vivo en ratas Wistar con carcinogénesis colorrectal inducida.",
+    "resultados": "El tratamiento aumentó los niveles fecales de inmunoglobulina A secretora y disminuyó los niveles de lipopolisacáridos, factor de necrosis tumoral alfa e interleucina-12.",
+    "referencias": [
+     {
+      "pmid": "37513699",
+      "fragmento": "The treatment with YF increased fecal secretory immunoglobulin A levels and decreased lipopolysaccharides, tumor necrosis factor alpha and interleukin-12.",
+      "fragmento_es": "El tratamiento con harina de yacón aumentó los niveles fecales de inmunoglobulina A secretora y disminuyó los lipopolisacáridos, el factor de necrosis tumoral alfa y la interleucina-12.",
+      "termino": "decreased",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
     "pmids": [
-     "38794228"
-    ]
+     "37513699"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
    },
    {
-    "propiedad": "Inhibición de la enzima α-glucosidasa",
-    "descripcion": "Extractos foliares y derivados sesquiterpénicos (como los smallantholides A-C y los ácidos cafeoilquínicos) presentan actividad inhibidora in vitro sobre la α-glucosidasa, enzima clave en el metabolismo de carbohidratos.",
-    "tipo_estudio": "in vitro",
+    "propiedad": "Inhibición de alfa-glucosidasa",
+    "descripcion": "Extractos de hojas demostraron actividad inhibidora sobre la enzima alfa-glucosidasa mediante análisis metabolómico e in silico.",
+    "principio_activo": "No reportado en el artículo",
+    "parte_planta": "hojas",
+    "preparacion": "extracto etanólico",
+    "metodo": "Ensayos in vitro y aproximación in silico.",
+    "resultados": "El extracto de etanol al 95% mostró la mayor actividad inhibitoria frente a la alfa-glucosidasa.",
+    "referencias": [
+     {
+      "pmid": "34668149",
+      "fragmento": "Yacon leaves ethanol (50 and 95%) and water extracts were tested for α-glucosidase inhibitory activity, with the 95% ethanol extract being the most active.",
+      "fragmento_es": "Se evaluaron extractos acuosos y etanólicos (50 y 95%) de hojas de yacón para la actividad inhibidora de la alfa-glucosidasa, siendo el extracto de etanol al 95% el más activo.",
+      "termino": "α-glucosidase inhibitory activity",
+      "nivel": "In vitro",
+      "en_humanos": false
+     }
+    ],
     "pmids": [
-     "40616434",
      "34668149"
-    ]
-   },
-   {
-    "propiedad": "Actividad citotóxica y antitumoral in vitro",
-    "descripcion": "El extracto metanólico foliar suprime la proliferación y migración celular de la línea de carcinoma hepatocelular humano HepG2, induciendo arresto del ciclo celular, necrosis y reducción de especies reactivas de oxígeno.",
-    "tipo_estudio": "in vitro",
-    "pmids": [
-     "31443460"
-    ]
-   },
-   {
-    "propiedad": "Protección de la salud intestinal en carcinogénesis colorrectal",
-    "descripcion": "La dieta con *Smallanthus sonchifolius* en ratas *Wistar* con cáncer colorrectal inducido redujo el pH intestinal y la formación de lesiones neoplásicas, al tiempo que incrementó los niveles de acetato y promovió géneros bacterianos benéficos como *Dorea*, *Collinsela* y *Bifidobacteria*.",
-    "tipo_estudio": "animales",
-    "pmids": [
-     "37740322"
-    ]
+    ],
+    "nivel": "In vitro",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
    },
    {
     "propiedad": "Actividad antifúngica",
-    "descripcion": "El aceite esencial extraído de tubérculos y nanoencapsulado en poli-ε-caprolactona inhibió el crecimiento in vitro e in vivo de los hongos fitopatógenos *Sclerotinia sclerotiorum* y *Valsa mali*.",
-    "tipo_estudio": "animales",
+    "descripcion": "Nanocápsulas con aceite esencial de tubérculos de yacón inhibieron el crecimiento de hongos fitopatógenos.",
+    "principio_activo": "No reportado en el artículo",
+    "parte_planta": "tubérculos",
+    "preparacion": "aceite esencial",
+    "metodo": "Ensayos in vitro e in vivo en modelos agrícolas.",
+    "resultados": "La nanoencapsulación inhibió a Sclerotinia sclerotiorum y Valsa mali con tasas de inhibición in vitro de 93,6% y 56,9%, respectivamente.",
+    "referencias": [
+     {
+      "pmid": "40666806",
+      "fragmento": "In vitro assays showed that the nanoencapsulated SsEO inhibited Sclerotinia sclerotiorum and Valsa mali by 93.6% and 56.9%, respectively",
+      "fragmento_es": "Los ensayos in vitro mostraron que el aceite esencial nanoencapsulado inhibió a Sclerotinia sclerotiorum y Valsa mali en un 93,6% y 56,9%, respectivamente.",
+      "termino": "inhibited",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
     "pmids": [
      "40666806"
-    ]
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
    }
   ],
   "resumenes": [
    {
-    "pmid": "40616434",
-    "resumen_es": "El estudio aisló tres nuevos derivados sesquiterpénicos (smallantholides A-C) y dos glucósidos fenilpropanoides a partir de tallos y hojas de *Smallanthus sonchifolius*. La estructura celular de los compuestos aislados fue confirmada mediante técnicas de RMN, CD y HR-TOF-MS. Las moléculas obtenidas mostraron capacidad inhibidora in vitro de la enzima α-glucosidasa."
+    "pmid": "42511298",
+    "resumen_es": "Se caracterizó el perfil sensorial de un jarabe de fructosa obtenido de *Smallanthus sonchifolius* mediante hidrólisis enzimática. Utilizando un panel analítico y análisis multivariado, se determinó la homogeneidad en la puntuación estadística y la aceptabilidad preliminar del edulcorante funcional."
    },
    {
-    "pmid": "42511298",
-    "resumen_es": "Se evaluó el perfil sensorial y la aceptabilidad de un jarabe de fructosa obtenido de extracto de *Smallanthus sonchifolius* mediante hidrólisis enzimática. Mediante un panel entrenado de 12 evaluadores y análisis multivariado (PCA y HCA), se determinó que la percepción organoléptica del producto es homogénea y reproducible para aplicaciones funcionales."
+    "pmid": "42374731",
+    "resumen_es": "Se evaluó la incorporación de harina de *Smallanthus sonchifolius* en la formulación de pan y su rendimiento ante la congelación. Los resultados mostraron que la inclusión modificó la consistencia de la masa, redujo el agua necesaria y afectó la red de gluten y la temperatura de gelatinización del almidón."
+   },
+   {
+    "pmid": "41452254",
+    "resumen_es": "Un estudio piloto en adultos sanos evaluó el impacto de la raíz de yacón sobre la frecuencia de evacuación intestinal. El consumo aumentó significativamente dicha frecuencia al modular positivamente la microbiota intestinal y los metabolitos fecales."
+   },
+   {
+    "pmid": "42909086",
+    "resumen_es": "Se investigó el uso de *Smallanthus sonchifolius* como planta trampa para el control de *Bemisia tabaci*. Los ensayos de preferencia de hospedador demostraron que la especie atrae de manera efectiva a la plaga, reduciendo su densidad poblacional en cultivos protegidos de tomate."
+   },
+   {
+    "pmid": "42354099",
+    "resumen_es": "Se evaluó la estabilidad de almacenamiento de una mezcla fermentada a base de torta de presión de *Plukenetia volubilis* y harina de *Smallanthus sonchifolius*. Los tratamientos mantuvieron recuentos celulares viables adecuados y conservaron sus propiedades funcionales y antioxidantes durante el almacenamiento."
+   },
+   {
+    "pmid": "40077758",
+    "resumen_es": "Esta revisión sistemática evaluó los efectos del jarabe de *Smallanthus sonchifolius* sobre parámetros metabólicos y salud intestinal en humanos. Se observaron reducciones significativas en la insulina en ayunas, HOMA-IR y colesterol LDL, además de mejoras en la saciedad y el tránsito intestinal."
    },
    {
     "pmid": "40666806",
-    "resumen_es": "Investigadores desarrollaron nanoesferas biodegradables de poli-ε-caprolactona para encapsular el aceite esencial del tubérculo de *Smallanthus sonchifolius*. Las nanoesferas lograron una eficiencia de encapsulamiento del 98%, protegiendo el aceite de la degradación UV y demostrando una alta inhibición in vivo contra *Sclerotinia sclerotiorum* y *Valsa mali*."
+    "resumen_es": "Se desarrollaron nanocápsulas biodegradables con aceite esencial de tubérculos de *Smallanthus sonchifolius* para mejorar su estabilidad antifúngica. El sistema de liberación prolongada inhibió de forma efectiva hongos fitopatógenos tanto en ensayos in vitro como in vivo."
    },
    {
     "pmid": "38794228",
-    "resumen_es": "Una revisión sistemática analizó 7 estudios clínicos y experimentales sobre el consumo de harina de *Smallanthus sonchifolius*. Se concluyó que el uso de la harina contribuye a disminuir la glucemia, la HbA1c, los lípidos en plasma, el peso corporal y la circunferencia de la cintura, promoviendo mejoras en la microbiota intestinal."
-   },
-   {
-    "pmid": "36469689",
-    "resumen_es": "Este estudio evaluó la toxicidad y composición fitoquímica de un extracto etanólico y una mezcla de lactonas crudas de hojas de *Smallanthus sonchifolius*. Mediante los ensayos MTT y de cometa, se halló que las dosis elevadas del extracto etanólico y la mezcla de lactonas mostraron citotoxicidad y alteraron la viabilidad celular de forma proporcional a la concentración empleada."
-   },
-   {
-    "pmid": "37740322",
-    "resumen_es": "Se evaluó el efecto de *Smallanthus sonchifolius* y kéfir en ratas *Wistar* con cáncer colorrectal inducido por 1,2-dimetilhidrazina. La dieta suplementada con yacón redujo las lesiones neoplásicas cancerígenas y el pH intestinal, aumentando los niveles de acetato y estimulando la presencia de *Bifidobacteria*, a diferencia de la combinación con kéfir."
-   },
-   {
-    "pmid": "34668149",
-    "resumen_es": "Mediante análisis metabolómico por FTIR y LC-MS/MS acoplado a técnicas in silico, se identificaron inhibidores de α-glucosidasa en hojas de *Smallanthus sonchifolius*. Los resultados confirmaron que los extractos etanólicos concentrados al 95% presentaron la mayor actividad, destacando metabolitos como nistosa, 1-kestosa y derivados del ácido cafeoilquínico."
-   },
-   {
-    "pmid": "31443460",
-    "resumen_es": "Se evaluó la actividad citotóxica in vitro de un extracto metanólico de hojas de *Smallanthus sonchifolius* sobre células de carcinoma hepatocelular humano (HepG2). El extracto inhibió la proliferación y migración de células cancerosas, indujo arresto en el ciclo celular, necrosis y suprimió la formación de especies reactivas de oxígeno."
+    "resumen_es": "Una revisión sistemática analizó los efectos de la harina de *Smallanthus sonchifolius* sobre parámetros metabólicos. Los estudios incluidos mostraron reducciones en la glucemia, hemoglobina glicosilada, lípidos plasmáticos y masa grasa corporal, además de mejoras en la microbiota intestinal."
    }
   ],
   "precauciones": [
    {
-    "texto": "En ensayos de toxicidad in vitro, la aplicación de altas dosis de extractos etanólicos y mezclas de lactonas sesquiterpénicas provenientes de hojas de *Smallanthus sonchifolius* redujo significativamente la viabilidad celular, mostrando citotoxicidad.",
+    "texto": "Algunos estudios señalan que el uso de extractos o preparaciones de la planta puede presentar señales de toxicidad hepática, renal o reproductiva en determinados modelos experimentales, por lo que se requiere precaución en su consumo prolongado.",
     "pmids": [
-     "36469689"
+     "42746347"
+    ]
+   },
+   {
+    "texto": "Se han reportado molestias gastrointestinales leves asociadas al consumo de productos derivados de la planta, las cuales tienden a disminuir con el uso continuado.",
+    "pmids": [
+     "40077758"
     ]
    }
   ]
@@ -185,6 +208,542 @@
   "especie": "Smallanthus sonchifolius",
   "basionimo": "Polymnia sonchifolia Poepp. & Endl.",
   "url": "https://www.gbif.org/species/3145311"
+ },
+ "terminos_alternativos": [
+  "Helianthus esculentus",
+  "Polymnia edulis",
+  "Polymnia sonchifolia",
+  "Silphium edule"
+ ],
+ "papers": {
+  "total": 42,
+  "consulta": "(\"Smallanthus sonchifolius\"[tiab] OR \"Smallanthus sonchifolius\"[mh] OR \"Helianthus esculentus\"[tiab] OR \"Polymnia edulis\"[tiab] OR \"Polymnia sonchifolia\"[tiab] OR \"Silphium edule\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [
+   {
+    "pmid": "42511298",
+    "titulo": "Sensory Profile and Preliminary Acceptability of Fructose Syrup Produced from Yacon Extract (Smallanthus sonchifolius) via Enzymatic Hydrolysis.",
+    "autores": [
+     "Castillo A",
+     "Domínguez J",
+     "Córdova-Chang A",
+     "Rodríguez-Yparraguirre AJ"
+    ],
+    "revista": "Foods (Basel, Switzerland)",
+    "revista_abrev": "Foods",
+    "volumen": "15",
+    "numero": "14",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "This study reports the psychometric-multivariate characterization of the sensory space of a Smallanthus sonchifolius fructose syrup obtained via enzymatic hydrolysis, addressing the need for robust evaluation of novel functional sweeteners. A 12-member selected analytical panel (selected from 38 candidates; 31.6% retention) evaluated the matrix using a 16-item, four-dimensional psychometric instrument. Content validity was pre-established by expert consensus (global Aiken's V = 0.824, 95% CI [0.798, 0.852]), and panel reliability was confirmed through Friedman's test across three replicates (p > 0.05 for D2, D3, D4). Results from Principal Component Analysis (PCA) explained 90.17% of the total variance, identifying two primary axes: somatic-emotional integration (PC1: 64.15%) and contextual-cognitive differentiation (PC2: 26.02%). Hierarchical Cluster Analysis (HCA) segmented three distinct perceptual archetypes within the panel (k = 3), with the \"Temporally Driven\" segment (C3) emerging as the dominant profile (50%). The findings demonstrate that yacon syrup perception is characterized by statistical score homogeneity across oral body-mapping and experiential familiarity dimensions. This psychometric approach provides a high-fidelity map of the sensory experience, offering a reproducible baseline for the quality control and standardization of functional yacon-derived products.",
+    "doi": "10.3390/foods15142553",
+    "issn": [
+     "2304-8158"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13408084",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42511298/",
+    "url_doi": "https://doi.org/10.3390/foods15142553",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13408084/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/foods15142553",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Health Professions (miscellaneous) (Q1); Health (social science) (Q1); Plant Science (Q1); Microbiology (Q2)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "42374731",
+    "titulo": "Effect of the addition of yacon flour (Smallanthus sonchifolius) and freezing on baking performance.",
+    "autores": [
+     "Atanazio-Silva GA",
+     "Garzon R",
+     "Torrano GP",
+     "Tadini CC",
+     "Rosell CM"
+    ],
+    "revista": "Journal of the science of food and agriculture",
+    "revista_abrev": "J Sci Food Agric",
+    "volumen": "106",
+    "numero": "14",
+    "paginas": "8391-8401",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Bread",
+     "Freezing",
+     "Flour",
+     "Cooking",
+     "Asteraceae",
+     "Starch",
+     "Glutens",
+     "Water",
+     "Food Additives"
+    ],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "BACKGROUND: Yacon (Smallanthus sonchifolius), a tuber rich in fructans, presents potential for application in breadmaking due to its nutritional properties and cryoprotectant activity. The aim of this study was to evaluate the incorporation of yacon flour in bread formulations (50 g/kg and 100 g/kg on flour mixture basis) and its impact on baking processes involving dough freezing.\nRESULTS: Dough consistency showed that yacon inclusion decreased the water needed to achieve a proper consistency; however, this incorporation also weakened the gluten network structure and delayed starch gelatinization. Low yacon replacement enhanced fermentation kinetics and preserved dough volume increase after the freezing process. Meanwhile, moderate yacon substitution had a negative influence on dough volume increase after freezing, a behavior attributed to a weakened gluten network. The analysis of thermal properties revealed a higher gelatinization temperature peak of starch in doughs containing yacon. Furthermore, most of the gelatinization, freezing, and thawing enthalpies were lower for doughs containing yacon due to reduced freezable water content and water-holding capacity of this flour. The bread characterization evidenced that the yacon addition darkened the bread's color, increased its hardness and reduced its springiness, while the process type mainly affects structural and dimensional attributes.\nCONCLUSIONS: In summary, the results suggest that yacon flour can be incorporated into breadmaking to provide nutritional benefits and enhance the resistance of the dough to freezing processes. However, low concentrations of yacon flour are recommended, around 50 g/kg of wheat flour substitution, to ensure that the breadmaking and final properties of the bread will not be compromised. © 2026 The Author(s). Journal of the Science of Food and Agriculture published by John Wiley & Sons Ltd on behalf of Society of Chemical Industry.",
+    "doi": "10.1002/jsfa.70846",
+    "issn": [
+     "1097-0010",
+     "0022-5142"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13651930",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42374731/",
+    "url_doi": "https://doi.org/10.1002/jsfa.70846",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13651930/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1002/jsfa.70846",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Agronomy and Crop Science (Q1); Food Science (Q1); Biotechnology (Q2); Nutrition and Dietetics (Q2)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "41452254",
+    "titulo": "Yacon (Smallanthus sonchifolius) Root Increases Bowel Movement Frequency in Healthy Adults via Modulating Gut Microbiota and Intestinal Metabolites: A Pilot Study.",
+    "autores": [
+     "Pan LH",
+     "Hu WF",
+     "Fu ZY",
+     "Yu XC",
+     "Li ZQ",
+     "Guo MF",
+     "Wu JW",
+     "Zhu H"
+    ],
+    "revista": "Molecular nutrition & food research",
+    "revista_abrev": "Mol Nutr Food Res",
+    "volumen": "70",
+    "numero": "1",
+    "paginas": "e70358",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Humans",
+     "Gastrointestinal Microbiome",
+     "Pilot Projects",
+     "Adult",
+     "Plant Roots",
+     "Male",
+     "Female",
+     "Middle Aged",
+     "Young Adult",
+     "Intestines",
+     "Plant Extracts",
+     "Defecation"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Yacon root (YR) is a functional food that can increase bowel movement frequency, but with an unclear mechanism. In this study, a UPLC-Orbitrap-MS/MS system was employed to characterize the chemical composition of YR. Subsequently, a 10-day pilot intervention trial involving 11 healthy adults was conducted to evaluate the effects of YR on bowel movement frequency. Concurrently, the involved mechanisms were explored through metagenomic and metabolomic approaches. A total of 82 chemical components were identified in YR. Clinical trials indicated that continuous intake of YR significantly increased bowel movement frequency without noticeable adverse effects. Metagenomic analysis revealed that YR substantially increased the abundance of beneficial bacteria such as Bifidobacterium and inhibited the generation of potential pathogens, including Escherichia-Shigella, thereby promoting a more balanced and healthier gut microbiota structure. Metabolomic analysis indicated that YR significantly upregulated metabolites, including cholic acid, taurine, and amino acids, which mainly focus on the biosynthesis of primary bile acid and the metabolism of taurine and hypotaurine. In summary, YR can safely and effectively increase bowel movement frequency in healthy individuals. The mechanism may involve synergistic regulation of gut microbiota and metabolites, which offered new insights to support YR as a natural functional food for laxative effects.",
+    "doi": "10.1002/mnfr.70358",
+    "issn": [
+     "1613-4133",
+     "1613-4125"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41452254/",
+    "url_doi": "https://doi.org/10.1002/mnfr.70358",
+    "url_pmc": "",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1002/mnfr.70358",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Biotechnology (Q1); Food Science (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "42909086",
+    "titulo": "Smallanthus sonchifolius as a trap plant for Bemisia tabaci: host preference, host suitability, and semi-field control effects under protected tomato cultivation.",
+    "autores": [
+     "Tang H",
+     "An Y",
+     "Gao Y",
+     "Liu L",
+     "Tan S",
+     "Li Y",
+     "Wang W",
+     "Cai B",
+     "Ding L",
+     "Liu J",
+     "Yang S"
+    ],
+    "revista": "Frontiers in plant science",
+    "revista_abrev": "Front Plant Sci",
+    "volumen": "17",
+    "numero": "",
+    "paginas": "1973439",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "INTRODUCTION: This study aimed to identify promising trap plants for Bemisia tabaci among five host plants by integrating laboratory host preference and host suitability with semi-field population suppression under protected tomato cultivation.\nMETHODS: Laboratory assays assessed adult settling and oviposition preference and the survival and development of B. tabaci on the five plants. A greenhouse trial then evaluated whether planting these plants around protected tomato reduced B. tabaci densities on the main crop.\nRESULTS: 55.33% of female and 54.17% of male B. tabaci adults chose Smallanthus sonchifolius, whereas less than 10% of adults chose Phaseolus vulgaris and Nicotiana tabacum. The number of eggs laid by B. tabaci adults on S. sonchifolius reached 260.30 per plant, which was significantly higher than those on other plants. Considering the entire stage from egg to adult, the survival rate of B. tabaci on S. sonchifolius was highest (53.33%); and lowest on N. tabacum (23.83%). The development time of B. tabaci egg to nymph was longest on N. tabacum (33.45 days), and shortest on S. sonchifolius (21.78 days). The lifespan of adults was longest on S. sonchifolius (24.03 days), and shorter on N. tabacum (15.33 days). In a semi-field greenhouse trial, planting S. sonchifolius as a trap plant significantly reduced B. tabaci population on tomato plants under protected cultivation, with adult densities below 400 individuals per 100 cm2 leaf and nymph densities below 550 individuals per 100 cm2 leaf.\nDISCUSSION: In summary, B. tabaci showed a strong settling and oviposition preference for S. sonchifolius, and this plant may have potential as an attractive trap plant for ecological management of B. tabaci, provided that B. tabaci on the trap plants is controlled promptly to prevent the plants from becoming a population source.",
+    "doi": "10.3389/fpls.2026.1973439",
+    "issn": [
+     "1664-462X"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13683709",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42909086/",
+    "url_doi": "https://doi.org/10.3389/fpls.2026.1973439",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13683709/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3389/fpls.2026.1973439",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Plant Science (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "42354099",
+    "titulo": "Storage Stability of a Multifunctional Fermented Blend Based on Sacha Inchi (Plukenetia volubilis) Oil Press Cake and Yacon (Smallanthus sonchifolius) Flour: Physicochemical Properties, Bioactivity, and Prebiotic-Probiotic Potential.",
+    "autores": [
+     "Campos D",
+     "Chirinos R",
+     "Aguilar-Galvez A",
+     "Carrasco MP",
+     "Pedreschi R"
+    ],
+    "revista": "Foods (Basel, Switzerland)",
+    "revista_abrev": "Foods",
+    "volumen": "15",
+    "numero": "12",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "Plant-based symbiotic systems are often limited by poor storage stability and inconsistent biofunctional performance. This study evaluated the stability and functionality of a fermented blend based on sacha inchi (Plukenetia volubilis) oil press cake (SIC) and yacon (Smallanthus sonchifolius) flour (YF) as sources of protein and fructooligosaccharides (FOS), respectively, using two processing strategies: fermentation with Lactobacillus rhamnosus (T1) and combined enzymatic hydrolysis with Alcalase and fermentation with Lactobacillus plantarum (T2). Both treatments maintained viable cell counts (VCC) above probiotic thresholds (>106 CFU mL-1) during 28 days of storage at 4 °C, confirming their suitability as probiotic carriers. Notably, T2 significantly enhanced metabolic activity, as evidenced by higher organic acid production and increased soluble protein content due to Alcalase-mediated hydrolysis, which promoted the generation of bioactive peptides associated with improved antioxidant and antihypertensive activities. Biofunctional properties, including total phenolic content, antioxidant capacity (AC), and angiotensin-converting enzyme (ACE) inhibitory activity, remained stable throughout storage, while FOS degradation was minimal, confirming preservation of prebiotic functionality. LC-MS/MS Q-TOF analysis revealed a complex phenolic profile that was differentially modulated by lactic acid fermentation, with L. plantarum (T2) promoting extensive phenolic biotransformation and increased metabolite diversity, whereas L. rhamnosus (T1) largely preserved the original phenolic profile. These findings demonstrate that the synergistic interaction between enzymatic hydrolysis and L. plantarum fermentation promoted peptide release, intensified microbial metabolism, and enhanced phenolic biotransformation, thereby contributing to the superior functional properties observed in T2, while maintaining stable biofunctional characteristics throughout refrigerated storage in both treatments.",
+    "doi": "10.3390/foods15122131",
+    "issn": [
+     "2304-8158"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13298376",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42354099/",
+    "url_doi": "https://doi.org/10.3390/foods15122131",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298376/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/foods15122131",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Health Professions (miscellaneous) (Q1); Health (social science) (Q1); Plant Science (Q1); Microbiology (Q2)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "40077758",
+    "titulo": "Impacts of Yacon Syrup (Smallanthus sonchifolius) on Human Health: A Systematic Review of Scientific Evidence from the Last Decade.",
+    "autores": [
+     "Pereira MF",
+     "Soares IC",
+     "Cabral MM",
+     "de Freitas PA",
+     "Sousa GMA",
+     "Magalhães SC",
+     "Carioca AAF",
+     "de Oliveira MRC",
+     "Magalhães FEA",
+     "de Oliveira AC",
+     "Farias-Pereira R",
+     "de Oliveira KA"
+    ],
+    "revista": "Nutrients",
+    "revista_abrev": "Nutrients",
+    "volumen": "17",
+    "numero": "5",
+    "paginas": "",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Systematic Review"
+    ],
+    "mesh": [
+     "Humans",
+     "Gastrointestinal Microbiome",
+     "Asteraceae",
+     "Female",
+     "Dietary Supplements",
+     "Insulin Resistance",
+     "Blood Glucose",
+     "Insulin",
+     "Male",
+     "Appetite",
+     "Plant Extracts"
+    ],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "BACKGROUND/OBJECTIVES: Yacon syrup (Smallanthus sonchifolius) has gained attention due to its high concentration of fructooligosaccharides (FOSs) and associated health benefits. This systematic review aimed to evaluate the effects of yacon syrup on metabolic parameters and intestinal health in humans over the last decade.\nMETHODS: Following PRISMA guidelines, we conducted a systematic search in databases, including Medline (PubMed), Science Direct, Embase, Scopus, and SciELO, up to October 2024. Inclusion criteria focused on clinical trials examining the impact of yacon syrup on glycemic control, lipid profile, insulin sensitivity, appetite regulation, and gut microbiota in healthy, overweight, or obese individuals. Seven studies met the inclusion criteria, encompassing 161 participants from diverse populations.\nRESULTS: Yacon syrup supplementation demonstrated significant reductions in fasting insulin, HOMA-IR, and LDL cholesterol, alongside improvements in satiety and intestinal transit time. Acute supplementation with yacon syrup had inconsistent results for postprandial glycemia and insulin levels, probably due to prior individual gut microbiota composition. Longer interventions with yacon syrup were associated with enhanced microbiota modulation and appetite regulation, particularly in women. Mild gastrointestinal discomfort was reported, but with the continued use of yacon syrup, the symptoms decreased. Yacon syrup presents promising health benefits, including improved insulin sensitivity, weight management, and gut health. However, further research is needed to establish optimal dosing and long-term safety.\nCONCLUSIONS: This review highlights the potential of yacon syrup as a functional supplement for metabolic and gastrointestinal health.",
+    "doi": "10.3390/nu17050888",
+    "issn": [
+     "2072-6643"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC11902191",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40077758/",
+    "url_doi": "https://doi.org/10.3390/nu17050888",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11902191/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/nu17050888",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "40666806",
+    "titulo": "Antifungal and biodegradable nanoencapsulation of Smallanthus Sonchifolius essential oil for improved stability and sustained release.",
+    "autores": [
+     "Wang J",
+     "Wang F",
+     "Zhang Y",
+     "Li X"
+    ],
+    "revista": "Frontiers in microbiology",
+    "revista_abrev": "Front Microbiol",
+    "volumen": "16",
+    "numero": "",
+    "paginas": "1626646",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "INTRODUCTION: Phytopathogenic fungi pose a serious threat to global crop productivity, necessitating sustainable alternatives to chemical fungicides.\nMETHODS: This study developed poly-ε-caprolactone (PCL) nanospheres encapsulating essential oil extracted from Smallanthus sonchifolius tubers (SsEO) to enhance antifungal stability and efficacy.\nRESULTS: The nanospheres exhibited a high encapsulation efficiency of 98%, significantly improved the photostability of SsEO by protecting it from UV-induced degradation, and provided a sustained-release profile that extended its functional longevity. In vitro assays showed that the nanoencapsulated SsEO inhibited Sclerotinia sclerotiorum and Valsa mali by 93.6% and 56.9%, respectively, while in vivo inhibition rates reached 94.45% and 92.5%.\nCONCLUSION: These findings demonstrate that biodegradable, photoprotective PCL nanospheres offer a promising eco-friendly strategy for plant pathogen management, reducing reliance on chemical fungicides, and minimizing environmental impact.environmental impact.",
+    "doi": "10.3389/fmicb.2025.1626646",
+    "issn": [
+     "1664-302X"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC12261442",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40666806/",
+    "url_doi": "https://doi.org/10.3389/fmicb.2025.1626646",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261442/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3389/fmicb.2025.1626646",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Microbiology (Q1); Microbiology (medical) (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "38794228",
+    "titulo": "Effects of Smallanthus sonchifolius Flour on Metabolic Parameters: A Systematic Review.",
+    "autores": [
+     "Silva IFD",
+     "Bragante WR",
+     "Junior RCM",
+     "Laurindo LF",
+     "Guiguer EL",
+     "Araújo AC",
+     "Fiorini AMR",
+     "Nicolau CCT",
+     "Oshiiwa M",
+     "Lima EP",
+     "Barbalho SM",
+     "Silva LR"
+    ],
+    "revista": "Pharmaceuticals (Basel, Switzerland)",
+    "revista_abrev": "Pharmaceuticals (Basel)",
+    "volumen": "17",
+    "numero": "5",
+    "paginas": "",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "Smallanthus sonchifolius, popularly known as yacon, is a member of the Asteraceae family. Due to its medicinal and edible value, yacon is consumed by different populations. Yacon is unique due to its high fructo-oligosaccharide and inulin content, as well as flavonoids, sesquiterpene lactones, and phenolic acids. Roots can be used to produce flour, which is less perishable and can be applied in various industrial products. This systematic review focuses on the effects of yacon flour on metabolic parameters. PubMed, Cochrane, Embase, Science Direct, Scopus, Web of Science, and Google Scholar databases were consulted, and PRISMA guidelines were followed in the selection of the studies. In total, 526 articles were found in the databases, and of these, only 28 full texts were eligible for inclusion. After applying the inclusion and exclusion criteria, seven studies were finally included. The results showed that the use of yacon flour can reduce glycemia, HbA1c, advanced glycation ends, plasma lipids, body fat mass, body weight, and waist circumference and improve intestinal microbiota and the antioxidant status. Further exploration of the effects of yacon flour is warranted, and additional clinical trials are necessary to determine the optimal daily consumption levels required to assist in improving metabolic parameters.",
+    "doi": "10.3390/ph17050658",
+    "issn": [
+     "1424-8247"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC11125133",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38794228/",
+    "url_doi": "https://doi.org/10.3390/ph17050658",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11125133/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/ph17050658",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Drug Discovery (Q1); Pharmaceutical Science (Q1); Molecular Medicine (Q2)",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Smallanthus+sonchifolius%22%5Btiab%5D+OR+%22Smallanthus+sonchifolius%22%5Bmh%5D+OR+%22Helianthus+esculentus%22%5Btiab%5D+OR+%22Polymnia+edulis%22%5Btiab%5D+OR+%22Polymnia+sonchifolia%22%5Btiab%5D+OR+%22Silphium+edule%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"Smallanthus sonchifolius\"[tiab] OR \"Smallanthus sonchifolius\"[mh] OR \"Helianthus esculentus\"[tiab] OR \"Polymnia edulis\"[tiab] OR \"Polymnia sonchifolia\"[tiab] OR \"Silphium edule\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2021,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "encontrados": 57,
+   "revisados": 57,
+   "cumplen": 42,
+   "etapas": [
+    [
+     "Coinciden con el nombre de la planta",
+     166
+    ],
+    [
+     "Además con el tema de búsqueda",
+     147
+    ],
+    [
+     "Además en inglés",
+     144
+    ],
+    [
+     "Publicados desde 2019",
+     57
+    ],
+    [
+     "Revista Q1-Q3",
+     42
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": true
+  }
+ },
+ "papers_recientes": 42,
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Smallanthus sonchifolius\"[tiab] OR \"Smallanthus sonchifolius\"[mh] OR \"Helianthus esculentus\"[tiab] OR \"Polymnia edulis\"[tiab] OR \"Polymnia sonchifolia\"[tiab] OR \"Silphium edule\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2021,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ],
+  "encontrados": 57,
+  "revisados": 57,
+  "cumplen": 42,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    166
+   ],
+   [
+    "Además con el tema de búsqueda",
+    147
+   ],
+   [
+    "Además en inglés",
+    144
+   ],
+   [
+    "Publicados desde 2019",
+    57
+   ],
+   [
+    "Revista Q1-Q3",
+    42
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ },
+ "corpus_total": 64,
+ "papers_por_anio": {
+  "2019": 7,
+  "2020": 11,
+  "2021": 7,
+  "2022": 4,
+  "2023": 8,
+  "2024": 5,
+  "2025": 9,
+  "2026": 13
  },
  "nombres_comunes": {
   "Español": [
@@ -294,249 +853,1107 @@
   },
   "puntos": [
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "06700, Perú",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2023-04-22",
+    "institucion": "iNaturalist",
+    "altitud": "",
     "lat": -6.523323,
     "lon": -78.785613,
-    "departamento": "Cajamarca"
+    "clave": 4096709385,
+    "incertidumbre_m": 29.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Pasco",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2022-01-09",
+    "institucion": "",
+    "altitud": "3343 m",
     "lat": -10.43359,
     "lon": -76.43981,
-    "departamento": "Pasco"
+    "clave": 3960237756,
+    "incertidumbre_m": 7.0,
+    "altitud_m": 3343,
+    "precision_altitud_m": 0.0,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2022-08-16",
+    "institucion": "",
+    "altitud": "259 m",
     "lat": -12.080459,
     "lon": -76.94414,
-    "departamento": "Lima"
+    "clave": 3999067245,
+    "incertidumbre_m": 11.0,
+    "altitud_m": 259,
+    "precision_altitud_m": 0.0,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2020-12-20",
+    "institucion": "",
+    "altitud": "2708 m",
     "lat": -7.1478,
     "lon": -78.468552,
-    "departamento": "Cajamarca"
+    "clave": 3958532185,
+    "incertidumbre_m": 24.0,
+    "altitud_m": 2708,
+    "precision_altitud_m": 0.0,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "distrito": "",
+    "localidad": "Purchased at the Mercado Mayorista in Trujillo.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2012-04-23",
+    "institucion": "Tropicos",
+    "altitud": "",
     "lat": -8.116667,
     "lon": -79.016667,
-    "departamento": "La Libertad"
+    "clave": 4061805209,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "distrito": "",
+    "localidad": "Mayorista Market. Purchased at the Mayorista Market in the medicinal area.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2010-01-19",
+    "institucion": "MO",
+    "altitud": "",
     "lat": -8.116667,
     "lon": -79.016667,
-    "departamento": "La Libertad"
+    "clave": 1257619236,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "La Libertad",
+    "provincia": "Bolivar",
+    "distrito": "",
+    "localidad": "Distrito Uchumarca. Town of Uchumarca, garden.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2010-10-04",
+    "institucion": "MO",
+    "altitud": "2804 m",
     "lat": -7.043583,
     "lon": -77.803883,
-    "departamento": "La Libertad"
+    "clave": 1258131039,
+    "incertidumbre_m": null,
+    "altitud_m": 2804,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "distrito": "",
+    "localidad": "Purchased at Mercado Mayorista.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2008-06-24",
+    "institucion": "MO",
+    "altitud": "",
     "lat": -8.116667,
     "lon": -79.016667,
-    "departamento": "La Libertad"
+    "clave": 1257580711,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Lambayeque",
+    "provincia": "Chiclayo",
+    "distrito": "",
+    "localidad": "Purchased at Mercado Moshequeque Booth: Herbarios Adriano Cubas.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2008-07-03",
+    "institucion": "MO",
+    "altitud": "26 m",
     "lat": -6.766667,
     "lon": -79.833333,
-    "departamento": "Lambayeque"
+    "clave": 1257581134,
+    "incertidumbre_m": null,
+    "altitud_m": 26,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Pasco",
+    "provincia": "Oxapampa",
+    "distrito": "",
+    "localidad": "Dist. Chontabamba. Localidad Chontabamba-Machicura. Remanente de bosque.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2004-04-20",
+    "institucion": "AMAZ",
+    "altitud": "2710 m",
     "lat": -10.633056,
     "lon": -75.999722,
-    "departamento": "Pasco"
+    "clave": 1260090223,
+    "incertidumbre_m": null,
+    "altitud_m": 2710,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Pasco",
+    "provincia": "Oxapampa",
+    "distrito": "",
+    "localidad": "Dist. Chontabamba. Localidad Chontabamba-Machicura. Remanente de bosque.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2004-04-20",
+    "institucion": "MO",
+    "altitud": "2710 m",
     "lat": -10.633056,
     "lon": -75.999722,
-    "departamento": "Pasco"
+    "clave": 4031582784,
+    "incertidumbre_m": null,
+    "altitud_m": 2710,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Pasco",
+    "provincia": "Oxapampa",
+    "distrito": "",
+    "localidad": "Dist. Chontabamba. Localidad Chontabamba-Machicura. Remanente de bosque.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2004-04-20",
+    "institucion": "HUT",
+    "altitud": "2710 m",
     "lat": -10.633056,
     "lon": -75.999722,
-    "departamento": "Pasco"
+    "clave": 4062180080,
+    "incertidumbre_m": null,
+    "altitud_m": 2710,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Pasco",
+    "provincia": "Oxapampa",
+    "distrito": "",
+    "localidad": "Dist. Chontabamba. Localidad Chontabamba-Machicura. Remanente de bosque.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2004-04-20",
+    "institucion": "USM",
+    "altitud": "2710 m",
     "lat": -10.633056,
     "lon": -75.999722,
-    "departamento": "Pasco"
+    "clave": 4062237136,
+    "incertidumbre_m": null,
+    "altitud_m": 2710,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "San Ignacio",
+    "distrito": "",
+    "localidad": "Localidad de Crucero Bosque Intervenido",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1999-07-23",
+    "institucion": "MO",
+    "altitud": "1150 m",
     "lat": -5.078056,
     "lon": -78.919167,
-    "departamento": "Cajamarca"
+    "clave": 1258780844,
+    "incertidumbre_m": null,
+    "altitud_m": 1150,
+    "precision_altitud_m": 50.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Puno",
+    "provincia": "Sandia Prov.",
+    "distrito": "",
+    "localidad": "South side of Rio Awi-Awi Valley, 3km north of Ura-ayllu",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1986-03-19",
+    "institucion": "NY",
+    "altitud": "3100 m",
     "lat": -14.13,
     "lon": -69.53,
-    "departamento": "Puno"
+    "clave": 1930450016,
+    "incertidumbre_m": null,
+    "altitud_m": 3100,
+    "precision_altitud_m": 0.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Peru. Lima.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1868",
+    "institucion": "W",
+    "altitud": "",
     "lat": -12.05,
     "lon": -77.05,
-    "departamento": "Lima"
+    "clave": 1231105808,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cusco",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Cusco P. Cusco Cusco",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3220 m",
     "lat": -13.55,
     "lon": -71.9167,
-    "departamento": "Cusco"
+    "clave": 47382835,
+    "incertidumbre_m": null,
+    "altitud_m": 3220,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Cajamarca Celendín Sucre",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "2600 m",
     "lat": -6.933,
     "lon": -78.15,
-    "departamento": "Cajamarca"
+    "clave": 47382836,
+    "incertidumbre_m": null,
+    "altitud_m": 2600,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Cajamarca Celendín Sucre",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "2600 m",
     "lat": -6.933,
     "lon": -78.15,
-    "departamento": "Cajamarca"
+    "clave": 47382837,
+    "incertidumbre_m": null,
+    "altitud_m": 2600,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima Yauyos Tintín",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3200 m",
     "lat": -12.29,
     "lon": -75.8,
-    "departamento": "Lima"
+    "clave": 47382838,
+    "incertidumbre_m": null,
+    "altitud_m": 3200,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Cajamarca Hualgayoc Bambamarca",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "2500 m",
     "lat": -6.6667,
     "lon": -78.5,
-    "departamento": "Cajamarca"
+    "clave": 47382840,
+    "incertidumbre_m": null,
+    "altitud_m": 2500,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ancash Yungay Cochayó",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3800 m",
     "lat": -9.23,
     "lon": -77.72,
-    "departamento": "Áncash"
+    "clave": 47382845,
+    "incertidumbre_m": null,
+    "altitud_m": 3800,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ancash Yungay San Isidro",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "2900 m",
     "lat": -9.23,
     "lon": -77.71,
-    "departamento": "Áncash"
+    "clave": 47382846,
+    "incertidumbre_m": null,
+    "altitud_m": 2900,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ancash Carhuaz Llipta",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3400 m",
     "lat": -9.22,
     "lon": -77.6,
-    "departamento": "Áncash"
+    "clave": 47382848,
+    "incertidumbre_m": null,
+    "altitud_m": 3400,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ancash Carhuaz Llipta",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3400 m",
     "lat": -9.22,
     "lon": -77.6,
-    "departamento": "Áncash"
+    "clave": 47382849,
+    "incertidumbre_m": null,
+    "altitud_m": 3400,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Ayacucho",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ayacucho Vilcahuamán Carhuanca",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3000 m",
     "lat": -13.13,
     "lon": -73.78,
-    "departamento": "Ayacucho"
+    "clave": 47382850,
+    "incertidumbre_m": null,
+    "altitud_m": 3000,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ancash Bolognesi Chiquián",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3300 m",
     "lat": -10.14,
     "lon": -77.15,
-    "departamento": "Áncash"
+    "clave": 47382852,
+    "incertidumbre_m": null,
+    "altitud_m": 3300,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ancash Bolognesi Pampam",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3100 m",
     "lat": -10.12,
     "lon": -77.15,
-    "departamento": "Áncash"
+    "clave": 47382855,
+    "incertidumbre_m": null,
+    "altitud_m": 3100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Cajamarca Bambamarca Frutillo",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "2600 m",
     "lat": -6.69,
     "lon": -78.53,
-    "departamento": "Cajamarca"
+    "clave": 47382856,
+    "incertidumbre_m": null,
+    "altitud_m": 2600,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Cajamarca Chota San Juan Pampa",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "2300 m",
     "lat": -6.6636,
     "lon": -78.4438,
-    "departamento": "Cajamarca"
+    "clave": 47382857,
+    "incertidumbre_m": null,
+    "altitud_m": 2300,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Cajamarca Cajamarca Chota",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "2900 m",
     "lat": -6.55,
     "lon": -78.65,
-    "departamento": "Cajamarca"
+    "clave": 47382858,
+    "incertidumbre_m": null,
+    "altitud_m": 2900,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Cajamarca Cajabamba Machacuay",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "2810 m",
     "lat": -7.64,
     "lon": -78.04,
-    "departamento": "Cajamarca"
+    "clave": 47382862,
+    "incertidumbre_m": null,
+    "altitud_m": 2810,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cusco",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -13.55,
     "lon": -71.916702,
-    "departamento": "Cusco"
+    "clave": 208305404,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -6.933,
     "lon": -78.150002,
-    "departamento": "Cajamarca"
+    "clave": 208305405,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -6.933,
     "lon": -78.150002,
-    "departamento": "Cajamarca"
+    "clave": 208305406,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -12.29,
     "lon": -75.800003,
-    "departamento": "Lima"
+    "clave": 208305407,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -6.6667,
     "lon": -78.5,
-    "departamento": "Cajamarca"
+    "clave": 208305409,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -9.23,
     "lon": -77.720001,
-    "departamento": "Áncash"
+    "clave": 208305414,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -9.23,
     "lon": -77.709999,
-    "departamento": "Áncash"
+    "clave": 208305415,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -9.22,
     "lon": -77.599998,
-    "departamento": "Áncash"
+    "clave": 208305417,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -9.22,
     "lon": -77.599998,
-    "departamento": "Áncash"
+    "clave": 208305418,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Ayacucho",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -13.13,
     "lon": -73.779999,
-    "departamento": "Ayacucho"
+    "clave": 208305419,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -10.14,
     "lon": -77.150002,
-    "departamento": "Áncash"
+    "clave": 208305421,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Áncash",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -10.12,
     "lon": -77.150002,
-    "departamento": "Áncash"
+    "clave": 208305423,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -6.69,
     "lon": -78.529999,
-    "departamento": "Cajamarca"
+    "clave": 208305424,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -6.6636,
     "lon": -78.443802,
-    "departamento": "Cajamarca"
+    "clave": 208305425,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -6.55,
     "lon": -78.650002,
-    "departamento": "Cajamarca"
+    "clave": 208305426,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cajamarca",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -7.64,
     "lon": -78.040001,
-    "departamento": "Cajamarca"
+    "clave": 208305430,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "MATERIAL_SAMPLE",
+    "fecha": "",
+    "institucion": "Mined from GenBank, NCBI",
+    "altitud": "",
     "lat": -8.522718,
     "lon": -74.11416,
-    "departamento": "Ucayali"
+    "clave": 2250704638,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Muestra de material",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: muestra de material"
    }
   ],
   "altitud": {
@@ -598,12 +2015,8 @@
     "tryptophan zwitterion",
     "2-ammonio-3-(1H-indol-3-yl)propanoate"
    ],
-   "pmids_confirmacion": [
-    "10552877",
-    "26041224",
-    "29287348"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q181003",
@@ -624,12 +2037,8 @@
     "tryptacin",
     "(2S)-2-amino-3-(1H-indol-3-yl)propanoic acid"
    ],
-   "pmids_confirmacion": [
-    "10552877",
-    "26041224",
-    "29287348"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q105158131",
@@ -726,10 +2135,8 @@
    "wikidata": "https://www.wikidata.org/wiki/Q27134233",
    "pubchem": null,
    "sinonimos": [],
-   "pmids_confirmacion": [
-    "12537459"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q105015635",
@@ -808,22 +2215,9 @@
     "5-O-(3,4-Dihydroxycinnamoyl)-L-quinic acid"
    ],
    "pmids_confirmacion": [
-    "27261850",
     "36613290",
-    "28161878",
     "31327308",
-    "10552877",
-    "14601830",
-    "22953898",
-    "26041224",
-    "26263984",
-    "29287348",
-    "29168734",
-    "12537459",
-    "17316020",
-    "24009874",
-    "39803296",
-    "20184030"
+    "39803296"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -840,17 +2234,9 @@
     "UVEDALIN"
    ],
    "pmids_confirmacion": [
-    "40437877",
-    "26125943",
-    "18239309",
-    "29132413",
-    "26576855",
-    "14586103",
-    "36838901",
-    "23840260",
     "32640580",
-    "24042494",
-    "21787849"
+    "36838901",
+    "40437877"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -930,23 +2316,10 @@
    "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/146014731",
    "sinonimos": [],
    "pmids_confirmacion": [
-    "28161878",
-    "40437877",
-    "26125943",
-    "18239309",
-    "29132413",
-    "26576855",
-    "14586103",
-    "36838901",
-    "23840260",
     "32640580",
-    "24042494",
-    "21787849",
+    "36838901",
+    "40437877",
     "32325177",
-    "23000115",
-    "20211156",
-    "21375130",
-    "15997848",
     "42651849"
    ],
    "verificacion": "Confirmado en papers"
@@ -963,12 +2336,8 @@
    "sinonimos": [
     "Fluctuanin"
    ],
-   "pmids_confirmacion": [
-    "26125943",
-    "18239309",
-    "14586103"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q104396016",
@@ -1088,11 +2457,6 @@
    "sinonimos": [],
    "pmids_confirmacion": [
     "40437877",
-    "26125943",
-    "18239309",
-    "29132413",
-    "23840260",
-    "21375130",
     "39803296"
    ],
    "verificacion": "Confirmado en papers"
@@ -1109,14 +2473,8 @@
    "sinonimos": [
     "Sonchifolin"
    ],
-   "pmids_confirmacion": [
-    "26125943",
-    "18239309",
-    "26576855",
-    "14586103",
-    "21787849"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q105251857",
@@ -1393,11 +2751,8 @@
     "Kauren-19-oic acid",
     "ent-Kaur-16-en-19-oic acid"
    ],
-   "pmids_confirmacion": [
-    "20981618",
-    "20954086"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q415945",
@@ -1435,372 +2790,257 @@
    "verificacion": "Solo LOTUS (sin confirmar)"
   }
  ],
- "terminos_alternativos": [
-  "Helianthus esculentus",
-  "Polymnia edulis",
-  "Polymnia sonchifolia",
-  "Silphium edule"
- ],
- "papers": {
-  "total": 144,
-  "consulta": "(\"Smallanthus sonchifolius\"[tiab] OR \"Smallanthus sonchifolius\"[mh] OR \"Helianthus esculentus\"[tiab] OR \"Polymnia edulis\"[tiab] OR \"Polymnia sonchifolia\"[tiab] OR \"Silphium edule\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
-  "articulos": [
-   {
-    "pmid": "40616434",
-    "titulo": "New sesquiterpene derivatives from stems and leaves of Smallanthus sonchifolius.",
-    "autores": [
-     "Huong PTM",
-     "Anh DH",
-     "Vien LT",
-     "Hanh TTH",
-     "Cuong NT",
-     "Cuong NX",
-     "Nam NH"
-    ],
-    "revista": "Natural product research",
-    "revista_abrev": "Nat Prod Res",
-    "volumen": "40",
-    "numero": "15",
-    "paginas": "4526-4532",
-    "anio": 2026,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [
-     "Sesquiterpenes",
-     "Asteraceae",
-     "Plant Leaves",
-     "Plant Stems",
-     "Molecular Structure",
-     "Glycoside Hydrolase Inhibitors",
-     "Glycosides"
-    ],
-    "tipo_estudio": "In vitro / in silico",
-    "nivel_evidencia": "Baja",
-    "resumen": "From the MeOH residue of Smallanthus sonchifolius stems and leaves, three new sesquiterpene derivatives, namely smallantholides A - C (1 - 3), and two know phenyl propanoid glycosides (4 and 5), were isolated using various chromatographic techniques. The structural elucidation was confirmed by spectroscopic methods including 1D, 2D NMR, CD and HR-TOF-MS. Moreover, the in vitro α-glucosidase inhibitory activity of 1 - 5 was also evaluated.",
-    "doi": "10.1080/14786419.2025.2528154",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40616434/",
-    "url_doi": "https://doi.org/10.1080/14786419.2025.2528154",
-    "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "42511298",
-    "titulo": "Sensory Profile and Preliminary Acceptability of Fructose Syrup Produced from Yacon Extract (Smallanthus sonchifolius) via Enzymatic Hydrolysis.",
-    "autores": [
-     "Castillo A",
-     "Domínguez J",
-     "Córdova-Chang A",
-     "Rodríguez-Yparraguirre AJ"
-    ],
-    "revista": "Foods (Basel, Switzerland)",
-    "revista_abrev": "Foods",
-    "volumen": "15",
-    "numero": "14",
-    "paginas": "",
-    "anio": 2026,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [],
-    "tipo_estudio": "Fitoquímico / otro",
-    "nivel_evidencia": "Baja",
-    "resumen": "This study reports the psychometric-multivariate characterization of the sensory space of a Smallanthus sonchifolius fructose syrup obtained via enzymatic hydrolysis, addressing the need for robust evaluation of novel functional sweeteners. A 12-member selected analytical panel (selected from 38 candidates; 31.6% retention) evaluated the matrix using a 16-item, four-dimensional psychometric instrument. Content validity was pre-established by expert consensus (global Aiken's V = 0.824, 95% CI [0.798, 0.852]), and panel reliability was confirmed through Friedman's test across three replicates (p > 0.05 for D2, D3, D4). Results from Principal Component Analysis (PCA) explained 90.17% of the total variance, identifying two primary axes: somatic-emotional integration (PC1: 64.15%) and contextual-cognitive differentiation (PC2: 26.02%). Hierarchical Cluster Analysis (HCA) segmented three distinct perceptual archetypes within the panel (k = 3), with the \"Temporally Driven\" segment (C3) emerging as the dominant profile (50%). The findings demonstrate that yacon syrup perception is characterized by statistical score homogeneity across oral body-mapping and experiential familiarity dimensions. This psychometric approach provides a high-fidelity map of the sensory experience, offering a reproducible baseline for the quality control and standardization of functional yacon-derived products.",
-    "doi": "10.3390/foods15142553",
-    "pmcid": "PMC13408084",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42511298/",
-    "url_doi": "https://doi.org/10.3390/foods15142553",
-    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13408084/",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "40666806",
-    "titulo": "Antifungal and biodegradable nanoencapsulation of Smallanthus Sonchifolius essential oil for improved stability and sustained release.",
-    "autores": [
-     "Wang J",
-     "Wang F",
-     "Zhang Y",
-     "Li X"
-    ],
-    "revista": "Frontiers in microbiology",
-    "revista_abrev": "Front Microbiol",
-    "volumen": "16",
-    "numero": "",
-    "paginas": "1626646",
-    "anio": 2025,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [],
-    "tipo_estudio": "Estudio en animales",
-    "nivel_evidencia": "Baja",
-    "resumen": "INTRODUCTION: Phytopathogenic fungi pose a serious threat to global crop productivity, necessitating sustainable alternatives to chemical fungicides.\nMETHODS: This study developed poly-ε-caprolactone (PCL) nanospheres encapsulating essential oil extracted from Smallanthus sonchifolius tubers (SsEO) to enhance antifungal stability and efficacy.\nRESULTS: The nanospheres exhibited a high encapsulation efficiency of 98%, significantly improved the photostability of SsEO by protecting it from UV-induced degradation, and provided a sustained-release profile that extended its functional longevity. In vitro assays showed that the nanoencapsulated SsEO inhibited Sclerotinia sclerotiorum and Valsa mali by 93.6% and 56.9%, respectively, while in vivo inhibition rates reached 94.45% and 92.5%.\nCONCLUSION: These findings demonstrate that biodegradable, photoprotective PCL nanospheres offer a promising eco-friendly strategy for plant pathogen management, reducing reliance on chemical fungicides, and minimizing environmental impact.environmental impact.",
-    "doi": "10.3389/fmicb.2025.1626646",
-    "pmcid": "PMC12261442",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40666806/",
-    "url_doi": "https://doi.org/10.3389/fmicb.2025.1626646",
-    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12261442/",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "38794228",
-    "titulo": "Effects of Smallanthus sonchifolius Flour on Metabolic Parameters: A Systematic Review.",
-    "autores": [
-     "Silva IFD",
-     "Bragante WR",
-     "Junior RCM",
-     "Laurindo LF",
-     "Guiguer EL",
-     "Araújo AC",
-     "Fiorini AMR",
-     "Nicolau CCT",
-     "Oshiiwa M",
-     "Lima EP",
-     "Barbalho SM",
-     "Silva LR"
-    ],
-    "revista": "Pharmaceuticals (Basel, Switzerland)",
-    "revista_abrev": "Pharmaceuticals (Basel)",
-    "volumen": "17",
-    "numero": "5",
-    "paginas": "",
-    "anio": 2024,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article",
-     "Review"
-    ],
-    "mesh": [],
-    "tipo_estudio": "Revisión sistemática / metaanálisis",
-    "nivel_evidencia": "Alta",
-    "resumen": "Smallanthus sonchifolius, popularly known as yacon, is a member of the Asteraceae family. Due to its medicinal and edible value, yacon is consumed by different populations. Yacon is unique due to its high fructo-oligosaccharide and inulin content, as well as flavonoids, sesquiterpene lactones, and phenolic acids. Roots can be used to produce flour, which is less perishable and can be applied in various industrial products. This systematic review focuses on the effects of yacon flour on metabolic parameters. PubMed, Cochrane, Embase, Science Direct, Scopus, Web of Science, and Google Scholar databases were consulted, and PRISMA guidelines were followed in the selection of the studies. In total, 526 articles were found in the databases, and of these, only 28 full texts were eligible for inclusion. After applying the inclusion and exclusion criteria, seven studies were finally included. The results showed that the use of yacon flour can reduce glycemia, HbA1c, advanced glycation ends, plasma lipids, body fat mass, body weight, and waist circumference and improve intestinal microbiota and the antioxidant status. Further exploration of the effects of yacon flour is warranted, and additional clinical trials are necessary to determine the optimal daily consumption levels required to assist in improving metabolic parameters.",
-    "doi": "10.3390/ph17050658",
-    "pmcid": "PMC11125133",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38794228/",
-    "url_doi": "https://doi.org/10.3390/ph17050658",
-    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11125133/",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "36469689",
-    "titulo": "Chemical profile and toxicogenetic safety assessment of Smallanthus sonchifolius (yacon) organic extracts.",
-    "autores": [
-     "Moreira Szokalo RA",
-     "Ulloa J",
-     "Tulino MS",
-     "Redko F",
-     "Flor S",
-     "Muschietti L",
-     "Carballo MA"
-    ],
-    "revista": "Natural product research",
-    "revista_abrev": "Nat Prod Res",
-    "volumen": "37",
-    "numero": "22",
-    "paginas": "3868-3872",
-    "anio": 2023,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [],
-    "tipo_estudio": "Fitoquímico / otro",
-    "nivel_evidencia": "Baja",
-    "resumen": "The interest in Smallanthus sonchifolius (yacon) has strongly resurfaced due to its multiple beneficial effects on human health. This study aimed at determining the toxicity and the chemical profile of an ethanol extract (EE) and a crude lactone mixture (CLM) of yacon leaves. Cytotoxicity and genotoxicity tests were performed by the MTT assay and the alkaline version of the comet assay respectively. The phytochemical analysis, performed by chromatographic and spectroscopy techniques, revealed the presence of nine sesquiterpene lactones (STLs) and two acyclic diterpene acids. In all cases, cell viability was inversely proportional to the extract concentration employed. The effects obtained with the highest dose of EE were significantly different from those obtained with the negative and solvent controls. Conversely, no significant differences were observed between the lowest doses of EE and controls. As for CLM, all tested doses showed statistically significant increases, as compared to negative and solvent controls.",
-    "doi": "10.1080/14786419.2022.2153361",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36469689/",
-    "url_doi": "https://doi.org/10.1080/14786419.2022.2153361",
-    "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "37740322",
-    "titulo": "Functional effects of yacon (Smallanthus sonchifolius) and kefir on systemic inflammation, antioxidant activity, and intestinal microbiome in rats with induced colorectal cancer.",
-    "autores": [
-     "Zanardi KR",
-     "Grancieri M",
-     "Silva CW",
-     "Trivillin LO",
-     "Viana ML",
-     "Costa AGV",
-     "Costa NMB"
-    ],
-    "revista": "Food & function",
-    "revista_abrev": "Food Funct",
-    "volumen": "14",
-    "numero": "19",
-    "paginas": "9000-9017",
-    "anio": 2023,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [
-     "Animals",
-     "Rats",
-     "Antioxidants",
-     "Asteraceae",
-     "Carcinogenesis",
-     "Carcinogens",
-     "Colorectal Neoplasms",
-     "Gastrointestinal Microbiome",
-     "Inflammation",
-     "Kefir",
-     "Rats, Wistar",
-     "Plant Extracts"
-    ],
-    "tipo_estudio": "Estudio en animales",
-    "nivel_evidencia": "Baja",
-    "resumen": "Colorectal cancer (CRC) is one of the most common cancers with high morbidity and mortality. The modulation of intestinal health through the administration of pro- and prebiotics may be a viable alternative to reduce the risk of CRC. This study aimed to evaluate the functional effects of yacon and kefir, isolated or associated, in rats with colorectal cancer. Adult Wistar rats were divided into five groups (n = 8): HC (healthy control AIN-93M diet), CC (CCR + AIN-93M diet), Y (CCR + AIN-93 M + yacon diet), K (CCR + AIN-93-M + kefir diet) and YK (CCR + AIN-93 M + yacon + kefir diet). Colorectal carcinogenesis was induced in groups CC, Y, K, and YK with 1,2-dimethylhydrazine (55 mg kg-1, subcutaneously) for 5 weeks. From the 6th week onwards, the experimental groups were fed the respective diets. In the 15th week, urine was collected for analysis of intestinal permeability and then the animals were euthanized. Yacon increased acetate levels, reduced pH and carcinogenic neoplastic lesions, and increased the abundance of bacteria related to the fermentation of non-digestible carbohydrates, such as the genera Dorea, Collinsela, and Bifidobacteria. On the other hand, kefir increased macroscopic neoplastic lesions and increased the abundance of Firmicutes and Clostridium. The association of yacon + kefir increased the number of carcinogenic lesions, despite a reduction in pH and beneficial bacteria prevalence. Thus, it is concluded that yacon, unlikely kefir, is a promising alternative to mitigate the manifestations of induced carcinogenesis in rats.",
-    "doi": "10.1039/d3fo02599c",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37740322/",
-    "url_doi": "https://doi.org/10.1039/d3fo02599c",
-    "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "34668149",
-    "titulo": "Investigation of Yacon Leaves (Smallanthus sonchifolius) for α-Glucosidase Inhibitors Using Metabolomics and In Silico Approach.",
-    "autores": [
-     "Aziz Z",
-     "Yuliana ND",
-     "Simanjuntak P",
-     "Rafi M",
-     "Mulatsari E",
-     "Abdillah S"
-    ],
-    "revista": "Plant foods for human nutrition (Dordrecht, Netherlands)",
-    "revista_abrev": "Plant Foods Hum Nutr",
-    "volumen": "76",
-    "numero": "4",
-    "paginas": "487-493",
-    "anio": 2021,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [
-     "Asteraceae",
-     "Chromatography, Liquid",
-     "Glycoside Hydrolase Inhibitors",
-     "Metabolomics",
-     "Plant Extracts",
-     "Plant Leaves",
-     "Tandem Mass Spectrometry"
-    ],
-    "tipo_estudio": "In vitro / in silico",
-    "nivel_evidencia": "Baja",
-    "resumen": "Yacon (Smallanthus sonchifolius (Poepp.) H. Robinson) leaves is traditionally consumed as herbal tea in many countries including Indonesia. This plant's antidiabetic properties have been extensively researched, but studies on the responsible active compound identification are scarce. Information on the active compounds is critical for the consistency of Yacon herbal tea quality. The aim of this study was to identify α-glucosidase inhibitors in Indonesian Yacon leaves grown in two different locations using FTIR- and LC-MS/MS-based metabolomics in combination with in silico technique. Yacon leaves ethanol (50 and 95%) and water extracts were tested for α-glucosidase inhibitory activity, with the 95% ethanol extract being the most active. Geographical origins were found to have no major impact on the activity. In parallel, chemical profile of Yacon leaves extract was determined using FTIR and LC-MS/MS. Orthogonal Projection to Latent Structure (OPLS) was used to analyze both sets of data. OPLS analysis of FTIR data showed that compounds associated to α-glucosidase inhibitor activity included those with functional groups -OH, stretched CH, carbonyl, and alkene. It was consistent with the result of OPLS analysis of LC-MS/MS data, which revealed that based on their VIP and Y-related coefficient value, nystose, 1-kestose, luteolin-3'-7-di-O-glucoside, and 1,3-O-dicaffeoilquinic acid isomers, strongly linked to Yacon's α-glucosidase inhibitor activity. In silico study supported these findings, revealing that the four compounds were potent α-glucosidase inhibitors with docking score in the range of - 100.216 to - 115.657 kcal/mol, which are similar to acarbose (- 115.774 kcal/mol) as a reference drug.",
-    "doi": "10.1007/s11130-021-00926-3",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34668149/",
-    "url_doi": "https://doi.org/10.1007/s11130-021-00926-3",
-    "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "31443460",
-    "titulo": "Anticancer Activity of Smallanthus sonchifolius Methanol Extract against Human Hepatocellular Carcinoma Cells.",
-    "autores": [
-     "Myint PP",
-     "Dao TTP",
-     "Kim YS"
-    ],
-    "revista": "Molecules (Basel, Switzerland)",
-    "revista_abrev": "Molecules",
-    "volumen": "24",
-    "numero": "17",
-    "paginas": "",
-    "anio": 2019,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [
-     "Antineoplastic Agents, Phytogenic",
-     "Antioxidants",
-     "Apoptosis",
-     "Asteraceae",
-     "Carcinoma, Hepatocellular",
-     "Cell Cycle Checkpoints",
-     "Cell Line, Tumor",
-     "Cell Survival",
-     "Chromatography",
-     "Humans",
-     "Liquid-Liquid Extraction",
-     "Liver Neoplasms",
-     "Methanol",
-     "Plant Extracts",
-     "Plant Leaves",
-     "Wound Healing"
-    ],
-    "tipo_estudio": "In vitro / in silico",
-    "nivel_evidencia": "Baja",
-    "resumen": "Background: This research aimed to investigate the cytotoxicity of methanol extract of Smallanthus sonchifolius leaf (YLE) against a human hepatocellular carcinoma cell line (HepG2). This plant is currently used as a traditional herbal remedy in the treatment of liver diseases in some rural parts of Myanmar. Methods: The cytotoxic activity of the plant extract against the cancerous cell line was assessed using an MTT assay. YLE demonstrated a significant effect (IC50 = 58.2 ± 1.9 μg/mL) on anti-cancer activity, which was further investigated using various assays including an in vitro cell migration assay, a colony formation assay, cell cycle analysis, western blot analysis, and a ROS assay. The significance of the phytochemical constituents of YLE could be identified using LC/Q-TOF-MS techniques. Results: We putatively identified the active components in YLE, which were possibly melampolide-type sesquiterpenoids. YLE showed an inhibitory effect on HepG2 cell proliferation and cell migration. YLE also induced cell cycle arrest and necrosis in a dose-dependent manner. Additionally, YLE significantly suppressed ROS formation in HepG2 cells. Conclusions: These findings suggest that YLE is sufficient for application as a promising anti-liver drug in herbal medicine.",
-    "doi": "10.3390/molecules24173054",
-    "pmcid": "PMC6749242",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/31443460/",
-    "url_doi": "https://doi.org/10.3390/molecules24173054",
-    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6749242/",
-    "termino_alternativo": ""
-   }
+ "criterios_propiedades": {
+  "bases": [
+   "PubMed"
   ],
-  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Smallanthus+sonchifolius%22%5Btiab%5D+OR+%22Smallanthus+sonchifolius%22%5Bmh%5D+OR+%22Helianthus+esculentus%22%5Btiab%5D+OR+%22Polymnia+edulis%22%5Btiab%5D+OR+%22Polymnia+sonchifolia%22%5Btiab%5D+OR+%22Silphium+edule%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Smallanthus sonchifolius\"[tiab] OR \"Helianthus esculentus\"[tiab] OR \"Polymnia edulis\"[tiab] OR \"Polymnia sonchifolia\"[tiab] OR \"Silphium edule\"[tiab]) AND (\"pharmacological activity\"[tiab] OR \"biological activity\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2"
+  ],
+  "encontrados": 1,
+  "revisados": 1,
+  "cumplen": 1,
+  "etapas": [
+   [
+    "Sección «propiedades»",
+    1
+   ],
+   [
+    "Revista Q1-Q2",
+    1
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
  },
- "papers_recientes": 77,
- "corpus_total": 162,
- "papers_por_anio": {
-  "1993": 1,
-  "1999": 1,
-  "2003": 6,
-  "2004": 1,
-  "2005": 4,
-  "2006": 1,
-  "2007": 5,
-  "2008": 4,
-  "2009": 2,
-  "2010": 9,
-  "2011": 4,
-  "2012": 8,
-  "2013": 11,
-  "2014": 2,
-  "2015": 11,
-  "2016": 4,
-  "2017": 12,
-  "2018": 10,
-  "2019": 7,
-  "2020": 12,
-  "2021": 7,
-  "2022": 4,
-  "2023": 9,
-  "2024": 5,
-  "2025": 9,
-  "2026": 13
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 503"
+ ],
+ "referencias": {
+  "34668149": {
+   "pmid": "34668149",
+   "titulo": "Investigation of Yacon Leaves (Smallanthus sonchifolius) for α-Glucosidase Inhibitors Using Metabolomics and In Silico Approach.",
+   "autores": [
+    "Aziz Z",
+    "Yuliana ND",
+    "Simanjuntak P",
+    "Rafi M",
+    "Mulatsari E",
+    "Abdillah S"
+   ],
+   "revista": "Plant foods for human nutrition (Dordrecht, Netherlands)",
+   "revista_abrev": "Plant Foods Hum Nutr",
+   "volumen": "76",
+   "numero": "4",
+   "paginas": "487-493",
+   "anio": 2021,
+   "doi": "10.1007/s11130-021-00926-3",
+   "cuartil": "Q2",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Chemistry (miscellaneous) (Q2); Food Science (Q2)",
+   "issn": [
+    "1573-9104",
+    "0921-9668"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34668149/",
+   "url_doi": "https://doi.org/10.1007/s11130-021-00926-3",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.1007/s11130-021-00926-3",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "In vitro / in silico",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  },
+  "40666806": {
+   "pmid": "40666806",
+   "titulo": "Antifungal and biodegradable nanoencapsulation of Smallanthus Sonchifolius essential oil for improved stability and sustained release.",
+   "autores": [
+    "Wang J",
+    "Wang F",
+    "Zhang Y",
+    "Li X"
+   ],
+   "revista": "Frontiers in microbiology",
+   "revista_abrev": "Front Microbiol",
+   "volumen": "16",
+   "numero": "",
+   "paginas": "1626646",
+   "anio": 2025,
+   "doi": "10.3389/fmicb.2025.1626646",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Microbiology (Q1); Microbiology (medical) (Q1)",
+   "issn": [
+    "1664-302X"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40666806/",
+   "url_doi": "https://doi.org/10.3389/fmicb.2025.1626646",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3389/fmicb.2025.1626646",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Estudio en animales",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  },
+  "37513699": {
+   "pmid": "37513699",
+   "titulo": "Yacon (Smallanthus sonchifolius) Flour Reduces Inflammation and Had No Effects on Oxidative Stress and Endotoxemia in Wistar Rats with Induced Colorectal Carcinogenesis.",
+   "autores": [
+    "Grancieri M",
+    "Viana ML",
+    "de Oliveira DF",
+    "Vaz Tostes MDG",
+    "Costa Ignacchiti MD",
+    "Costa AGV",
+    "Brunoro Costa NM"
+   ],
+   "revista": "Nutrients",
+   "revista_abrev": "Nutrients",
+   "volumen": "15",
+   "numero": "14",
+   "paginas": "",
+   "anio": 2023,
+   "doi": "10.3390/nu15143281",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
+   "issn": [
+    "2072-6643"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37513699/",
+   "url_doi": "https://doi.org/10.3390/nu15143281",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3390/nu15143281",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Estudio en animales",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  },
+  "40077758": {
+   "pmid": "40077758",
+   "titulo": "Impacts of Yacon Syrup (Smallanthus sonchifolius) on Human Health: A Systematic Review of Scientific Evidence from the Last Decade.",
+   "autores": [
+    "Pereira MF",
+    "Soares IC",
+    "Cabral MM",
+    "de Freitas PA",
+    "Sousa GMA",
+    "Magalhães SC",
+    "Carioca AAF",
+    "de Oliveira MRC",
+    "Magalhães FEA",
+    "de Oliveira AC",
+    "Farias-Pereira R",
+    "de Oliveira KA"
+   ],
+   "revista": "Nutrients",
+   "revista_abrev": "Nutrients",
+   "volumen": "17",
+   "numero": "5",
+   "paginas": "",
+   "anio": 2025,
+   "doi": "10.3390/nu17050888",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
+   "issn": [
+    "2072-6643"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40077758/",
+   "url_doi": "https://doi.org/10.3390/nu17050888",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3390/nu17050888",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Revisión sistemática / metaanálisis",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Alta"
+  },
+  "42746347": {
+   "pmid": "42746347",
+   "titulo": "Multitarget Pharmacological Mechanisms and Safety Profiles of Six Ethnobotanically Prioritized Indonesian Medicinal Plants for Cardiometabolic Disorders: A Systematic Review.",
+   "autores": [
+    "Saputri FA",
+    "Febriyanti RM",
+    "Zazuli Z",
+    "Mulyadi CA",
+    "Rahma CA",
+    "Putri MAND",
+    "Kirana N"
+   ],
+   "revista": "Drug design, development and therapy",
+   "revista_abrev": "Drug Des Devel Ther",
+   "volumen": "20",
+   "numero": "",
+   "paginas": "630547",
+   "anio": 2026,
+   "doi": "10.2147/DDDT.S630547",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Drug Discovery (Q1); Pharmaceutical Science (Q1); Pharmacology (Q1)",
+   "issn": [
+    "1177-8881"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42746347/",
+   "url_doi": "https://doi.org/10.2147/DDDT.S630547",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.2147/DDDT.S630547",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Revisión sistemática / metaanálisis",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Alta"
+  }
  },
- "ia_modelo_real": "gemini-3.6-flash",
- "ia_avisos": [],
  "sin_evidencia": false,
  "principio": {
   "nombre": "enhidrina",
-  "nombre_ingles": "enhydrin",
-  "motivo": "Es la lactona sesquiterpénica más citada en la literatura científica para esta especie (confirmada en 18 publicaciones), constituyendo un marcador fitoquímico característico de sus hojas.",
+  "nombre_ingles": "Enhydrin",
+  "motivo": "Es una lactona sesquiterpénica confirmada por múltiples fuentes bibliográficas en la base de datos como componente característico de la planta.",
   "pmids": [
-   "28161878",
-   "40437877",
-   "26125943",
-   "18239309",
-   "29132413",
-   "26576855",
-   "14586103",
+   "32640580",
    "36838901",
-   "23840260",
-   "32640580"
+   "40437877",
+   "32325177",
+   "42651849"
   ],
   "cid": 146014731,
   "en_lotus": true,
@@ -1848,28 +3088,377 @@
     ]
    }
   },
-  "sdf_3d": "146014731\n  -OEChem-12102619043D\n\n 61 64  0     1  0  0  0  0  0999 V2000\n    0.6389    2.6930   -2.8548 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.5124    2.8299   -0.5143 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.3027   -0.2959   -0.1785 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.2051   -2.3775    0.0326 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.8696   -2.1948    0.2156 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.0310    3.2588    1.1574 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.6978   -2.1779    1.1063 O   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8390    0.5120    2.6182 O   0  0  0  0  0  0  0  0  0  0  0  0\n    2.5947   -1.7863    2.4875 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.9489   -2.6991   -1.7667 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4160    1.5098   -2.6149 C   0  0  2  0  0  0  0  0  0  0  0  0\n    0.0822    1.7562   -1.9164 C   0  0  1  0  0  0  0  0  0  0  0  0\n   -0.1377    2.3835   -0.5775 C   0  0  2  0  0  0  0  0  0  0  0  0\n    0.0870    1.5205    0.6648 C   0  0  2  0  0  0  0  0  0  0  0  0\n    2.7402    1.7916   -1.9460 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.1243   -0.0121    0.5803 C   0  0  2  0  0  0  0  0  0  0  0  0\n    1.4343    0.6191   -3.8283 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9351    2.1374    1.5708 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.5003    0.5237   -1.5303 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0655   -0.7954   -0.0235 C   0  0  1  0  0  0  0  0  0  0  0  0\n   -1.9668    2.8142    0.7683 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.1912   -1.6216   -0.6440 C   0  0  1  0  0  0  0  0  0  0  0  0\n    2.3960   -0.4125    0.5661 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.4187    0.1843   -0.0687 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.5015   -1.0014   -0.2197 C   0  0  2  0  0  0  0  0  0  0  0  0\n   -1.9868   -1.4107    0.1992 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9522    2.1540    2.9060 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.0013   -2.0135   -2.0704 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.6571   -0.1701    1.0042 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.6180   -0.6725    1.9993 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.3650   -3.0233   -0.7425 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.1151   -4.4485   -0.4074 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.0735    0.4249    4.0275 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.7662    1.1685   -2.2477 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.4721    3.2948   -0.4957 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0807    1.7429    1.0645 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.6242    2.4705   -1.0935 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.3573    2.3324   -2.6758 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2665   -0.3745    1.6094 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.5347    0.7516   -4.4401 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4757   -0.4344   -3.5375 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.2998    0.8412   -4.4608 H   0  0  0  0  0  0  0  0  0  0  0  0\n    4.5650    0.6928   -1.7435 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.2321   -0.3490   -2.1317 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0444   -0.6298   -1.1020 H   0  0  0  0  0  0  0  0  0  0  0  0\n    4.3231    0.4223    0.4909 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.2397   -0.7688   -0.9762 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.1686    1.6638    3.4743 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.7390    2.6511    3.4628 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.9516   -2.2455   -2.5632 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.3616   -2.8993   -2.1420 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5236   -1.2015   -2.6281 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.9924   -0.4804    1.8162 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.6860   -0.2366    1.3717 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.4496    0.8778    0.7713 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0391   -4.6306   -0.3455 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.5315   -5.0914   -1.1883 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.5998   -4.6967    0.5402 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.2368    1.4369    4.4076 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.2006   -0.0023    4.5305 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.9672   -0.1741    4.2269 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1 11  1  0  0  0  0\n  1 12  1  0  0  0  0\n  2 13  1  0  0  0  0\n  2 21  1  0  0  0  0\n  3 16  1  0  0  0  0\n  3 26  1  0  0  0  0\n  4 22  1  0  0  0  0\n  4 25  1  0  0  0  0\n  5 20  1  0  0  0  0\n  5 31  1  0  0  0  0\n  6 21  2  0  0  0  0\n  7 26  2  0  0  0  0\n  8 30  1  0  0  0  0\n  8 33  1  0  0  0  0\n  9 30  2  0  0  0  0\n 10 31  2  0  0  0  0\n 11 12  1  0  0  0  0\n 11 15  1  0  0  0  0\n 11 17  1  0  0  0  0\n 12 13  1  0  0  0  0\n 12 34  1  0  0  0  0\n 13 14  1  0  0  0  0\n 13 35  1  0  0  0  0\n 14 16  1  0  0  0  0\n 14 18  1  0  0  0  0\n 14 36  1  0  0  0  0\n 15 19  1  0  0  0  0\n 15 37  1  0  0  0  0\n 15 38  1  0  0  0  0\n 16 20  1  0  0  0  0\n 16 39  1  0  0  0  0\n 17 40  1  0  0  0  0\n 17 41  1  0  0  0  0\n 17 42  1  0  0  0  0\n 18 21  1  0  0  0  0\n 18 27  2  0  0  0  0\n 19 24  1  0  0  0  0\n 19 43  1  0  0  0  0\n 19 44  1  0  0  0  0\n 20 23  1  0  0  0  0\n 20 45  1  0  0  0  0\n 22 25  1  0  0  0  0\n 22 26  1  0  0  0  0\n 22 28  1  0  0  0  0\n 23 24  2  0  0  0  0\n 23 30  1  0  0  0  0\n 24 46  1  0  0  0  0\n 25 29  1  0  0  0  0\n 25 47  1  0  0  0  0\n 27 48  1  0  0  0  0\n 27 49  1  0  0  0  0\n 28 50  1  0  0  0  0\n 28 51  1  0  0  0  0\n 28 52  1  0  0  0  0\n 29 53  1  0  0  0  0\n 29 54  1  0  0  0  0\n 29 55  1  0  0  0  0\n 31 32  1  0  0  0  0\n 32 56  1  0  0  0  0\n 32 57  1  0  0  0  0\n 32 58  1  0  0  0  0\n 33 59  1  0  0  0  0\n 33 60  1  0  0  0  0\n 33 61  1  0  0  0  0\nM  END\n> <PUBCHEM_COMPOUND_CID>\n146014731\n\n> <PUBCHEM_CONFORMER_RMSD>\n1\n\n> <PUBCHEM_CONFORMER_DIVERSEORDER>\n1\n6\n13\n12\n5\n16\n10\n11\n8\n3\n9\n17\n2\n15\n14\n4\n7\n\n> <PUBCHEM_MMFF94_PARTIAL_CHARGES>\n38\n1 -0.3\n10 -0.57\n11 -0.04\n12 -0.05\n13 0.38\n14 0.14\n15 0.09\n16 0.28\n17 0.09\n18 -0.12\n19 0.14\n2 -0.43\n20 0.42\n21 0.71\n22 0.05\n23 -0.12\n24 -0.29\n25 -0.05\n26 0.72\n27 -0.3\n28 0.09\n29 0.09\n3 -0.43\n30 0.71\n31 0.66\n32 0.06\n33 0.28\n34 0.1\n4 -0.3\n46 0.15\n47 0.1\n48 0.15\n49 0.15\n5 -0.43\n6 -0.57\n7 -0.57\n8 -0.43\n9 -0.57\n\n> <PUBCHEM_EFFECTIVE_ROTOR_COUNT>\n8.8\n\n> <PUBCHEM_PHARMACOPHORE_FEATURES>\n7\n1 1 acceptor\n1 10 acceptor\n1 4 acceptor\n1 6 acceptor\n1 7 acceptor\n1 9 acceptor\n5 2 13 14 18 21 rings\n\n> <PUBCHEM_HEAVY_ATOM_COUNT>\n33\n\n> <PUBCHEM_ATOM_DEF_STEREO_COUNT>\n8\n\n> <PUBCHEM_ATOM_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_DEF_STEREO_COUNT>\n1\n\n> <PUBCHEM_BOND_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ISOTOPIC_ATOM_COUNT>\n0\n\n> <PUBCHEM_COMPONENT_COUNT>\n1\n\n> <PUBCHEM_CACTVS_TAUTO_COUNT>\n-1\n\n> <PUBCHEM_CONFORMER_ID>\n08B4020B00000001\n\n> <PUBCHEM_MMFF94_ENERGY>\n77.6873\n\n> <PUBCHEM_FEATURE_SELFOVERLAP>\n35.532\n\n> <PUBCHEM_SHAPE_FINGERPRINT>\n11244481 83 16629977516133433110\n11421498 54 18194147276545793363\n11578080 2 17488487215950404208\n12035759 4 18190202211381960181\n12156800 1 18271812302101473472\n12553582 1 18341327898813681379\n12788726 201 17982767286665560741\n133893 2 17386022679517716476\n13583140 156 17416668164490846768\n15219462 58 17773018774904084432\n15297060 5 18270700730231573288\n23419403 2 17400299885122713056\n23559900 14 18200871760548579816\n238 59 16299239075601573524\n35225 105 18129378207180304333\n394222 165 17606126327306593336\n513532 50 17132121225981699509\n57527452 28 18117552045348985914\n81228 2 18118116979366580403\n\n> <PUBCHEM_SHAPE_MULTIPOLES>\n620.43\n6.26\n4.29\n3.58\n5.36\n1.72\n0.09\n1.85\n1.18\n1.41\n-0.17\n-3.95\n-1.79\n-1.33\n\n> <PUBCHEM_SHAPE_SELFOVERLAP>\n1310.055\n\n> <PUBCHEM_SHAPE_VOLUME>\n348.5\n\n> <PUBCHEM_COORDINATE_TYPE>\n2\n5\n10\n\n$$$$\n"
+  "sdf_3d": "146014731\n  -OEChem-12112606233D\n\n 61 64  0     1  0  0  0  0  0999 V2000\n    0.6389    2.6930   -2.8548 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.5124    2.8299   -0.5143 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.3027   -0.2959   -0.1785 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.2051   -2.3775    0.0326 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.8696   -2.1948    0.2156 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.0310    3.2588    1.1574 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.6978   -2.1779    1.1063 O   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8390    0.5120    2.6182 O   0  0  0  0  0  0  0  0  0  0  0  0\n    2.5947   -1.7863    2.4875 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.9489   -2.6991   -1.7667 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4160    1.5098   -2.6149 C   0  0  2  0  0  0  0  0  0  0  0  0\n    0.0822    1.7562   -1.9164 C   0  0  1  0  0  0  0  0  0  0  0  0\n   -0.1377    2.3835   -0.5775 C   0  0  2  0  0  0  0  0  0  0  0  0\n    0.0870    1.5205    0.6648 C   0  0  2  0  0  0  0  0  0  0  0  0\n    2.7402    1.7916   -1.9460 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.1243   -0.0121    0.5803 C   0  0  2  0  0  0  0  0  0  0  0  0\n    1.4343    0.6191   -3.8283 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9351    2.1374    1.5708 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.5003    0.5237   -1.5303 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0655   -0.7954   -0.0235 C   0  0  1  0  0  0  0  0  0  0  0  0\n   -1.9668    2.8142    0.7683 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.1912   -1.6216   -0.6440 C   0  0  1  0  0  0  0  0  0  0  0  0\n    2.3960   -0.4125    0.5661 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.4187    0.1843   -0.0687 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.5015   -1.0014   -0.2197 C   0  0  2  0  0  0  0  0  0  0  0  0\n   -1.9868   -1.4107    0.1992 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.9522    2.1540    2.9060 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.0013   -2.0135   -2.0704 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.6571   -0.1701    1.0042 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.6180   -0.6725    1.9993 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.3650   -3.0233   -0.7425 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.1151   -4.4485   -0.4074 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.0735    0.4249    4.0275 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.7662    1.1685   -2.2477 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.4721    3.2948   -0.4957 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0807    1.7429    1.0645 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.6242    2.4705   -1.0935 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.3573    2.3324   -2.6758 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2665   -0.3745    1.6094 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.5347    0.7516   -4.4401 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4757   -0.4344   -3.5375 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.2998    0.8412   -4.4608 H   0  0  0  0  0  0  0  0  0  0  0  0\n    4.5650    0.6928   -1.7435 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.2321   -0.3490   -2.1317 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0444   -0.6298   -1.1020 H   0  0  0  0  0  0  0  0  0  0  0  0\n    4.3231    0.4223    0.4909 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.2397   -0.7688   -0.9762 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.1686    1.6638    3.4743 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.7390    2.6511    3.4628 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.9516   -2.2455   -2.5632 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.3616   -2.8993   -2.1420 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.5236   -1.2015   -2.6281 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.9924   -0.4804    1.8162 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.6860   -0.2366    1.3717 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.4496    0.8778    0.7713 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.0391   -4.6306   -0.3455 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.5315   -5.0914   -1.1883 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.5998   -4.6967    0.5402 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.2368    1.4369    4.4076 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.2006   -0.0023    4.5305 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.9672   -0.1741    4.2269 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1 11  1  0  0  0  0\n  1 12  1  0  0  0  0\n  2 13  1  0  0  0  0\n  2 21  1  0  0  0  0\n  3 16  1  0  0  0  0\n  3 26  1  0  0  0  0\n  4 22  1  0  0  0  0\n  4 25  1  0  0  0  0\n  5 20  1  0  0  0  0\n  5 31  1  0  0  0  0\n  6 21  2  0  0  0  0\n  7 26  2  0  0  0  0\n  8 30  1  0  0  0  0\n  8 33  1  0  0  0  0\n  9 30  2  0  0  0  0\n 10 31  2  0  0  0  0\n 11 12  1  0  0  0  0\n 11 15  1  0  0  0  0\n 11 17  1  0  0  0  0\n 12 13  1  0  0  0  0\n 12 34  1  0  0  0  0\n 13 14  1  0  0  0  0\n 13 35  1  0  0  0  0\n 14 16  1  0  0  0  0\n 14 18  1  0  0  0  0\n 14 36  1  0  0  0  0\n 15 19  1  0  0  0  0\n 15 37  1  0  0  0  0\n 15 38  1  0  0  0  0\n 16 20  1  0  0  0  0\n 16 39  1  0  0  0  0\n 17 40  1  0  0  0  0\n 17 41  1  0  0  0  0\n 17 42  1  0  0  0  0\n 18 21  1  0  0  0  0\n 18 27  2  0  0  0  0\n 19 24  1  0  0  0  0\n 19 43  1  0  0  0  0\n 19 44  1  0  0  0  0\n 20 23  1  0  0  0  0\n 20 45  1  0  0  0  0\n 22 25  1  0  0  0  0\n 22 26  1  0  0  0  0\n 22 28  1  0  0  0  0\n 23 24  2  0  0  0  0\n 23 30  1  0  0  0  0\n 24 46  1  0  0  0  0\n 25 29  1  0  0  0  0\n 25 47  1  0  0  0  0\n 27 48  1  0  0  0  0\n 27 49  1  0  0  0  0\n 28 50  1  0  0  0  0\n 28 51  1  0  0  0  0\n 28 52  1  0  0  0  0\n 29 53  1  0  0  0  0\n 29 54  1  0  0  0  0\n 29 55  1  0  0  0  0\n 31 32  1  0  0  0  0\n 32 56  1  0  0  0  0\n 32 57  1  0  0  0  0\n 32 58  1  0  0  0  0\n 33 59  1  0  0  0  0\n 33 60  1  0  0  0  0\n 33 61  1  0  0  0  0\nM  END\n> <PUBCHEM_COMPOUND_CID>\n146014731\n\n> <PUBCHEM_CONFORMER_RMSD>\n1\n\n> <PUBCHEM_CONFORMER_DIVERSEORDER>\n1\n6\n13\n12\n5\n16\n10\n11\n8\n3\n9\n17\n2\n15\n14\n4\n7\n\n> <PUBCHEM_MMFF94_PARTIAL_CHARGES>\n38\n1 -0.3\n10 -0.57\n11 -0.04\n12 -0.05\n13 0.38\n14 0.14\n15 0.09\n16 0.28\n17 0.09\n18 -0.12\n19 0.14\n2 -0.43\n20 0.42\n21 0.71\n22 0.05\n23 -0.12\n24 -0.29\n25 -0.05\n26 0.72\n27 -0.3\n28 0.09\n29 0.09\n3 -0.43\n30 0.71\n31 0.66\n32 0.06\n33 0.28\n34 0.1\n4 -0.3\n46 0.15\n47 0.1\n48 0.15\n49 0.15\n5 -0.43\n6 -0.57\n7 -0.57\n8 -0.43\n9 -0.57\n\n> <PUBCHEM_EFFECTIVE_ROTOR_COUNT>\n8.8\n\n> <PUBCHEM_PHARMACOPHORE_FEATURES>\n7\n1 1 acceptor\n1 10 acceptor\n1 4 acceptor\n1 6 acceptor\n1 7 acceptor\n1 9 acceptor\n5 2 13 14 18 21 rings\n\n> <PUBCHEM_HEAVY_ATOM_COUNT>\n33\n\n> <PUBCHEM_ATOM_DEF_STEREO_COUNT>\n8\n\n> <PUBCHEM_ATOM_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_DEF_STEREO_COUNT>\n1\n\n> <PUBCHEM_BOND_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ISOTOPIC_ATOM_COUNT>\n0\n\n> <PUBCHEM_COMPONENT_COUNT>\n1\n\n> <PUBCHEM_CACTVS_TAUTO_COUNT>\n-1\n\n> <PUBCHEM_CONFORMER_ID>\n08B4020B00000001\n\n> <PUBCHEM_MMFF94_ENERGY>\n77.6873\n\n> <PUBCHEM_FEATURE_SELFOVERLAP>\n35.532\n\n> <PUBCHEM_SHAPE_FINGERPRINT>\n11244481 83 16629977516133433110\n11421498 54 18194147276545793363\n11578080 2 17488487215950404208\n12035759 4 18190202211381960181\n12156800 1 18271812302101473472\n12553582 1 18341327898813681379\n12788726 201 17982767286665560741\n133893 2 17386022679517716476\n13583140 156 17416668164490846768\n15219462 58 17773018774904084432\n15297060 5 18270700730231573288\n23419403 2 17400299885122713056\n23559900 14 18200871760548579816\n238 59 16299239075601573524\n35225 105 18129378207180304333\n394222 165 17606126327306593336\n513532 50 17132121225981699509\n57527452 28 18117552045348985914\n81228 2 18118116979366580403\n\n> <PUBCHEM_SHAPE_MULTIPOLES>\n620.43\n6.26\n4.29\n3.58\n5.36\n1.72\n0.09\n1.85\n1.18\n1.41\n-0.17\n-3.95\n-1.79\n-1.33\n\n> <PUBCHEM_SHAPE_SELFOVERLAP>\n1310.055\n\n> <PUBCHEM_SHAPE_VOLUME>\n348.5\n\n> <PUBCHEM_COORDINATE_TYPE>\n2\n5\n10\n\n$$$$\n"
+ },
+ "composicion_origen": {
+  "muestras": [
+   {
+    "pmid": "40666806",
+    "doi": "10.3389/fmicb.2025.1626646",
+    "revista": "Front Microbiol",
+    "anio": 2025,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.3389/fmicb.2025.1626646",
+    "lugar": {
+     "pais": "",
+     "departamento": "",
+     "provincia": "",
+     "distrito": "",
+     "localidad": "",
+     "altitud": ""
+    },
+    "frase_lugar": "",
+    "parte_planta": "tubérculos",
+    "tipo_muestra": "aceite esencial",
+    "solvente": "",
+    "concentracion_solvente": "",
+    "frase_muestra": "essential oil extracted from Smallanthus sonchifolius tubers (SsEO)",
+    "metodo_extraccion": "",
+    "frase_metodo": "",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": null,
+    "unidad_rendimiento": "",
+    "rendimiento_pct": null,
+    "frase_rendimiento": "",
+    "tecnica_identificacion": "",
+    "tecnica_cuantificacion": "",
+    "tecnica_analitica": "",
+    "instrumento": "Gas chromatograph (GC; TRACE 1300, United States)",
+    "equipo": "TRACE 1300",
+    "frase_equipo": "Gas chromatograph (GC; TRACE 1300, United States) was employed for the analysis",
+    "compuestos": [
+     {
+      "nombre": "linalool",
+      "familia": "terpenoide",
+      "concentracion": 11.48,
+      "unidad": "%",
+      "porcentaje": 11.48,
+      "frase": "SsEO contains alcohols such as linalool (11.48%)",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "limonene",
+      "familia": "monoterpeno",
+      "concentracion": 8.91,
+      "unidad": "%",
+      "porcentaje": 8.91,
+      "frase": "Notably, limonene accounts for 8.91% of the total composition",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "cyclohexanol",
+      "familia": "terpenoide",
+      "concentracion": 7.29,
+      "unidad": "%",
+      "porcentaje": 7.29,
+      "frase": "cyclohexanol (7.29%)",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "α-myrcene",
+      "familia": "monoterpeno",
+      "concentracion": 5.57,
+      "unidad": "%",
+      "porcentaje": 5.57,
+      "frase": "followed by α-myrcene at 5.57%",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "cis-abienol",
+      "familia": "terpeno",
+      "concentracion": 3.8,
+      "unidad": "%",
+      "porcentaje": 3.8,
+      "frase": "A significant presence of cis-abienol, a terpene compound with well-documented antifungal activity, was found at 3.8%",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "α-pinene",
+      "familia": "monoterpeno",
+      "concentracion": 3.26,
+      "unidad": "%",
+      "porcentaje": 3.26,
+      "frase": "and α-pinene at 3.26%",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     }
+    ],
+    "calidad": [
+     {
+      "dimension": "actividad_biologica",
+      "criterio": "inhibición in vitro frente a Sclerotinia sclerotiorum",
+      "resultado": "93.6%",
+      "frase": "In vitro assays showed that the nanoencapsulated SsEO inhibited Sclerotinia sclerotiorum and Valsa mali by 93.6% and 56.9%, respectively",
+      "origen_dato": "resumen"
+     }
+    ],
+    "factores": [],
+    "comparacion_tecnicas": [],
+    "origen_frases": {
+     "frase_muestra": "resumen",
+     "frase_equipo": "texto completo"
+    },
+    "origen_dato": "texto completo"
+   },
+   {
+    "pmid": "39925358",
+    "doi": "10.1016/j.heliyon.2025.e42147",
+    "revista": "Heliyon",
+    "anio": 2025,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.1016/j.heliyon.2025.e42147",
+    "lugar": {
+     "pais": "",
+     "departamento": "",
+     "provincia": "",
+     "distrito": "",
+     "localidad": "",
+     "altitud": ""
+    },
+    "frase_lugar": "",
+    "parte_planta": "hojas",
+    "tipo_muestra": "extracto acuoso",
+    "solvente": "",
+    "concentracion_solvente": "",
+    "frase_muestra": "The aim of the study was to evaluate the hypoglycemic, hypolipidemic and antioxidant effects of an aqueous extract of yacon leaves under the fructose-induced experimental metabolic syndrome.",
+    "metodo_extraccion": "",
+    "frase_metodo": "",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": null,
+    "unidad_rendimiento": "",
+    "rendimiento_pct": null,
+    "frase_rendimiento": "",
+    "tecnica_identificacion": "",
+    "tecnica_cuantificacion": "",
+    "tecnica_analitica": "",
+    "instrumento": "",
+    "equipo": "",
+    "frase_equipo": "",
+    "compuestos": [
+     {
+      "nombre": "propanedinitrile, dicyclohexyl",
+      "familia": "otro",
+      "concentracion": 5.89,
+      "unidad": "%",
+      "porcentaje": 5.89,
+      "frase": "The predominant components are 4H-pyran-4-one, 2,3-dihydro-3,5-dihydroxy-6-methyl- (2.04 %), ketone, methyl 2-methyl-1,3-oxothi olan-2-yl (1.01 %), 3-deoxy-d-mannoic lactone (1.26 %), (4H)-benzofuranone, 5,6,7,7a-tetrahydro-6-hydroxy-4,4,7a-trimethyl- (1.06 %), hexadecanoic acid (5.07 %), phytol isomer (1.27 %), 9,12,15-octadecatrienoic acid, methyl ester, (Z,Z,Z)- (4.68 %), 7,9-dimethyl-8-nitrobicyclo[4.3.1]decan-10-one (3.08 %), 1-methyl-2-cyano-2-methyl-3-ethyl-4-thiophenylpiperidine (2.80 %), propanedinitrile, dicyclohexyl (5.89 %), 1H-indole, 5-methyl-2-phenyl- (1.29 %), 2-butenoic acid (3.86 %), (E)-23-ethylcholesta-5,22-dien-3.beta.-ol (1.63 %), and gamma.-sitosterol (1.85 %).",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "hexadecanoic acid",
+      "familia": "otro",
+      "concentracion": 5.07,
+      "unidad": "%",
+      "porcentaje": 5.07,
+      "frase": "The predominant components are 4H-pyran-4-one, 2,3-dihydro-3,5-dihydroxy-6-methyl- (2.04 %), ketone, methyl 2-methyl-1,3-oxothi olan-2-yl (1.01 %), 3-deoxy-d-mannoic lactone (1.26 %), (4H)-benzofuranone, 5,6,7,7a-tetrahydro-6-hydroxy-4,4,7a-trimethyl- (1.06 %), hexadecanoic acid (5.07 %), phytol isomer (1.27 %), 9,12,15-octadecatrienoic acid, methyl ester, (Z,Z,Z)- (4.68 %), 7,9-dimethyl-8-nitrobicyclo[4.3.1]decan-10-one (3.08 %), 1-methyl-2-cyano-2-methyl-3-ethyl-4-thiophenylpiperidine (2.80 %), propanedinitrile, dicyclohexyl (5.89 %), 1H-indole, 5-methyl-2-phenyl- (1.29 %), 2-butenoic acid (3.86 %), (E)-23-ethylcholesta-5,22-dien-3.beta.-ol (1.63 %), and gamma.-sitosterol (1.85 %).",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "9,12,15-octadecatrienoic acid, methyl ester, (Z,Z,Z)-",
+      "familia": "otro",
+      "concentracion": 4.68,
+      "unidad": "%",
+      "porcentaje": 4.68,
+      "frase": "The predominant components are 4H-pyran-4-one, 2,3-dihydro-3,5-dihydroxy-6-methyl- (2.04 %), ketone, methyl 2-methyl-1,3-oxothi olan-2-yl (1.01 %), 3-deoxy-d-mannoic lactone (1.26 %), (4H)-benzofuranone, 5,6,7,7a-tetrahydro-6-hydroxy-4,4,7a-trimethyl- (1.06 %), hexadecanoic acid (5.07 %), phytol isomer (1.27 %), 9,12,15-octadecatrienoic acid, methyl ester, (Z,Z,Z)- (4.68 %), 7,9-dimethyl-8-nitrobicyclo[4.3.1]decan-10-one (3.08 %), 1-methyl-2-cyano-2-methyl-3-ethyl-4-thiophenylpiperidine (2.80 %), propanedinitrile, dicyclohexyl (5.89 %), 1H-indole, 5-methyl-2-phenyl- (1.29 %), 2-butenoic acid (3.86 %), (E)-23-ethylcholesta-5,22-dien-3.beta.-ol (1.63 %), and gamma.-sitosterol (1.85 %).",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "2-butenoic acid",
+      "familia": "otro",
+      "concentracion": 3.86,
+      "unidad": "%",
+      "porcentaje": 3.86,
+      "frase": "The predominant components are 4H-pyran-4-one, 2,3-dihydro-3,5-dihydroxy-6-methyl- (2.04 %), ketone, methyl 2-methyl-1,3-oxothi olan-2-yl (1.01 %), 3-deoxy-d-mannoic lactone (1.26 %), (4H)-benzofuranone, 5,6,7,7a-tetrahydro-6-hydroxy-4,4,7a-trimethyl- (1.06 %), hexadecanoic acid (5.07 %), phytol isomer (1.27 %), 9,12,15-octadecatrienoic acid, methyl ester, (Z,Z,Z)- (4.68 %), 7,9-dimethyl-8-nitrobicyclo[4.3.1]decan-10-one (3.08 %), 1-methyl-2-cyano-2-methyl-3-ethyl-4-thiophenylpiperidine (2.80 %), propanedinitrile, dicyclohexyl (5.89 %), 1H-indole, 5-methyl-2-phenyl- (1.29 %), 2-butenoic acid (3.86 %), (E)-23-ethylcholesta-5,22-dien-3.beta.-ol (1.63 %), and gamma.-sitosterol (1.85 %).",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "7,9-dimethyl-8-nitrobicyclo[4.3.1]decan-10-one",
+      "familia": "otro",
+      "concentracion": 3.08,
+      "unidad": "%",
+      "porcentaje": 3.08,
+      "frase": "The predominant components are 4H-pyran-4-one, 2,3-dihydro-3,5-dihydroxy-6-methyl- (2.04 %), ketone, methyl 2-methyl-1,3-oxothi olan-2-yl (1.01 %), 3-deoxy-d-mannoic lactone (1.26 %), (4H)-benzofuranone, 5,6,7,7a-tetrahydro-6-hydroxy-4,4,7a-trimethyl- (1.06 %), hexadecanoic acid (5.07 %), phytol isomer (1.27 %), 9,12,15-octadecatrienoic acid, methyl ester, (Z,Z,Z)- (4.68 %), 7,9-dimethyl-8-nitrobicyclo[4.3.1]decan-10-one (3.08 %), 1-methyl-2-cyano-2-methyl-3-ethyl-4-thiophenylpiperidine (2.80 %), propanedinitrile, dicyclohexyl (5.89 %), 1H-indole, 5-methyl-2-phenyl- (1.29 %), 2-butenoic acid (3.86 %), (E)-23-ethylcholesta-5,22-dien-3.beta.-ol (1.63 %), and gamma.-sitosterol (1.85 %).",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "1-methyl-2-cyano-2-methyl-3-ethyl-4-thiophenylpiperidine",
+      "familia": "alcaloide",
+      "concentracion": 2.8,
+      "unidad": "%",
+      "porcentaje": 2.8,
+      "frase": "The predominant components are 4H-pyran-4-one, 2,3-dihydro-3,5-dihydroxy-6-methyl- (2.04 %), ketone, methyl 2-methyl-1,3-oxothi olan-2-yl (1.01 %), 3-deoxy-d-mannoic lactone (1.26 %), (4H)-benzofuranone, 5,6,7,7a-tetrahydro-6-hydroxy-4,4,7a-trimethyl- (1.06 %), hexadecanoic acid (5.07 %), phytol isomer (1.27 %), 9,12,15-octadecatrienoic acid, methyl ester, (Z,Z,Z)- (4.68 %), 7,9-dimethyl-8-nitrobicyclo[4.3.1]decan-10-one (3.08 %), 1-methyl-2-cyano-2-methyl-3-ethyl-4-thiophenylpiperidine (2.80 %), propanedinitrile, dicyclohexyl (5.89 %), 1H-indole, 5-methyl-2-phenyl- (1.29 %), 2-butenoic acid (3.86 %), (E)-23-ethylcholesta-5,22-dien-3.beta.-ol (1.63 %), and gamma.-sitosterol (1.85 %).",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     }
+    ],
+    "calidad": [],
+    "factores": [],
+    "comparacion_tecnicas": [],
+    "origen_frases": {
+     "frase_muestra": "resumen"
+    },
+    "origen_dato": "texto completo"
+   },
+   {
+    "pmid": "38539858",
+    "doi": "10.3390/antiox13030325",
+    "revista": "Antioxidants (Basel)",
+    "anio": 2024,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.3390/antiox13030325",
+    "lugar": {
+     "pais": "",
+     "departamento": "",
+     "provincia": "",
+     "distrito": "",
+     "localidad": "Azores",
+     "altitud": ""
+    },
+    "frase_lugar": "This study delves into the pigments, phenolic composition, and profile, along with antioxidant properties, of leaf extracts rich in bioactives from plants in the Azores region, contributing to sustainable primary food production.",
+    "parte_planta": "hojas",
+    "tipo_muestra": "otro",
+    "solvente": "",
+    "concentracion_solvente": "",
+    "frase_muestra": "Recognizing this industrial trend and considering the lack of characterization of leaves from the Azores region, we first conducted an evaluation of the content of chlorophylls and carotenoids in seven leaf extracts from this region (Figure 1).",
+    "metodo_extraccion": "",
+    "frase_metodo": "",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": null,
+    "unidad_rendimiento": "",
+    "rendimiento_pct": null,
+    "frase_rendimiento": "",
+    "tecnica_identificacion": "HPLC-DAD",
+    "tecnica_cuantificacion": "HPLC-DAD",
+    "tecnica_analitica": "HPLC-DAD",
+    "instrumento": "high-performance liquid chromatography with diode-array detection",
+    "equipo": "",
+    "frase_equipo": "HPLC-DAD (high-performance liquid chromatography with diode-array detection) characterization unveiled elevated hydroxycinnamic acids in E. japonica and Ipomea batatas (L.) Lam. compared to A. cherimola Mill., while C. esculenta exhibited increased flavone content.",
+    "compuestos": [
+     {
+      "nombre": "chlorophyll a",
+      "familia": "otro",
+      "concentracion": 1.17,
+      "unidad": "μg/mg",
+      "porcentaje": null,
+      "frase": "We observed variations in the content of chlorophyll a, with significantly higher levels found in P. guajava (L.) (1.17 ± 0.05 μg/mg), and S. sonchifolius (1.17 ± 0.04 μg/mg) extracts.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "chlorophyll b",
+      "familia": "otro",
+      "concentracion": 0.54,
+      "unidad": "μg/mg",
+      "porcentaje": null,
+      "frase": "Once again, P. guajava (chlorophyll b − 0.59 ± 0.02 μg/mg; chlorophyll a + b − 1.76 ± 0.08 μg/mg) and S. sonchifolius (chlorophyll b − 0.54 ± 0.01 μg/mg; chlorophyll a + b − 1.71 ± 0.05 μg/mg) exhibited higher values.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "carotenoids",
+      "familia": "terpenoide",
+      "concentracion": 0.13,
+      "unidad": "μg/mg",
+      "porcentaje": null,
+      "frase": "On the other hand, the content of carotenoids was significantly higher in C. esculenta (0.20 ± 0.01 μg/mg), followed by S. sonchifolius (0.13 ± 0.01 μg/mg), P. guajava (0.11 ± 0.01 μg/mg), E. japonica (0.11 ± 0.01 μg/mg), A. cherimola (0.10 ± 0.01 μg/mg), I. batatas (0.09 ± 0.01 μg/mg), and C. citratus (0.04 ± 0.00 μg/mg).",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     }
+    ],
+    "calidad": [],
+    "factores": [],
+    "comparacion_tecnicas": [],
+    "origen_frases": {
+     "frase_lugar": "resumen",
+     "frase_muestra": "texto completo",
+     "frase_equipo": "resumen"
+    },
+    "origen_dato": "texto completo"
+   }
+  ],
+  "errores": {},
+  "papers_revisados": 6,
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"Smallanthus sonchifolius\"[tiab] OR \"Helianthus esculentus\"[tiab] OR \"Polymnia edulis\"[tiab] OR \"Polymnia sonchifolia\"[tiab] OR \"Silphium edule\"[tiab]) AND (\"chemical composition\"[tiab] OR \"phytochemical profile\"[tiab] OR \"major compounds\"[tiab] OR \"bioactive compounds\"[tiab] OR \"terpenes\"[tiab] OR \"terpenoids\"[tiab] OR \"essential oil\"[tiab] OR \"volatile compounds\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2021,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "encontrados": 23,
+   "revisados": 23,
+   "cumplen": 15,
+   "etapas": [
+    [
+     "Sección «composicion»",
+     11
+    ],
+    [
+     "Sección «metodos»",
+     13
+    ],
+    [
+     "Sección «geografia»",
+     2
+    ],
+    [
+     "Revista Q1-Q3",
+     15
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": true
+  },
+  "version": 2
  },
  "resumenes_es": {
-  "40616434": "El estudio aisló tres nuevos derivados sesquiterpénicos (smallantholides A-C) y dos glucósidos fenilpropanoides a partir de tallos y hojas de *Smallanthus sonchifolius*. La estructura celular de los compuestos aislados fue confirmada mediante técnicas de RMN, CD y HR-TOF-MS. Las moléculas obtenidas mostraron capacidad inhibidora in vitro de la enzima α-glucosidasa.",
-  "42511298": "Se evaluó el perfil sensorial y la aceptabilidad de un jarabe de fructosa obtenido de extracto de *Smallanthus sonchifolius* mediante hidrólisis enzimática. Mediante un panel entrenado de 12 evaluadores y análisis multivariado (PCA y HCA), se determinó que la percepción organoléptica del producto es homogénea y reproducible para aplicaciones funcionales.",
-  "40666806": "Investigadores desarrollaron nanoesferas biodegradables de poli-ε-caprolactona para encapsular el aceite esencial del tubérculo de *Smallanthus sonchifolius*. Las nanoesferas lograron una eficiencia de encapsulamiento del 98%, protegiendo el aceite de la degradación UV y demostrando una alta inhibición in vivo contra *Sclerotinia sclerotiorum* y *Valsa mali*.",
-  "38794228": "Una revisión sistemática analizó 7 estudios clínicos y experimentales sobre el consumo de harina de *Smallanthus sonchifolius*. Se concluyó que el uso de la harina contribuye a disminuir la glucemia, la HbA1c, los lípidos en plasma, el peso corporal y la circunferencia de la cintura, promoviendo mejoras en la microbiota intestinal.",
-  "36469689": "Este estudio evaluó la toxicidad y composición fitoquímica de un extracto etanólico y una mezcla de lactonas crudas de hojas de *Smallanthus sonchifolius*. Mediante los ensayos MTT y de cometa, se halló que las dosis elevadas del extracto etanólico y la mezcla de lactonas mostraron citotoxicidad y alteraron la viabilidad celular de forma proporcional a la concentración empleada.",
-  "37740322": "Se evaluó el efecto de *Smallanthus sonchifolius* y kéfir en ratas *Wistar* con cáncer colorrectal inducido por 1,2-dimetilhidrazina. La dieta suplementada con yacón redujo las lesiones neoplásicas cancerígenas y el pH intestinal, aumentando los niveles de acetato y estimulando la presencia de *Bifidobacteria*, a diferencia de la combinación con kéfir.",
-  "34668149": "Mediante análisis metabolómico por FTIR y LC-MS/MS acoplado a técnicas in silico, se identificaron inhibidores de α-glucosidasa en hojas de *Smallanthus sonchifolius*. Los resultados confirmaron que los extractos etanólicos concentrados al 95% presentaron la mayor actividad, destacando metabolitos como nistosa, 1-kestosa y derivados del ácido cafeoilquínico.",
-  "31443460": "Se evaluó la actividad citotóxica in vitro de un extracto metanólico de hojas de *Smallanthus sonchifolius* sobre células de carcinoma hepatocelular humano (HepG2). El extracto inhibió la proliferación y migración de células cancerosas, indujo arresto en el ciclo celular, necrosis y suprimió la formación de especies reactivas de oxígeno."
+  "42511298": "Se caracterizó el perfil sensorial de un jarabe de fructosa obtenido de *Smallanthus sonchifolius* mediante hidrólisis enzimática. Utilizando un panel analítico y análisis multivariado, se determinó la homogeneidad en la puntuación estadística y la aceptabilidad preliminar del edulcorante funcional.",
+  "42374731": "Se evaluó la incorporación de harina de *Smallanthus sonchifolius* en la formulación de pan y su rendimiento ante la congelación. Los resultados mostraron que la inclusión modificó la consistencia de la masa, redujo el agua necesaria y afectó la red de gluten y la temperatura de gelatinización del almidón.",
+  "41452254": "Un estudio piloto en adultos sanos evaluó el impacto de la raíz de yacón sobre la frecuencia de evacuación intestinal. El consumo aumentó significativamente dicha frecuencia al modular positivamente la microbiota intestinal y los metabolitos fecales.",
+  "42909086": "Se investigó el uso de *Smallanthus sonchifolius* como planta trampa para el control de *Bemisia tabaci*. Los ensayos de preferencia de hospedador demostraron que la especie atrae de manera efectiva a la plaga, reduciendo su densidad poblacional en cultivos protegidos de tomate.",
+  "42354099": "Se evaluó la estabilidad de almacenamiento de una mezcla fermentada a base de torta de presión de *Plukenetia volubilis* y harina de *Smallanthus sonchifolius*. Los tratamientos mantuvieron recuentos celulares viables adecuados y conservaron sus propiedades funcionales y antioxidantes durante el almacenamiento.",
+  "40077758": "Esta revisión sistemática evaluó los efectos del jarabe de *Smallanthus sonchifolius* sobre parámetros metabólicos y salud intestinal en humanos. Se observaron reducciones significativas en la insulina en ayunas, HOMA-IR y colesterol LDL, además de mejoras en la saciedad y el tránsito intestinal.",
+  "40666806": "Se desarrollaron nanocápsulas biodegradables con aceite esencial de tubérculos de *Smallanthus sonchifolius* para mejorar su estabilidad antifúngica. El sistema de liberación prolongada inhibió de forma efectiva hongos fitopatógenos tanto en ensayos in vitro como in vivo.",
+  "38794228": "Una revisión sistemática analizó los efectos de la harina de *Smallanthus sonchifolius* sobre parámetros metabólicos. Los estudios incluidos mostraron reducciones en la glucemia, hemoglobina glicosilada, lípidos plasmáticos y masa grasa corporal, además de mejoras en la microbiota intestinal."
  },
  "kpi": {
-  "papers": 144,
+  "papers": 42,
   "mejor_nivel": "Alta",
   "compuestos": 52,
-  "compuestos_confirmados": 10,
+  "compuestos_confirmados": 4,
   "registros_peru": 77,
   "altitud": "26–3 800 m"
  },
+ "version": 2,
  "enlaces_extra": {
   "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Smallanthus+sonchifolius%22%5Btiab%5D+OR+%22Smallanthus+sonchifolius%22%5Bmh%5D+OR+%22Helianthus+esculentus%22%5Btiab%5D+OR+%22Polymnia+edulis%22%5Btiab%5D+OR+%22Polymnia+sonchifolia%22%5Btiab%5D+OR+%22Silphium+edule%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
  },
+ "incompleto": false,
  "en_cache": true
 }

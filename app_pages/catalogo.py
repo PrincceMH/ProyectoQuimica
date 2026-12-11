@@ -90,7 +90,7 @@ def filtros() -> tuple:
 
 def tarjeta(fila: dict, foto: dict | None, lista: bool) -> None:
     comun, cientifico = fila["nombre_comun"], fila["nombre_cientifico"]
-    with st.container(border=True, height="stretch", gap="xsmall"):
+    with st.container(border=True, height="stretch", gap="xsmall", key=f"tarjeta_planta_{cientifico}"):
         if foto and foto.get("url"):
             alt = f"Fotografía de {comun} ({cientifico}) por {ui.autor_foto(foto.get('autor'))}"
             st.html(f'<img class="pp-foto-catalogo" src="{html.escape(foto["url"])}" '

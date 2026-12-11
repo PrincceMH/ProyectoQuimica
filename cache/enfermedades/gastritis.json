@@ -3,23 +3,44 @@
   "codigo": "13.29",
   "nombre": "Gastritis",
   "clave": "gastritis",
-  "consulta_pubmed": "(gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab])",
+  "consulta_pubmed": "(gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab])",
   "senales_alarma": [
    "Vómito con sangre o heces negras: ir a emergencia",
    "Dolor muy intenso o que no mejora",
    "Uso frecuente de antiinflamatorios (ibuprofeno, aspirina)"
-  ]
+  ],
+  "sistema": "Digestivo",
+  "terminos_libres": "gastritis OR Gastritis OR gastroprotective OR gastric mucosa OR Helicobacter pylori OR gastric ulcer OR antiulcer",
+  "categoria": "Digestivas",
+  "nombre_medico": "Gastritis"
  },
  "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
  "errores": {},
- "generado": "2026-12-10T19:11",
+ "generado": "2026-12-11T06:33",
+ "parametros": {
+  "n_papers": 3,
+  "anios_recientes": 7,
+  "cuartiles": [
+   "Q1",
+   "Q2"
+  ]
+ },
  "ia_proveedor": "Gemini · gemini-3.6-flash",
  "ia": {
-  "resumen": "Diversas plantas medicinales evaluadas en el ámbito peruano presentan evidencia científica preliminar sobre sus efectos gastroprotectores, antiinflamatorios y antibacterianos en el contexto de la gastritis y la infección por *Helicobacter pylori*. Destaca *Opuntia ficus-indica* por contar con ensayos clínicos en humanos e investigaciones *in vitro*, seguida de especies con estudios preclínicos en modelos animales como *Curcuma longa*, *Matricaria chamomilla*, *Uncaria tomentosa*, *Aloe vera* y *Cymbopogon citratus*. Por su parte, *Linum usitatissimum*, *Piper aduncum* y *Plantago major* disponen de evidencia limitada a ensayos en roedores o pruebas *in vitro*, mientras que *Minthostachys mollis* y *Croton lechleri* carecen de artículos reportados en los datos provistos.",
+  "resumen": "Diversas plantas peruanas y de la región amazónica cuentan con evidencia científica de nivel preclínico (estudios in vitro y en modelos animales) que respalda sus efectos gastroprotectores, antioxidantes y antiinflamatorios frente a patologías gástricas como la gastritis. Especies como *Curcuma longa*, *Opuntia ficus-indica* y *Matricaria chamomilla* presentan la mayor cantidad de investigaciones publicadas que evalúan su potencial farmacológico.",
   "ranking": [
    {
+    "planta": "Curcuma longa",
+    "justificacion": "Posee la mayor cantidad de estudios que respaldan su actividad gastroprotectora, antiinflamatoria y antibacteriana frente a *Helicobacter pylori*, incluyendo revisiones sistemáticas y ensayos en animales.",
+    "pmids": [
+     "41350854",
+     "40583343",
+     "36924976"
+    ]
+   },
+   {
     "planta": "Opuntia ficus-indica",
-    "justificacion": "Lidera el ordenamiento por presentar un estudio en humanos sobre la mitigación del malestar gastrointestinal y protección celular esofágica, junto a ensayos *in vitro* de su extracto rico en ácido gálico frente a *Helicobacter pylori*.",
+    "justificacion": "Cuenta con evidencia que abarca estudios en humanos, ensayos in vitro y revisiones narrativas sobre su capacidad para proteger las células gástricas y reducir el daño tisular.",
     "pmids": [
      "39333650",
      "37051353",
@@ -27,70 +48,59 @@
     ]
    },
    {
-    "planta": "Curcuma longa",
-    "justificacion": "Cuenta con estudios en modelos de ratones infectados con *Helicobacter pylori* donde la curcumina logró erradicar la bacteria y reducir la inflamación gástrica, respaldado por revisiones sobre su acción gastroprotectora.",
-    "pmids": [
-     "40583343",
-     "35326785",
-     "29367110"
-    ]
-   },
-   {
     "planta": "Matricaria chamomilla",
-    "justificacion": "Demuestra acción gastroprotectora en modelos de roedores con úlceras inducidas por indometacina o etanol, modulando la ciclooxigenasa-2 y la H+/K+ ATPasa gástrica mediante flavonoides como la rutina.",
+    "justificacion": "Respaldada por estudios preclínicos en modelos animales que demuestran efectos gastroprotectores mediante la modulación del estrés oxidativo y la inflamación.",
     "pmids": [
      "42832115",
      "42928570",
-     "39619964"
-    ]
-   },
-   {
-    "planta": "Uncaria tomentosa",
-    "justificacion": "Evidencia efecto cicatrizante y gastroprotector *in vivo* en ratas expuestas a etanol o piroxicam, actuando a través de la vía del óxido nítrico y reduciendo mediadores inflamatorios como el TNF-α.",
-    "pmids": [
-     "38056537",
-     "12120814",
-     "16569487"
+     "40094542"
     ]
    },
    {
     "planta": "Aloe vera",
-    "justificacion": "Posee estudios en ratones con gastritis aguda por alcohol e inflamación por *Helicobacter pylori*, inhibiendo la MMP-9 y aportando compuestos como el ácido clorogénico y la quercetina.",
+    "justificacion": "Investigada mediante simulaciones in silico y modelos animales por su actividad frente a *Helicobacter pylori* y su protección contra úlceras gástricas inducidas.",
     "pmids": [
-     "28874080",
-     "24261674",
+     "41318665",
+     "37184667",
      "35893958"
     ]
    },
    {
-    "planta": "Cymbopogon citratus",
-    "justificacion": "Presenta ensayos en ratones donde el aceite esencial y el geraniol promovieron la cicatrización gástrica en úlceras inducidas, además de mostrar actividad *in vitro* inhibidora del biofilme de *Helicobacter pylori*.",
+    "planta": "Linum usitatissimum",
+    "justificacion": "Estudiada por sus compuestos bioactivos con capacidad antiinflamatoria y gastroprotectora en modelos animales.",
     "pmids": [
-     "29248831",
-     "42949297",
-     "36673335"
+     "39803256",
+     "32512905"
     ]
    },
    {
-    "planta": "Linum usitatissimum",
-    "justificacion": "Dispone de ensayos preclínicos en ratones donde extractos de aceite atenuaron la gastritis mediante la inhibición de las quinasas Src y Syk en la vía NF-κB, además de aportar ácido α-linolénico.",
+    "planta": "Cymbopogon citratus",
+    "justificacion": "Evaluada mediante ensayos in vitro e in vivo por sus propiedades antioxidantes y su actividad antimicrobiana frente a *Helicobacter pylori*.",
     "pmids": [
-     "32512905",
-     "39803256"
+     "42949297",
+     "36673335",
+     "34361669"
     ]
    },
    {
     "planta": "Piper aduncum",
-    "justificacion": "Cuenta con evidencia *in vivo* en ratones que señala la protección de la mucosa gástrica mediada por receptores α2-adrenérgicos y sintasa de óxido nítrico a partir de su aceite esencial.",
+    "justificacion": "Cuenta con investigación en modelos animales que demuestra su acción gastroprotectora mediada por vías bioquímicas específicas.",
     "pmids": [
      "42219069"
     ]
    },
    {
     "planta": "Plantago major",
-    "justificacion": "Presenta únicamente datos preliminares *in vitro* con inhibición del crecimiento en cepas de *Helicobacter pylori*.",
+    "justificacion": "Estudiada in vitro por el uso de su mucílago como polímero natural para sistemas de liberación gástrica.",
     "pmids": [
-     "24031496"
+     "41754967"
+    ]
+   },
+   {
+    "planta": "Uncaria tomentosa",
+    "justificacion": "Investigada en modelos animales por su capacidad para promover la gastroprotección y acelerar la cicatrización gástrica.",
+    "pmids": [
+     "38056537"
     ]
    }
   ],
@@ -102,69 +112,241 @@
    },
    {
     "paso": 2,
-    "accion": "Descartar o confirmar la presencia de la bacteria *Helicobacter pylori* mediante exámenes clínicos indicados por el especialista, al ser un agente etiológico principal en gastritis y úlceras.",
-    "pmids": [
-     "40583343",
-     "39552030"
-    ]
+    "accion": "Atender de inmediato las señales de alarma descritas, como vómito con sangre o heces negras, acudiendo a un servicio de emergencia.",
+    "pmids": []
    },
    {
     "paso": 3,
-    "accion": "Considerar el uso complementario de extractos de *Opuntia ficus-indica* o *Curcuma longa* para colaborar en la atenuación del malestar gástrico y favorecer la defensa mucosa.",
-    "pmids": [
-     "39333650",
-     "40583343"
-    ]
+    "accion": "Evitar el uso frecuente y sin supervisión de antiinflamatorios no esteroideos (como ibuprofeno o aspirina), ya que dañan la mucosa gástrica.",
+    "pmids": []
    },
    {
     "paso": 4,
-    "accion": "Integrar como soporte secundario infusiones de *Matricaria chamomilla* o *Cymbopogon citratus*, cuyos componentes como la rutina y el geraniol han demostrado efectos gastroprotectores en modelos experimentales.",
+    "accion": "Considerar el uso complementario de preparaciones basadas en plantas con evidencia preclínica de apoyo, como extractos de *Curcuma longa*, bajo orientación profesional.",
     "pmids": [
-     "42832115",
-     "29248831"
-    ]
-   },
-   {
-    "paso": 5,
-    "accion": "Modificar hábitos alimentarios evitando irritantes y supervisando el consumo de antiinflamatorios no esteroideos para reducir la irritación de la pared gástrica.",
-    "pmids": [
-     "42832115",
-     "38056537"
+     "41350854",
+     "40583343"
     ]
    }
   ],
   "precauciones": [
    {
-    "texto": "Ante la presencia de vómitos con sangre, deposiciones de color negro (melena) o dolor abdominal severo e incesante, se debe acudir de inmediato a un centro de urgencias médicas.",
+    "texto": "Vómito con sangre o heces negras requiere atención médica de emergencia inmediata.",
     "pmids": []
    },
    {
-    "texto": "El empleo recurrente de fármacos antiinflamatorios no esteroideos (como la indometacina o el ibuprofeno) es una causa frecuente de daño mucoso y requiere supervisión médica constante.",
+    "texto": "El consumo de plantas medicinales debe evaluarse para evitar interacciones con tratamientos farmacológicos prescriptos para la gastritis.",
+    "pmids": []
+   }
+  ],
+  "evidencias": [
+   {
+    "planta": "Curcuma longa",
+    "actividad": "Efecto gastroprotector y antiinflamatorio",
+    "principios_activos": "curcumina",
+    "mecanismo": "No reportado en el artículo",
+    "preparacion": "No reportado en el artículo",
+    "resultados": "Evidence supporting its potential therapeutic effects on upper gastrointestinal diseases.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "41350854",
+      "fragmento": "Preclinical studies have provided substantial evidence supporting its potential therapeutic effects.",
+      "fragmento_es": "Los estudios preclínicos han proporcionado evidencia sustancial que respalda sus posibles efectos terapéuticos.",
+      "termino": "potential therapeutic effects",
+      "nivel": "Metaanálisis",
+      "en_humanos": true
+     }
+    ],
     "pmids": [
-     "42832115",
-     "12120814"
-    ]
+     "41350854"
+    ],
+    "nivel": "Metaanálisis",
+    "evidencia": "Evidencia clínica",
+    "aviso": ""
    },
    {
-    "texto": "Los resultados observados en ensayos *in vitro* o en modelos animales (como los de *Uncaria tomentosa*, *Aloe vera* o *Piper aduncum*) constituyen evidencia preliminar y no deben reemplazar el tratamiento médico prescrito ni interpretarse como pautas de dosificación clínica.",
+    "planta": "Opuntia ficus-indica",
+    "actividad": "Protección celular gástrica y esofágica frente al ácido",
+    "principios_activos": "No reportado en el artículo",
+    "mecanismo": "No reportado en el artículo",
+    "preparacion": "extract",
+    "resultados": "Reduce tissue damage in experimental gastritis models and attenuates gastrointestinal discomfort in patients.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "39333650",
+      "fragmento": "preparations from prickly pear (Opuntia ficus-indica) have been shown to reduce tissue damage in experimental gastritis models and to attenuate gastrointestinal discomfort in patients.",
+      "fragmento_es": "se ha demostrado que las preparaciones de tuna (*Opuntia ficus-indica*) reducen el daño tisular en modelos experimentales de gastritis y atenúan las molestias gastrointestinales en los pacientes.",
+      "termino": "reduce tissue damage",
+      "nivel": "Ensayo clínico en humanos",
+      "en_humanos": true
+     }
+    ],
     "pmids": [
-     "38056537",
-     "28874080",
+     "39333650"
+    ],
+    "nivel": "Ensayo clínico en humanos",
+    "evidencia": "Evidencia clínica",
+    "aviso": ""
+   },
+   {
+    "planta": "Matricaria chamomilla",
+    "actividad": "Efecto gastroprotector frente a úlceras gástricas",
+    "principios_activos": "rutina",
+    "mecanismo": "modulation of oxidative stress and inflammatory cytokines",
+    "preparacion": "ethanolic leaf extracts",
+    "resultados": "Gastroprotective effects against indomethacin-induced gastric ulcer in Wistar rats.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "42832115",
+      "fragmento": "This study evaluated the gastroprotective effects of ethanolic leaf extracts of Matricaria chamomilla L.",
+      "fragmento_es": "Este estudio evaluó los efectos gastroprotectores de los extractos etanolicos de hojas de *Matricaria chamomilla* L.",
+      "termino": "gastroprotective effects",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "42832115"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   },
+   {
+    "planta": "Linum usitatissimum",
+    "actividad": "Efecto antiinflamatorio y gastroprotector",
+    "principios_activos": "alpha-linolenic acid, lignans",
+    "mecanismo": "inhibition of NO production and inflammatory gene expression through targeting of Src and Syk in the NF-κB pathway",
+    "preparacion": "linusorb mixture",
+    "resultados": "LOMIX alleviated symptoms of gastritis, colitis, and hepatitis in murine model systems.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "32512905",
+      "fragmento": "LOMIX alleviated symptoms of gastritis, colitis, and hepatitis in murine model systems.",
+      "fragmento_es": "LOMIX alvió los síntomas de gastritis, colitis y hepatitis en sistemas de modelos murinos.",
+      "termino": "alleviated symptoms of gastritis",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "32512905"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   },
+   {
+    "planta": "Cymbopogon citratus",
+    "actividad": "Actividad antimicrobiana frente a *Helicobacter pylori*",
+    "principios_activos": "No reportado en el artículo",
+    "mecanismo": "No reportado en el artículo",
+    "preparacion": "extracts",
+    "resultados": "Evaluated antimicrobial activity against planktonic forms of *Helicobacter pylori* isolates.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "42949297",
+      "fragmento": "The present study evaluated the antimicrobial activity of extracts from five Cameroonian medicinal plants against planktonic forms of Helicobacter pylori isolates",
+      "fragmento_es": "El presente estudio evaluó la actividad antimicrobiana de extractos de cinco plantas medicinales camerunesas contra formas planctónicas de aislamientos de *Helicobacter pylori*",
+      "termino": "antimicrobial activity",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "42949297"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   },
+   {
+    "planta": "Piper aduncum",
+    "actividad": "Acción gastroprotectora",
+    "principios_activos": "No reportado en el artículo",
+    "mecanismo": "mediated by α2-adrenergic biochemical pathways, nitric oxide synthase, and sulfhydryl compounds",
+    "preparacion": "leaf essential oil",
+    "resultados": "Gastroprotective action of Piper aduncum leaf essential oil.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "42219069",
+      "fragmento": "Gastroprotective action of Piper aduncum L. leaf essential oil mediated by α2-adrenergic biochemical pathways, nitric oxide synthase, and sulfhydryl compounds.",
+      "fragmento_es": "Acción gastroprotectora del aceite esencial de hojas de *Piper aduncum* L. mediada por vías bioquímicas α2-adrenérgicas, óxido nítrico sintasa y compuestos de sulfhidrilo.",
+      "termino": "Gastroprotective action",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
      "42219069"
-    ]
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   },
+   {
+    "planta": "Plantago major",
+    "actividad": "Desarrollo de sistema de balsa gástrica con polímero natural",
+    "principios_activos": "No reportado en el artículo",
+    "mecanismo": "No reportado en el artículo",
+    "preparacion": "mucilage",
+    "resultados": "Assessment of Plantago major mucilage on raft formation for sustained gastric release.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "41754967",
+      "fragmento": "This study assessed the effects of biocompatible natural polymers, such as Plantago major mucilage (PMM), on raft formation instead of synthetic polymers",
+      "fragmento_es": "Este estudio evaluó los efectos de polímeros naturales biocompatibles, como el mucílago de *Plantago major* (PMM), en la formación de balsas en lugar de polímeros sintéticos.",
+      "termino": "raft formation",
+      "nivel": "In vitro",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "41754967"
+    ],
+    "nivel": "In vitro",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   },
+   {
+    "planta": "Uncaria tomentosa",
+    "actividad": "Gastroprotección y aceleración de la cicatrización gástrica",
+    "principios_activos": "No reportado en el artículo",
+    "mecanismo": "involvement of nitric oxide, non-protein sulfhydryl compounds, α-2 adrenergic receptors, and prostaglandins",
+    "preparacion": "aqueous extract of the bark",
+    "resultados": "Promotes gastroprotection and accelerates gastric healing in rats.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "38056537",
+      "fragmento": "Aqueous extract of the bark of Uncaria tomentosa, an amazonian medicinal plant, promotes gastroprotection and accelerates gastric healing in rats.",
+      "fragmento_es": "El extracto acuoso de la corteza de *Uncaria tomentosa*, una planta medicinal amazónica, promueve la gastroprotección y acelera la cicatrización gástrica en ratas.",
+      "termino": "promotes gastroprotection",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "38056537"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
    }
   ]
  },
  "ia_descartadas": [
   {
-   "seccion": "ranking",
-   "texto": "Minthostachys mollis",
-   "motivo": "no cita ningún PMID"
-  },
-  {
-   "seccion": "ranking",
-   "texto": "Croton lechleri",
-   "motivo": "no cita ningún PMID"
+   "seccion": "evidencias",
+   "texto": "Protección frente a úlceras gástricas inducidas por aspirina",
+   "motivo": "PMID 37184667: la cita textual no aparece en el abstract"
   }
  ],
  "ranking": [
@@ -174,9 +356,62 @@
    "region": "Selva",
    "origen": "Introducida",
    "cita_libro": "Sin cita registrada",
-   "papers": 33,
-   "mejor_nivel": "Media",
+   "papers": 9,
+   "mejor_nivel": "Alta",
    "articulos": [
+    {
+     "pmid": "41350854",
+     "titulo": "Therapeutic effects of curcumin on upper gastrointestinal diseases: a systematic review and meta-analysis of animal studies.",
+     "autores": [
+      "Yeerong K",
+      "Inpan R",
+      "Aisara J",
+      "Settakorn K",
+      "Takuathung MN",
+      "Thinrungroj N",
+      "Koonrungsesomboon N"
+     ],
+     "revista": "BMC complementary medicine and therapies",
+     "revista_abrev": "BMC Complement Med Ther",
+     "volumen": "26",
+     "numero": "1",
+     "paginas": "54",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Systematic Review",
+      "Meta-Analysis"
+     ],
+     "mesh": [
+      "Curcumin",
+      "Animals",
+      "Gastrointestinal Diseases"
+     ],
+     "tipo_estudio": "Revisión sistemática / metaanálisis",
+     "nivel_evidencia": "Alta",
+     "resumen": "BACKGROUND: Curcumin, the main bioactive compound in Curcuma longa L., has long been traditionally used for the treatment of upper gastrointestinal diseases. Preclinical studies have provided substantial evidence supporting its potential therapeutic effects. However, a systematic synthesis of these findings is lacking. This study aimed to evaluate the effects of curcumin on upper gastrointestinal outcomes in animals through systematic review and meta-analysis. METHODS: Studies were retrieved from three databases (PubMed, Scopus, and Embase) and through a hand search in Google Scholar, covering the period from inception to 2024. Animal studies comparing curcumin with control were selected and analyzed using RStudio version 2024.12.0. A random-effects model was applied to estimate the main effect sizes. The risk of bias was assessed using the SYRCLE’s tool. Subgroup analysis, meta-regression, and qualitative synthesis were also performed. RESULTS: A total of 49 studies were included in the analysis. The results indicated that curcumin significantly improved various outcomes, such as acid output (SMD = -1.47; 95% CI: -2.03–-0.92; p < 0.0001) and ulcer index (SMD = -2.19; 95% CI: -2.64–-1.73; p < 0.0001) in animals. It also improved oxidative stress, inflammatory markers, blood glucose level, and gastric emptying rate. However, the analyses revealed substantial heterogeneity, and the risk of bias was unclear in most studies, with five studies assessed as having a high risk of bias. CONCLUSIONS: Curcumin exhibits beneficial effects on various upper gastrointestinal disorders in animal models, including gastric ulcers, diabetic gastroparesis, esophageal diseases, Helicobacter pylori infection, and gastritis. These findings underscore curcumin’s therapeutic potential and highlight the need for clinical investigations to validate its translational applicability in humans. SYSTEMATIC REVIEW REGISTRATION: Registration with the International Prospective Register of Systematic Reviews (PROSPERO) (registration number: CRD42024603162).",
+     "doi": "10.1186/s12906-025-05175-4",
+     "issn": [
+      "2662-7671"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC12892551",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41350854/",
+     "url_doi": "https://doi.org/10.1186/s12906-025-05175-4",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12892551/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1186/s12906-025-05175-4",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Complementary and Alternative Medicine (Q1)",
+     "termino_alternativo": ""
+    },
     {
      "pmid": "40583343",
      "titulo": "Anti-Inflammatory and Antibacterial Properties of Curcuma longa Extract Against Helicobacter pylori.",
@@ -222,85 +457,368 @@
      "nivel_evidencia": "Baja",
      "resumen": "Helicobacter pylori is a Gram-negative, microaerophilic bacterium that colonizes the human stomach, causing gastritis, gastric ulcers, and gastric cancer. This study investigated the anti-Helicobacter and anti-inflammatory effects of Curcuma longa extract (CLE) as a potential treatment for H. pylori infection. Ultra-high performance liquid chromatography quadrupole time-of-flight mass spectrometry (UPLC-Q-TOF/MS) analysis identified 18 chemical compounds in CLE, with curcumin, bisdemethoxycurcumin, and bisacurone as major active components. In vitro experiments demonstrated that CLE completely inhibited the growth of H. pylori Sydney strain 1 (SS1) in a dose-dependent manner and exhibited synergistic effects when combined with amoxicillin. In a mouse model infected with H. pylori SS1 showed that oral administration of CLE for 4 weeks effectively eradicated H. pylori from the stomach without causing toxicity, as evidenced by the CLO test and reduced levels of H. pylori-associated genes. Furthermore, CLE attenuated inflammatory cell infiltration in the gastric mucosa of infected mice and significantly reduced the expression of proinflammatory cytokines and matrix metalloproteinases in H. pylori-infected AGS cells, a human gastric cancer cell line. These findings suggest that CLE is a promising candidate for the treatment of H. pylori infection, exhibiting potent antibacterial and anti-inflammatory properties.",
      "doi": "10.1002/mnfr.70161",
+     "issn": [
+      "1613-4133",
+      "1613-4125"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC12538534",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40583343/",
      "url_doi": "https://doi.org/10.1002/mnfr.70161",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12538534/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1002/mnfr.70161",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Biotechnology (Q1); Food Science (Q1)",
      "termino_alternativo": ""
     },
     {
-     "pmid": "35326785",
-     "titulo": "Antimicrobial Potential of Curcumin: Therapeutic Potential and Challenges to Clinical Applications.",
+     "pmid": "36924976",
+     "titulo": "Curcumin from Curcuma longa Linn. (Family: Zingiberaceae) attenuates hypochlorous acid-induced cytotoxicity and oxidative damage to human red blood cells.",
      "autores": [
-      "Hussain Y",
-      "Alam W",
-      "Ullah H",
-      "Dacrema M",
-      "Daglia M",
-      "Khan H",
-      "Arciola CR"
+      "Tantry IQ",
+      "Ali A",
+      "Mahmood R"
      ],
-     "revista": "Antibiotics (Basel, Switzerland)",
-     "revista_abrev": "Antibiotics (Basel)",
+     "revista": "Toxicology in vitro : an international journal published in association with BIBRA",
+     "revista_abrev": "Toxicol In Vitro",
+     "volumen": "89",
+     "numero": "",
+     "paginas": "105583",
+     "anio": 2023,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Humans",
+      "Hypochlorous Acid",
+      "Antioxidants",
+      "Curcumin",
+      "Curcuma",
+      "Zingiberaceae",
+      "Erythrocytes",
+      "Oxidative Stress"
+     ],
+     "tipo_estudio": "In vitro / in silico",
+     "nivel_evidencia": "Baja",
+     "resumen": "Hypochlorous acid (HOCl) is a major oxidant produced by activated neutrophils via the myeloperoxidase catalyzed reaction. The production of HOCl eliminates a wide range of pathogens. However, HOCl can also cause significant oxidative damage in cells and tissues where it is generated. The protective effect of curcumin was studied on HOCl-induced oxidative damage to human red blood cells (RBC). Isolated RBC were incubated with HOCl at 37 °C in absence or presence of different concentrations of curcumin. Hemolysates were prepared and assayed for various biochemical parameters. Treatment of RBC with HOCl alone increased hemolysis, protein carbonyls, heme degradation and chloramines as compared to untreated control cells. This was accompanied by reduction in glutathione level, total sulfhydryls and free amino groups. HOCl also lowered the activities of major antioxidant enzymes and diminished the antioxidant power of RBC. Pre-treatment of RBC with different concentrations of curcumin resulted in concentration-dependent attenuation in all these parameters while curcumin alone had no significant effect. Scanning electron microscopy showed that curcumin prevented HOCl-induced morphological changes in RBC and restored their normal biconcave shape. Thus curcumin can be used as a chemoprotective agent to mitigate HOCl-induced oxidative damage to cells. These results also explain the beneficial effects of curcumin against Helicobacter pylori induced stomach ulcers, caused by excessive production of HOCl at the site of bacterial infection.",
+     "doi": "10.1016/j.tiv.2023.105583",
+     "issn": [
+      "1879-3177",
+      "0887-2333"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36924976/",
+     "url_doi": "https://doi.org/10.1016/j.tiv.2023.105583",
+     "url_pmc": "",
+     "sciencedirect": "sin verificar",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1016/j.tiv.2023.105583",
+     "origen_dato": "resumen",
+     "cuartil": "Q2",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Medicine (miscellaneous) (Q2); Toxicology (Q2)",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Curcuma+longa%22%5Btiab%5D+OR+%22Curcuma+longa%22%5Bmh%5D+OR+%22Amomum+curcuma%22%5Btiab%5D+OR+%22Curcuma+brog%22%5Btiab%5D+OR+%22Curcuma+domestica%22%5Btiab%5D+OR+%22Curcuma+ochrorhiza%22%5Btiab%5D+OR+%22Curcuma+soloensis%22%5Btiab%5D+OR+%22Curcuma+tinctoria%22%5Btiab%5D+OR+%22Kua+domestica%22%5Btiab%5D+OR+%22Stissera+curcuma%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Curcuma longa\"[tiab] OR \"Curcuma longa\"[mh] OR \"Amomum curcuma\"[tiab] OR \"Curcuma brog\"[tiab] OR \"Curcuma domestica\"[tiab] OR \"Curcuma ochrorhiza\"[tiab] OR \"Curcuma soloensis\"[tiab] OR \"Curcuma tinctoria\"[tiab] OR \"Kua domestica\"[tiab] OR \"Stissera curcuma\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 19,
+    "revisados": 19,
+    "cumplen": 9,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      4241
+     ],
+     [
+      "Además con el tema de búsqueda",
+      41
+     ],
+     [
+      "Además en inglés",
+      41
+     ],
+     [
+      "Publicados desde 2019",
+      19
+     ],
+     [
+      "Revista Q1-Q2",
+      9
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Amomum curcuma",
+    "Curcuma brog",
+    "Curcuma domestica",
+    "Curcuma ochrorhiza",
+    "Curcuma soloensis",
+    "Curcuma tinctoria",
+    "Kua domestica",
+    "Stissera curcuma"
+   ],
+   "nivel": "Metaanálisis",
+   "evidencia": "Evidencia clínica"
+  },
+  {
+   "nombre_comun": "Tuna",
+   "nombre_cientifico": "Opuntia ficus-indica",
+   "region": "Sierra",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 5,
+   "mejor_nivel": "Media",
+   "articulos": [
+    {
+     "pmid": "39333650",
+     "titulo": "A combination of carbonates and Opuntia ficus-indica extract protects esophageal cells against simulated acidic and non-acidic reflux in vitro.",
+     "autores": [
+      "Lehner MD",
+      "Scheyhing U",
+      "Elsässer J"
+     ],
+     "revista": "Scientific reports",
+     "revista_abrev": "Sci Rep",
+     "volumen": "14",
+     "numero": "1",
+     "paginas": "22355",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Opuntia",
+      "Plant Extracts",
+      "Humans",
+      "Antacids",
+      "Hydrogen-Ion Concentration",
+      "Carbonates",
+      "Gastroesophageal Reflux",
+      "Esophagus",
+      "Cell Line"
+     ],
+     "tipo_estudio": "Estudio en humanos",
+     "nivel_evidencia": "Media",
+     "resumen": "Buffering of stomach acid by antacids is a well-established symptomatic therapy for heartburn. In addition, preparations from prickly pear (Opuntia ficus-indica) have been shown to reduce tissue damage in experimental gastritis models and to attenuate gastrointestinal discomfort in patients. Both active principles have been included in a fixed-combination product for symptomatic treatment of heartburn containing carbonate antacids (CaCO3 and MgCO3) and an extract from Opuntia ficus-indica cladodes. The aim of the study was to characterize the acid neutralization and esophageal cell protective activities of the product and its individual active ingredients in a set of in vitro assays. Acid neutralization was assessed in a simulated stomach model. Protective activity of individual constituents and in combination was analyzed in an esophageal cell line (COLO-680 N) exposed to low pH and deoxycholic acid to simulate acidic and non-acidic reflux challenge. The combination product protected cells against low pH mediated cytotoxicity via acid neutralization by carbonates. Opuntia extract itself and the combination product attenuated bile acid-induced cell irritation as measured by reduced release of proinflammatory interleukin-6 and -8. In conclusion, addition of Opuntia extract to a mineral antacid provides dual protection against acidic and non-acidic simulated reflux challenge.",
+     "doi": "10.1038/s41598-024-74047-7",
+     "issn": [
+      "2045-2322"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC11437097",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39333650/",
+     "url_doi": "https://doi.org/10.1038/s41598-024-74047-7",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11437097/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1038/s41598-024-74047-7",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Multidisciplinary (Q1)",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "37051353",
+     "titulo": "Phytochemical profiling, antimicrobial, and antioxidant activities of hydroethanolic extracts of prickly pear (Opuntia ficus indica) fruit and pulp.",
+     "autores": [
+      "Iftikhar K",
+      "Siddique F",
+      "Ameer K",
+      "Arshad M",
+      "Kharal S",
+      "Mohamed Ahmed IA",
+      "Yasmin Z",
+      "Aziz N"
+     ],
+     "revista": "Food science & nutrition",
+     "revista_abrev": "Food Sci Nutr",
      "volumen": "11",
-     "numero": "3",
-     "paginas": "",
+     "numero": "4",
+     "paginas": "1916-1930",
+     "anio": 2023,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [],
+     "tipo_estudio": "In vitro / in silico",
+     "nivel_evidencia": "Baja",
+     "resumen": "Phenolic compounds in prickly pear [Opuntia ficus indica (L.) Mill.] are known to contribute to the antioxidant and antimicrobial activities of the prickly pear. The present study aimed to evaluate the antioxidants and in vitro antimicrobial potential in the hydroethanolic extracts of different parts (fruit, cladode, and pulp) of prickly pear. Different polyphenolic compounds were analyzed by using high-performance liquid chromatography. The results indicated that cladode possessed a higher quantity of phenolics compared with that observed in fruit and pulp. The most important phenolic compound in high quantity was gallic acid (66.19 μg/g) in cladode. The 100% aqueous extract of cladode exhibited the highest antioxidant (92%) and antimicrobial activities against Salmonella typhi (3.40 mg/ml), Helicobacter pylori (1.37 mg/ml), Escherichia coli (1.41 mg/ml), and Staphylococcus aureus (1.41 mg/ml). Principal component analysis (PCA) indicated that antioxidant activity and minimum inhibitory concentration (MIC) responses had a significant negative correlation with each other. Overall, the current results provided basic data for choosing prickly pear cladode with high antioxidant capacity for the development and consumption of antioxidant-based alternative medicines and value addition of formulated foods.",
+     "doi": "10.1002/fsn3.3226",
+     "issn": [
+      "2048-7177"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC10084978",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37051353/",
+     "url_doi": "https://doi.org/10.1002/fsn3.3226",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10084978/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1002/fsn3.3226",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Food Science (Q1)",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "35780308",
+     "titulo": "An overview and update on the chemical composition and potential health benefits of Opuntia ficus-indica (L.) Miller.",
+     "autores": [
+      "Abbas EY",
+      "Ezzat MI",
+      "El Hefnawy HM",
+      "Abdel-Sattar E"
+     ],
+     "revista": "Journal of food biochemistry",
+     "revista_abrev": "J Food Biochem",
+     "volumen": "46",
+     "numero": "11",
+     "paginas": "e14310",
      "anio": 2022,
      "idioma": "Inglés",
      "tipos_publicacion": [
       "Journal Article",
       "Review"
      ],
-     "mesh": [],
-     "tipo_estudio": "Revisión narrativa",
-     "nivel_evidencia": "Media",
-     "resumen": "Curcumin is a bioactive compound that is extracted from Curcuma longa and that is known for its antimicrobial properties. Curcuminoids are the main constituents of curcumin that exhibit antioxidant properties. It has a broad spectrum of antibacterial actions against a wide range of bacteria, even those resistant to antibiotics. Curcumin has been shown to be effective against the microorganisms that are responsible for surgical infections and implant-related bone infections, primarily Staphylococcus aureus and Escherichia coli. The efficacy of curcumin against Helicobacter pylori and Mycobacterium tuberculosis, alone or in combination with other classic antibiotics, is one of its most promising antibacterial effects. Curcumin is known to have antifungal action against numerous fungi that are responsible for a variety of infections, including dermatophytosis. Candidemia and candidiasis caused by Candida species have also been reported to be treated using curcumin. Life-threatening diseases and infections caused by viruses can be counteracted by curcumin, recognizing its antiviral potential. In combination therapy with other phytochemicals, curcumin shows synergistic effects, and this approach appears to be suitable for the eradication of antibiotic-resistant microbes and promising for achieving co-loaded antimicrobial pro-regenerative coatings for orthopedic implant biomaterials. Poor water solubility, low bioavailability, and rapid degradation are the main disadvantages of curcumin. The use of nanotechnologies for the delivery of curcumin could increase the prospects for its clinical application, mainly in orthopedics and other surgical scenarios. Curcumin-loaded nanoparticles revealed antimicrobial properties against S. aureus in periprosthetic joint infections.",
-     "doi": "10.3390/antibiotics11030322",
-     "pmcid": "PMC8944843",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35326785/",
-     "url_doi": "https://doi.org/10.3390/antibiotics11030322",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8944843/",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "29367110",
-     "titulo": "Antidotal or protective effects of Curcuma longa (turmeric) and its active ingredient, curcumin, against natural and chemical toxicities: A review.",
-     "autores": [
-      "Hosseini A",
-      "Hosseinzadeh H"
-     ],
-     "revista": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
-     "revista_abrev": "Biomed Pharmacother",
-     "volumen": "99",
-     "numero": "",
-     "paginas": "411-421",
-     "anio": 2018,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Review"
-     ],
      "mesh": [
-      "Animals",
-      "Antidotes",
-      "Curcuma",
-      "Curcumin",
       "Humans",
-      "Protective Agents",
-      "Toxins, Biological"
+      "Opuntia",
+      "Plant Extracts",
+      "Fruit",
+      "Phytochemicals",
+      "Antioxidants",
+      "Anti-Inflammatory Agents"
      ],
      "tipo_estudio": "Revisión narrativa",
      "nivel_evidencia": "Media",
-     "resumen": "Curcuma longa is a rhizomatous perennial herb that belongs to the family Zingiberaceae, native to South Asia and is commonly known as turmeric. It is used as herbal remedy due to the prevalent belief that the plant has medical properties. C. longa possesses different effects such as antioxidant, anti-tumor, antimicrobial, anti-inflammatory, wound healing, and gastroprotective activities. The recent studies have shown that C. longa and curcumin, its important active ingredient, have protective effects against toxic agents. In this review article, we collected in vitro and animal studies which are related to protective effects of turmeric and its active ingredient against natural and chemical toxic agents.",
-     "doi": "10.1016/j.biopha.2018.01.072",
+     "resumen": "Opuntia ficus-indica (OFI), widely recognized as prickly pear, is native to Mexico and it is distributed in many areas of the world because of its socioeconomic, agronomic, and ecological benefits, besides its large amounts of functional, nutraceutical, and biological activities. Various parts of this plant including the fruit pulp and peel, cladode, and seeds are scientifically proven to have therapeutic potentials and are safe for human use. The contents of phytochemical compounds in each part of the OFI are different. Each pharmacological activity depends on the phytochemical compounds, the components used, and the extraction type. In this review, we summarize the active constituents from different parts of OFI and their pharmacological effects including the antioxidant, wound healing, skin protective, hepatoprotective, anticancer, antidiabetic, antihypercholesterolemic, and anti-obesity activities. Besides its effects on the bone health, cardiovascular system, kidneys, and gastrointestinal tract, its gastroprotective, anti-ulcer, anti-inflammatory, antiviral, neuroprotective, sedative, analgesic, anxiolytic and antimicrobial effects and effects on cognitive and memory function are also mentioned. PRACTICAL APPLICATIONS: Over the past few decades, the health benefits of Opuntia ficus-indica (OFI) have received much attention. All parts of the plant, including the fruit pulp and peel, cladode, and seeds have found use in the treatment of many diseases. The chemical composition of OFI provides both a high nutritional value and various health benefits. Therefore, the aim of this review is to present the up-to-date research carried out on OFI phytochemicals, showing the most important biological activities reported.",
+     "doi": "10.1111/jfbc.14310",
+     "issn": [
+      "1745-4514",
+      "0145-8884"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/29367110/",
-     "url_doi": "https://doi.org/10.1016/j.biopha.2018.01.072",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35780308/",
+     "url_doi": "https://doi.org/10.1111/jfbc.14310",
      "url_pmc": "",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1111/jfbc.14310",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Biophysics (Q1); Food Science (Q1); Pharmacology (Q2); Cell Biology (Q3)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Curcuma+longa%22%5Btiab%5D+OR+%22Curcuma+longa%22%5Bmh%5D+OR+%22Amomum+curcuma%22%5Btiab%5D+OR+%22Curcuma+brog%22%5Btiab%5D+OR+%22Curcuma+domestica%22%5Btiab%5D+OR+%22Curcuma+ochrorhiza%22%5Btiab%5D+OR+%22Curcuma+soloensis%22%5Btiab%5D+OR+%22Curcuma+tinctoria%22%5Btiab%5D+OR+%22Kua+domestica%22%5Btiab%5D+OR+%22Stissera+curcuma%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Opuntia+ficus-indica%22%5Btiab%5D+OR+%22Opuntia+ficus-indica%22%5Bmh%5D+OR+%22Cactus+chinensis%22%5Btiab%5D+OR+%22Cactus+decumanus%22%5Btiab%5D+OR+%22Cactus+ficus%22%5Btiab%5D+OR+%22Cactus+ficus-indica%22%5Btiab%5D+OR+%22Cactus+opuntia%22%5Btiab%5D+OR+%22Opuntia+apurimacensis%22%5Btiab%5D+OR+%22Opuntia+arcei%22%5Btiab%5D+OR+%22Opuntia+castillae%22%5Btiab%5D+OR+%22Opuntia+chinensis%22%5Btiab%5D+OR+%22Opuntia+cordobensis%22%5Btiab%5D+OR+%22Opuntia+cordodensis%22%5Btiab%5D+OR+%22Opuntia+fusicaulis%22%5Btiab%5D+OR+%22Opuntia+incarnadilla%22%5Btiab%5D+OR+%22Opuntia+joconostle%22%5Btiab%5D+OR+%22Opuntia+labouretiana%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Opuntia ficus-indica\"[tiab] OR \"Opuntia ficus-indica\"[mh] OR \"Cactus chinensis\"[tiab] OR \"Cactus decumanus\"[tiab] OR \"Cactus ficus\"[tiab] OR \"Cactus ficus-indica\"[tiab] OR \"Cactus opuntia\"[tiab] OR \"Opuntia apurimacensis\"[tiab] OR \"Opuntia arcei\"[tiab] OR \"Opuntia castillae\"[tiab] OR \"Opuntia chinensis\"[tiab] OR \"Opuntia cordobensis\"[tiab] OR \"Opuntia cordodensis\"[tiab] OR \"Opuntia fusicaulis\"[tiab] OR \"Opuntia incarnadilla\"[tiab] OR \"Opuntia joconostle\"[tiab] OR \"Opuntia labouretiana\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 6,
+    "revisados": 6,
+    "cumplen": 5,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      963
+     ],
+     [
+      "Además con el tema de búsqueda",
+      16
+     ],
+     [
+      "Además en inglés",
+      16
+     ],
+     [
+      "Publicados desde 2019",
+      6
+     ],
+     [
+      "Revista Q1-Q2",
+      5
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Cactus chinensis",
+    "Cactus decumanus",
+    "Cactus ficus",
+    "Cactus ficus-indica",
+    "Cactus opuntia",
+    "Opuntia apurimacensis",
+    "Opuntia arcei",
+    "Opuntia castillae",
+    "Opuntia chinensis",
+    "Opuntia cordobensis",
+    "Opuntia cordodensis",
+    "Opuntia fusicaulis",
+    "Opuntia incarnadilla",
+    "Opuntia joconostle",
+    "Opuntia labouretiana"
+   ],
+   "nivel": "In vitro",
+   "evidencia": "Evidencia preclínica"
   },
   {
    "nombre_comun": "Manzanilla",
@@ -308,7 +826,7 @@
    "region": "Cultivada",
    "origen": "Introducida",
    "cita_libro": "Sin cita registrada",
-   "papers": 13,
+   "papers": 5,
    "mejor_nivel": "Media",
    "articulos": [
     {
@@ -351,10 +869,25 @@
      "nivel_evidencia": "Baja",
      "resumen": "Indomethacin-induced gastric ulceration involves oxidative stress, inflammation, and impairment of gastric mucosal defense. This study evaluated the gastroprotective effects of ethanolic leaf extracts of Matricaria chamomilla L. (MC) and Albizia lebbeck L. (AL), individually and in combination, in an indomethacin-induced gastric ulcer model in Wistar rats. Animals were randomly divided into 11 experimental groups (n = 6 per group) and treated orally for 10 days with MC or AL (250 or 500 mg/kg), their combinations (total doses of 250 or 500 mg/kg), or ranitidine (50 mg/kg). Gastric injury was assessed by ulcer index, gastric mucus, oxidative stress markers, inflammatory cytokines, PGE2, and histopathology. HPTLC fingerprinting supported the qualitative presence of rutin in MC and quercetin in AL. Indomethacin increased the ulcer index to 2.24 ± 0.24 and reduced gastric mucus to 1.45 ± 0.23 µg/g. The 500 mg/kg MC + AL combination reduced the ulcer index to 1.02 ± 0.13, increased gastric mucus to 2.66 ± 0.13 µg/g, decreased TBARS to 2.58 ± 0.14 nmol/mg protein, and increased GSH to 353.09 ± 24 µg/mg protein. TNF-α, IL-1β, and IL-6 decreased from 54 ± 3.1, 31 ± 1.6, and 23 ± 1.8 to 17 ± 0.9, 15 ± 0.7, and 7 ± 0.8 pg/mL, respectively, while PGE₂ increased from 11 ± 1.0 to 25 ± 1.4 pg/mL (p < 0.01). Histopathology supported preservation of gastric mucosal architecture. Overall, MC and AL extracts exhibited gastroprotective effects associated with attenuation of oxidative and inflammatory responses and preservation of mucosal defense.",
      "doi": "10.1007/s10735-026-10997-8",
+     "issn": [
+      "1567-2387",
+      "1567-2379"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42832115/",
      "url_doi": "https://doi.org/10.1007/s10735-026-10997-8",
      "url_pmc": "",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1007/s10735-026-10997-8",
+     "origen_dato": "resumen",
+     "cuartil": "Q2",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Histology (Q2); Medicine (miscellaneous) (Q2); Physiology (Q2); Cell Biology (Q3)",
      "termino_alternativo": ""
     },
     {
@@ -398,180 +931,140 @@
      "nivel_evidencia": "Baja",
      "resumen": "While Matricaria chamomilla L. is renowned for its medicinal properties, most research has focused on its essential oils or organic extracts, neglecting the traditionally used aqueous preparation. This study investigated the chemical composition and the molecular interactions of phenolic compounds in chamomile aqueous extract (CAE), focusing on its unique water-soluble components. CAE, prepared from dried chamomile flowers, was analyzed by UHPLC-DAD-ESI-MS, revealing 19 phenolic constituents dominated by flavonoids and phenolic acids. In silico studies of the major compounds -trans-3,5-di-O-caffeoylquinic acid, myricetin-3-O-glucoside, and 4-O-caffeoylquinic acid, showed high binding affinities (-7.5 to -10.4 kcal/mol) via hydrogen bonding with the catalytic residues of cyclooxygenase-2, metalloproteinase-9, and gastric H+/K+ ATPase, providing a mechanistic of analytical findings. These computational findings were supported by in vitro antioxidant and anti-inflammatory assays and in vivo evaluation in ethanol-induced gastric ulcer mouse models. CAE treatment provided exceptional protection (99% at 500 mg/kg) and reduced the ulcer index from 4.5 to 0.24, significantly outperforming conventional omeprazole treatment. Histopathology confirmed improved mucosal integrity and reduced tissue damage. This work represents the first study combining phytochemical profiling of chamomile aqueous extract with multi-target molecular docking and in vivo validation of its gastro-protective efficacy.",
      "doi": "10.1002/cbdv.71804",
+     "issn": [
+      "1612-1880",
+      "1612-1872"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC13696899",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42928570/",
      "url_doi": "https://doi.org/10.1002/cbdv.71804",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13696899/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1002/cbdv.71804",
+     "origen_dato": "resumen",
+     "cuartil": "Q2",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Chemistry (miscellaneous) (Q2); Biochemistry (Q3); Bioengineering (Q3); Medicine (miscellaneous) (Q3); Molecular Medicine (Q3); Molecular Biology (Q4)",
      "termino_alternativo": ""
     },
     {
-     "pmid": "39619964",
-     "titulo": "Gastroprotective Efficacy of North African Medicinal Plants: A Review on Their Therapeutic Potential for Peptic Ulcers.",
+     "pmid": "40094542",
+     "titulo": "Exploring the Therapeutic Potential of Medicinal Plants in the Context of Gastrointestinal Health: A Review.",
      "autores": [
-      "Cherrada N",
-      "Chemsa AE",
-      "Gheraissa N",
-      "Laib I",
-      "Gueboudji Z",
-      "El-Shazly M",
-      "Zaater A",
-      "Abid A",
-      "Sweilam SH",
-      "Emran TB",
-      "Nani S",
-      "Benamor B",
-      "Ghemam Amara D",
-      "Atoki AV",
-      "Messaoudi M"
+      "Julián-Flores A",
+      "Aguilar-Zárate P",
+      "Michel MR",
+      "Sepúlveda-Torre L",
+      "Torres-León C",
+      "Aguilar CN",
+      "Chávez-González ML"
      ],
-     "revista": "Food science & nutrition",
-     "revista_abrev": "Food Sci Nutr",
-     "volumen": "12",
-     "numero": "11",
-     "paginas": "8793-8824",
-     "anio": 2024,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Review"
-     ],
-     "mesh": [],
-     "tipo_estudio": "Revisión narrativa",
-     "nivel_evidencia": "Media",
-     "resumen": "Peptic ulcer disease remains a prevalent gastrointestinal disorder worldwide. Current treatments often have limitations, sparking interest in alternative therapies from medicinal plants. This review examines the gastroprotective potential of 54 North African medicinal plants against peptic ulcers. An extensive literature search was conducted, focusing on plants with preclinical and clinical evidence of anti-ulcer efficacy and documented use in North African traditional medicine. The review identified several promising plant species, such as licorice (Glycyrrhiza glabra), chamomile (Matricaria chamomilla), olive (Olea europaea), pomegranate (Punica granatum), Aloe vera, and black seed (Nigella sativa), along with their bioactive constituents, including flavonoids, tannins, and terpenoids. These compounds exhibit gastroprotective properties through multiple mechanisms, such as enhancing the gastric mucosal barrier, inhibiting acid secretion, displaying antioxidant and anti-inflammatory effects, promoting ulcer healing, and combating Helicobacter pylori infection. The evidence presented includes in vitro assays, animal models, and some clinical studies. While many of the 53 plants reviewed demonstrated significant anti-ulcer effects compared to standard drugs, further clinical research is needed to establish efficacy and safety in humans. The synergistic actions of phytochemical mixtures in medicinal plant extracts likely contribute to their therapeutic potential. This review highlights the role these North African medicinal plants may play in the prevention and treatment of peptic ulcers and identifies promising candidates for further research and development of evidence-based botanical therapies.",
-     "doi": "10.1002/fsn3.4536",
-     "pmcid": "PMC11606823",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39619964/",
-     "url_doi": "https://doi.org/10.1002/fsn3.4536",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11606823/",
-     "termino_alternativo": ""
-    }
-   ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Matricaria+chamomilla%22%5Btiab%5D+OR+%22Matricaria+chamomilla%22%5Bmh%5D+OR+%22Anthemis+vulgaris%22%5Btiab%5D+OR+%22Camomilla+patens%22%5Btiab%5D+OR+%22Chamaemelum+chamomilla%22%5Btiab%5D+OR+%22Chamaemelum+suaveolens%22%5Btiab%5D+OR+%22Chamaemelum+vulgare%22%5Btiab%5D+OR+%22Chamomilla+chamomilla%22%5Btiab%5D+OR+%22Chamomilla+courrantiana%22%5Btiab%5D+OR+%22Chamomilla+meridionalis%22%5Btiab%5D+OR+%22Chamomilla+officinalis%22%5Btiab%5D+OR+%22Chamomilla+patens%22%5Btiab%5D+OR+%22Chamomilla+recutita%22%5Btiab%5D+OR+%22Chamomilla+unilateralis%22%5Btiab%5D+OR+%22Chamomilla+vulgaris%22%5Btiab%5D+OR+%22Chrysanthemum+chamomilla%22%5Btiab%5D+OR+%22Chrysanthemum+suaveolens%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
-  },
-  {
-   "nombre_comun": "Tuna",
-   "nombre_cientifico": "Opuntia ficus-indica",
-   "region": "Sierra",
-   "origen": "Introducida",
-   "cita_libro": "Sin cita registrada",
-   "papers": 12,
-   "mejor_nivel": "Media",
-   "articulos": [
-    {
-     "pmid": "39333650",
-     "titulo": "A combination of carbonates and Opuntia ficus-indica extract protects esophageal cells against simulated acidic and non-acidic reflux in vitro.",
-     "autores": [
-      "Lehner MD",
-      "Scheyhing U",
-      "Elsässer J"
-     ],
-     "revista": "Scientific reports",
-     "revista_abrev": "Sci Rep",
+     "revista": "Plants (Basel, Switzerland)",
+     "revista_abrev": "Plants (Basel)",
      "volumen": "14",
-     "numero": "1",
-     "paginas": "22355",
-     "anio": 2024,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article"
-     ],
-     "mesh": [
-      "Opuntia",
-      "Plant Extracts",
-      "Humans",
-      "Antacids",
-      "Hydrogen-Ion Concentration",
-      "Carbonates",
-      "Gastroesophageal Reflux",
-      "Esophagus",
-      "Cell Line"
-     ],
-     "tipo_estudio": "Estudio en humanos",
-     "nivel_evidencia": "Media",
-     "resumen": "Buffering of stomach acid by antacids is a well-established symptomatic therapy for heartburn. In addition, preparations from prickly pear (Opuntia ficus-indica) have been shown to reduce tissue damage in experimental gastritis models and to attenuate gastrointestinal discomfort in patients. Both active principles have been included in a fixed-combination product for symptomatic treatment of heartburn containing carbonate antacids (CaCO3 and MgCO3) and an extract from Opuntia ficus-indica cladodes. The aim of the study was to characterize the acid neutralization and esophageal cell protective activities of the product and its individual active ingredients in a set of in vitro assays. Acid neutralization was assessed in a simulated stomach model. Protective activity of individual constituents and in combination was analyzed in an esophageal cell line (COLO-680 N) exposed to low pH and deoxycholic acid to simulate acidic and non-acidic reflux challenge. The combination product protected cells against low pH mediated cytotoxicity via acid neutralization by carbonates. Opuntia extract itself and the combination product attenuated bile acid-induced cell irritation as measured by reduced release of proinflammatory interleukin-6 and -8. In conclusion, addition of Opuntia extract to a mineral antacid provides dual protection against acidic and non-acidic simulated reflux challenge.",
-     "doi": "10.1038/s41598-024-74047-7",
-     "pmcid": "PMC11437097",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39333650/",
-     "url_doi": "https://doi.org/10.1038/s41598-024-74047-7",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11437097/",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "37051353",
-     "titulo": "Phytochemical profiling, antimicrobial, and antioxidant activities of hydroethanolic extracts of prickly pear (Opuntia ficus indica) fruit and pulp.",
-     "autores": [
-      "Iftikhar K",
-      "Siddique F",
-      "Ameer K",
-      "Arshad M",
-      "Kharal S",
-      "Mohamed Ahmed IA",
-      "Yasmin Z",
-      "Aziz N"
-     ],
-     "revista": "Food science & nutrition",
-     "revista_abrev": "Food Sci Nutr",
-     "volumen": "11",
-     "numero": "4",
-     "paginas": "1916-1930",
-     "anio": 2023,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article"
-     ],
-     "mesh": [],
-     "tipo_estudio": "In vitro / in silico",
-     "nivel_evidencia": "Baja",
-     "resumen": "Phenolic compounds in prickly pear [Opuntia ficus indica (L.) Mill.] are known to contribute to the antioxidant and antimicrobial activities of the prickly pear. The present study aimed to evaluate the antioxidants and in vitro antimicrobial potential in the hydroethanolic extracts of different parts (fruit, cladode, and pulp) of prickly pear. Different polyphenolic compounds were analyzed by using high-performance liquid chromatography. The results indicated that cladode possessed a higher quantity of phenolics compared with that observed in fruit and pulp. The most important phenolic compound in high quantity was gallic acid (66.19 μg/g) in cladode. The 100% aqueous extract of cladode exhibited the highest antioxidant (92%) and antimicrobial activities against Salmonella typhi (3.40 mg/ml), Helicobacter pylori (1.37 mg/ml), Escherichia coli (1.41 mg/ml), and Staphylococcus aureus (1.41 mg/ml). Principal component analysis (PCA) indicated that antioxidant activity and minimum inhibitory concentration (MIC) responses had a significant negative correlation with each other. Overall, the current results provided basic data for choosing prickly pear cladode with high antioxidant capacity for the development and consumption of antioxidant-based alternative medicines and value addition of formulated foods.",
-     "doi": "10.1002/fsn3.3226",
-     "pmcid": "PMC10084978",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37051353/",
-     "url_doi": "https://doi.org/10.1002/fsn3.3226",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10084978/",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "35780308",
-     "titulo": "An overview and update on the chemical composition and potential health benefits of Opuntia ficus-indica (L.) Miller.",
-     "autores": [
-      "Abbas EY",
-      "Ezzat MI",
-      "El Hefnawy HM",
-      "Abdel-Sattar E"
-     ],
-     "revista": "Journal of food biochemistry",
-     "revista_abrev": "J Food Biochem",
-     "volumen": "46",
-     "numero": "11",
-     "paginas": "e14310",
-     "anio": 2022,
+     "numero": "5",
+     "paginas": "",
+     "anio": 2025,
      "idioma": "Inglés",
      "tipos_publicacion": [
       "Journal Article",
       "Review"
      ],
-     "mesh": [
-      "Humans",
-      "Opuntia",
-      "Plant Extracts",
-      "Fruit",
-      "Phytochemicals",
-      "Antioxidants",
-      "Anti-Inflammatory Agents"
-     ],
+     "mesh": [],
      "tipo_estudio": "Revisión narrativa",
      "nivel_evidencia": "Media",
-     "resumen": "Opuntia ficus-indica (OFI), widely recognized as prickly pear, is native to Mexico and it is distributed in many areas of the world because of its socioeconomic, agronomic, and ecological benefits, besides its large amounts of functional, nutraceutical, and biological activities. Various parts of this plant including the fruit pulp and peel, cladode, and seeds are scientifically proven to have therapeutic potentials and are safe for human use. The contents of phytochemical compounds in each part of the OFI are different. Each pharmacological activity depends on the phytochemical compounds, the components used, and the extraction type. In this review, we summarize the active constituents from different parts of OFI and their pharmacological effects including the antioxidant, wound healing, skin protective, hepatoprotective, anticancer, antidiabetic, antihypercholesterolemic, and anti-obesity activities. Besides its effects on the bone health, cardiovascular system, kidneys, and gastrointestinal tract, its gastroprotective, anti-ulcer, anti-inflammatory, antiviral, neuroprotective, sedative, analgesic, anxiolytic and antimicrobial effects and effects on cognitive and memory function are also mentioned. PRACTICAL APPLICATIONS: Over the past few decades, the health benefits of Opuntia ficus-indica (OFI) have received much attention. All parts of the plant, including the fruit pulp and peel, cladode, and seeds have found use in the treatment of many diseases. The chemical composition of OFI provides both a high nutritional value and various health benefits. Therefore, the aim of this review is to present the up-to-date research carried out on OFI phytochemicals, showing the most important biological activities reported.",
-     "doi": "10.1111/jfbc.14310",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35780308/",
-     "url_doi": "https://doi.org/10.1111/jfbc.14310",
-     "url_pmc": "",
+     "resumen": "Medicinal plants represent promising sources for the treatment of gastrointestinal disorders because of their abundance in bioactive compounds with therapeutic properties. Throughout history, various plant species have been used to alleviate digestive ailments, and studies have revealed the presence of metabolites with anti-inflammatory, antibacterial, antiviral, antiparasitic, antidiarrheal, antioxidant, and anticancer activities. The secondary metabolites responsible for these properties include alkaloids, terpenoids, and phenolic compounds, with the latter, particularly flavonoids, being the most associated with their bioactivities. Gastrointestinal diseases, such as gastritis, peptic ulcers, gastroesophageal reflux disease, inflammatory bowel disease, irritable bowel syndrome, and gastrointestinal cancer, are caused primarily by bacteria, parasites, viruses, and the consumption of raw or undercooked foods. These conditions significantly impact human health, necessitating the development of safer and more effective therapeutic alternatives. After an extensive literature review, several plant species with widespread use in the treatment of these disorders were identified, including Matricaria chamomilla, Mentha spicata, Melissa officinalis, Artemisia ludoviciana, Flourensia cernua, Phoradendron californicum, and Turnera difusa. This study revealed that the analyzed plants are rich in bioactive compounds, which confer their medicinal properties. However, many other plants commonly used to treat digestive disorders have been scarcely studied, highlighting the need for further research.",
+     "doi": "10.3390/plants14050642",
+     "issn": [
+      "2223-7747"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC11901797",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40094542/",
+     "url_doi": "https://doi.org/10.3390/plants14050642",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11901797/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/plants14050642",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Ecology (Q1); Ecology, Evolution, Behavior and Systematics (Q1); Plant Science (Q1)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Opuntia+ficus-indica%22%5Btiab%5D+OR+%22Opuntia+ficus-indica%22%5Bmh%5D+OR+%22Cactus+chinensis%22%5Btiab%5D+OR+%22Cactus+decumanus%22%5Btiab%5D+OR+%22Cactus+ficus%22%5Btiab%5D+OR+%22Cactus+ficus-indica%22%5Btiab%5D+OR+%22Cactus+opuntia%22%5Btiab%5D+OR+%22Opuntia+apurimacensis%22%5Btiab%5D+OR+%22Opuntia+arcei%22%5Btiab%5D+OR+%22Opuntia+castillae%22%5Btiab%5D+OR+%22Opuntia+chinensis%22%5Btiab%5D+OR+%22Opuntia+cordobensis%22%5Btiab%5D+OR+%22Opuntia+cordodensis%22%5Btiab%5D+OR+%22Opuntia+fusicaulis%22%5Btiab%5D+OR+%22Opuntia+incarnadilla%22%5Btiab%5D+OR+%22Opuntia+joconostle%22%5Btiab%5D+OR+%22Opuntia+labouretiana%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Matricaria+chamomilla%22%5Btiab%5D+OR+%22Matricaria+chamomilla%22%5Bmh%5D+OR+%22Anthemis+vulgaris%22%5Btiab%5D+OR+%22Camomilla+patens%22%5Btiab%5D+OR+%22Chamaemelum+chamomilla%22%5Btiab%5D+OR+%22Chamaemelum+suaveolens%22%5Btiab%5D+OR+%22Chamaemelum+vulgare%22%5Btiab%5D+OR+%22Chamomilla+chamomilla%22%5Btiab%5D+OR+%22Chamomilla+courrantiana%22%5Btiab%5D+OR+%22Chamomilla+meridionalis%22%5Btiab%5D+OR+%22Chamomilla+officinalis%22%5Btiab%5D+OR+%22Chamomilla+patens%22%5Btiab%5D+OR+%22Chamomilla+recutita%22%5Btiab%5D+OR+%22Chamomilla+unilateralis%22%5Btiab%5D+OR+%22Chamomilla+vulgaris%22%5Btiab%5D+OR+%22Chrysanthemum+chamomilla%22%5Btiab%5D+OR+%22Chrysanthemum+suaveolens%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Matricaria chamomilla\"[tiab] OR \"Matricaria chamomilla\"[mh] OR \"Anthemis vulgaris\"[tiab] OR \"Camomilla patens\"[tiab] OR \"Chamaemelum chamomilla\"[tiab] OR \"Chamaemelum suaveolens\"[tiab] OR \"Chamaemelum vulgare\"[tiab] OR \"Chamomilla chamomilla\"[tiab] OR \"Chamomilla courrantiana\"[tiab] OR \"Chamomilla meridionalis\"[tiab] OR \"Chamomilla officinalis\"[tiab] OR \"Chamomilla patens\"[tiab] OR \"Chamomilla recutita\"[tiab] OR \"Chamomilla unilateralis\"[tiab] OR \"Chamomilla vulgaris\"[tiab] OR \"Chrysanthemum chamomilla\"[tiab] OR \"Chrysanthemum suaveolens\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 6,
+    "revisados": 6,
+    "cumplen": 5,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      646
+     ],
+     [
+      "Además con el tema de búsqueda",
+      16
+     ],
+     [
+      "Además en inglés",
+      15
+     ],
+     [
+      "Publicados desde 2019",
+      6
+     ],
+     [
+      "Revista Q1-Q2",
+      5
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Anthemis vulgaris",
+    "Camomilla patens",
+    "Chamaemelum chamomilla",
+    "Chamaemelum suaveolens",
+    "Chamaemelum vulgare",
+    "Chamomilla chamomilla",
+    "Chamomilla courrantiana",
+    "Chamomilla meridionalis",
+    "Chamomilla officinalis",
+    "Chamomilla patens",
+    "Chamomilla recutita",
+    "Chamomilla unilateralis",
+    "Chamomilla vulgaris",
+    "Chrysanthemum chamomilla",
+    "Chrysanthemum suaveolens"
+   ],
+   "nivel": "In vivo",
+   "evidencia": "Evidencia preclínica"
   },
   {
    "nombre_comun": "Linaza",
@@ -609,10 +1102,24 @@
      "nivel_evidencia": "Media",
      "resumen": "Flaxseed and olive oil effectively treat numerous diseases and health conditions, particularly metabolic disorders. Traditional medicine has used both oils for managing cardiovascular disease, diabetes, gastrointestinal dysfunctions, metabolic-dysfunction-associated fatty liver disease (MAFLD), obesity, and more. This review explores the bioactive and polyphenolic compounds in flaxseed and olive oils that provide anti-inflammatory, antioxidant, anti-microbial, hepatoprotective, cardioprotective, antidiabetic, and gastroprotective benefits. Flaxseed oil contains beneficial compounds like alpha-linolenic acid (ALA), lignans, ferulic acid, p-coumaric acid, and phytosterols. It contributes to its therapeutic effects on fatty liver disease and other conditions. Olive oil contains phenolic compounds, including oleic acid, hydroxytyrosol, and tocopherols, which are similarly linked to metabolic health benefits, especially in managing MAFLD. The purpose of this review is to elucidate the mechanisms of action of these bioactive compounds, highlighting their potential in managing various metabolic diseases.",
      "doi": "10.1002/fsn3.4638",
+     "issn": [
+      "2048-7177"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC11717047",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39803256/",
      "url_doi": "https://doi.org/10.1002/fsn3.4638",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11717047/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1002/fsn3.4638",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Food Science (Q1)",
      "termino_alternativo": ""
     },
     {
@@ -658,14 +1165,88 @@
      "nivel_evidencia": "Baja",
      "resumen": "Although flax (Linum usitatissimum L.) has long been used as Ayurvedic medicine, its anti-inflammatory role is still unclear. Therefore, we aimed to investigate the anti-inflammatory role of a linusorb mixture (LOMIX) recovered from flaxseed oil. Effects of LOMIX on inflammation and its mechanism of action were examined using several in vitro assays (i.e., NO production, real-time PCR analysis, luciferase-reporter assay, Western blot analysis, and kinase assay) and in vivo analysis with animal inflammation models as well as acute toxicity test. Results: LOMIX inhibited NO production, cell shape change, and inflammatory gene expression in stimulated RAW264.7 cells through direct targeting of Src and Syk in the NF-κB pathway. In vivo study further showed that LOMIX alleviated symptoms of gastritis, colitis, and hepatitis in murine model systems. In accordance with in vitro results, the in vivo anti-inflammatory effects were mediated by inhibition of Src and Syk. LOMIX was neither cytotoxic nor did it cause acute toxicity in mice. In addition, it was found that LOB3, LOB2, and LOA2 are active components included in LOMIX, as assessed by NO assay. These in vitro and in vivo results suggest that LOMIX exerts an anti-inflammatory effect by inhibiting the inflammatory responses of macrophages and ameliorating symptoms of inflammatory diseases without acute toxicity and is a promising anti-inflammatory medication for inflammatory diseases.",
      "doi": "10.3390/biom10060859",
+     "issn": [
+      "2218-273X"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC7356372",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32512905/",
      "url_doi": "https://doi.org/10.3390/biom10060859",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7356372/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/biom10060859",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Biochemistry (Q1); Molecular Biology (Q2)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Linum+usitatissimum%22%5Btiab%5D+OR+%22Linum+usitatissimum%22%5Bmh%5D+OR+%22Linum+arvense%22%5Btiab%5D+OR+%22Linum+crepitans%22%5Btiab%5D+OR+%22Linum+grandiflorum%22%5Btiab%5D+OR+%22Linum+hohenackeri%22%5Btiab%5D+OR+%22Linum+indehiscens%22%5Btiab%5D+OR+%22Linum+monadelphum%22%5Btiab%5D+OR+%22Linum+moroderorum%22%5Btiab%5D+OR+%22Linum+mucronatum%22%5Btiab%5D+OR+%22Linum+reuteri%22%5Btiab%5D+OR+%22Linum+sativum%22%5Btiab%5D+OR+%22Linum+trinervium%22%5Btiab%5D+OR+%22Linum+utile%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Linum+usitatissimum%22%5Btiab%5D+OR+%22Linum+usitatissimum%22%5Bmh%5D+OR+%22Linum+arvense%22%5Btiab%5D+OR+%22Linum+crepitans%22%5Btiab%5D+OR+%22Linum+grandiflorum%22%5Btiab%5D+OR+%22Linum+hohenackeri%22%5Btiab%5D+OR+%22Linum+indehiscens%22%5Btiab%5D+OR+%22Linum+monadelphum%22%5Btiab%5D+OR+%22Linum+moroderorum%22%5Btiab%5D+OR+%22Linum+mucronatum%22%5Btiab%5D+OR+%22Linum+reuteri%22%5Btiab%5D+OR+%22Linum+sativum%22%5Btiab%5D+OR+%22Linum+trinervium%22%5Btiab%5D+OR+%22Linum+utile%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Linum usitatissimum\"[tiab] OR \"Linum usitatissimum\"[mh] OR \"Linum arvense\"[tiab] OR \"Linum crepitans\"[tiab] OR \"Linum grandiflorum\"[tiab] OR \"Linum hohenackeri\"[tiab] OR \"Linum indehiscens\"[tiab] OR \"Linum monadelphum\"[tiab] OR \"Linum moroderorum\"[tiab] OR \"Linum mucronatum\"[tiab] OR \"Linum reuteri\"[tiab] OR \"Linum sativum\"[tiab] OR \"Linum trinervium\"[tiab] OR \"Linum utile\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2019,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 3,
+    "revisados": 3,
+    "cumplen": 2,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      1155
+     ],
+     [
+      "Además con el tema de búsqueda",
+      5
+     ],
+     [
+      "Además en inglés",
+      5
+     ],
+     [
+      "Publicados desde 2019",
+      3
+     ],
+     [
+      "Revista Q1-Q2",
+      2
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Linum arvense",
+    "Linum crepitans",
+    "Linum grandiflorum",
+    "Linum hohenackeri",
+    "Linum indehiscens",
+    "Linum monadelphum",
+    "Linum moroderorum",
+    "Linum mucronatum",
+    "Linum reuteri",
+    "Linum sativum",
+    "Linum trinervium",
+    "Linum utile"
+   ],
+   "nivel": "In vivo",
+   "evidencia": "Evidencia preclínica"
   },
   {
    "nombre_comun": "Sábila",
@@ -673,9 +1254,136 @@
    "region": "Costa",
    "origen": "Introducida",
    "cita_libro": "Sin cita registrada",
-   "papers": 21,
+   "papers": 6,
    "mejor_nivel": "Baja",
    "articulos": [
+    {
+     "pmid": "41318665",
+     "titulo": "In silico evaluation of the anti Helicobacter pylori activity of selected bioactive compounds from Aloe vera.",
+     "autores": [
+      "Edet UO",
+      "Imalele EE",
+      "Eltayb WA",
+      "Bebia G",
+      "Awadalla ME",
+      "Eyo AA",
+      "Alahmadi RM",
+      "Edet B",
+      "Nwaokorie F",
+      "Abdalla M"
+     ],
+     "revista": "Scientific reports",
+     "revista_abrev": "Sci Rep",
+     "volumen": "16",
+     "numero": "1",
+     "paginas": "545",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Helicobacter pylori",
+      "Aloe",
+      "Molecular Docking Simulation",
+      "Anti-Bacterial Agents",
+      "Molecular Dynamics Simulation",
+      "Humans",
+      "Plant Extracts",
+      "Computer Simulation",
+      "Phytochemicals",
+      "Helicobacter Infections",
+      "Ligands"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "UNLABELLED: Helicobacter pylori causes peptic ulcer, which is estimated to affect about half of the human population. Current treatments present with adverse side effects, and increasing antibiotic resistance have intensified the search for alternative therapeutic agents.\nAIM: This study explores the inhibitory potential of selected bioactive compounds of Aloe vera against H. pylori neutrophil-activating protein (NAP) using an in-silico approach.\nMETHODS: Molecular docking, simulation (300 ns), ADMET (absorption, distribution, metabolism, excretion and transportation) predictions and density function theory (DFT) were carried out using standard protocols with the co-crystal or native ligand used as control.\nRESULTS: Docking results identified aloesin as the top candidate (-7.4 kcal/mol), followed by aloe-emodin and chrysophanic acid (-6.4 kcal/mol) and esculetin (-6.3 kcal/mol), all outperforming the control ligand (-4.3 kcal/mol). Key receptor-ligand interactions involved amino acids residues, including Ser135, Glu46, and Tyr99, essential for binding stability. Molecular dynamics simulations confirmed complex stability, with RMSD values ≤ 4 Å. RMSF analysis highlighted fluctuations at residues 30, 80/85, and 140, while contact analysis revealed the significance of water bridges and hydrogen bonds. ADMET profiling revealed that all the ligands complied with the Lipinski rule of five and exhibited high intestinal absorption values. Our ranking of the ligands using the docking affinities and RMSD values showed that chrysophanic acid and esculetin were the best ligands. The DFT evaluation showed that esculetin was the most reactive of all the ligands indicated by its least energy score. These findings suggest that aloesin, chrysophanic acid and esculetin could serve as promising alternatives for H. pylori treatment. However, further in vitro and in vivo studies are needed to validate their therapeutic potential.",
+     "doi": "10.1038/s41598-025-30119-w",
+     "issn": [
+      "2045-2322"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC12775521",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41318665/",
+     "url_doi": "https://doi.org/10.1038/s41598-025-30119-w",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12775521/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1038/s41598-025-30119-w",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Multidisciplinary (Q1)",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "37184667",
+     "titulo": "Promising effect of Geranium robertianum L. leaves and Aloe vera gel powder on Aspirin®-induced gastric ulcers in Wistar rats: anxiolytic behavioural effect, antioxidant activity, and protective pathways.",
+     "autores": [
+      "Bawish BM",
+      "Rabab MA",
+      "Gohari ST",
+      "Khattab MS",
+      "AbdElkader NA",
+      "Elsharkawy SH",
+      "Ageez AM",
+      "Zaki MM",
+      "Kamel S",
+      "Ismail EM"
+     ],
+     "revista": "Inflammopharmacology",
+     "revista_abrev": "Inflammopharmacology",
+     "volumen": "31",
+     "numero": "6",
+     "paginas": "3183-3201",
+     "anio": 2023,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Rats",
+      "Female",
+      "Animals",
+      "Antioxidants",
+      "Rats, Wistar",
+      "Stomach Ulcer",
+      "Aspirin",
+      "Anti-Anxiety Agents",
+      "Geranium",
+      "Powders",
+      "Plant Extracts",
+      "Aloe",
+      "Plant Preparations"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "BACKGROUND: Many drugs have been restricted in the treatment of gastric ulcers (GU). So, herbal medicines are now in great demand for their better cultural acceptability, compatibility, and minimal side effects. Therefore, our study aimed to assess the protective efficacy of Aloe vera gel and Geranium robertianum extracts against Aspirin®-induced GU in Wistar rats.\nMETHODS: Antioxidant activity and chemical composition of both herbs were analysed. Then, we divided forty female Wistar rats into five groups: a negative control group, a positive control group of Aspirin®-induced GU, and pretreated groups with Aloe Vera, geranium, and Famotidine (reference drug). The locomotor disability, anxiety-like behaviour, and ultrasonography were assessed. Ultimately, scarification of animals to determine gastric juice pH and ulcer index. Then the collection of stomach and liver for histopathological and immunohistochemical examinations, besides tracing the oxidative stress biomarkers and related genes.\nRESULTS: High content of polyphenols was revealed in both extracts. The pretreatment with Aloe vera gel and geranium showed significant antioxidant activities with free radical scavenging and ferric-reducing power (FRAP). Moreover, they improved the stomach architecture and alleviated anxiety-like behaviour and motor deficits. They significantly reduced the expression of proinflammatory cytokine (TNF-α), inflammatory, and oxidative stress genes (NF-KB, HO-1, Nrf-2) while increasing the Keap-1 in gastric mucosa.\nCONCLUSION: Data presented a significant protective effect of Aloe vera gel and geranium against Aspirin®-induced GU; they reduced gastric mucosal injury with potential anxiolytic effects through their anti-inflammatory and antioxidant properties. Therefore, they may be considered promising agents for preventing or treating gastric ulceration.",
+     "doi": "10.1007/s10787-023-01205-0",
+     "issn": [
+      "1568-5608",
+      "0925-4692"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC10692037",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37184667/",
+     "url_doi": "https://doi.org/10.1007/s10787-023-01205-0",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10692037/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1007/s10787-023-01205-0",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Immunology (Q1); Pharmacology (Q1); Pharmacology (medical) (Q1)",
+     "termino_alternativo": ""
+    },
     {
      "pmid": "35893958",
      "titulo": "Molecular Docking and Efficacy of Aloe vera Gel Based on Chitosan Nanoparticles against Helicobacter pylori and Its Antioxidant and Anti-Inflammatory Activities.",
@@ -705,99 +1413,87 @@
      "nivel_evidencia": "Baja",
      "resumen": "The medicinal administration of Aloe vera gel has become promising in pharmaceutical and cosmetic applications particularly with the development of the nanotechnology concept. Nowadays, effective H. pylori treatment is a global problem; therefore, the development of natural products with nanopolymers such as chitosan nanoparticles (CSNPs) could represent a novel strategy for the treatment of gastric infection of H. pylori. HPLC analysis of A. vera gel indicated the presence of chlorogenic acid as the main constituent (1637.09 µg/mL) with other compounds pyrocatechol (1637.09 µg/mL), catechin (1552.92 µg/mL), naringenin (528.78 µg/mL), rutin (194.39 µg/mL), quercetin (295.25 µg/mL), and cinnamic acid (37.50 µg/mL). CSNPs and A. vera gel incorporated with CSNPs were examined via TEM, indicating mean sizes of 83.46 nm and 36.54 nm, respectively. FTIR spectra showed various and different functional groups in CSNPs, A. vera gel, and A. vera gel incorporated with CSNPs. Two strains of H. pylori were inhibited using A. vera gel with inhibition zones of 16 and 16.5 mm, while A. vera gel incorporated with CSNPs exhibited the highest inhibition zones of 28 and 30 nm with resistant and sensitive strains, respectively. The minimal inhibitory concentration (MIC) was 15.62 and 3.9 µg/mL, while the minimal bactericidal concentration (MBC) was 15.60 and 7.8 µg/mL with MBC/MIC 1 and 2 indexes using A. vera gel and A. vera gel incorporated with CSNPs, respectively, against the resistance strain. DPPH Scavenging (%) of the antioxidant activity exhibited an IC50 of 138.82 μg/mL using A.vera gel extract, and 81.7 μg/mL when A.vera gel was incorporated with CSNPs. A.vera gel incorporated with CSNPs enhanced the hemolysis inhibition (%) compared to using A.vera gel alone. Molecular docking studies through the interaction of chlorogenic acid and pyrocatechol as the main components of A. vera gel and CSNPs with the crystal structure of the H. pylori (4HI0) protein supported the results of anti-H. pylori activity.",
      "doi": "10.3390/polym14152994",
+     "issn": [
+      "2073-4360"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC9330094",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35893958/",
      "url_doi": "https://doi.org/10.3390/polym14152994",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9330094/",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "28874080",
-     "titulo": "Low molecular-weight gel fraction of Aloe vera exhibits gastroprotection by inducing matrix metalloproteinase-9 inhibitory activity in alcohol-induced acute gastric lesion tissues.",
-     "autores": [
-      "Park CH",
-      "Son HU",
-      "Yoo CY",
-      "Lee SH"
-     ],
-     "revista": "Pharmaceutical biology",
-     "revista_abrev": "Pharm Biol",
-     "volumen": "55",
-     "numero": "1",
-     "paginas": "2110-2115",
-     "anio": 2017,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article"
-     ],
-     "mesh": [
-      "Aloe",
-      "Animals",
-      "Enzyme Induction",
-      "Ethanol",
-      "Gastric Mucosa",
-      "Gastritis",
-      "Gels",
-      "Male",
-      "Matrix Metalloproteinase 9",
-      "Mice",
-      "Mice, Inbred BALB C",
-      "Plant Extracts",
-      "Stomach Ulcer"
-     ],
-     "tipo_estudio": "Estudio en animales",
-     "nivel_evidencia": "Baja",
-     "resumen": "CONTEXT: Aloe has been used for the prevention and cure of various diseases and symptoms including burns, injuries, oedema and pain.\nOBJECTIVE: This study determines the specific inhibitory activity of matrix metalloproteinase (MMP)-9 induced by the low molecular-weight gel fraction of Aloe vera (L.) Burm.f. (lgfAv) on alcohol-induced acute gastric lesions.\nMATERIALS AND METHODS: We examined the protective effects of oral (p.o.) administration of lgfAv (molecular weight cutoff <50.0 kDa, 150.0 mg/kg body weight) in a Balb/c mouse model of alcohol-induced acute gastritis for 1 h exposure. By measuring ulcer index, we compared the antiulcerative activity of the fraction. mRNA expression and immunohistochemical analysis of various biomarkers were performed.\nRESULTS: The lgfAv-treated mice exhibited drastically fewer ulcer lesions than the untreated control mice did. It featured that lgfAv lessened the ulcer lesions than their relevant controls. Moreover, the transcriptional level of MMP-9 was completely alleviated by lgfAv treatment in alcohol-treated gastritis-induced mice.\nDISCUSSION: The transcriptional level of MMP-9 was significantly alleviated by lgfAv treatment of the model. However, reverse transcription-polymerase chain reaction (RT-PCR) and immunohistochemistry experiments revealed that lgfAv treatment in mucosal tissues had the potential to inhibit the mRNA and protein expression levels of MMP-9, respectively. The protein expression of MMP-9 was closely associated with lgfAv-induced gastroprotection against alcohol-induced gastric lesions.\nCONCLUSIONS: The present findings suggest that lgfAv has the potential to alleviate alcohol-induced acute gastric lesions, which is mediated in part, mainly by the suppression of the mRNA expression of MMP-9.",
-     "doi": "10.1080/13880209.2017.1371770",
-     "pmcid": "PMC6130566",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28874080/",
-     "url_doi": "https://doi.org/10.1080/13880209.2017.1371770",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6130566/",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "24261674",
-     "titulo": "Exploring the potential of gastro retentive dosage form in delivery of ellagic acid and aloe vera gel powder for treatment of gastric ulcers.",
-     "autores": [
-      "Ranade AN",
-      "Ranpise NS",
-      "Ramesh C"
-     ],
-     "revista": "Current drug delivery",
-     "revista_abrev": "Curr Drug Deliv",
-     "volumen": "11",
-     "numero": "2",
-     "paginas": "287-97",
-     "anio": 2014,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article"
-     ],
-     "mesh": [
-      "Aloe",
-      "Animals",
-      "Ellagic Acid",
-      "Male",
-      "Powders",
-      "Rabbits",
-      "Rats",
-      "Rats, Wistar",
-      "Solubility",
-      "Stomach Ulcer",
-      "Temperature"
-     ],
-     "tipo_estudio": "Estudio en animales",
-     "nivel_evidencia": "Baja",
-     "resumen": "Approach of novel drug delivery system (NDDS) overcomes the limitations of conventional dosage forms. However, this concept is still not practiced to a large extent in delivery of herbal drugs in Ayurveda. Thus, the potential of herbal drugs has not been explored to its fullest. Hence, there is a growing need to amalgamate the concept of NDDS in delivery of herbal constituents. The present investigation is designed to deliver and retain two herbal constituents in stomach for better action against Helicobacter pylori induced gastric ulcers. The objective was to develop a bilayer floating tablet of ellagic acid and Aloe vera gel powder through rational combination of excipients to give the lowest possible lag time with maximum drug release in the period of 4 h. Formulation F9 containing 100 mg of HPMC K15M, 27 mg of crospovidone, 80 mg of mannitol and effervescent agents in the ratio 1:2 gave 92% drug release and desired floating properties. In vivo studies showed that combination of ellagic acid and Aloe vera gave 75 % ulcer inhibition in comparison to 57% ulcer inhibition in the group which was administered with ellagic acid alone. This suggests the use of bilayer floating tablet in gastric ulcer treatment.",
-     "doi": "10.2174/1567201810666131122153041",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/24261674/",
-     "url_doi": "https://doi.org/10.2174/1567201810666131122153041",
-     "url_pmc": "",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/polym14152994",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Chemistry (miscellaneous) (Q1); Polymers and Plastics (Q1)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Aloe+vera%22%5Btiab%5D+OR+%22Aloe+vera%22%5Bmh%5D+OR+%22Aloe+barbadensis%22%5Btiab%5D+OR+%22Aloe+chinensis%22%5Btiab%5D+OR+%22Aloe+elongata%22%5Btiab%5D+OR+%22Aloe+flava%22%5Btiab%5D+OR+%22Aloe+humilis%22%5Btiab%5D+OR+%22Aloe+indica%22%5Btiab%5D+OR+%22Aloe+lanzae%22%5Btiab%5D+OR+%22Aloe+maculata%22%5Btiab%5D+OR+%22Aloe+rubescens%22%5Btiab%5D+OR+%22Aloe+variegata%22%5Btiab%5D+OR+%22Aloe+vulgaris%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Aloe+vera%22%5Btiab%5D+OR+%22Aloe+vera%22%5Bmh%5D+OR+%22Aloe+barbadensis%22%5Btiab%5D+OR+%22Aloe+chinensis%22%5Btiab%5D+OR+%22Aloe+elongata%22%5Btiab%5D+OR+%22Aloe+flava%22%5Btiab%5D+OR+%22Aloe+humilis%22%5Btiab%5D+OR+%22Aloe+indica%22%5Btiab%5D+OR+%22Aloe+lanzae%22%5Btiab%5D+OR+%22Aloe+maculata%22%5Btiab%5D+OR+%22Aloe+rubescens%22%5Btiab%5D+OR+%22Aloe+variegata%22%5Btiab%5D+OR+%22Aloe+vulgaris%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Aloe vera\"[tiab] OR \"Aloe vera\"[mh] OR \"Aloe barbadensis\"[tiab] OR \"Aloe chinensis\"[tiab] OR \"Aloe elongata\"[tiab] OR \"Aloe flava\"[tiab] OR \"Aloe humilis\"[tiab] OR \"Aloe indica\"[tiab] OR \"Aloe lanzae\"[tiab] OR \"Aloe maculata\"[tiab] OR \"Aloe rubescens\"[tiab] OR \"Aloe variegata\"[tiab] OR \"Aloe vulgaris\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 12,
+    "revisados": 12,
+    "cumplen": 6,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      2963
+     ],
+     [
+      "Además con el tema de búsqueda",
+      28
+     ],
+     [
+      "Además en inglés",
+      28
+     ],
+     [
+      "Publicados desde 2019",
+      12
+     ],
+     [
+      "Revista Q1-Q2",
+      6
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Aloe barbadensis",
+    "Aloe chinensis",
+    "Aloe elongata",
+    "Aloe flava",
+    "Aloe humilis",
+    "Aloe indica",
+    "Aloe lanzae",
+    "Aloe maculata",
+    "Aloe rubescens",
+    "Aloe variegata",
+    "Aloe vulgaris"
+   ],
+   "nivel": "In vivo",
+   "evidencia": "Evidencia preclínica"
   },
   {
    "nombre_comun": "Hierba luisa",
@@ -805,7 +1501,7 @@
    "region": "Costa y Selva",
    "origen": "Introducida",
    "cita_libro": "Sin cita registrada",
-   "papers": 9,
+   "papers": 3,
    "mejor_nivel": "Baja",
    "articulos": [
     {
@@ -843,10 +1539,24 @@
      "nivel_evidencia": "Baja",
      "resumen": "OBJECTIVES: The present study evaluated the antimicrobial activity of extracts from five Cameroonian medicinal plants against planktonic forms of Helicobacter pylori isolates and assessed their ability to inhibit biofilm formation and eradicate preformed biofilms.\nMETHODS: The antimicrobial activity of 15 extracts obtained from Psidium guajava leaves, Mangifera indica leaves, Cymbopogon citratus aerial parts, Musa 'False Horn' ripe fruit peelings, and Syzygium aromaticum flower buds was evaluated against 48 planktonic forms of H. pylori clinical isolates using the broth microdilution method. The inhibition of biofilm formation and eradication of preformed biofilms were evaluated using the crystal violet staining assay.\nRESULTS: The hexane extract of M. indica leaves exhibited the strongest antibacterial activity, with minimum inhibitory concentration values ranging from 31.25 to 62.5 μg/mL against 3/48 (6.25%) of the tested isolates. The lowest minimum biofilm inhibition concentration (MBIC) of 62.5 μg/mL was obtained with the methanol extract of Musa 'False Horn' fruit peelings and the dichloromethane extract of P. guajava leaves. The lowest minimum biofilm eradication concentration (MBEC) of 125 μg/mL was recorded for the hexane extract of P. guajava leaves and the methanol extract of Musa 'False Horn' fruit peelings.\nCONCLUSION: The investigated plant extracts exhibited antibacterial activity against planktonic H. pylori, whereas several extracts also demonstrated promising antibiofilm activity. These findings support further phytochemical characterization, toxicity evaluation, and in vivo studies to investigate their potential as complementary therapeutic agents against H. pylori infections.",
      "doi": "10.1155/bmri/1930477",
+     "issn": [
+      "2314-6141"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC13715488",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42949297/",
      "url_doi": "https://doi.org/10.1155/bmri/1930477",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13715488/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1155/bmri/1930477",
+     "origen_dato": "resumen",
+     "cuartil": "Q2",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Biochemistry, Genetics and Molecular Biology (miscellaneous) (Q2); Immunology and Microbiology (miscellaneous)  (Q2); Medicine (miscellaneous) (Q2)",
      "termino_alternativo": ""
     },
     {
@@ -878,241 +1588,140 @@
      "nivel_evidencia": "Baja",
      "resumen": "Fermentation is an important tool in producing functional beverages through agro-industrial wastes, and medicinal and aromatic plants due to the specific content of bioactive molecules. Therefore, this study evaluated the contribution of Matricaria recutita (chamomile), Cymbopogon citratus (lemongrass), or Mentha piperita (peppermint) extracts to the phytochemical profile and potential biological effects of a functional fermented orange beverage in vitro and in silico. The concentrations of aromatic herbal extracts that yielded the best sensory performance for fermented beverages were selected for analyses that involved characterizing the fermented beverages. The beverages that received the extracts (2%) had the highest phenolic and flavonoid content and antioxidant potential compared to the control. Hesperidin (124-130 mg L-1), narirutin (66-70 mg L-1), chlorogenic (11-16 mg L-1), caffeic (5.3-5.5 mg L-1), and ferulic (1-1.7 mg L-1) acids were found in the different formulations. The in silico analysis suggested that the evaluated compounds do not present a toxicity risk (mutagenicity, carcinogenicity, hepatotoxicity, and ability to penetrate the blood-brain barrier). Additionally, they can contribute to the biological effects of therapeutic importance, such as antioxidant, gastroprotective, and anti-ulcerative properties, and the Mentha piperita L. extract presented the greatest potential among the evaluated herbs for use in functional fermented beverages.",
      "doi": "10.3390/foods12020243",
+     "issn": [
+      "2304-8158"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC9858046",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36673335/",
      "url_doi": "https://doi.org/10.3390/foods12020243",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9858046/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/foods12020243",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Food Science (Q1); Health Professions (miscellaneous) (Q1); Health (social science) (Q1); Plant Science (Q1); Microbiology (Q2)",
      "termino_alternativo": ""
     },
     {
-     "pmid": "29248831",
-     "titulo": "Essential oil of Cymbopogon citratus (lemongrass) and geraniol, but not citral, promote gastric healing activity in mice.",
+     "pmid": "34361669",
+     "titulo": "Formulation Effects in the Antioxidant Activity of Extract from the Leaves of Cymbopogon citratus (DC) Stapf.",
      "autores": [
-      "Venzon L",
-      "Mariano LNB",
-      "Somensi LB",
-      "Boeing T",
-      "de Souza P",
-      "Wagner TM",
-      "Andrade SF",
-      "Nesello LAN",
-      "da Silva LM"
+      "Sousa R",
+      "Figueirinha A",
+      "Batista MT",
+      "Pina ME"
      ],
-     "revista": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
-     "revista_abrev": "Biomed Pharmacother",
-     "volumen": "98",
-     "numero": "",
-     "paginas": "118-124",
-     "anio": 2018,
+     "revista": "Molecules (Basel, Switzerland)",
+     "revista_abrev": "Molecules",
+     "volumen": "26",
+     "numero": "15",
+     "paginas": "",
+     "anio": 2021,
      "idioma": "Inglés",
      "tipos_publicacion": [
       "Journal Article"
      ],
      "mesh": [
-      "Acyclic Monoterpenes",
-      "Animals",
+      "Administration, Oral",
+      "Antioxidants",
+      "Capsules",
+      "Chromatography, High Pressure Liquid",
       "Cymbopogon",
-      "Female",
-      "Gastric Mucosa",
-      "Mice",
-      "Monoterpenes",
-      "Oils, Volatile",
-      "Phytotherapy",
+      "Drug Compounding",
+      "Excipients",
+      "Flavonoids",
+      "Gelatin",
       "Plant Extracts",
-      "Plant Oils",
-      "Stomach Ulcer",
-      "Terpenes",
-      "Wound Healing"
-     ],
-     "tipo_estudio": "Estudio en animales",
-     "nivel_evidencia": "Baja",
-     "resumen": "Cymbopogon citratus, popularly known as lemongrass, is used for the treatment of gastric, nervous and hypertensive disorders, in addition to its use in the food and pharmaceutical industries. This study evaluated the gastroprotective and gastric healing effect of essential oil of C. citratus (EOCC), citral and geraniol at doses of 1-100 mg/kg (p.o) on acute ethanol-induced ulcer and chronic acetic acid-induced ulcer. Histological and histochemical evaluation was also performed, as well as the in vitro evaluation of the effects of these phytochemicals on H+/K+-ATPase activity. In the ethanol-induced gastric ulcer, the minimum effective oral dose of EOCC, citral and geraniol were 10, 100 and 3 mg/kg, reducing the ulcer area by 51.67%, 96.57% and 55.74%, respectively, compared to vehicle group (25.82 ± 3.59 mm2). Moreover, EOCC (10 mg/kg, p.o) and geraniol (3 mg/kg), but not citral (100 mg/kg), accelerated the gastric healing process by 34.52 and 80.57%, compared to acetic-acid ulcerated group treated with vehicle (36.04 ± 1.03 mm2). These healing effects were confirmed histologically by the contraction of the ulcer base and by the enhancement on mucin staining in slices of ulcer site from mice treated with EOCC or geraniol. Interestingly, EOCC and citral at 100 μg/ml inhibited the H+/ K+-ATPase activity by 28.26% and 44.36%, whereas geraniol did not change this parameter. Together, these findings confirm the gastroprotective and healing gastric ulcer effects of essential oil from aerial parts of C. citratus and added the information that geraniol, but not citral, promotes healing effects on installed ulcers.",
-     "doi": "10.1016/j.biopha.2017.12.020",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/29248831/",
-     "url_doi": "https://doi.org/10.1016/j.biopha.2017.12.020",
-     "url_pmc": "",
-     "termino_alternativo": ""
-    }
-   ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Cymbopogon+citratus%22%5Btiab%5D+OR+%22Cymbopogon+citratus%22%5Bmh%5D+OR+%22Andropogon+cerifer%22%5Btiab%5D+OR+%22Andropogon+ceriferus%22%5Btiab%5D+OR+%22Andropogon+citratus%22%5Btiab%5D+OR+%22Andropogon+citriodorus%22%5Btiab%5D+OR+%22Andropogon+roxburghii%22%5Btiab%5D+OR+%22Ndropogon+schoenanthus%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
-  },
-  {
-   "nombre_comun": "Uña de gato",
-   "nombre_cientifico": "Uncaria tomentosa",
-   "region": "Selva",
-   "origen": "Nativa",
-   "cita_libro": "Sin cita registrada",
-   "papers": 5,
-   "mejor_nivel": "Baja",
-   "articulos": [
-    {
-     "pmid": "38056537",
-     "titulo": "Aqueous extract of the bark of Uncaria tomentosa, an amazonian medicinal plant, promotes gastroprotection and accelerates gastric healing in rats.",
-     "autores": [
-      "Simomura VL",
-      "Miorando D",
-      "de Oliveira BMM",
-      "Mânica A",
-      "Bohnen LC",
-      "Buzatto MV",
-      "Kunst FM",
-      "Ansolin LD",
-      "Somensi LB",
-      "Vidal Gutiérrez M",
-      "Venzon L",
-      "de Queiroz E Silva TF",
-      "Mota da Silva L",
-      "Roman Junior WA"
-     ],
-     "revista": "Journal of ethnopharmacology",
-     "revista_abrev": "J Ethnopharmacol",
-     "volumen": "321",
-     "numero": "",
-     "paginas": "117542",
-     "anio": 2024,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article"
-     ],
-     "mesh": [
-      "Rats",
-      "Mice",
-      "Animals",
-      "Plants, Medicinal",
-      "Piroxicam",
-      "Phytotherapy",
-      "Ulcer",
-      "Plant Bark",
-      "Cat's Claw",
-      "Rats, Wistar",
-      "Anti-Ulcer Agents",
-      "Plant Extracts",
-      "Gastric Mucosa",
-      "Stomach Ulcer",
-      "Ethanol",
-      "Acetates",
-      "Prostaglandins"
-     ],
-     "tipo_estudio": "Estudio en animales",
-     "nivel_evidencia": "Baja",
-     "resumen": "ETHNOPHARMACOLOGICAL IMPORTANCE: Uncaria tomentosa Willd. DC., is used in the Amazonian region of South America, wherein ethnic groups use the plant to treat diseases, including gastric disorders. However, despite its widespread popular use, this species has yet to be assessed for its anti-ulcer effects.\nAIM OF THE STUDY: In this study, we aimed to evaluate the in vivo gastroprotective and gastric healing activities of an aqueous extract of the bark of Uncaria tomentosa (AEUt) and sought to gain an understanding of the pharmacological mechanisms underlying these biological effects.\nMATERIALS AND METHODS: To verify the gastroprotective properties rats were treated with AEUt (30, 60, or 120 mg/kg) prior to inducing gastric ulceration with ethanol or piroxicam. Additionally, the involvement of nitric oxide, non-protein sulfhydryl compounds (NP-SH), α-2 adrenergic receptors, and prostaglandins was investigated. Furthermore, a pylorus ligature model was employed to investigate the antisecretory activity of AEUt. The gastric healing effects of AEUt (60 mg/kg) were examined in rats in which ulceration had been induced with 80% acetic acid, whereas the quality of healing was evaluated in mice with interleukin-induced recurrent ulcers. We also evaluated the in vivo thickness of the gastric wall using ultrasonography. Moreover, the levels of reduced glutathione (GSH) and malondialdehyde (MDA) were evaluated in ulcerated mucosa, and we determined the activities of the enzymes myeloperoxidase (MPO), N-acetyl-β-D-glycosaminidase, superoxide dismutase, catalase, and glutathione S-transferase. In addition, we assessed the effects of AEUt on cell viability and subjected the AEUt to phytochemical analyses.\nRESULTS: Administration of the AEUt (60 or 120 mg/kg) prevented ethanol- and piroxicam-induced ulceration, which was also confirmed histologically. Moreover, we observed that pre-treatment with NEM and indomethacin abolished the gastroprotective effects of AEUt, thereby indicating the involvement of NP-SH and prostaglandins in these protective effects. In addition, we found that the administration of AEUt had no appreciable effects on the volume, acidity, or peptic activity of gastric juice. Furthermore, the AEUt (60 mg/kg) accelerated the gastric healing of acetic acid-induced ulcers by 46.2% and ultrasonographic findings revealed a reduction in the gastric wall thickness in this group. The gastric healing effect of AEUt was also accompanied by a reduction in MPO activity. The AEUt (60 mg/kg) also minimized ulcer recurrence in mice exposed to IL-1β and was associated with the maintenance of GSH levels and a reduction in MDA contents. We deduce that the biological effects of AEUt could be associated with the activities of polyphenols and the alkaloids isomitraphylline and mitraphylline, identified as predominant constituents of the AEUt. Furthermore, we found no evidence to indicate that AEUt would have any cytotoxic effects.\nCONCLUSION: Collectively, our findings provide compelling evidence indicating the therapeutic efficacy of U. tomentosa. Our data indicate that compounds in AEUt confer gastroprotection and that this preventive effect of AEUt was accompanied by gastric healing and a reduction in gastric ulcer recurrence. Moreover, we provide evidence to indicate that the gastroprotective and gastric healing effects involve the antioxidant system and anti-inflammatory responses that contribute to preserving the gastric mucosa.",
-     "doi": "10.1016/j.jep.2023.117542",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38056537/",
-     "url_doi": "https://doi.org/10.1016/j.jep.2023.117542",
-     "url_pmc": "",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "16569487",
-     "titulo": "Proapoptotic effect of Uncaria tomentosa extracts.",
-     "autores": [
-      "De Martino L",
-      "Martinot JL",
-      "Franceschelli S",
-      "Leone A",
-      "Pizza C",
-      "De Feo V"
-     ],
-     "revista": "Journal of ethnopharmacology",
-     "revista_abrev": "J Ethnopharmacol",
-     "volumen": "107",
-     "numero": "1",
-     "paginas": "91-4",
-     "anio": 2006,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article"
-     ],
-     "mesh": [
-      "Apoptosis",
-      "Blotting, Western",
-      "Caspase 3",
-      "Cell Line, Tumor",
-      "Enzyme Activation",
-      "Flow Cytometry",
-      "Humans",
-      "Plant Extracts",
-      "Uncaria"
+      "Plant Leaves",
+      "Polyphenols",
+      "Tannins"
      ],
      "tipo_estudio": "In vitro / in silico",
      "nivel_evidencia": "Baja",
-     "resumen": "Uncaria tomentosa (\"Uña de gato\") (Rubiaceae) is widely used in South America for treatment of gastritis, arthritis, cancer and inflammatory conditions. Recent literature reports cytostatic, antiproliferative, anti-inflammatory, mutagenic and anti-mutagenic properties of extracts of the plant. The present study investigates the possible proapoptotic mechanism via the activation of caspase3, in cytostatic effects of root bark extracts of Uncaria tomentosa on three different tumoral cell lines.",
-     "doi": "10.1016/j.jep.2006.02.013",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/16569487/",
-     "url_doi": "https://doi.org/10.1016/j.jep.2006.02.013",
-     "url_pmc": "",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "12120814",
-     "titulo": "Anti-inflammatory and antioxidant activities of cat's claw (Uncaria tomentosa and Uncaria guianensis) are independent of their alkaloid content.",
-     "autores": [
-      "Sandoval M",
-      "Okuhama NN",
-      "Zhang XJ",
-      "Condezo LA",
-      "Lao J",
-      "Angeles' FM",
-      "Musah RA",
-      "Bobrowski P",
-      "Miller MJ"
+     "resumen": "Cymbopogon citratus DC (Stapf.) is a perennial grass and it is distributed around the world. It is used as a condiment for food and beverage flavouring in the form of infusions and decoctions of its dried leaves. Our previous studies have shown antioxidant, anti-inflammatory and gastroprotective activities for the infusion and its phenolic fractions. The aim of the present work was to develop oral dosage forms from a Cymbopogon citratus extract to be used as a functional food with antioxidant properties. Initially, an essential oil-free infusion was prepared, lyophilized and characterized by HPLC-PDA. Total phenols were quantified with the Folin-Ciocalteu method and the antioxidant activity was assessed by DPPH assay. Gelatine capsules containing the extract with different excipients, selected after DSC and IR trials, were prepared. A formulation exhibiting better antioxidant behaviour in a gastric environment was attained. These results suggest that the proposed formulation for this extract could be a valuable antioxidant product and, consequently, make an important contribution to \"preventing\" and minimizing diseases related to oxidative stress conditions.",
+     "doi": "10.3390/molecules26154518",
+     "issn": [
+      "1420-3049"
      ],
-     "revista": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
-     "revista_abrev": "Phytomedicine",
-     "volumen": "9",
-     "numero": "4",
-     "paginas": "325-37",
-     "anio": 2002,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article"
+     "bases": [
+      "PubMed"
      ],
-     "mesh": [
-      "Alkaloids",
-      "Animals",
-      "Anti-Inflammatory Agents, Non-Steroidal",
-      "Antioxidants",
-      "Apoptosis",
-      "Cat's Claw",
-      "Cells, Cultured",
-      "Chromatography, High Pressure Liquid",
-      "DNA Primers",
-      "Enzyme-Linked Immunosorbent Assay",
-      "Free Radical Scavengers",
-      "Gastritis",
-      "Humans",
-      "Hydroxyl Radical",
-      "In Situ Nick-End Labeling",
-      "Indomethacin",
-      "Inhibitory Concentration 50",
-      "Lipid Peroxidation",
-      "Lipopolysaccharides",
-      "Male",
-      "Mice",
-      "Phytotherapy",
-      "Plant Bark",
-      "Plant Extracts",
-      "RNA, Messenger",
-      "Rats",
-      "Rats, Sprague-Dawley",
-      "Reverse Transcriptase Polymerase Chain Reaction",
-      "Tumor Necrosis Factor-alpha"
-     ],
-     "tipo_estudio": "Estudio en animales",
-     "nivel_evidencia": "Baja",
-     "resumen": "Cat's claw is an herbal medicine from the Amazon that is used widely to treat inflammatory disorders. The purpose of this study was to characterize the antioxidative and antiinflammatory properties of cat's claw, Uncaria tomentosa (UT) and Uncaria guianensis (UG). Alkaloids and flavanols were determined using reversed-phase HPLC; scavenging of 1,1-diphenyl-2-picrilhydrazyl (DPPH), hydroxyl radicals, and lipid peroxidation by spectrophotometry; and TNFalpha production by ELISA. Anti-inflammatory activity was assessed in vitro by inhibition of TNFalpha and nitrite production from RAW 264.7 cells exposed to LPS (50 ng/ml) and in vivo using the indomethacin-induced gastritis model. Apoptosis was assessed using the TUNEL technique and TNFalpha mRNA by in situ RT-PCR. In each of the antioxidant assays tested, UG was more potent than UT (P < 0.01). The total oxindole and pentacyclic alkaloid content of UT was 35-fold > UG. The IC50 value for inhibition of TNFalpha production was significantly (P < 0.01) higher for UT (14.1 ng/ml) vs UG (9.5 ng/ml), yet at concentrations that were considerable lower than that required for antioxidant activity. Non-alkaloid HPLC fractions from UT decreased LPS-induced TNFalpha and nitrite production in RAW 264.7 cells (P < 0.01) at a concentration range comparable to the parent botanical. Oral pretreatment for 3 d with UT protected against indomethacin-induced gastritis, and prevented TNFalpha mRNA expression and apoptosis. These results indicate that while both species of cat's claw provide effective antioxidant and anti-inflammatory activities, U. guianensis is more potent. In conclusion, the presence of oxindole or pentacyclic alkaloids did not influence the antioxidant and anti-inflammatory properties of cat's claw.",
-     "doi": "10.1078/0944-7113-00117",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/12120814/",
-     "url_doi": "https://doi.org/10.1078/0944-7113-00117",
-     "url_pmc": "",
+     "pmcid": "PMC8348009",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34361669/",
+     "url_doi": "https://doi.org/10.3390/molecules26154518",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8348009/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/molecules26154518",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Analytical Chemistry (Q1); Chemistry (miscellaneous) (Q1); Medicine (miscellaneous) (Q1); Organic Chemistry (Q1); Pharmaceutical Science (Q1); Physical and Theoretical Chemistry (Q1); Drug Discovery (Q2); Molecular Medicine (Q2)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Uncaria+tomentosa%22%5Btiab%5D+OR+%22Uncaria+tomentosa%22%5Bmh%5D+OR+%22Cinchona+globifera%22%5Btiab%5D+OR+%22Nauclea+aculeata%22%5Btiab%5D+OR+%22Nauclea+polycephala%22%5Btiab%5D+OR+%22Nauclea+surinamensis%22%5Btiab%5D+OR+%22Nauclea+tomentosa%22%5Btiab%5D+OR+%22Ourouparia+polycephala%22%5Btiab%5D+OR+%22Ourouparia+tomentosa%22%5Btiab%5D+OR+%22Uncaria+surinamensis%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Cymbopogon+citratus%22%5Btiab%5D+OR+%22Cymbopogon+citratus%22%5Bmh%5D+OR+%22Andropogon+cerifer%22%5Btiab%5D+OR+%22Andropogon+ceriferus%22%5Btiab%5D+OR+%22Andropogon+citratus%22%5Btiab%5D+OR+%22Andropogon+citriodorus%22%5Btiab%5D+OR+%22Andropogon+roxburghii%22%5Btiab%5D+OR+%22Ndropogon+schoenanthus%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Cymbopogon citratus\"[tiab] OR \"Cymbopogon citratus\"[mh] OR \"Andropogon cerifer\"[tiab] OR \"Andropogon ceriferus\"[tiab] OR \"Andropogon citratus\"[tiab] OR \"Andropogon citriodorus\"[tiab] OR \"Andropogon roxburghii\"[tiab] OR \"Ndropogon schoenanthus\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 4,
+    "revisados": 4,
+    "cumplen": 3,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      732
+     ],
+     [
+      "Además con el tema de búsqueda",
+      9
+     ],
+     [
+      "Además en inglés",
+      9
+     ],
+     [
+      "Publicados desde 2019",
+      4
+     ],
+     [
+      "Revista Q1-Q2",
+      3
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Andropogon cerifer",
+    "Andropogon ceriferus",
+    "Andropogon citratus",
+    "Andropogon citriodorus",
+    "Andropogon roxburghii",
+    "Ndropogon schoenanthus"
+   ],
+   "nivel": "In vivo",
+   "evidencia": "Evidencia preclínica"
   },
   {
    "nombre_comun": "Matico",
@@ -1171,14 +1780,92 @@
      "nivel_evidencia": "Baja",
      "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Piper aduncum is a shrub native to tropical regions of the Americas and popularly known as \"aperta-ruão,\" \"pimenta-de-macaco,\" and \"jaborandi.\" In traditional medicine, its leaves are commonly used to relieve gastric pain and gastrointestinal discomfort.\nAIM OF THE STUDY: This study investigated the chemical composition and gastroprotective activity of the essential oil obtained from Piper aduncum leaves, as well as the biochemical pathways involved in its protective effect.\nMATERIALS AND METHODS: Leaves of Piper aduncum were collected in Recife, Pernambuco, Brazil, and the essential oil was obtained by hydrodistillation. Chemical characterization was performed by chromatography coupled to mass spectrometry. Gastroprotective activity was evaluated in female Swiss mice using gastric ulcer models induced by absolute ethanol, acidified ethanol (ethanol/HCl), and indomethacin. Animals were treated orally with essential oil (50, 100, and 200 mg/kg), saline solution, or lansoprazole. Gastric lesions were quantified by macroscopic analysis using ImageJ. Mechanistic studies were conducted using pharmacological blockers, and histopathological analysis.\nRESULTS: The essential oil yield was 0.83% (w/w), with dillapiole (69.65%) as the major constituent. The oil showed significant gastroprotective activity, with inhibition of approximately 78% in the absolute ethanol model at 200 mg/kg, 83.59% in the acidified ethanol model, and 91.32% in the indomethacin-induced ulcer model. Mechanistic studies indicated the involvement of nitric oxide synthase, sulfhydryl compounds, and α2-adrenergic receptors.\nCONCLUSION: These findings demonstrate that Piper aduncum essential oil exhibits significant gastroprotective activity mediated by multiple biochemical mechanisms, highlighting its potential as a natural therapeutic candidate for gastric mucosal protection.",
      "doi": "10.1016/j.jep.2026.121947",
+     "issn": [
+      "1872-7573",
+      "0378-8741"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42219069/",
      "url_doi": "https://doi.org/10.1016/j.jep.2026.121947",
      "url_pmc": "",
+     "sciencedirect": "sin verificar",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1016/j.jep.2026.121947",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Drug Discovery (Q1); Pharmacology (Q1)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Piper+aduncum%22%5Btiab%5D+OR+%22Piper+aduncum%22%5Bmh%5D+OR+%22Artanthe+adunca%22%5Btiab%5D+OR+%22Artanthe+bahiensis%22%5Btiab%5D+OR+%22Artanthe+cearensis%22%5Btiab%5D+OR+%22Artanthe+celtidifolia%22%5Btiab%5D+OR+%22Artanthe+galeottii%22%5Btiab%5D+OR+%22Artanthe+granulosa%22%5Btiab%5D+OR+%22Artanthe+lanceata%22%5Btiab%5D+OR+%22Artanthe+linguifolia%22%5Btiab%5D+OR+%22Artanthe+velloziana%22%5Btiab%5D+OR+%22Artanthe+vellozoana%22%5Btiab%5D+OR+%22Lepianthes+granulatum%22%5Btiab%5D+OR+%22Piper+aducum%22%5Btiab%5D+OR+%22Piper+aduncifolium%22%5Btiab%5D+OR+%22Piper+anguillispicum%22%5Btiab%5D+OR+%22Piper+angustifolium%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Piper+aduncum%22%5Btiab%5D+OR+%22Piper+aduncum%22%5Bmh%5D+OR+%22Artanthe+adunca%22%5Btiab%5D+OR+%22Artanthe+bahiensis%22%5Btiab%5D+OR+%22Artanthe+cearensis%22%5Btiab%5D+OR+%22Artanthe+celtidifolia%22%5Btiab%5D+OR+%22Artanthe+galeottii%22%5Btiab%5D+OR+%22Artanthe+granulosa%22%5Btiab%5D+OR+%22Artanthe+lanceata%22%5Btiab%5D+OR+%22Artanthe+linguifolia%22%5Btiab%5D+OR+%22Artanthe+velloziana%22%5Btiab%5D+OR+%22Artanthe+vellozoana%22%5Btiab%5D+OR+%22Lepianthes+granulatum%22%5Btiab%5D+OR+%22Piper+aducum%22%5Btiab%5D+OR+%22Piper+aduncifolium%22%5Btiab%5D+OR+%22Piper+anguillispicum%22%5Btiab%5D+OR+%22Piper+angustifolium%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Piper aduncum\"[tiab] OR \"Piper aduncum\"[mh] OR \"Artanthe adunca\"[tiab] OR \"Artanthe bahiensis\"[tiab] OR \"Artanthe cearensis\"[tiab] OR \"Artanthe celtidifolia\"[tiab] OR \"Artanthe galeottii\"[tiab] OR \"Artanthe granulosa\"[tiab] OR \"Artanthe lanceata\"[tiab] OR \"Artanthe linguifolia\"[tiab] OR \"Artanthe velloziana\"[tiab] OR \"Artanthe vellozoana\"[tiab] OR \"Lepianthes granulatum\"[tiab] OR \"Piper aducum\"[tiab] OR \"Piper aduncifolium\"[tiab] OR \"Piper anguillispicum\"[tiab] OR \"Piper angustifolium\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2019,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 1,
+    "revisados": 1,
+    "cumplen": 1,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      119
+     ],
+     [
+      "Además con el tema de búsqueda",
+      2
+     ],
+     [
+      "Además en inglés",
+      1
+     ],
+     [
+      "Publicados desde 2019",
+      1
+     ],
+     [
+      "Revista Q1-Q2",
+      1
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Artanthe adunca",
+    "Artanthe bahiensis",
+    "Artanthe cearensis",
+    "Artanthe celtidifolia",
+    "Artanthe galeottii",
+    "Artanthe granulosa",
+    "Artanthe lanceata",
+    "Artanthe linguifolia",
+    "Artanthe velloziana",
+    "Artanthe vellozoana",
+    "Lepianthes granulatum",
+    "Piper aducum",
+    "Piper aduncifolium",
+    "Piper anguillispicum",
+    "Piper angustifolium"
+   ],
+   "nivel": "In vivo",
+   "evidencia": "Evidencia preclínica"
   },
   {
    "nombre_comun": "Llantén",
@@ -1190,26 +1877,23 @@
    "mejor_nivel": "Baja",
    "articulos": [
     {
-     "pmid": "24031496",
-     "titulo": "Anti-Helicobacter pylori activity of plant extracts traditionally used for the treatment of gastrointestinal disorders.",
+     "pmid": "41754967",
+     "titulo": "Development of a Raft-Forming System Using Plantago major Mucilage as a Natural Polymer for Sustained Gastric Release of Artemisia annua L. Phenolic Extract.",
      "autores": [
-      "Cogo LL",
-      "Monteiro CL",
-      "Miguel MD",
-      "Miguel OG",
-      "Cunico MM",
-      "Ribeiro ML",
-      "de Camargo ER",
-      "Kussen GM",
-      "Nogueira Kda S",
-      "Costa LM"
+      "Ziaeifar L",
+      "Salami M",
+      "Askari G",
+      "Emam-Djomeh Z",
+      "Loebenberg R",
+      "Serpe MJ",
+      "Davies NM"
      ],
-     "revista": "Brazilian journal of microbiology : [publication of the Brazilian Society for Microbiology]",
-     "revista_abrev": "Braz J Microbiol",
-     "volumen": "41",
+     "revista": "Pharmaceutics",
+     "revista_abrev": "Pharmaceutics",
+     "volumen": "18",
      "numero": "2",
-     "paginas": "304-9",
-     "anio": 2010,
+     "paginas": "",
+     "anio": 2026,
      "idioma": "Inglés",
      "tipos_publicacion": [
       "Journal Article"
@@ -1217,16 +1901,234 @@
      "mesh": [],
      "tipo_estudio": "In vitro / in silico",
      "nivel_evidencia": "Baja",
-     "resumen": "The antibacterial activity of plant extracts obtained from Bixa orellana L., Chamomilla recutita L., Ilex paraguariensis A. St.-Hil., Malva sylvestris L., Plantago major L. and Rheum rhaponticum L. has been evaluated against two reference strains and eleven clinical isolates of Helicobacter pylori. All the plant species chosen are used in popular Brazilian cuisine and folk medicine in the treatment of gastrointestinal disorders. Initial screening was made by the disk diffusion test and then minimum inhibitory concentration was determined by the agar dilution method. The results presented in this work demonstrated that among the plant preparations analyzed, B. orellana L., C. recutita L., I. paraguariensis A. St.-Hil. and M. sylvestris L. were capable of inhibiting the in vitro growth of H. pylori.",
-     "doi": "10.1590/S1517-83822010000200007",
-     "pmcid": "PMC3768678",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/24031496/",
-     "url_doi": "https://doi.org/10.1590/S1517-83822010000200007",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3768678/",
+     "resumen": "Background/Objectives: Alginate-based rafts are typically used for antacids and provide a floating, gastric-retaining gel in the stomach that acts as a barrier to the entrance of stomach acid into the esophagus. Various technologies have been developed to enhance the sustained release of drugs and bioactive components and overcome challenges associated with gastric retention. Modern methods, such as the alginate raft, not only function as an antacid in gastroesophageal reflux disease but also can serve as a delivery system that extends the drug release time in gastric medium. This study assessed the effects of biocompatible natural polymers, such as Plantago major mucilage (PMM), on raft formation instead of synthetic polymers, such as Carbomer. Methods: PMM was substituted in the raft formulation at concentrations of 0.5% and 1%. The formed rafts were analyzed for their physicochemical, mechanical, and structural properties. To evaluate the sustained release potential of the optimized raft formulation, the aqueous extract of Artemisia annua L. was incorporated into coconut protein nanoparticles and loaded into the optimized raft at three different concentrations of 1%, 2%, and 3%. Results: The rafts formulated with PMM 0.5% revealed excellent stability of the suspension, as well as improved physicochemical properties of the developed rafts compared to the raft that included Carbomer. The results illustrated that the inclusion of PMM in the raft system enhances antacid capacity, swelling percentage, resilience time, strength, and a stiffer gel with a higher G'. Conclusions: The optimized PMM raft was able to prolong the in vitro release of phenolic extracts and reach the cumulative release of less than 30% after 6 h.",
+     "doi": "10.3390/pharmaceutics18020225",
+     "issn": [
+      "1999-4923"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC12943903",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41754967/",
+     "url_doi": "https://doi.org/10.3390/pharmaceutics18020225",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12943903/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/pharmaceutics18020225",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Pharmaceutical Science (Q1)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Plantago+major%22%5Btiab%5D+OR+%22Plantago+major%22%5Bmh%5D+OR+%22Plantago+adriatica%22%5Btiab%5D+OR+%22Plantago+altissima%22%5Btiab%5D+OR+%22Plantago+angustata%22%5Btiab%5D+OR+%22Plantago+borysthenica%22%5Btiab%5D+OR+%22Plantago+bracteata%22%5Btiab%5D+OR+%22Plantago+compressiscapa%22%5Btiab%5D+OR+%22Plantago+crenata%22%5Btiab%5D+OR+%22Plantago+dentata%22%5Btiab%5D+OR+%22Plantago+dilatata%22%5Btiab%5D+OR+%22Plantago+dostalii%22%5Btiab%5D+OR+%22Plantago+dregeana%22%5Btiab%5D+OR+%22Plantago+exaltata%22%5Btiab%5D+OR+%22Plantago+fonticola%22%5Btiab%5D+OR+%22Plantago+gigas%22%5Btiab%5D+OR+%22Plantago+gouanii%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Plantago+major%22%5Btiab%5D+OR+%22Plantago+major%22%5Bmh%5D+OR+%22Plantago+adriatica%22%5Btiab%5D+OR+%22Plantago+altissima%22%5Btiab%5D+OR+%22Plantago+angustata%22%5Btiab%5D+OR+%22Plantago+borysthenica%22%5Btiab%5D+OR+%22Plantago+bracteata%22%5Btiab%5D+OR+%22Plantago+compressiscapa%22%5Btiab%5D+OR+%22Plantago+crenata%22%5Btiab%5D+OR+%22Plantago+dentata%22%5Btiab%5D+OR+%22Plantago+dilatata%22%5Btiab%5D+OR+%22Plantago+dostalii%22%5Btiab%5D+OR+%22Plantago+dregeana%22%5Btiab%5D+OR+%22Plantago+exaltata%22%5Btiab%5D+OR+%22Plantago+fonticola%22%5Btiab%5D+OR+%22Plantago+gigas%22%5Btiab%5D+OR+%22Plantago+gouanii%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Plantago major\"[tiab] OR \"Plantago major\"[mh] OR \"Plantago adriatica\"[tiab] OR \"Plantago altissima\"[tiab] OR \"Plantago angustata\"[tiab] OR \"Plantago borysthenica\"[tiab] OR \"Plantago bracteata\"[tiab] OR \"Plantago compressiscapa\"[tiab] OR \"Plantago crenata\"[tiab] OR \"Plantago dentata\"[tiab] OR \"Plantago dilatata\"[tiab] OR \"Plantago dostalii\"[tiab] OR \"Plantago dregeana\"[tiab] OR \"Plantago exaltata\"[tiab] OR \"Plantago fonticola\"[tiab] OR \"Plantago gigas\"[tiab] OR \"Plantago gouanii\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2019,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 1,
+    "revisados": 1,
+    "cumplen": 1,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      342
+     ],
+     [
+      "Además con el tema de búsqueda",
+      5
+     ],
+     [
+      "Además en inglés",
+      2
+     ],
+     [
+      "Publicados desde 2019",
+      1
+     ],
+     [
+      "Revista Q1-Q2",
+      1
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Plantago adriatica",
+    "Plantago altissima",
+    "Plantago angustata",
+    "Plantago borysthenica",
+    "Plantago bracteata",
+    "Plantago compressiscapa",
+    "Plantago crenata",
+    "Plantago dentata",
+    "Plantago dilatata",
+    "Plantago dostalii",
+    "Plantago dregeana",
+    "Plantago exaltata",
+    "Plantago fonticola",
+    "Plantago gigas",
+    "Plantago gouanii"
+   ],
+   "nivel": "In vitro",
+   "evidencia": "Evidencia preclínica"
+  },
+  {
+   "nombre_comun": "Uña de gato",
+   "nombre_cientifico": "Uncaria tomentosa",
+   "region": "Selva",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 1,
+   "mejor_nivel": "Baja",
+   "articulos": [
+    {
+     "pmid": "38056537",
+     "titulo": "Aqueous extract of the bark of Uncaria tomentosa, an amazonian medicinal plant, promotes gastroprotection and accelerates gastric healing in rats.",
+     "autores": [
+      "Simomura VL",
+      "Miorando D",
+      "de Oliveira BMM",
+      "Mânica A",
+      "Bohnen LC",
+      "Buzatto MV",
+      "Kunst FM",
+      "Ansolin LD",
+      "Somensi LB",
+      "Vidal Gutiérrez M",
+      "Venzon L",
+      "de Queiroz E Silva TF",
+      "Mota da Silva L",
+      "Roman Junior WA"
+     ],
+     "revista": "Journal of ethnopharmacology",
+     "revista_abrev": "J Ethnopharmacol",
+     "volumen": "321",
+     "numero": "",
+     "paginas": "117542",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Rats",
+      "Mice",
+      "Animals",
+      "Plants, Medicinal",
+      "Piroxicam",
+      "Phytotherapy",
+      "Ulcer",
+      "Plant Bark",
+      "Cat's Claw",
+      "Rats, Wistar",
+      "Anti-Ulcer Agents",
+      "Plant Extracts",
+      "Gastric Mucosa",
+      "Stomach Ulcer",
+      "Ethanol",
+      "Acetates",
+      "Prostaglandins"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "ETHNOPHARMACOLOGICAL IMPORTANCE: Uncaria tomentosa Willd. DC., is used in the Amazonian region of South America, wherein ethnic groups use the plant to treat diseases, including gastric disorders. However, despite its widespread popular use, this species has yet to be assessed for its anti-ulcer effects.\nAIM OF THE STUDY: In this study, we aimed to evaluate the in vivo gastroprotective and gastric healing activities of an aqueous extract of the bark of Uncaria tomentosa (AEUt) and sought to gain an understanding of the pharmacological mechanisms underlying these biological effects.\nMATERIALS AND METHODS: To verify the gastroprotective properties rats were treated with AEUt (30, 60, or 120 mg/kg) prior to inducing gastric ulceration with ethanol or piroxicam. Additionally, the involvement of nitric oxide, non-protein sulfhydryl compounds (NP-SH), α-2 adrenergic receptors, and prostaglandins was investigated. Furthermore, a pylorus ligature model was employed to investigate the antisecretory activity of AEUt. The gastric healing effects of AEUt (60 mg/kg) were examined in rats in which ulceration had been induced with 80% acetic acid, whereas the quality of healing was evaluated in mice with interleukin-induced recurrent ulcers. We also evaluated the in vivo thickness of the gastric wall using ultrasonography. Moreover, the levels of reduced glutathione (GSH) and malondialdehyde (MDA) were evaluated in ulcerated mucosa, and we determined the activities of the enzymes myeloperoxidase (MPO), N-acetyl-β-D-glycosaminidase, superoxide dismutase, catalase, and glutathione S-transferase. In addition, we assessed the effects of AEUt on cell viability and subjected the AEUt to phytochemical analyses.\nRESULTS: Administration of the AEUt (60 or 120 mg/kg) prevented ethanol- and piroxicam-induced ulceration, which was also confirmed histologically. Moreover, we observed that pre-treatment with NEM and indomethacin abolished the gastroprotective effects of AEUt, thereby indicating the involvement of NP-SH and prostaglandins in these protective effects. In addition, we found that the administration of AEUt had no appreciable effects on the volume, acidity, or peptic activity of gastric juice. Furthermore, the AEUt (60 mg/kg) accelerated the gastric healing of acetic acid-induced ulcers by 46.2% and ultrasonographic findings revealed a reduction in the gastric wall thickness in this group. The gastric healing effect of AEUt was also accompanied by a reduction in MPO activity. The AEUt (60 mg/kg) also minimized ulcer recurrence in mice exposed to IL-1β and was associated with the maintenance of GSH levels and a reduction in MDA contents. We deduce that the biological effects of AEUt could be associated with the activities of polyphenols and the alkaloids isomitraphylline and mitraphylline, identified as predominant constituents of the AEUt. Furthermore, we found no evidence to indicate that AEUt would have any cytotoxic effects.\nCONCLUSION: Collectively, our findings provide compelling evidence indicating the therapeutic efficacy of U. tomentosa. Our data indicate that compounds in AEUt confer gastroprotection and that this preventive effect of AEUt was accompanied by gastric healing and a reduction in gastric ulcer recurrence. Moreover, we provide evidence to indicate that the gastroprotective and gastric healing effects involve the antioxidant system and anti-inflammatory responses that contribute to preserving the gastric mucosa.",
+     "doi": "10.1016/j.jep.2023.117542",
+     "issn": [
+      "1872-7573",
+      "0378-8741"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38056537/",
+     "url_doi": "https://doi.org/10.1016/j.jep.2023.117542",
+     "url_pmc": "",
+     "sciencedirect": "sin verificar",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1016/j.jep.2023.117542",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Drug Discovery (Q1); Pharmacology (Q1)",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Uncaria+tomentosa%22%5Btiab%5D+OR+%22Uncaria+tomentosa%22%5Bmh%5D+OR+%22Cinchona+globifera%22%5Btiab%5D+OR+%22Nauclea+aculeata%22%5Btiab%5D+OR+%22Nauclea+polycephala%22%5Btiab%5D+OR+%22Nauclea+surinamensis%22%5Btiab%5D+OR+%22Nauclea+tomentosa%22%5Btiab%5D+OR+%22Ourouparia+polycephala%22%5Btiab%5D+OR+%22Ourouparia+tomentosa%22%5Btiab%5D+OR+%22Uncaria+surinamensis%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2019,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 1,
+    "revisados": 1,
+    "cumplen": 1,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      247
+     ],
+     [
+      "Además con el tema de búsqueda",
+      6
+     ],
+     [
+      "Además en inglés",
+      5
+     ],
+     [
+      "Publicados desde 2019",
+      1
+     ],
+     [
+      "Revista Q1-Q2",
+      1
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Cinchona globifera",
+    "Nauclea aculeata",
+    "Nauclea polycephala",
+    "Nauclea surinamensis",
+    "Nauclea tomentosa",
+    "Ourouparia polycephala",
+    "Ourouparia tomentosa",
+    "Uncaria surinamensis"
+   ],
+   "nivel": "In vivo",
+   "evidencia": "Evidencia preclínica"
   },
   {
    "nombre_comun": "Muña",
@@ -1237,7 +2139,57 @@
    "papers": 0,
    "mejor_nivel": "Sin datos",
    "articulos": [],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Minthostachys+mollis%22%5Btiab%5D+OR+%22Minthostachys+mollis%22%5Bmh%5D+OR+%22Bystropogon+mollis%22%5Btiab%5D+OR+%22Mentha+mollis%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Minthostachys+mollis%22%5Btiab%5D+OR+%22Minthostachys+mollis%22%5Bmh%5D+OR+%22Bystropogon+mollis%22%5Btiab%5D+OR+%22Mentha+mollis%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Minthostachys mollis\"[tiab] OR \"Minthostachys mollis\"[mh] OR \"Bystropogon mollis\"[tiab] OR \"Mentha mollis\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2019,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 0,
+    "revisados": 0,
+    "cumplen": 0,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      21
+     ],
+     [
+      "Además con el tema de búsqueda",
+      0
+     ],
+     [
+      "Además en inglés",
+      0
+     ],
+     [
+      "Publicados desde 2019",
+      0
+     ],
+     [
+      "Revista Q1-Q2",
+      0
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Bystropogon mollis",
+    "Mentha mollis"
+   ],
+   "nivel": "Sin datos",
+   "evidencia": "Sin evidencia"
   },
   {
    "nombre_comun": "Sangre de grado",
@@ -1248,13 +2200,226 @@
    "papers": 0,
    "mejor_nivel": "Sin datos",
    "articulos": [],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Croton+lechleri%22%5Btiab%5D+OR+%22Croton+lechleri%22%5Bmh%5D+OR+%22Oxydectes+lechleri%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Croton+lechleri%22%5Btiab%5D+OR+%22Croton+lechleri%22%5Bmh%5D+OR+%22Oxydectes+lechleri%22%5Btiab%5D%29+AND+%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D+OR+%22gastric+ulcer%22%5Btiab%5D+OR+antiulcer%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Croton lechleri\"[tiab] OR \"Croton lechleri\"[mh] OR \"Oxydectes lechleri\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2019,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 0,
+    "revisados": 0,
+    "cumplen": 0,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      56
+     ],
+     [
+      "Además con el tema de búsqueda",
+      0
+     ],
+     [
+      "Además en inglés",
+      0
+     ],
+     [
+      "Publicados desde 2019",
+      0
+     ],
+     [
+      "Revista Q1-Q2",
+      0
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Oxydectes lechleri"
+   ],
+   "nivel": "Sin datos",
+   "evidencia": "Sin evidencia"
   }
  ],
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Minthostachys mollis\"[tiab] OR \"Minthostachys mollis\"[mh] OR \"Bystropogon mollis\"[tiab] OR \"Mentha mollis\"[tiab]) AND (gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2"
+  ],
+  "encontrados": 53,
+  "revisados": 53,
+  "cumplen": 33,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    11485
+   ],
+   [
+    "Además con el tema de búsqueda",
+    128
+   ],
+   [
+    "Además en inglés",
+    122
+   ],
+   [
+    "Publicados desde 2019",
+    53
+   ],
+   [
+    "Revista Q1-Q2",
+    33
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ },
  "otras": {
-  "total": 18,
-  "consulta": "(gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+  "total": 9,
+  "consulta": "(gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
   "articulos": [
+   {
+    "pmid": "30911350",
+    "titulo": "Antioxidant Properties of Amazonian Fruits: A Mini Review of In Vivo and In Vitro Studies.",
+    "autores": [
+     "Avila-Sosa R",
+     "Montero-Rodríguez AF",
+     "Aguilar-Alonso P",
+     "Vera-López O",
+     "Lazcano-Hernández M",
+     "Morales-Medina JC",
+     "Navarro-Cruz AR"
+    ],
+    "revista": "Oxidative medicine and cellular longevity",
+    "revista_abrev": "Oxid Med Cell Longev",
+    "volumen": "2019",
+    "numero": "",
+    "paginas": "8204129",
+    "anio": 2019,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Antioxidants",
+     "Fruit",
+     "Phytochemicals",
+     "South America"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Brazil, Colombia, Ecuador, Peru, Bolivia, Venezuela, Suriname, Guyana, and French Guiana share an area of 7,295,710 km2 of the Amazon region. It is estimated that the Amazonian forest offers the greatest flora and fauna biodiversity on the planet and on its surface could cohabit 50% of the total existing living species; according to some botanists, it would contain about 16-20% of the species that exist today. This region has native fruit trees in which functional properties are reported as antioxidant and antiproliferative characteristics. Amazon plants offer a great therapeutic potential attributed to the content of bioactive phytochemicals. The aim of this mini review is to examine the state of the art of the main bioactive components of the most studied Amazonian plants. Among the main functional compounds reported were phenolic compounds, unsaturated fatty acids, carotenoids, phytosterols, and tocopherols, with flavonoids and carotenoids being the groups of greatest interest. The main beneficial effect reported has been the antioxidant effect, evaluated in most of the fruits investigated; other reported functional properties were antimicrobial, antimutagenic, antigenotoxic, analgesic, immunomodulatory, anticancer, bronchodilator, antiproliferative, and anti-inflammatory, including hypercholesterolemic effects, leishmanicidal activity, induction of apoptosis, protective action against diabetes, gastroprotective activity, and antidepressant effects.",
+    "doi": "10.1155/2019/8204129",
+    "issn": [
+     "1942-0994"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC6398032",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30911350/",
+    "url_doi": "https://doi.org/10.1155/2019/8204129",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6398032/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1155/2019/8204129",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Aging (Q1); Biochemistry (Q1); Cell Biology (Q1); Medicine (miscellaneous) (Q1)"
+   },
+   {
+    "pmid": "39552030",
+    "titulo": "Effects of High Altitude and Diet on Gastric Disease Severity in Helicobacter pylori Infection in Peru.",
+    "autores": [
+     "Requena D",
+     "Ribas E",
+     "Gilman RH",
+     "Cabrera L",
+     "Cok J",
+     "Barriga-Rivera W",
+     "Combe-Gutiérrez J",
+     "Vargas-Cardenas G",
+     "Seidelmann L",
+     "Miele CH"
+    ],
+    "revista": "Helicobacter",
+    "revista_abrev": "Helicobacter",
+    "volumen": "29",
+    "numero": "6",
+    "paginas": "e13147",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Multicenter Study"
+    ],
+    "mesh": [
+     "Humans",
+     "Peru",
+     "Helicobacter Infections",
+     "Altitude",
+     "Male",
+     "Female",
+     "Cross-Sectional Studies",
+     "Middle Aged",
+     "Adult",
+     "Diet",
+     "Helicobacter pylori",
+     "Prevalence",
+     "Aged",
+     "Stomach Diseases",
+     "Risk Factors",
+     "Young Adult"
+    ],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "Helicobacter pylori is a bacterium that infects approximately half of the world's population, being more prevalent in low- and middle-income countries. H. pylori can cause gastritis, peptic ulcer disease, mucosa-associated lymphoid tissue lymphoma, and gastric cancer, which is among the five most frequent cancers worldwide. Other factors such as a diet low in vegetables and high in processed red meat have been associated with gastric cancer. Here, we studied the effects of high altitude and diet on gastric disease severity in H. pylori infection in a multicenter cross-sectional study in Peru (N = 343). We recruited people from villages with distinct eating habits (high meat consumption, mixed, and limited meat consumption diet) in the Andes (Puno), and compared them to people living at sea level with a mixed diet (Lima). H. pylori infection prevalence was higher at high altitude than at sea level. High altitude, diet, and age showed a significant correlation with the severity of gastric disease, whereas H. pylori infection and sex did not. However, high altitude was not found to be a risk factor for intestinal metaplasia, while diet and age were. At high altitude, a meat-rich diet was associated with a higher incidence of metaplasia compared to a plant-based diet. This study provides a comparison of communities living at high altitude with spontaneously different diets, showing that high processed red meat consumption is a risk factor for gastric disease. Further studies are needed to explain this phenomenon and its impact on the development and progression of gastric pathologies.",
+    "doi": "10.1111/hel.13147",
+    "issn": [
+     "1523-5378",
+     "1083-4389"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39552030/",
+    "url_doi": "https://doi.org/10.1111/hel.13147",
+    "url_pmc": "",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1111/hel.13147",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Gastroenterology (Q1); Infectious Diseases (Q1); Medicine (miscellaneous) (Q1)"
+   },
    {
     "pmid": "38056537",
     "titulo": "Aqueous extract of the bark of Uncaria tomentosa, an amazonian medicinal plant, promotes gastroprotection and accelerates gastric healing in rats.",
@@ -1307,65 +2472,25 @@
     "nivel_evidencia": "Baja",
     "resumen": "ETHNOPHARMACOLOGICAL IMPORTANCE: Uncaria tomentosa Willd. DC., is used in the Amazonian region of South America, wherein ethnic groups use the plant to treat diseases, including gastric disorders. However, despite its widespread popular use, this species has yet to be assessed for its anti-ulcer effects.\nAIM OF THE STUDY: In this study, we aimed to evaluate the in vivo gastroprotective and gastric healing activities of an aqueous extract of the bark of Uncaria tomentosa (AEUt) and sought to gain an understanding of the pharmacological mechanisms underlying these biological effects.\nMATERIALS AND METHODS: To verify the gastroprotective properties rats were treated with AEUt (30, 60, or 120 mg/kg) prior to inducing gastric ulceration with ethanol or piroxicam. Additionally, the involvement of nitric oxide, non-protein sulfhydryl compounds (NP-SH), α-2 adrenergic receptors, and prostaglandins was investigated. Furthermore, a pylorus ligature model was employed to investigate the antisecretory activity of AEUt. The gastric healing effects of AEUt (60 mg/kg) were examined in rats in which ulceration had been induced with 80% acetic acid, whereas the quality of healing was evaluated in mice with interleukin-induced recurrent ulcers. We also evaluated the in vivo thickness of the gastric wall using ultrasonography. Moreover, the levels of reduced glutathione (GSH) and malondialdehyde (MDA) were evaluated in ulcerated mucosa, and we determined the activities of the enzymes myeloperoxidase (MPO), N-acetyl-β-D-glycosaminidase, superoxide dismutase, catalase, and glutathione S-transferase. In addition, we assessed the effects of AEUt on cell viability and subjected the AEUt to phytochemical analyses.\nRESULTS: Administration of the AEUt (60 or 120 mg/kg) prevented ethanol- and piroxicam-induced ulceration, which was also confirmed histologically. Moreover, we observed that pre-treatment with NEM and indomethacin abolished the gastroprotective effects of AEUt, thereby indicating the involvement of NP-SH and prostaglandins in these protective effects. In addition, we found that the administration of AEUt had no appreciable effects on the volume, acidity, or peptic activity of gastric juice. Furthermore, the AEUt (60 mg/kg) accelerated the gastric healing of acetic acid-induced ulcers by 46.2% and ultrasonographic findings revealed a reduction in the gastric wall thickness in this group. The gastric healing effect of AEUt was also accompanied by a reduction in MPO activity. The AEUt (60 mg/kg) also minimized ulcer recurrence in mice exposed to IL-1β and was associated with the maintenance of GSH levels and a reduction in MDA contents. We deduce that the biological effects of AEUt could be associated with the activities of polyphenols and the alkaloids isomitraphylline and mitraphylline, identified as predominant constituents of the AEUt. Furthermore, we found no evidence to indicate that AEUt would have any cytotoxic effects.\nCONCLUSION: Collectively, our findings provide compelling evidence indicating the therapeutic efficacy of U. tomentosa. Our data indicate that compounds in AEUt confer gastroprotection and that this preventive effect of AEUt was accompanied by gastric healing and a reduction in gastric ulcer recurrence. Moreover, we provide evidence to indicate that the gastroprotective and gastric healing effects involve the antioxidant system and anti-inflammatory responses that contribute to preserving the gastric mucosa.",
     "doi": "10.1016/j.jep.2023.117542",
+    "issn": [
+     "1872-7573",
+     "0378-8741"
+    ],
+    "bases": [
+     "PubMed"
+    ],
     "pmcid": "",
     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38056537/",
     "url_doi": "https://doi.org/10.1016/j.jep.2023.117542",
     "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "39552030",
-    "titulo": "Effects of High Altitude and Diet on Gastric Disease Severity in Helicobacter pylori Infection in Peru.",
-    "autores": [
-     "Requena D",
-     "Ribas E",
-     "Gilman RH",
-     "Cabrera L",
-     "Cok J",
-     "Barriga-Rivera W",
-     "Combe-Gutiérrez J",
-     "Vargas-Cardenas G",
-     "Seidelmann L",
-     "Miele CH"
-    ],
-    "revista": "Helicobacter",
-    "revista_abrev": "Helicobacter",
-    "volumen": "29",
-    "numero": "6",
-    "paginas": "e13147",
-    "anio": 2024,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article",
-     "Multicenter Study"
-    ],
-    "mesh": [
-     "Humans",
-     "Peru",
-     "Helicobacter Infections",
-     "Altitude",
-     "Male",
-     "Female",
-     "Cross-Sectional Studies",
-     "Middle Aged",
-     "Adult",
-     "Diet",
-     "Helicobacter pylori",
-     "Prevalence",
-     "Aged",
-     "Stomach Diseases",
-     "Risk Factors",
-     "Young Adult"
-    ],
-    "tipo_estudio": "Fitoquímico / otro",
-    "nivel_evidencia": "Baja",
-    "resumen": "Helicobacter pylori is a bacterium that infects approximately half of the world's population, being more prevalent in low- and middle-income countries. H. pylori can cause gastritis, peptic ulcer disease, mucosa-associated lymphoid tissue lymphoma, and gastric cancer, which is among the five most frequent cancers worldwide. Other factors such as a diet low in vegetables and high in processed red meat have been associated with gastric cancer. Here, we studied the effects of high altitude and diet on gastric disease severity in H. pylori infection in a multicenter cross-sectional study in Peru (N = 343). We recruited people from villages with distinct eating habits (high meat consumption, mixed, and limited meat consumption diet) in the Andes (Puno), and compared them to people living at sea level with a mixed diet (Lima). H. pylori infection prevalence was higher at high altitude than at sea level. High altitude, diet, and age showed a significant correlation with the severity of gastric disease, whereas H. pylori infection and sex did not. However, high altitude was not found to be a risk factor for intestinal metaplasia, while diet and age were. At high altitude, a meat-rich diet was associated with a higher incidence of metaplasia compared to a plant-based diet. This study provides a comparison of communities living at high altitude with spontaneously different diets, showing that high processed red meat consumption is a risk factor for gastric disease. Further studies are needed to explain this phenomenon and its impact on the development and progression of gastric pathologies.",
-    "doi": "10.1111/hel.13147",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39552030/",
-    "url_doi": "https://doi.org/10.1111/hel.13147",
-    "url_pmc": "",
-    "termino_alternativo": ""
+    "sciencedirect": "sin verificar",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1016/j.jep.2023.117542",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Drug Discovery (Q1); Pharmacology (Q1)"
    },
    {
     "pmid": "39126568",
@@ -1418,11 +2543,25 @@
     "nivel_evidencia": "Baja",
     "resumen": "Fridericia chica is an Amazonian plant used to treat stomach disorders. However, the pharmacological activity of flavonoids in the extract has yet to be investigated. Therefore, we considered that a flavonoid-rich F. chica subfraction (FRS) has gastroprotective functions. For this, before the induction of gastric ulcers with ethanol or piroxicam, the rats received vehicle (water), omeprazole (30 mg/kg), or FRS (30 mg/kg), and the ulcer area was measured macro and microscopically, and the antisecretory action was investigated in pylorus-ligated rats. In addition, the roles of nitric oxide (NO) and nonprotein sulfhydryl compounds (NP-SH) in the gastroprotective effects of FRS were studied. FRS reduced ethanol- and piroxicam-induced ulcerations by 81% and 77%, respectively, as confirmed histologically. Antioxidant effects were observed for FRS through the maintenance of GSH and LPO levels, and the SOD and CAT activity similar to those found in the nonulcerated group. Moreover, FRS avoided the increase in MPO activity and TNF, IL-6, IL-4 and IL-10 levels. Moreover, mucin staining increased in ulcerated rats receiving FRS, and the pharmacological mechanism gastroprotective seems to involve the NO and NP-SH in addition to antisecretory actions. The chemical study by mass spectrometry confirmed the presence of flavonoids in FRS, and molecular docking studies have shown that these compounds interact with cyclooxygenase-1 and NO synthase. Furthermore, there was no indication that FRS had cytotoxic effects. Our results support the popular use of F. chica, and we conclude that the gastroprotection effect promoted by FRS can be attributed to the combined effect of the flavonoids.",
     "doi": "10.1007/s10787-024-01544-6",
+    "issn": [
+     "1568-5608",
+     "0925-4692"
+    ],
+    "bases": [
+     "PubMed"
+    ],
     "pmcid": "",
     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39126568/",
     "url_doi": "https://doi.org/10.1007/s10787-024-01544-6",
     "url_pmc": "",
-    "termino_alternativo": ""
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1007/s10787-024-01544-6",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Immunology (Q1); Pharmacology (Q1); Pharmacology (medical) (Q1)"
    },
    {
     "pmid": "38090256",
@@ -1448,33 +2587,44 @@
     "nivel_evidencia": "Baja",
     "resumen": "BACKGROUND: As a precursor to gastric cancer, gastric intestinal metaplasia (GIM) represents a target for surveillance. US-based guidelines recommend surveillance of racial/ethnic minorities and immigrants from high incidence gastric cancer regions, yet there is marked variability in prevalence amongst these subgroups and within groups from high incidence regions. There is a paucity of information regarding country of birth as a risk factor for GIM and we sought to determine the association between country of birth and GIM in an ethnically and racially diverse US population.\nMETHODS: This was a retrospective cohort study of persons who underwent esophagogastroduodenoscopy (EGD) with gastric biopsy at University of Miami Hospital between 2011 and 2021. A natural language processing (NLP) algorithm was developed and implemented to extract diagnoses of GIM and Helicobacter pylori (HP) infection from endoscopic pathology reports. Multivariable logistic regression was performed to evaluate risk factors for GIM, accounting for important covariates, including country of birth.\nFINDINGS: A total of 21,108 persons from 130 varying countries of birth were included in the study. A total of 1699 cases of GIM were identified yielding a prevalence of 8.0% (95% CI: 7.7-8.4%). Multivariable analysis was restricted to countries with at least 100 persons in the cohort, yielding 15 countries with 1208 cases of GIM. Country of birth (p < 0.0001), race/ethnicity (p = 0.026), active HP infection (p < 0.0001), and increasing age (p < 0.0001) were significantly associated with increased odds of GIM. Highest odds for GIM were among persons born in Ecuador (OR 2.34, 95% CI 1.56-3.50), Honduras (OR 2.34, 95% CI 1.65-3.34), and Peru (OR 2.17, 95% CI 1.58-2.99).\nINTERPRETATION: We demonstrate that country of birth is a key risk factor for GIM. Not all countries that are thought to be in \"high-risk\" regions are associated with higher rates of GIM, underlining the importance of studying the under-investigated risk factor of country of birth. Guidelines should account for country of birth, in addition to other risk factors, to tailor screening/surveillance appropriately.\nFUNDING: Shida Haghighat, MD, MPH is supported by an NIH training grant T32 DK 11667805.",
     "doi": "10.1016/j.lana.2023.100635",
+    "issn": [
+     "2667-193X"
+    ],
+    "bases": [
+     "PubMed"
+    ],
     "pmcid": "PMC10711156",
     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38090256/",
     "url_doi": "https://doi.org/10.1016/j.lana.2023.100635",
     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10711156/",
-    "termino_alternativo": ""
+    "sciencedirect": "sin verificar",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1016/j.lana.2023.100635",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Health Policy (Q1); Internal Medicine (Q1); Public Health, Environmental and Occupational Health (Q1)"
    },
    {
-    "pmid": "32322203",
-    "titulo": "Corryocactus brevistylus (K. Schum. ex Vaupel) Britton & Rose (Cactaceae): Antioxidant, Gastroprotective Effects, and Metabolomic Profiling by Ultrahigh-Pressure Liquid Chromatography and Electrospray High Resolution Orbitrap Tandem Mass Spectrometry.",
+    "pmid": "34686006",
+    "titulo": "Phytochemical Screening of Himatanthus sucuuba (Spruce) Woodson (Apocynaceae) Latex, In Vitro Cytotoxicity and Incision Wound Repair in Mice.",
     "autores": [
-     "Areche C",
-     "Hernandez M",
-     "Cano T",
-     "Ticona J",
-     "Cortes C",
-     "Simirgiotis M",
-     "Caceres F",
-     "Borquez J",
-     "Echeverría J",
-     "Sepulveda B"
+     "Herrera-Calderón O",
+     "Calero-Armijos LL",
+     "Cardona-G W",
+     "Herrera-R A",
+     "Moreno G",
+     "Algarni MA",
+     "Alqarni M",
+     "El-Saber Batiha G"
     ],
-    "revista": "Frontiers in pharmacology",
-    "revista_abrev": "Front Pharmacol",
-    "volumen": "11",
-    "numero": "",
-    "paginas": "417",
-    "anio": 2020,
+    "revista": "Plants (Basel, Switzerland)",
+    "revista_abrev": "Plants (Basel)",
+    "volumen": "10",
+    "numero": "10",
+    "paginas": "",
+    "anio": 2021,
     "idioma": "Inglés",
     "tipos_publicacion": [
      "Journal Article"
@@ -1482,57 +2632,66 @@
     "mesh": [],
     "tipo_estudio": "Estudio en animales",
     "nivel_evidencia": "Baja",
-    "resumen": "Corryocactus brevistylus (K. Schum. ex Vaupel) Britton & Rose (Cactaceae) is a shrubby or often arborescent cactus popularly known as \"sancayo\" and produce an edible fruit known as \"Sanky\" which is consumed in Arequipa-Perú. The purpose of this study was to report the gastroprotective activity and relate this activity to the antioxidant capacity and presence of phenolic compounds for the first time. A metabolomic profiling based on Ultrahigh-pressure liquid chromatography and electrospray high resolution mass spectrometry, and the antioxidant activities (DPPH, ABTS, and FRAP), ascorbic acid content, total phenolics and flavonoids contents, and the mode of gastroprotective action of the Sanky fruit including the involvement of prostaglandins, nitric oxide, and sulfhydryl compounds is reported. Thirty-eight compounds were detected in the ethanolic extract including 12 organic acids, nine hydroxycinnamic acids, three isoamericanol derivatives, six flavonoids, five fatty acids, and two sterols. The results of the biological tests showed that the ethanolic extract had antioxidant capacity and gastroprotective activity on the model of HCl/EtOH-induced gastric lesions in mice (at 10, 25, 50, and 100 mg/kg). The effect elicited by the extract at 50 mg/kg was reversed by indometacin and N-ethylmaleimide but not by NG-nitro-L-arginine methyl ester suggesting that sulfhydryl groups and prostaglandins are involved in the mode of gastroprotective action. In conclusion, our study proves that C. brevistylus pears have some gastroprotective and antioxidant capacities and consumption is recommended for the presence of several bioactive compounds.",
-    "doi": "10.3389/fphar.2020.00417",
-    "pmcid": "PMC7156589",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32322203/",
-    "url_doi": "https://doi.org/10.3389/fphar.2020.00417",
-    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7156589/",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "30911350",
-    "titulo": "Antioxidant Properties of Amazonian Fruits: A Mini Review of In Vivo and In Vitro Studies.",
-    "autores": [
-     "Avila-Sosa R",
-     "Montero-Rodríguez AF",
-     "Aguilar-Alonso P",
-     "Vera-López O",
-     "Lazcano-Hernández M",
-     "Morales-Medina JC",
-     "Navarro-Cruz AR"
+    "resumen": "Himatanthus sucuuba, also known as \"Bellaco caspi\", is a medicinal plant whose latex, stem bark, and leaves possess phenolic acids, lupeol, β-dihydro-plumbericinic acid, plumericin, and plumeride, among other components. Some of these have been linked to such biological activities as antiulcer, anti-inflammatory, and wound healing. The aim of this study was to determine the phytochemical compounds of H. sucuuba latex, as well as its in vitro cytotoxicity and wound healing effect in mice. Latex was collected in the province of Iquitos, Peru. Phytochemical analysis was carried out with UPLC-ESI-MS/MS. The cytotoxicity was evaluated on two colon tumor cell lines (SW480 and SW620) and non-malignant cells (human keratinocytes, HaCaT, and Chinese hamster ovary, CHO-K1). The mice were distributed into two groups, as follows: Group I-control (n = 10; without treatment); II-(n = 10) H. sucuuba latex; wounds were induced with a scalpel in the dorsal-cervical area and treatments were applied topically twice a day on the incision for 10 days. Molecular docking was carried out on the glycogen synthase kinase 3β protein. Twenty-four chemical compounds were determined, mainly flavonoid-type compounds. Latex did not have a cytotoxic effect on tumor cells with IC50 values of more than 500 µg/mL. The latex had a regenerative effect on wounds in mice. Acacetin-7-O-neohesperidoside had the best docking score of -9.9 kcal/mol. In conclusion, H. sucuuba latex had a wound healing effect in mice, as confirmed by histological study. However, a non-cytotoxic effect was observed on colon tumor cells SW480 and SW620.",
+    "doi": "10.3390/plants10102197",
+    "issn": [
+     "2223-7747"
     ],
-    "revista": "Oxidative medicine and cellular longevity",
-    "revista_abrev": "Oxid Med Cell Longev",
-    "volumen": "2019",
-    "numero": "",
-    "paginas": "8204129",
-    "anio": 2019,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article",
-     "Review"
+    "bases": [
+     "PubMed"
     ],
-    "mesh": [
-     "Antioxidants",
-     "Fruit",
-     "Phytochemicals",
-     "South America"
-    ],
-    "tipo_estudio": "Revisión narrativa",
-    "nivel_evidencia": "Media",
-    "resumen": "Brazil, Colombia, Ecuador, Peru, Bolivia, Venezuela, Suriname, Guyana, and French Guiana share an area of 7,295,710 km2 of the Amazon region. It is estimated that the Amazonian forest offers the greatest flora and fauna biodiversity on the planet and on its surface could cohabit 50% of the total existing living species; according to some botanists, it would contain about 16-20% of the species that exist today. This region has native fruit trees in which functional properties are reported as antioxidant and antiproliferative characteristics. Amazon plants offer a great therapeutic potential attributed to the content of bioactive phytochemicals. The aim of this mini review is to examine the state of the art of the main bioactive components of the most studied Amazonian plants. Among the main functional compounds reported were phenolic compounds, unsaturated fatty acids, carotenoids, phytosterols, and tocopherols, with flavonoids and carotenoids being the groups of greatest interest. The main beneficial effect reported has been the antioxidant effect, evaluated in most of the fruits investigated; other reported functional properties were antimicrobial, antimutagenic, antigenotoxic, analgesic, immunomodulatory, anticancer, bronchodilator, antiproliferative, and anti-inflammatory, including hypercholesterolemic effects, leishmanicidal activity, induction of apoptosis, protective action against diabetes, gastroprotective activity, and antidepressant effects.",
-    "doi": "10.1155/2019/8204129",
-    "pmcid": "PMC6398032",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30911350/",
-    "url_doi": "https://doi.org/10.1155/2019/8204129",
-    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6398032/",
-    "termino_alternativo": ""
+    "pmcid": "PMC8541601",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34686006/",
+    "url_doi": "https://doi.org/10.3390/plants10102197",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8541601/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/plants10102197",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Ecology (Q1); Ecology, Evolution, Behavior and Systematics (Q1); Plant Science (Q1)"
    }
   ],
-  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28gastritis%5Btiab%5D+OR+%22Gastritis%22%5Bmh%5D+OR+gastroprotective%5Btiab%5D+OR+%22gastric+mucosa%22%5Btiab%5D+OR+%22Helicobacter+pylori%22%5Btiab%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(gastritis[tiab] OR \"Gastritis\"[mh] OR gastroprotective[tiab] OR \"gastric mucosa\"[tiab] OR \"Helicobacter pylori\"[tiab] OR \"gastric ulcer\"[tiab] OR antiulcer[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+   "anio_desde": 2019,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2"
+   ],
+   "encontrados": 11,
+   "revisados": 11,
+   "cumplen": 9,
+   "etapas": [
+    [
+     "Publicados desde 2019",
+     11
+    ],
+    [
+     "Revista Q1-Q2",
+     9
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": true
+  }
  },
- "ia_modelo_real": "gemini-3.6-flash",
- "ia_avisos": [],
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 503"
+ ],
+ "incompleto": false,
+ "version": 2,
  "en_cache": true
 }

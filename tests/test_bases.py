@@ -240,3 +240,17 @@ def test_consulta_por_seccion_y_sintaxis_de_cada_base():
                                        "instrumentacion", "geografia", "calidad", "propiedades", "enfermedad"}
     with pytest.raises(ValueError):
         consultas.consulta_seccion("X y", [], "aceites", "Otra base")
+
+
+def test_contar_consulta_desde_varios_hilos_no_pierde_consultas():
+    import threading
+
+    def contar():
+        for _ in range(25):
+            bases.contar_consulta(bases.PUBMED)
+    hilos = [threading.Thread(target=contar) for _ in range(8)]
+    for h in hilos:
+        h.start()
+    for h in hilos:
+        h.join()
+    assert bases.consultas_hoy(bases.PUBMED) == 200

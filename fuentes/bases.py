@@ -9,6 +9,7 @@ import datetime as dt
 import hashlib
 import json
 import re
+import threading
 
 import config
 from fuentes import http, sjr
@@ -20,6 +21,8 @@ CLAVES = {SCIENCEDIRECT: "ELSEVIER_API_KEY", WOS: "WOS_API_KEY"}
 NO_REPORTADO = "No reportado en el artículo"
 CACHE = config.RAIZ / "cache" / "bases"
 REGISTRO = config.RAIZ / "cache" / "estado_bases.json"
+# Leer-modificar-escribir del registro: lo usan a la vez la ficha (hilos en paralelo) y varias sesiones
+_candado_registro = threading.Lock()
 SD_URL = "https://api.elsevier.com/content/search/sciencedirect"
 WOS_URL = "https://api.clarivate.com/apis/wos-starter/v1/documents"
 
@@ -63,22 +66,24 @@ def limite_wos() -> int:
 
 def contar_consulta(base: str) -> None:
     # Se cuenta cada petición real a la API (las respuestas de la caché no cuentan)
-    registro = _leer_registro()
-    _entrada(registro, base)["consultas"] += 1
-    _guardar_registro(registro)
+    with _candado_registro:
+        registro = _leer_registro()
+        _entrada(registro, base)["consultas"] += 1
+        _guardar_registro(registro)
 
 
 def registrar(base: str, estado: str, restantes: int | None = None, desde_cache: bool = False,
               detalle: str = "") -> None:
-    registro = _leer_registro()
-    e = _entrada(registro, base)
-    e.update({"estado": estado, "detalle": detalle,
-              "cache": "Respuesta desde caché" if desde_cache else "Consulta en línea"})
-    if estado == ACTIVA:
-        e["ultima_ok"] = dt.datetime.now().isoformat(timespec="minutes")
-    if restantes is not None:
-        e["restantes"] = restantes
-    _guardar_registro(registro)
+    with _candado_registro:
+        registro = _leer_registro()
+        e = _entrada(registro, base)
+        e.update({"estado": estado, "detalle": detalle,
+                  "cache": "Respuesta desde caché" if desde_cache else "Consulta en línea"})
+        if estado == ACTIVA:
+            e["ultima_ok"] = dt.datetime.now().isoformat(timespec="minutes")
+        if restantes is not None:
+            e["restantes"] = restantes
+        _guardar_registro(registro)
 
 
 def estado_conectores() -> dict[str, dict]:

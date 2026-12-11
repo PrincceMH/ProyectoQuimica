@@ -112,3 +112,64 @@ def test_especie_repetida_se_ignora(monkeypatch, tmp_path):
     finally:
         monkeypatch.undo()
         catalogo._leer_csv.cache_clear()
+
+
+# --- Resolución de nombres con fuentes externas caídas -------------------------
+def _fuentes(monkeypatch, taxon=None, inaturalist=None, comun=None):
+    """Simula GBIF/iNaturalist: cada fuente devuelve su valor o lanza ErrorFuente si es None."""
+    import pytest
+    from fuentes import http, taxonomia
+
+    def responder(valor):
+        def fuente(*a, **k):
+            if valor is None:
+                raise http.ErrorFuente("Error de red: sin conexión")
+            return valor
+        return fuente
+    monkeypatch.setattr(taxonomia, "buscar_taxon", responder(taxon))
+    monkeypatch.setattr(taxonomia, "buscar_inaturalist", responder(inaturalist))
+    monkeypatch.setattr(taxonomia, "buscar_por_nombre_comun", responder(comun))
+    monkeypatch.setattr(taxonomia, "registros_peru", lambda clave: 0)
+    return pytest, http
+
+
+def test_resolver_sin_red_avisa_el_fallo_en_vez_de_sin_resultados(monkeypatch):
+    pytest, http = _fuentes(monkeypatch)
+    with pytest.raises(http.ErrorFuente, match="No se pudo consultar"):
+        catalogo.resolver_nombre("Zingiber oficinale")
+
+
+def test_resolver_sin_coincidencias_devuelve_lista_vacia(monkeypatch):
+    _fuentes(monkeypatch, taxon={"tipo_coincidencia": "NONE", "rango": ""}, inaturalist=[], comun=[])
+    assert catalogo.resolver_nombre("asdfqwer") == []
+
+
+def test_resolver_con_una_fuente_caida_devuelve_lo_encontrado(monkeypatch):
+    _fuentes(monkeypatch, inaturalist=[{"nombre_cientifico": "Matricaria chamomilla", "nombre_comun": "Camomila"}],
+             comun=[])
+    r = catalogo.resolver_nombre("camomila")
+    assert [c["nombre_cientifico"] for c in r] == ["Matricaria chamomilla"]
+
+
+def _sin_red_externa(monkeypatch):
+    from fuentes import taxonomia
+
+    def prohibido(*a, **k):
+        raise AssertionError("una coincidencia exacta del catálogo no debe consultar GBIF ni iNaturalist")
+    for nombre in ("buscar_taxon", "buscar_inaturalist", "buscar_por_nombre_comun", "registros_peru"):
+        monkeypatch.setattr(taxonomia, nombre, prohibido)
+
+
+def test_alias_entre_parentesis_es_coincidencia_exacta_sin_red(monkeypatch):
+    _sin_red_externa(monkeypatch)
+    for texto, cientifico in [("kion", "Zingiber officinale"), ("Jengibre", "Zingiber officinale"),
+                              ("Kion (jengibre)", "Zingiber officinale"), ("palillo", "Curcuma longa"),
+                              ("CURCUMA", "Curcuma longa")]:
+        r = catalogo.resolver_nombre(texto)
+        assert [c["nombre_cientifico"] for c in r] == [cientifico], texto
+
+
+def test_nombre_comun_exacto_sigue_sin_consultar_la_red(monkeypatch):
+    _sin_red_externa(monkeypatch)
+    assert [c["nombre_cientifico"] for c in catalogo.resolver_nombre("muña")] == ["Minthostachys mollis"]
+    assert [c["nombre_cientifico"] for c in catalogo.resolver_nombre("Lepidium meyenii")] == ["Lepidium meyenii"]

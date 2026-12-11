@@ -1,7 +1,9 @@
 """Arma la ficha de una planta a partir de las fuentes y verifica la respuesta de la IA."""
+import copy
 import datetime as dt
 import json
 import re
+from concurrent.futures import ThreadPoolExecutor
 
 import config
 from fuentes import bases, http, imagenes, pubmed, quimica, taxonomia
@@ -13,6 +15,10 @@ ORDEN_NIVEL = {"Alta": 0, "Media": 1, "Baja": 2}
 AVISO_MEDICO = "Información educativa. No reemplaza la consulta médica."
 # Versión de la ficha guardada: 2 = propiedades Q1-Q2 con referencias verificadas por cita textual
 VERSION_CACHE = 2
+# Errores de fuente que dejan una sección vacía (con aviso) en vez de cortar la ficha
+ERRORES_FUENTE = (http.ErrorFuente, ErrorIA, KeyError, ValueError, TypeError)
+# Secciones cuya falla deja la ficha incompleta (no se guarda en caché)
+SECCIONES_ESENCIALES = ("taxonomia", "papers", "corpus", "habitat", "compuestos", "imagenes")
 MAX_PAPERS_PROPIEDADES = 12
 
 
@@ -205,7 +211,7 @@ def construir_ficha(nombre_cientifico: str, n_papers: int = 8, anios_recientes: 
     def intentar(seccion: str, funcion, defecto=None):
         try:
             return funcion()
-        except (http.ErrorFuente, ErrorIA, KeyError, ValueError, TypeError) as e:
+        except ERRORES_FUENTE as e:
             f["errores"][seccion] = str(e)
             return defecto
 
@@ -215,18 +221,18 @@ def construir_ficha(nombre_cientifico: str, n_papers: int = 8, anios_recientes: 
     if f["taxonomia"]:
         f["nombre_cientifico"] = f["taxonomia"]["nombre_aceptado"] or nombre_cientifico
     nombre = f["nombre_cientifico"]
-    f["nombres_comunes"] = intentar("nombres_comunes", lambda: taxonomia.nombres_comunes(clave), {}) if clave else {}
-
-    avisar("Imágenes (iNaturalist)")
     id_foto = catalogo.id_foto_principal(f["catalogo"] or catalogo.planta_en_catalogo(nombre))
-    f["imagenes"] = intentar("imagenes", lambda: imagenes.obtener_fotos(nombre, clave, id_foto),
-                             {"fotos": [], "url_taxon": None})
 
-    avisar("Hábitat y registros en el Perú (GBIF)")
-    f["habitat"] = intentar("habitat", lambda: taxonomia.ocurrencias_peru(clave)) if clave else None
-
-    avisar("Composición química (Wikidata / LOTUS)")
-    f["compuestos"] = intentar("compuestos", lambda: quimica.compuestos_planta(clave, nombre), [])
+    # GBIF, iNaturalist y Wikidata no dependen entre sí ni de PubMed: se piden en otros hilos mientras
+    # este consulta los papers. Los hilos no avisan del progreso (Streamlit solo acepta llamadas desde el
+    # hilo de la página); su resultado o su error se recoge aquí con intentar(…, futuro.result).
+    grupo = ThreadPoolExecutor(max_workers=4)
+    avisar("Nombres comunes, imágenes, hábitat y composición química (GBIF, iNaturalist, Wikidata / LOTUS)")
+    nombres_comunes = grupo.submit(taxonomia.nombres_comunes, clave) if clave else None
+    fotos = grupo.submit(imagenes.obtener_fotos, nombre, clave, id_foto)
+    habitat = grupo.submit(taxonomia.ocurrencias_peru, clave) if clave else None
+    compuestos = grupo.submit(quimica.compuestos_planta, clave, nombre)
+    grupo.shutdown(wait=False)
 
     f["terminos_alternativos"] = catalogo.terminos_alternativos(nombre, clave)
     if f["catalogo"] is None:
@@ -253,6 +259,11 @@ def construir_ficha(nombre_cientifico: str, n_papers: int = 8, anios_recientes: 
         if a.get("anio"):
             por_anio[a["anio"]] = por_anio.get(a["anio"], 0) + 1
     f["papers_por_anio"] = {str(k): v for k, v in sorted(por_anio.items())}
+
+    f["nombres_comunes"] = intentar("nombres_comunes", nombres_comunes.result, {}) if nombres_comunes else {}
+    f["imagenes"] = intentar("imagenes", fotos.result, {"fotos": [], "url_taxon": None})
+    f["habitat"] = intentar("habitat", habitat.result) if habitat else None
+    f["compuestos"] = intentar("compuestos", compuestos.result, [])
     f["compuestos"] = intentar("verificacion", lambda: quimica.verificar_compuestos(f["compuestos"], corpus),
                                f["compuestos"])
     # PMID válidos = todos los papers realmente descargados de PubMed
@@ -268,6 +279,17 @@ def construir_ficha(nombre_cientifico: str, n_papers: int = 8, anios_recientes: 
         f["criterios_propiedades"] = esp_prop.get("criterios") or {}
         papers_prop = seleccionar_papers_propiedades(esp_prop["articulos"], corpus)
         pmids_validos |= {a["pmid"] for a in papers_prop}
+
+    # La composición por lugar de origen no depende del análisis principal: corre en otro hilo en
+    # paralelo con la IA y PubChem. Usa su propia copia del proveedor (Gemini guarda avisos y modelo en
+    # el objeto) y de los artículos del corpus (elegir_principio les agrega claves mientras tanto).
+    composicion_futura = None
+    if proveedor.disponible:
+        avisar("Composición por lugar de origen: búsqueda especializada y extracción con IA (en paralelo)")
+        grupo_comp = ThreadPoolExecutor(max_workers=1)
+        composicion_futura = grupo_comp.submit(_composicion_por_origen, copy.copy(proveedor), nombre,
+                                               alternativos, [dict(a) for a in corpus])
+        grupo_comp.shutdown(wait=False)
 
     if proveedor.disponible and (f["taxonomia"] or articulos or f["compuestos"]):
         avisar(f"Análisis con IA ({proveedor.descripcion()})")
@@ -304,29 +326,43 @@ def construir_ficha(nombre_cientifico: str, n_papers: int = 8, anios_recientes: 
         f["principio"]["pubchem"] = intentar("pubchem", lambda: quimica.propiedades(f["principio"]["cid"]))
         f["principio"]["sdf_3d"] = quimica.sdf_3d(f["principio"]["cid"])
 
-    muestras, err_comp, revisados, crit_comp = [], {}, 0, {}
-    if proveedor.disponible:
-        # Búsqueda especializada por secciones (composición, métodos, geografía) + corpus, con criterios Q1-Q3
-        avisar("Búsqueda especializada de composición química (PubMed, ScienceDirect, Web of Science)")
-        especializada = intentar("composicion_busqueda", lambda: criterios.buscar_secciones(nombre, alternativos),
-                                 {"articulos": [], "criterios": {}})
-        crit_comp = especializada.get("criterios") or {}
-        elegibles, _ = criterios.filtrar_modulo(especializada["articulos"] + corpus, "composicion", 6)
-        papers_comp = composicion.candidatos(elegibles)
-        revisados = len(papers_comp)
+    if composicion_futura:
         avisar("Composición por lugar de origen (IA)")
-        muestras, err_comp = composicion.extraer(proveedor, papers_comp, nombre, avisar)
-    f["composicion_origen"] = {"muestras": muestras, "errores": err_comp, "papers_revisados": revisados,
-                               "criterios": crit_comp, "version": composicion.VERSION_CACHE}
+        f["composicion_origen"], errores_comp = composicion_futura.result()
+        f["errores"].update(errores_comp)
+    else:
+        f["composicion_origen"] = {"muestras": [], "errores": {}, "papers_revisados": 0, "criterios": {},
+                                   "version": composicion.VERSION_CACHE}
 
     # Resúmenes en español indexados por PMID
     f["resumenes_es"] = {r["pmid"]: r.get("resumen_es", "") for r in (f["ia"] or {}).get("resumenes", [])}
     f["kpi"] = calcular_kpi(f)
     f["version"] = VERSION_CACHE
     f["enlaces_extra"] = {"pubmed": (f["papers"] or {}).get("url_busqueda")}
-    # Si alguna fuente esencial falló, la ficha está incompleta y no se guarda
-    f["incompleto"] = any(k in f["errores"] for k in ("papers", "corpus", "taxonomia"))
+    # Si alguna fuente esencial falló, la ficha está incompleta y no se guarda (se reintenta al abrirla):
+    # así una caída de red no deja secciones vacías en la caché durante días
+    f["incompleto"] = any(k in f["errores"] for k in SECCIONES_ESENCIALES)
     return f
+
+
+def _composicion_por_origen(proveedor, nombre: str, alternativos, corpus: list[dict]) -> tuple[dict, dict]:
+    """Búsqueda especializada (composición, métodos, geografía) + extracción por lugar de origen con IA.
+
+    Corre en otro hilo: no toca la ficha ni avisa del progreso. Devuelve la sección y los errores
+    de fuente para anotarlos en el hilo principal.
+    """
+    errores = {}
+    try:
+        # Búsqueda especializada por secciones + corpus, con criterios Q1-Q3
+        especializada = criterios.buscar_secciones(nombre, alternativos)
+    except ERRORES_FUENTE as e:
+        errores["composicion_busqueda"] = str(e)
+        especializada = {"articulos": [], "criterios": {}}
+    elegibles, _ = criterios.filtrar_modulo(especializada["articulos"] + corpus, "composicion", 6)
+    papers_comp = composicion.candidatos(elegibles)
+    muestras, err_comp = composicion.extraer(proveedor, papers_comp, nombre)
+    return {"muestras": muestras, "errores": err_comp, "papers_revisados": len(papers_comp),
+            "criterios": especializada.get("criterios") or {}, "version": composicion.VERSION_CACHE}, errores
 
 
 def seleccionar_papers_propiedades(especializados: list[dict], corpus: list[dict],

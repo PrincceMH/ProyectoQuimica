@@ -1,32 +1,42 @@
-# Tema profesional (sección 4.1 del plan). Apariencia fija en modo claro.
+# Tema visual: verde bosque con acentos lima, fondo claro y tarjetas blancas. Apariencia fija en modo claro.
 [theme]
 base = "light"
-primaryColor = "#0E6E6E"            # petróleo: botones, enlaces, elementos activos
-backgroundColor = "#FFFFFF"
-secondaryBackgroundColor = "#F4F6F8" # paneles
-textColor = "#1B2A36"
-linkColor = "#0E6E6E"
-borderColor = "#D5DCE2"
-baseRadius = "small"
+primaryColor = "#2E7D32"             # verde bosque: botones, enlaces, elementos activos
+backgroundColor = "#F5F7F3"          # fondo general, sobre el que flotan las tarjetas blancas
+secondaryBackgroundColor = "#FFFFFF" # campos de formulario
+textColor = "#1E2B22"
+linkColor = "#2E7D32"
+borderColor = "#E3E9E0"
+showWidgetBorder = true
+showSidebarBorder = false
+baseRadius = "0.75rem"
+buttonRadius = "0.75rem"
+codeBackgroundColor = "#F1F5EE"
 
-# Tipografía: IBM Plex Sans (interfaz) e IBM Plex Mono (fórmulas, SMILES, PMID, CID)
-font = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap"
-headingFont = "'IBM Plex Sans':https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@600;700&display=swap"
+# Tipografía: Poppins (interfaz) e IBM Plex Mono (fórmulas, SMILES, PMID, CID)
+font = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+headingFont = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap"
 codeFont = "'IBM Plex Mono':https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
-headingFontWeights = [700, 600, 600, 600, 600, 600]
-metricValueFontSize = "1.4rem"
-metricValueFontWeight = 600
+baseFontSize = 15
+headingFontSizes = ["2.1rem", "1.6rem", "1.3rem", "1.12rem", "1rem", "0.9rem"]
+headingFontWeights = [700, 700, 600, 700, 600, 600]
+metricValueFontSize = "1.3rem"
+metricValueFontWeight = 700
 
 # Colores semánticos: niveles de evidencia (Alta verde, Media ámbar, Baja gris)
 greenColor = "#2E7D32"
 orangeColor = "#B26A00"
-grayColor = "#6B7785"
-blueColor = "#0F2A3D"
+grayColor = "#6B776F"
+blueColor = "#1D5C7A"
 
 # Gráficos y tablas
-chartCategoricalColors = ["#0E6E6E", "#0F2A3D", "#B26A00", "#2E7D32", "#6B7785", "#5B8FA8", "#8C5A3C"]
-dataframeHeaderBackgroundColor = "#0F2A3D"
+chartCategoricalColors = ["#2E7D32", "#8BC34A", "#1B4D2B", "#B26A00", "#1D5C7A", "#8C5A3C", "#6B776F"]
+dataframeHeaderBackgroundColor = "#1B4D2B"
 dataframeHeaderTextColor = "#FFFFFF"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F6EE"
 
 [client]
 toolbarMode = "minimal"   # oculta el menú de desarrollador y el botón de deploy

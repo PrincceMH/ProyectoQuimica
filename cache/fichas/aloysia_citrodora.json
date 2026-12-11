@@ -1,0 +1,4570 @@
+{
+ "nombre_cientifico": "Aloysia citrodora",
+ "nombre_consultado": "Aloysia citrodora",
+ "parametros": {
+  "n_papers": 8,
+  "anios_recientes": 7,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ]
+ },
+ "generado": "2026-12-11T06:14",
+ "catalogo": {
+  "nombre_comun": "Cedrón",
+  "nombre_cientifico": "Aloysia citrodora",
+  "familia": "Verbenaceae",
+  "region_peru": "Sierra",
+  "origen": "Nativa",
+  "enfermedades": "indigestion|nervios|insomnio|ansiedad",
+  "uso_tradicional": "Infusión digestiva y calmante",
+  "cita_libro": "",
+  "terminos_pubmed": "",
+  "foto_principal": "",
+  "lista_enfermedades": [
+   "indigestion",
+   "nervios",
+   "insomnio",
+   "ansiedad"
+  ]
+ },
+ "errores": {},
+ "ia_proveedor": "Gemini · gemini-3.6-flash",
+ "ia": {
+  "resumen_ejecutivo": "*Aloysia citrodora* (conocida comúnmente como cedrón) es un arbusto aromático perteneciente a la familia Verbenaceae, empleado en el Perú tradicionalmente como infusión digestiva y calmante. En el territorio peruano registra presencia en regiones andinas como Arequipa, Moquegua, Lima, Áncash y Cajamarca, en altitudes entre los 3100 y 3380 m s. n. m. La evidencia científica acumulada en ensayos clínicos en humanos y estudios preclínicos (nivel de evidencia alto a bajo) confirma sus propiedades para mejorar la calidad del sueño, disminuir el estrés, modular la saciedad y ejercer actividad antioxidante y protectora celular.",
+  "evaluacion_evidencia": "Existe una sólida evidencia científica fundamentada en múltiples ensayos clínicos aleatorizados en humanos, así como en modelos in vivo e in vitro. Los hallazgos respaldan clínicamente la eficacia de sus extractos en la mejora del sueño, el manejo de la ansiedad y el estrés, y la modulación de parámetros metabólicos y de saciedad.",
+  "habitat": "En el Perú, *Aloysia citrodora* registra 19 observaciones botánicas documentadas en GBIF, distribuidas en los departamentos de Arequipa (4), Moquegua (3), Lima (3), Áncash (2), Cajamarca (2) y Cusco (1). Se ubica en un rango altitudinal de 3100 a 3380 m s. n. m., con una mediana de 3240 m s. n. m., lo que corresponde a valles interandinos y laderas altoandinas de la sierra peruana.",
+  "grupos_quimicos": [
+   {
+    "grupo": "Terpenos y terpenoides",
+    "compuestos": [
+     "geranial",
+     "neral",
+     "citral",
+     "limoneno",
+     "linalol",
+     "sabineno",
+     "β-pineno",
+     "cariofileno",
+     "carvacrol",
+     "germacreno D",
+     "geraniol",
+     "nerol",
+     "espatulenol",
+     "α-pineno",
+     "citronelol",
+     "isocariofileno",
+     "4-terpineol",
+     "timol"
+    ],
+    "comentario": "Representan la fracción volátil principal del aceite esencial, responsable del aroma cítrico y de actividades antimicrobianas y citotóxicas.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Saponinas y glucósidos",
+    "compuestos": [
+     "verbascósido"
+    ],
+    "comentario": "Glucósido fenilpropanoide con marcada bioactividad antioxidante, biodisponible en plasma humano y protector celular.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Flavonoides",
+    "compuestos": [
+     "luteolina",
+     "apigenina"
+    ],
+    "comentario": "Compuestos fenólicos involucrados en la modulación del estrés oxidativo y respuestas biológicas de la planta.",
+    "fuente": "LOTUS/Wikidata"
+   }
+  ],
+  "principio_prioritario": {
+   "nombre": "geranial",
+   "nombre_ingles": "geranial",
+   "motivo": "Es uno de los componentes volátiles mayoritarios (18.7-21.1%) identificados en el aceite esencial de la especie con amplia confirmación bibliográfica.",
+   "pmids": [
+    "37299006"
+   ]
+  },
+  "propiedades": [
+   {
+    "propiedad": "Ansiolítica y mejora de la calidad del sueño",
+    "descripcion": "La administración de extracto de *Aloysia citrodora* en humanos redujo significativamente la percepción de estrés y los niveles de cortisol, mejorando los parámetros de eficiencia del sueño y aumentando el tiempo en fases profundas y REM.",
+    "principio_activo": "No reportado en el artículo",
+    "parte_planta": "No reportado en el artículo",
+    "preparacion": "extracto purificado en fenilpropanoides",
+    "metodo": "ensayo clínico aleatorizado, doble ciego, controlado con placebo en humanos durante 8 semanas",
+    "resultados": "reducción significativa de cortisol y mejora del tiempo en fase profunda de sueño y REM en comparación con el grupo placebo",
+    "referencias": [
+     {
+      "pmid": "35011093",
+      "fragmento": "alleviating stress and improving quality of sleep",
+      "fragmento_es": "aliviar el estrés y mejorar la calidad del sueño",
+      "termino": "alleviating stress and improving quality of sleep",
+      "nivel": "Ensayo clínico en humanos",
+      "en_humanos": true
+     }
+    ],
+    "pmids": [
+     "35011093"
+    ],
+    "nivel": "Ensayo clínico en humanos",
+    "evidencia": "Evidencia clínica",
+    "aviso": ""
+   },
+   {
+    "propiedad": "Regulación del apetito y saciedad",
+    "descripcion": "El tratamiento con un extracto polifenólico derivado de *Lippia citriodora* redujo la sensación de apetito e incrementó la sensación de saciedad en individuos con sobrepeso u obesidad.",
+    "principio_activo": "No reportado en el artículo",
+    "parte_planta": "No reportado en el artículo",
+    "preparacion": "extracto polifenólico (combinado con *Hibiscus sabdariffa*)",
+    "metodo": "ensayo clínico aleatorizado, doble ciego, cruzado y controlado con placebo",
+    "resultados": "cociente de saciedad significativamente mayor en el grupo tratado (5.53 ± 2.91 %mm/kcal) frente a placebo (3.36 ± 2.33 %mm/kcal; p < 0.0001) y menor consumo calórico posterior",
+    "referencias": [
+     {
+      "pmid": "34591168",
+      "fragmento": "A decrease in appetite sensation was observed in Lc-Hs treatment, showing higher satiety quotient",
+      "fragmento_es": "Se observó una disminución en la sensación de apetito en el tratamiento Lc-Hs, mostrando un mayor cociente de saciedad",
+      "termino": "decrease in appetite sensation",
+      "nivel": "Ensayo clínico en humanos",
+      "en_humanos": true
+     }
+    ],
+    "pmids": [
+     "34591168"
+    ],
+    "nivel": "Ensayo clínico en humanos",
+    "evidencia": "Evidencia clínica",
+    "aviso": ""
+   },
+   {
+    "propiedad": "Protección contra el estrés oxidativo y senescencia celular",
+    "descripcion": "Metabolitos biodisponibles de *Aloysia citrodora* identificados en plasma humano demostraron la capacidad de reducir especies reactivas de oxígeno y restaurar la proliferación celular en modelos de laboratorio.",
+    "principio_activo": "verbascósido",
+    "parte_planta": "No reportado en el artículo",
+    "preparacion": "extracto vegetal e identificación de metabolitos en plasma humano",
+    "metodo": "estudio traslacional desde ensayo clínico en humanos hasta modelos celulares de fibroblastos senescentes",
+    "resultados": "restauración de la proliferación y disminución de especies reactivas de oxígeno en fibroblastos senescentes tratados con dosis no tóxicas de verbascósido",
+    "referencias": [
+     {
+      "pmid": "43038781",
+      "fragmento": "restored proliferation and reduced reactive oxygen species in senescent fibroblasts",
+      "fragmento_es": "restauraron la proliferación y redujeron las especies reactivas de oxígeno en fibroblastos senescentes",
+      "termino": "reduced reactive oxygen species",
+      "nivel": "Ensayo clínico en humanos",
+      "en_humanos": true
+     }
+    ],
+    "pmids": [
+     "43038781"
+    ],
+    "nivel": "Ensayo clínico en humanos",
+    "evidencia": "Evidencia clínica",
+    "aviso": ""
+   },
+   {
+    "propiedad": "Actividad citotóxica y antiproliferativa observada en laboratorio",
+    "descripcion": "El extracto de *Aloysia citrodora* demostró efectos citotóxicos contra líneas celulares tumorales in vitro y redujo el tamaño de tumores en modelos animales.",
+    "principio_activo": "No reportado en el artículo",
+    "parte_planta": "No reportado en el artículo",
+    "preparacion": "extracto etilacetato y extracto etanólico",
+    "metodo": "ensayo in vitro (MTT) y modelo in vivo en ratones Balb/C inoculados con células tumorales e inyectados intraperitonealmente",
+    "resultados": "reducción significativa del tamaño tumoral (57.97%) y ausencia de tumor detectable en 44.44% de los animales tratados",
+    "referencias": [
+     {
+      "pmid": "35336667",
+      "fragmento": "demonstrating the antiproliferative efficacy of the ethyl acetate extract",
+      "fragmento_es": "demostrando la eficacia antiproliferativa del extracto de acetato de etilo",
+      "termino": "antiproliferative efficacy",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "35336667"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   },
+   {
+    "propiedad": "Protección contra neurotoxicidad observada en modelos de laboratorio",
+    "descripcion": "Los extractos de la planta atenuaron la neurotoxicidad inducida por acrilamida mediante la reducción del estrés oxidativo y marcadores apoptóticos.",
+    "principio_activo": "No reportado en el artículo",
+    "parte_planta": "No reportado en el artículo",
+    "preparacion": "extractos acuoso y etanólico",
+    "metodo": "modelo animal in vivo en ratas Wistar y ensayo in vitro en células PC12 expuestas a acrilamida",
+    "resultados": "mejora de los trastornos de marcha, disminución de malondialdehído en corteza cerebral y recuperación de los niveles de glutatión",
+    "referencias": [
+     {
+      "pmid": "36186928",
+      "fragmento": "protective effect of L. citriodora aqueous and ethanolic extracts on ACR-induced neurotoxicity",
+      "fragmento_es": "efecto protector de los extractos acuoso y etanólico de L. citriodora sobre la neurotoxicidad inducida por ACR",
+      "termino": "protective effect",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "36186928"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   },
+   {
+    "propiedad": "Actividad antibacteriana in vitro",
+    "descripcion": "El aceite esencial obtenido por hidrodestilación inhibió el crecimiento de diversas cepas bacterianas en ensayos de laboratorio.",
+    "principio_activo": "geranial, neral",
+    "parte_planta": "No reportado en el artículo",
+    "preparacion": "aceite esencial (hidrodestilación Clevenger y asistida por microondas)",
+    "metodo": "ensayo microbiológico in vitro frente a 15 cepas bacterianas",
+    "resultados": "inhibición del crecimiento de 11 de las 15 cepas bacterianas ensayadas",
+    "referencias": [
+     {
+      "pmid": "37299006",
+      "fragmento": "were able to inhibit the growth of eleven out of the fifteen bacterial strains tested",
+      "fragmento_es": "fueron capaces de inhibir el crecimiento de once de las quince cepas bacterianas probadas",
+      "termino": "inhibit the growth",
+      "nivel": "In vitro",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "37299006"
+    ],
+    "nivel": "In vitro",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   }
+  ],
+  "resumenes": [
+   {
+    "pmid": "42191680",
+    "resumen_es": "Revisión sistemática y metaanálisis de 11 ensayos clínicos aleatorizados (503 participantes) sobre los efectos del extracto de *Lippia citriodora* en factores de riesgo cardiometabólico. La suplementación redujo significativamente el peso corporal, el índice de masa corporal, la masa grasa, el colesterol total y la presión arterial sistólica y diastólica, además de elevar el colesterol HDL. Los mayores beneficios se observaron en intervenciones de corta duración y en sujetos con síndrome metabólico."
+   },
+   {
+    "pmid": "42352023",
+    "resumen_es": "Estudio in vitro que evaluó el efecto de la digestión gastrointestinal simulada sobre la composición fenólica y la bioactividad de una infusión de *Aloysia triphylla*. La digestión degradó parcialmente el verbascósido aumentando el isoverbascósido y el ácido cafeico, al tiempo que mantuvo o incrementó la capacidad antioxidante y la actividad antiglicación. Los análisis confirmaron al verbascósido y sus derivados como los principales agentes atrapadores de radicales y metilglioxal."
+   },
+   {
+    "pmid": "42121404",
+    "resumen_es": "Investigación sobre el desarrollo de un recubrimiento comestible activo combinando almidón de yuca (*Manihot esculenta*) y aceite esencial de *Aloysia citrodora*. La formulación óptima con 10% de almidón y 3% de aceite esencial presentó la mayor aceptabilidad sensorial. Asimismo, logró extender la vida útil del fruto de *Physalis peruviana* hasta por 27 días a 10 °C, manteniendo la estabilidad del pH y la acidez."
+   },
+   {
+    "pmid": "41565136",
+    "resumen_es": "Desarrollo de hidrogeles biocompatibles de quitosano y goma xantana incorporando subproductos de destilación (hidrosoles y aguas residuales) de *Aloysia citrodora* Paláu. El pH neutro maximizó la retención de hidrosol (70.3%), y el proceso de recarga aumentó la capacidad antioxidante gracias al elevado contenido de fenoles. El sistema demostró ser una alternativa efectiva para la liberación de compuestos bioactivos."
+   },
+   {
+    "pmid": "38794761",
+    "resumen_es": "Ensayo clínico aleatorizado y controlado con placebo en 71 sujetos sanos con alteraciones del sueño que recibieron un extracto de *Aloysia citrodora* durante 90 días. El grupo suplementado mostró mejoras significativas en la calidad del sueño, latencia y eficiencia evaluadas por el índice PSQI y actigrafía. Además, se registró un aumento significativo en los niveles plasmáticos nocturnos de melatonina en comparación con el placebo."
+   },
+   {
+    "pmid": "35011093",
+    "resumen_es": "Ensayo clínico controlado con placebo de 8 semanas que evaluó un extracto de *Lippia citriodora* purificado en fenilpropanoides en personas con estrés y problemas de sueño. Los participantes con la intervención redujeron significativamente la percepción del estrés y los niveles de cortisol, manteniendo el efecto tras un periodo de lavado. Asimismo, el monitoreo por dispositivos portátiles confirmó un aumento en el porcentaje de tiempo transcurrido en fases de sueño profundo y REM."
+   },
+   {
+    "pmid": "34591168",
+    "resumen_es": "Ensayo clínico aleatorizado, cruzado y controlado con placebo en 33 sujetos con sobrepeso u obesidad para evaluar una combinación de extractos de *Lippia citriodora* e *Hibiscus sabdariffa*. El tratamiento redujo la sensación de apetito y produjo un cociente de saciedad significativamente mayor frente a placebo. De igual forma, se constató un menor consumo de energía durante una comida libre ofrecida tras la prueba."
+   },
+   {
+    "pmid": "33810049",
+    "resumen_es": "Ensayo clínico aleatorizado y controlado con placebo en 80 participantes prehipertensos e hipertensos tipo 1 suplementados con una mezcla de *Hibiscus sabdariffa* y *Lippia citriodora* durante 84 días. La monitorización ambulatoria de la presión arterial evidenció una reducción significativa en los valores diurnos de presión arterial sistólica y diastólica en el grupo tratado, sin variaciones significativas en el grupo placebo."
+   }
+  ],
+  "precauciones": []
+ },
+ "ia_descartadas": [],
+ "taxonomia": {
+  "clave_gbif": 5667503,
+  "clave_coincidencia": 5667503,
+  "nombre_cientifico": "Aloysia citrodora",
+  "nombre_con_autor": "Aloysia citrodora Paláu",
+  "autor": "Paláu",
+  "estado": "ACCEPTED",
+  "nombre_aceptado": "Aloysia citrodora",
+  "rango": "SPECIES",
+  "tipo_coincidencia": "EXACT",
+  "confianza": 100,
+  "reino": "Plantae",
+  "filo": "Tracheophyta",
+  "clase": "Magnoliopsida",
+  "orden": "Lamiales",
+  "familia": "Verbenaceae",
+  "genero": "Aloysia",
+  "especie": "Aloysia citrodora",
+  "basionimo": "",
+  "url": "https://www.gbif.org/species/5667503"
+ },
+ "terminos_alternativos": [
+  "Aloysia citridora",
+  "Aloysia sleumeri",
+  "Aloysia triphylla",
+  "Cordia microcephala",
+  "Lippia citriodora",
+  "Lippia citrodora",
+  "Lippia triphylla",
+  "Lithocardium microcephalum",
+  "Varronia microcephala",
+  "Verbena citriodora",
+  "Verbena citrodora",
+  "Verbena fragrans",
+  "Verbena triphylla",
+  "Zapania citrodora",
+  "Zappania citriodora"
+ ],
+ "papers": {
+  "total": 69,
+  "consulta": "(\"Aloysia citrodora\"[tiab] OR \"Aloysia citrodora\"[mh] OR \"Aloysia citridora\"[tiab] OR \"Aloysia sleumeri\"[tiab] OR \"Aloysia triphylla\"[tiab] OR \"Cordia microcephala\"[tiab] OR \"Lippia citriodora\"[tiab] OR \"Lippia citrodora\"[tiab] OR \"Lippia triphylla\"[tiab] OR \"Lithocardium microcephalum\"[tiab] OR \"Varronia microcephala\"[tiab] OR \"Verbena citriodora\"[tiab] OR \"Verbena citrodora\"[tiab] OR \"Verbena fragrans\"[tiab] OR \"Verbena triphylla\"[tiab] OR \"Zapania citrodora\"[tiab] OR \"Zappania citriodora\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [
+   {
+    "pmid": "42191680",
+    "titulo": "The effect of Lippia Citriodora (LC) extract on cardiometabolic risk factors: a systematic review and meta-analysis.",
+    "autores": [
+     "Xu S",
+     "Huang Z",
+     "Wang K",
+     "Li L",
+     "Zhao X",
+     "Liu Y",
+     "Ding H",
+     "Zhang Q",
+     "Cai M",
+     "Yu Y",
+     "Xu Y",
+     "Yuan X",
+     "Huang Z"
+    ],
+    "revista": "Nutrition & diabetes",
+    "revista_abrev": "Nutr Diabetes",
+    "volumen": "16",
+    "numero": "1",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Systematic Review",
+     "Meta-Analysis",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Humans",
+     "Blood Glucose",
+     "Blood Pressure",
+     "Cardiometabolic Risk Factors",
+     "Cardiovascular Diseases",
+     "Dietary Supplements",
+     "Lipids",
+     "Lippia",
+     "Plant Extracts",
+     "Randomized Controlled Trials as Topic"
+    ],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "BACKGROUND: Cardiometabolic disorders are a growing public health concern worldwide. Lippia citriodora (LC), a polyphenol-rich medicinal plant, has been suggested to offer metabolic benefits due to its antioxidant, anti-inflammatory, and lipid-modulating properties. However, the clinical evidence regarding its efficacy remains inconsistent. This systematic review and meta-analysis aimed to evaluate the effects of LC extract supplementation on key cardiometabolic risk factors in adults.\nMETHODS: A comprehensive literature search was conducted through June 2025 in original databases. Randomized controlled trials (RCTs) investigating the effects of LC extract (alone or combined with Hibiscus sabdariffa) on anthropometric indices, lipid profiles, glycemic markers, and blood pressure were included. Data synthesis was performed using a random-effects model.\nRESULTS: Eleven RCTs with diverse populations (503 participants) and intervention durations (3-12 weeks) were included. LC supplementation significantly reduced body weight (WMD: -2.09 kg), BMI (WMD: -0.70 kg/m²), fat mass (WMD: -0.62%), total cholesterol (WMD: -9.06 mg/dL), systolic blood pressure (WMD: -8.59 mmHg), and diastolic blood pressure (WMD: -3.73 mmHg) as well as increased levels of HDL-C (WMD: +2.10 mg/dL). No significant effects were found for glycemic markers and other lipid profiles. Subgroup analyses suggested enhanced benefits in shorter interventions (≤8 weeks), individuals with metabolic syndrome, and combined formulations. Heterogeneity was generally low across outcomes.\nCONCLUSIONS: LC extract may offer modest but clinically relevant improvements in cardiometabolic risk factors, particularly in weight, lipid profile, and blood pressure. These findings support the potential of LC as an adjunctive intervention, though larger and longer-term trials are warranted to confirm its efficacy.",
+    "doi": "10.1038/s41387-026-00420-2",
+    "issn": [
+     "2044-4052"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13392351",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42191680/",
+    "url_doi": "https://doi.org/10.1038/s41387-026-00420-2",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13392351/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1038/s41387-026-00420-2",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Endocrinology, Diabetes and Metabolism (Q1); Internal Medicine (Q1)",
+    "termino_alternativo": "Lippia citriodora"
+   },
+   {
+    "pmid": "42352023",
+    "titulo": "Impact of Simulated Gastrointestinal Digestion on Antiglycoxidant Activity of Lemon Verbena (Aloysia triphylla) Herbal Tea and Characterization of Key Polyphenols via DPPH/MGO Pre-Column HPLC.",
+    "autores": [
+     "Fraisse D",
+     "Bred A",
+     "Felgines C"
+    ],
+    "revista": "Antioxidants (Basel, Switzerland)",
+    "revista_abrev": "Antioxidants (Basel)",
+    "volumen": "15",
+    "numero": "6",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Aloysia triphylla (lemon verbena, LV) herbal tea is a rich source of phenolic compounds with recognized antioxidant and antiglycoxidant properties, although their stability during digestion remains insufficiently understood. This study evaluated the impact of simulated gastrointestinal digestion on the phenolic composition and bioactivity of LV infusion using a standardized in vitro model. Total phenolic, flavonoid, and phenolic acid contents were determined spectrophotometrically, while individual compounds were analyzed by HPLC. Antioxidant activity was assessed using complementary assays (DPPH•, ABTS•, FRAP, ORAC, and nitric oxide scavenging), and antiglycation activity was evaluated using a BSA/D-ribose model. Digestion did not significantly affect total phenolic and phenolic acid contents, whereas flavonoids moderately decreased during the intestinal phase. Verbascoside underwent partial degradation, leading to increased levels of isoverbascoside and caffeic acid. Despite these transformations, antioxidant capacity was maintained or enhanced, particularly in ABTS and ORAC assays, suggesting a contribution of digestion-derived metabolites. Antiglycation activity remained stable after digestion. Pre-column HPLC analyses identified verbascoside and its derivatives as the main contributors to radical scavenging and methylglyoxal trapping activities. These findings indicate that LV infusion retains its bioactive potential after digestion and supports its relevance as a functional beverage.",
+    "doi": "10.3390/antiox15060717",
+    "issn": [
+     "2076-3921"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13295418",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42352023/",
+    "url_doi": "https://doi.org/10.3390/antiox15060717",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13295418/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/antiox15060717",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Biochemistry (Q1); Cell Biology (Q1); Clinical Biochemistry (Q1); Food Science (Q1); Molecular Biology (Q1); Physiology (Q1)",
+    "termino_alternativo": "Aloysia triphylla"
+   },
+   {
+    "pmid": "42121404",
+    "titulo": "Optimization of an Active Edible Coating Based on Cassava Starch (Manihot esculenta Crantz) and Lemon Verbena Essential Oil (Aloysia citrodora) for the Sustainable Extension of the Shelf Life of Cape Gooseberries (Physalis peruviana L.).",
+    "autores": [
+     "Meneses Quelal O",
+     "Pozo Orbe Y"
+    ],
+    "revista": "Foods (Basel, Switzerland)",
+    "revista_abrev": "Foods",
+    "volumen": "15",
+    "numero": "9",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "This study addresses the imperative need to extend the shelf life of the cape gooseberry (Physalis peruviana L.), a highly perishable yet nutritionally valuable fruit, through the development and optimization of active edible coatings (ECs). The synergy between cassava starch (Manihot esculenta Crantz) and lemon verbena essential oil (Aloysia citrodora), both bioactive components, was investigated for the formulation of protective coatings. A 22 factorial design explored the impact of cassava starch concentrations (8% and 10% w/v) and lemon verbena essential oil (LVEO) (1% and 3% v/v) on the sensory acceptability of coated cape gooseberries. Through binomial logistic regression analysis, it was determined that the formulation with 10% cassava starch and 3% LVEO (T4) exhibited significantly superior sensory acceptability, optimizing the perception of color, odor, flavor, texture, and overall appearance. This optimized formulation (T4) demonstrated a significant improvement in extending the shelf life of cape gooseberries up to 27 days at 10 °C, which is comparable to or exceeds values reported in previous studies on starch-based coatings in similar fruits (e.g., 15-21 days depending on formulation and storage conditions). This performance also exceeded the storage periods observed at 6 °C (6 days) and 8 °C (20 days). Physicochemical analyses revealed remarkable stability of pH and titratable acidity, as well as effective control of moisture loss and the maturity index, even at higher temperatures. Crucially, T4 exhibited superior antimicrobial activity, with a significant reduction in molds, yeasts, and total aerobes, particularly at 10 °C, suggesting an optimal synergistic interaction between the coating and the LVEO under slightly warmer storage conditions. These findings contribute to the advancement of sustainable preservation strategies of cape gooseberries, offering a sustainable solution that reconciles efficient shelf-life extension with consumer acceptability and optimizes storage conditions, with significant implications for reducing food waste and enhancing the global marketability of this fruit.",
+    "doi": "10.3390/foods15091459",
+    "issn": [
+     "2304-8158"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13163850",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42121404/",
+    "url_doi": "https://doi.org/10.3390/foods15091459",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13163850/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/foods15091459",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Health Professions (miscellaneous) (Q1); Health (social science) (Q1); Plant Science (Q1); Microbiology (Q2)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "41565136",
+    "titulo": "Chitosan-xanthan gum-based hydrogels loaded with essential oil distillation by-products of Aloysia citrodora Paláu for antimicrobial systems.",
+    "autores": [
+     "Almeida HHS",
+     "Santamaria-Echart A",
+     "Amaral JS",
+     "Aquino LL",
+     "Rodrigues AE",
+     "Barreiro MF"
+    ],
+    "revista": "International journal of biological macromolecules",
+    "revista_abrev": "Int J Biol Macromol",
+    "volumen": "342",
+    "numero": "Pt 2",
+    "paginas": "150368",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Hydrogels",
+     "Chitosan",
+     "Oils, Volatile",
+     "Polysaccharides, Bacterial",
+     "Anti-Infective Agents",
+     "Hydrogen-Ion Concentration",
+     "Staphylococcus aureus",
+     "Antioxidants",
+     "Anti-Bacterial Agents"
+    ],
+    "tipo_estudio": "Fitoquímico / otro",
+    "nivel_evidencia": "Baja",
+    "resumen": "Hydrogels, 3D hydrophilic networks formed by oppositely charged biopolymers like chitosan and xanthan gum, offer a safe, non-toxic, and biocompatible option for delivery applications. Essential oil (EO) by-products, such as hydrosols and wastewater, are sources of antioxidant and antimicrobial compounds, but their high dilution can limit direct applications. In this context, this work focused on the development of hydrogels via electrostatic complexation incorporating hydrosol and wastewater by-products from the steam distillation of Aloysia citrodora Paláu, using a two-stage approach: (a) initial loading during hydrogel formation and (b) subsequent reloading of the hydrogels to further enhance the concentration of bioactive compounds. The effect of pH (4, 7, and 11) on polymer complexation was evaluated, as it influences polymer-polymer and polymer-bioactive compound interactions by modifying the protonation and deprotonation states of their functional groups. This effect was evident in swelling, release kinetics, morphology, and rheological properties. Fourier-transform infrared (FTIR) analysis confirmed the successful formation of the polymer complex. Neutral pH hydrogels showed the highest hydrosol entrapment (70.3%) and were selected as the most promising systems. Biological characterisation showed that the reloading process enhanced bioactivity. Wastewater-load-reload improved antioxidant capacity, driven by the high phenolic content. Moreover, hydrosol-loaded-reload systems exhibited antimicrobial activity, with bactericidal effects against Staphylococcus aureus and Escherichia coli, outperforming both unloaded and loaded systems. These findings highlight the potential of loading and reloading steps to valorise EO by-products, producing sustainable, functional hydrogels with high bioactivity, suitable for food, pharmaceutical, medical, and biotechnological applications.",
+    "doi": "10.1016/j.ijbiomac.2026.150368",
+    "issn": [
+     "1879-0003",
+     "0141-8130"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41565136/",
+    "url_doi": "https://doi.org/10.1016/j.ijbiomac.2026.150368",
+    "url_pmc": "",
+    "sciencedirect": "sin verificar",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1016/j.ijbiomac.2026.150368",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Biochemistry (Q1); Biomaterials (Q1); Food Science (Q1); Structural Biology (Q1); Molecular Biology (Q2)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "38794761",
+    "titulo": "Dietary Supplementation with an Extract of Aloysia citrodora (Lemon verbena) Improves Sleep Quality in Healthy Subjects: A Randomized Double-Blind Controlled Study.",
+    "autores": [
+     "Pérez-Piñero S",
+     "Muñoz-Carrillo JC",
+     "Echepare-Taberna J",
+     "Muñoz-Cámara M",
+     "Herrera-Fernández C",
+     "García-Guillén AI",
+     "Ávila-Gandía V",
+     "Navarro P",
+     "Caturla N",
+     "Jones J",
+     "López-Román FJ"
+    ],
+    "revista": "Nutrients",
+    "revista_abrev": "Nutrients",
+    "volumen": "16",
+    "numero": "10",
+    "paginas": "",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Randomized Controlled Trial"
+    ],
+    "mesh": [
+     "Humans",
+     "Double-Blind Method",
+     "Dietary Supplements",
+     "Male",
+     "Plant Extracts",
+     "Female",
+     "Adult",
+     "Sleep Quality",
+     "Middle Aged",
+     "Melatonin",
+     "Healthy Volunteers",
+     "Young Adult",
+     "Sleep",
+     "Sleep Wake Disorders"
+    ],
+    "tipo_estudio": "Ensayo clínico (humanos)",
+    "nivel_evidencia": "Alta",
+    "resumen": "Seventy-one healthy subjects with sleep disturbances participated in a randomized, double-blind controlled trial in which dietary supplementation with an extract of Aloysia citrodora (lemon verbena) (n = 33) or placebo (n = 38) was administered for 90 days. There were between-group differences in favor of the experimental group in the visual analogue scale (VAS) for sleep quality (6.5 ± 1.6 vs. 5.5 ± 2.1, p = 0.021) as well as in the overall score (5.8 ± 2.4, p = 0.008) and scores for sleep latency (1.6 ± 1.0 vs. 1.9 ± 0.7, p = 0.027) and sleep efficiency (84.5 ± 12.8 vs. 79.8 ± 13.6, p = 0.023) in the Pittsburgh Sleep Quality Index (PSQI). Sleep-related variables (latency, efficiency, wakefulness after sleep onset, awakenings) assessed by actigraphy also showed better scores in the experimental group (p = 0.001). Plasma nocturnal melatonin levels also increased significantly in the experimental group (199.7 ± 135.3 vs. 174.7 ± 115.4 pg/mL, p = 0.048). Changes in anthropometric parameters and physical activity levels were not found. In summary, a dietary supplement of lemon verbena administered for 3 months was associated with a significant improvement in sleep quality as compared with placebo in a population of healthy subjects with sleep problems.",
+    "doi": "10.3390/nu16101523",
+    "issn": [
+     "2072-6643"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC11123999",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38794761/",
+    "url_doi": "https://doi.org/10.3390/nu16101523",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11123999/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/nu16101523",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "35011093",
+    "titulo": "Anxiolytic Effect and Improved Sleep Quality in Individuals Taking Lippia citriodora Extract.",
+    "autores": [
+     "Martínez-Rodríguez A",
+     "Martínez-Olcina M",
+     "Mora J",
+     "Navarro P",
+     "Caturla N",
+     "Jones J"
+    ],
+    "revista": "Nutrients",
+    "revista_abrev": "Nutrients",
+    "volumen": "14",
+    "numero": "1",
+    "paginas": "",
+    "anio": 2022,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Randomized Controlled Trial"
+    ],
+    "mesh": [
+     "Adult",
+     "Anti-Anxiety Agents",
+     "Dietary Supplements",
+     "Double-Blind Method",
+     "Female",
+     "Glucosides",
+     "Humans",
+     "Lippia",
+     "Male",
+     "Middle Aged",
+     "Phenols",
+     "Placebos",
+     "Plant Extracts",
+     "Plant Leaves",
+     "Sleep Quality",
+     "Spain",
+     "Stress, Psychological",
+     "Surveys and Questionnaires",
+     "Polyphenols"
+    ],
+    "tipo_estudio": "Ensayo clínico (humanos)",
+    "nivel_evidencia": "Alta",
+    "resumen": "The current fast-moving, hectic lifestyle has increased the number of individuals worldwide with difficulties in managing stress, which in turn is also affecting their sleep quality. Therefore, the objective of the current study was to assess a natural plant-based dietary supplement comprised of lemon verbena (Lippia citriodora) extract, purified in phenylpropanoids, in alleviating stress and improving quality of sleep. A double-blind, placebo-controlled study was conducted for 8 weeks, followed by a 4-week washout period. Both validated questionnaires and functional tests were performed during the study, whereas questionnaires were used after the washout. As a result, the group taking the lemon verbena extract significantly reduced their perception of stress after 8 weeks, which was corroborated by a significant decrease in cortisol levels. After the washout period, the subjects reported to present even lower stress levels, due to the lasting effect of the ingredient. As for sleep quality, the subjects taking the supplement reported feeling better rested, with a stronger effect observed in women. Sleep tracking using a wearable device revealed that the supplement users improved their times in the deeper stages of sleep, specifically their percentage of time in deep sleep and REM. In conclusion, lemon verbena extract purified in phenylpropanoids is revealed as a natural solution to help individuals to improve their stress and sleep quality.",
+    "doi": "10.3390/nu14010218",
+    "issn": [
+     "2072-6643"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC8747367",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35011093/",
+    "url_doi": "https://doi.org/10.3390/nu14010218",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747367/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/nu14010218",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
+    "termino_alternativo": "Lippia citriodora"
+   },
+   {
+    "pmid": "34591168",
+    "titulo": "Effectiveness of a polyphenolic extract (Lippia citriodora and Hibiscus sabdariffa) on appetite regulation in overweight and obese grade I population: an 8-week randomized, double-blind, cross-over, placebo-controlled trial.",
+    "autores": [
+     "Serna A",
+     "Marhuenda J",
+     "Arcusa R",
+     "Pérez-Piñero S",
+     "Sánchez-Macarro M",
+     "García-Muñoz AM",
+     "Victoria-Montesinos D",
+     "Cánovas F",
+     "López-Román FJ"
+    ],
+    "revista": "European journal of nutrition",
+    "revista_abrev": "Eur J Nutr",
+    "volumen": "61",
+    "numero": "2",
+    "paginas": "825-841",
+    "anio": 2022,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Randomized Controlled Trial"
+    ],
+    "mesh": [
+     "Adult",
+     "Appetite",
+     "Appetite Regulation",
+     "Cross-Over Studies",
+     "Energy Intake",
+     "Female",
+     "Ghrelin",
+     "Hibiscus",
+     "Humans",
+     "Insulin",
+     "Lippia",
+     "Male",
+     "Middle Aged",
+     "Obesity",
+     "Overweight",
+     "Plant Extracts",
+     "Young Adult"
+    ],
+    "tipo_estudio": "Ensayo clínico (humanos)",
+    "nivel_evidencia": "Alta",
+    "resumen": "INTRODUCTION: Polyphenols have shown capacity to improve appetite sensation, leading to enhanced control of body weight. However, despite being related with hunger-related hormones, metabolic and mechanism are not well known.\nMETHODS: The effectiveness of a nutraceutical composed of extract to Lippia citriodora and Hibiscus sabdarrifa (Lc-Hs) for controlling satiety and hunger was analyzed in a cross-over, placebo-controlled (Pla) clinical intervention. The study was divided in two 60-day periods separated by 30-day length wash-out period. At the end of each period, overweight and obese subjects (n = 33; age = 33.76 ± 12.23; BMI = 28.20 kg/m2 ± 2.47; fat mass 30.65 ± 8.39%; both sexes were proposed to eat an ad-libitum meal. Meanwhile, appetite sensation was determined by visual analog scales at different times. Moreover, blood extraction was performed to determine biochemical parameters (lipid and glucidic profile and safety parameters) and to evaluate hunger-related hormones (insulin, leptin, ghrelin, adiponectin, GLP-1 and peptide YY).\nRESULTS: A decrease in appetite sensation was observed in Lc-Hs treatment, showing higher satiety quotient (Pla = 3.36 ± 2.33%mm/kcal; Lc-Hs = 5.53 ± 2.91%mm/kcal; p < 0.0001). Area under the curve was higher in Pla compared to Lc-Hs during the test, from baseline to minute 240 (240 (Pla 9136.65 ± 2261.46% x min-1; Lc-Hs 8279.73 ± 2745.71% x min-1; p < 0.014). Energy consumption was lower for subjects treated with Lc-Hs (774.44 ± 247.77 kcal) compared to those treated with Pla (849.52 ± 246.54 kcal) (p < 0.004). Leptin values varied from baseline (Pla 12.36 ± 1.98 ng/mL; Lc-Hs 13.13 ± 1.99 ng/mL) to the end of the study (Pla 12.60 ± 2.02 ng/mL; Lc-Hs 12.06 ± 2.05 ng/mL; p < 0.047). GLP-1 values varied (p < 0.001) in Lc-Hs treatment from baseline (4.34 ± 0.49 ng/mL) to the end of the study (3.23 ± 0.52 ng/mL).\nCONCLUSION: The supplementation with the Lc-Hs extract decreases appetite sensation in overweight and obese population, reducing calorie intake after an ad-libitum meal. Due to variation on hunger-related hormones and the relationship between satiety feeling, it would be interesting to develop future research focused on the variation of the hormones themselves.",
+    "doi": "10.1007/s00394-021-02678-x",
+    "issn": [
+     "1436-6215",
+     "1436-6207"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC8854308",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34591168/",
+    "url_doi": "https://doi.org/10.1007/s00394-021-02678-x",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8854308/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1007/s00394-021-02678-x",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Medicine (miscellaneous) (Q1); Nutrition and Dietetics (Q1)",
+    "termino_alternativo": "Lippia citriodora"
+   },
+   {
+    "pmid": "33810049",
+    "titulo": "A Randomized, Double-Blind, Placebo-Controlled Trial to Determine the Effectiveness of a Polyphenolic Extract (Hibiscus sabdariffa and Lippia citriodora) for Reducing Blood Pressure in Prehypertensive and Type 1 Hypertensive Subjects.",
+    "autores": [
+     "Marhuenda J",
+     "Pérez-Piñero S",
+     "Arcusa R",
+     "Victoria-Montesinos D",
+     "Cánovas F",
+     "Sánchez-Macarro M",
+     "García-Muñoz AM",
+     "Querol-Calderón M",
+     "López-Román FJ"
+    ],
+    "revista": "Molecules (Basel, Switzerland)",
+    "revista_abrev": "Molecules",
+    "volumen": "26",
+    "numero": "6",
+    "paginas": "",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Randomized Controlled Trial"
+    ],
+    "mesh": [
+     "Adult",
+     "Blood Pressure",
+     "Double-Blind Method",
+     "Female",
+     "Hibiscus",
+     "Humans",
+     "Hypertension",
+     "Lippia",
+     "Male",
+     "Middle Aged",
+     "Phytotherapy",
+     "Plant Extracts",
+     "Polyphenols"
+    ],
+    "tipo_estudio": "Ensayo clínico (humanos)",
+    "nivel_evidencia": "Alta",
+    "resumen": "Hypertension is an important factor of cardiovascular diseases and contributes to their negative consequences including mortality. The World Health Organization estimated that 54% of strokes and 47% of cases of ischemic heart illness are related to high blood pressure. Recently, Hibiscus sabdariffa (HS) and Lippia citriodora (LC) have attracted scientific interest, and they are recognized for their high content of polyphenols as these may prevent several disease factors, such as hypertension. The aim of the present study is to determine if supplementation with an HS-LC blend (MetabolAid®) may be effective for the treatment of type 1 hypertensive sedentary populations. A total of 80 type 1 hypertensive subjects of both sexes were included in the study and were treated with placebo or the HS-LC extract, and both groups were treated over 84 days. The blood pressure (diastolic, systolic, and pulse pressure) was measured throughout the day, for each of the days of the study duration and determined using Ambulatory Blood Pressure Monitoring (ABPM). Physical activity was determined throughout the study to ensure similar conditions related to exercise. The results showed the capacity for reducing the blood pressure parameters in the case of the HS-LC extract. The daily consumption of the HS-LC extract but not the placebo over 84 days was able to reduce the daytime parameters related to blood pressure. The most remarkable results were observed in the measurements performed during the daytime, especially in the systolic blood pressure showing statistically significant variation.",
+    "doi": "10.3390/molecules26061783",
+    "issn": [
+     "1420-3049"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC8005037",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33810049/",
+    "url_doi": "https://doi.org/10.3390/molecules26061783",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8005037/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/molecules26061783",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Analytical Chemistry (Q1); Chemistry (miscellaneous) (Q1); Medicine (miscellaneous) (Q1); Organic Chemistry (Q1); Pharmaceutical Science (Q1); Physical and Theoretical Chemistry (Q1); Drug Discovery (Q2); Molecular Medicine (Q2)",
+    "termino_alternativo": "Lippia citriodora"
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Aloysia+citrodora%22%5Btiab%5D+OR+%22Aloysia+citrodora%22%5Bmh%5D+OR+%22Aloysia+citridora%22%5Btiab%5D+OR+%22Aloysia+sleumeri%22%5Btiab%5D+OR+%22Aloysia+triphylla%22%5Btiab%5D+OR+%22Cordia+microcephala%22%5Btiab%5D+OR+%22Lippia+citriodora%22%5Btiab%5D+OR+%22Lippia+citrodora%22%5Btiab%5D+OR+%22Lippia+triphylla%22%5Btiab%5D+OR+%22Lithocardium+microcephalum%22%5Btiab%5D+OR+%22Varronia+microcephala%22%5Btiab%5D+OR+%22Verbena+citriodora%22%5Btiab%5D+OR+%22Verbena+citrodora%22%5Btiab%5D+OR+%22Verbena+fragrans%22%5Btiab%5D+OR+%22Verbena+triphylla%22%5Btiab%5D+OR+%22Zapania+citrodora%22%5Btiab%5D+OR+%22Zappania+citriodora%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"Aloysia citrodora\"[tiab] OR \"Aloysia citrodora\"[mh] OR \"Aloysia citridora\"[tiab] OR \"Aloysia sleumeri\"[tiab] OR \"Aloysia triphylla\"[tiab] OR \"Cordia microcephala\"[tiab] OR \"Lippia citriodora\"[tiab] OR \"Lippia citrodora\"[tiab] OR \"Lippia triphylla\"[tiab] OR \"Lithocardium microcephalum\"[tiab] OR \"Varronia microcephala\"[tiab] OR \"Verbena citriodora\"[tiab] OR \"Verbena citrodora\"[tiab] OR \"Verbena fragrans\"[tiab] OR \"Verbena triphylla\"[tiab] OR \"Zapania citrodora\"[tiab] OR \"Zappania citriodora\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2021,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "encontrados": 105,
+   "revisados": 100,
+   "cumplen": 69,
+   "etapas": [
+    [
+     "Coinciden con el nombre de la planta",
+     196
+    ],
+    [
+     "Además con el tema de búsqueda",
+     194
+    ],
+    [
+     "Además en inglés",
+     193
+    ],
+    [
+     "Publicados desde 2019",
+     105
+    ],
+    [
+     "Revista Q1-Q3",
+     69
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": true
+  }
+ },
+ "papers_recientes": 69,
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Aloysia citrodora\"[tiab] OR \"Aloysia citrodora\"[mh] OR \"Aloysia citridora\"[tiab] OR \"Aloysia sleumeri\"[tiab] OR \"Aloysia triphylla\"[tiab] OR \"Cordia microcephala\"[tiab] OR \"Lippia citriodora\"[tiab] OR \"Lippia citrodora\"[tiab] OR \"Lippia triphylla\"[tiab] OR \"Lithocardium microcephalum\"[tiab] OR \"Varronia microcephala\"[tiab] OR \"Verbena citriodora\"[tiab] OR \"Verbena citrodora\"[tiab] OR \"Verbena fragrans\"[tiab] OR \"Verbena triphylla\"[tiab] OR \"Zapania citrodora\"[tiab] OR \"Zappania citriodora\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2021,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ],
+  "encontrados": 105,
+  "revisados": 100,
+  "cumplen": 69,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    196
+   ],
+   [
+    "Además con el tema de búsqueda",
+    194
+   ],
+   [
+    "Además en inglés",
+    193
+   ],
+   [
+    "Publicados desde 2019",
+    105
+   ],
+   [
+    "Revista Q1-Q3",
+    69
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ },
+ "corpus_total": 103,
+ "papers_por_anio": {
+  "2019": 16,
+  "2020": 13,
+  "2021": 19,
+  "2022": 11,
+  "2023": 7,
+  "2024": 14,
+  "2025": 11,
+  "2026": 12
+ },
+ "nombres_comunes": {
+  "Inglés": [
+   "Lemon beebrush",
+   "Lemon verbena, Lemon beebrush",
+   "Lemon-verbena"
+  ],
+  "Español": [
+   "Cedrón"
+  ],
+  "Portugués": [
+   "Cidrão",
+   "Salva-limão"
+  ]
+ },
+ "imagenes": {
+  "taxon_id": 332455,
+  "nombre_inat": "Aloysia citrodora",
+  "nombre_comun_es": "cedrón",
+  "url_taxon": "https://www.inaturalist.org/taxa/332455",
+  "observaciones": 4586,
+  "foto_principal": null,
+  "fotos": [
+   {
+    "id": 2332506,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/2332506/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/2332506/medium.jpg",
+    "autor": "(c) M a n u e l, some rights reserved (CC BY-SA)",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/photos/2332506",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 349080,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/349080/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/349080/medium.jpg",
+    "autor": "(c) Dick Culbert, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/349080",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 130245196,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/130245196/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/130245196/medium.jpg",
+    "autor": "(c) camilay22, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/130245196",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 112129103,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/112129103/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/112129103/medium.jpg",
+    "autor": "(c) gra-moll, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/112129103",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 647223189,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/647223189/large.jpg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/647223189/medium.jpg",
+    "autor": "(c) Lizet Mayli Mejía Penadillo, some rights reserved (CC BY-SA)",
+    "licencia": "CC BY-SA",
+    "enlace": "https://www.inaturalist.org/photos/647223189",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 110875895,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/110875895/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/110875895/medium.jpeg",
+    "autor": "(c) anacristina_colquehuanca, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/110875895",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 101769208,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/101769208/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/101769208/medium.jpeg",
+    "autor": "(c) Edgar Heim, some rights reserved (CC BY-NC)",
+    "licencia": "CC BY-NC",
+    "enlace": "https://www.inaturalist.org/photos/101769208",
+    "fuente": "iNaturalist"
+   },
+   {
+    "id": 345515592,
+    "url": "https://inaturalist-open-data.s3.amazonaws.com/photos/345515592/large.jpeg",
+    "miniatura": "https://inaturalist-open-data.s3.amazonaws.com/photos/345515592/medium.jpeg",
+    "autor": "(c) Ellky Arteta Paredes, some rights reserved (CC BY)",
+    "licencia": "CC BY",
+    "enlace": "https://www.inaturalist.org/photos/345515592",
+    "fuente": "iNaturalist"
+   }
+  ]
+ },
+ "habitat": {
+  "total_peru": 19,
+  "total_mundo": 1506,
+  "departamentos": {
+   "Arequipa": 4,
+   "Moquegua": 3,
+   "Lima": 3,
+   "Áncash": 2,
+   "Cajamarca": 2,
+   "Cusco": 1
+  },
+  "puntos": [
+   {
+    "departamento": "Arequipa",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "CJR7+74Q Plaza de Polobaya Chico, Polobaya 04320, Perú",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2023-12-24",
+    "institucion": "iNaturalist",
+    "altitud": "",
+    "lat": -16.559322,
+    "lon": -71.387069,
+    "clave": 6398754367,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Moquegua",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Moquegua, Perú",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2021-01-19",
+    "institucion": "iNaturalist",
+    "altitud": "",
+    "lat": -17.192736,
+    "lon": -70.932814,
+    "clave": 3031940531,
+    "incertidumbre_m": 5707.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima Province, Peru",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2021-03-19",
+    "institucion": "iNaturalist",
+    "altitud": "",
+    "lat": -12.085947,
+    "lon": -76.9934,
+    "clave": 3112718396,
+    "incertidumbre_m": 8.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Arequipa",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Caylloma, Perú",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2021-04-10",
+    "institucion": "iNaturalist",
+    "altitud": "",
+    "lat": -15.6118,
+    "lon": -71.861893,
+    "clave": 3097222703,
+    "incertidumbre_m": 15.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Moquegua",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Avenida Circunvalación, Departamento de Moquegua, PE",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2020-09-26",
+    "institucion": "iNaturalist",
+    "altitud": "",
+    "lat": -17.198057,
+    "lon": -70.91475,
+    "clave": 2901567542,
+    "incertidumbre_m": 790.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Arequipa",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Altstadt von Arequipa, Arequipa, Peru",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2015-01-01",
+    "institucion": "iNaturalist",
+    "altitud": "",
+    "lat": -16.411132,
+    "lon": -71.546037,
+    "clave": 2984437481,
+    "incertidumbre_m": 61.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Arequipa",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "San Martin de Socabaya, Arequipa, Perú",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2014-03-29",
+    "institucion": "iNaturalist",
+    "altitud": "",
+    "lat": -16.443026,
+    "lon": -71.530535,
+    "clave": 3301821951,
+    "incertidumbre_m": 2.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Moquegua",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ubinas District, Tassa, Jardin en Tassa.",
+    "habitat": "Cultivated garden.",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-05",
+    "institucion": "",
+    "altitud": "",
+    "lat": -16.18417,
+    "lon": -70.69528,
+    "clave": 2515910844,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Cusco",
+    "provincia": "Urubamba",
+    "distrito": "",
+    "localidad": "Dtto. Huayllabamba. Quebrada de Huayoccari - Laguna de Yanaccocha.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1988-12-19",
+    "institucion": "MO",
+    "altitud": "3380 m",
+    "lat": -13.354167,
+    "lon": -72.065278,
+    "clave": 1261148724,
+    "incertidumbre_m": null,
+    "altitud_m": 3380,
+    "precision_altitud_m": 480.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Áncash",
+    "provincia": "Huaraz",
+    "distrito": "",
+    "localidad": "Purchased in the weekly herb market, the Thursday market.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1986-06-05",
+    "institucion": "MO",
+    "altitud": "3100 m",
+    "lat": -9.516667,
+    "lon": -77.516667,
+    "clave": 1262232665,
+    "incertidumbre_m": null,
+    "altitud_m": 3100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
+   },
+   {
+    "departamento": "Loreto",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perù",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "",
+    "altitud": "",
+    "lat": -6.86997,
+    "lon": -75.045851,
+    "clave": 6925724472,
+    "incertidumbre_m": 1414800.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "incertidumbre de ±1415 km"
+   }
+  ],
+  "altitud": {
+   "min": 3100,
+   "max": 3380,
+   "mediana": 3240,
+   "n": 2
+  },
+  "paises": [
+   {
+    "pais": "BR",
+    "registros": 190
+   },
+   {
+    "pais": "EC",
+    "registros": 164
+   },
+   {
+    "pais": "AR",
+    "registros": 143
+   },
+   {
+    "pais": "ES",
+    "registros": 143
+   },
+   {
+    "pais": "MX",
+    "registros": 110
+   },
+   {
+    "pais": "US",
+    "registros": 68
+   },
+   {
+    "pais": "FR",
+    "registros": 64
+   },
+   {
+    "pais": "CL",
+    "registros": 43
+   }
+  ],
+  "url": "https://www.gbif.org/occurrence/search?taxon_key=5667503&country=PE"
+ },
+ "compuestos": [
+  {
+   "qid": "Q417155",
+   "nombre": "rose oxide",
+   "nombre_en": "rose oxide",
+   "formula": "C10H18O",
+   "cid": 27866,
+   "familia": "Carbohidratos",
+   "wikidata": "https://www.wikidata.org/wiki/Q417155",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/27866",
+   "sinonimos": [
+    "Rose oxide",
+    "4-Methyl-2-(2-methylprop-1-en-1-yl)tetrahydro-2H-pyran",
+    "Rosenoxide",
+    "Rosoxide",
+    "4-methyl-2-(2-methylprop-1-enyl)oxane",
+    "Tetrahydro-4-methyl-2-(2-methyl-1-propenyl)-2H-pyran",
+    "2H-Pyran, tetrahydro-4-methyl-2-(2-methyl-1-propenyl)-",
+    "4-methyl-2-(2-methylprop-1-en-1-yl)oxane"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q2967432",
+   "nombre": "chryseriol",
+   "nombre_en": "chryseriol",
+   "formula": "C16H12O6",
+   "cid": 5280666,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q2967432",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5280666",
+   "sinonimos": [
+    "Chrysoeriol",
+    "Chryseriol",
+    "3'-Methoxyapigenin",
+    "Luteolin 3'-methyl ether",
+    "3'-O-Methylluteolin",
+    "4',5,7-trihydroxy-3'-methoxyflavone",
+    "Chrysoriol",
+    "5,7-dihydroxy-2-(4-hydroxy-3-methoxyphenyl)chromen-4-one"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q15634189",
+   "nombre": "Cirsilineol",
+   "nombre_en": "fastigenin",
+   "formula": "C18H16O7",
+   "cid": 162464,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q15634189",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162464",
+   "sinonimos": [
+    "Cirsilineol",
+    "Eupatrin",
+    "Anisomelin",
+    "Fastigenin",
+    "4',5-Dihydroxy-3',6,7-trimethoxyflavone",
+    "5,4'-Dihydroxy-6,7,3'-trimethoxyflavone",
+    "4',5-dihydroxy-3',6,7-trimethoxy-flavone",
+    "2-(4-hydroxy-3-methoxyphenyl)-6,7-dimethoxychromen-4-one"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27106177",
+   "nombre": "cirsiliol",
+   "nombre_en": "cirsiliol",
+   "formula": "C17H14O7",
+   "cid": 160237,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27106177",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/160237",
+   "sinonimos": [
+    "Cirsiliol",
+    "3',4',5-Trihydroxy-6,7-dimethoxyflavone",
+    "6,7-Dimethoxy-5,3',4'-trihydroxyflavone",
+    "2-(3,4-dihydroxyphenyl)-5-hydroxy-6,7-dimethoxychromen-4-one",
+    "3',4',5-trihydroxy-6,7-dimethoxy-flavone",
+    "8W4Y5JK3XE",
+    "6,7-DIMETHOXY-3',4',5-TRIHYDROXYFLAVONE",
+    "Crisiliol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27155276",
+   "nombre": "cirsimaritin",
+   "nombre_en": "cirsimaritin",
+   "formula": "C17H14O6",
+   "cid": 188323,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27155276",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/188323",
+   "sinonimos": [
+    "Cirsimaritin",
+    "Scrophulein",
+    "4',5-Dihydroxy-6,7-dimethoxyflavone",
+    "Skrofulein",
+    "7-Methylcapillarisin",
+    "5-hydroxy-2-(4-hydroxyphenyl)-6,7-dimethoxychromen-4-one",
+    "F59VJ7UX6B",
+    "4',5-dihydroxy-6,7-dimethoxy-flavone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q1649664",
+   "nombre": "diosmetin",
+   "nombre_en": "diosmetin",
+   "formula": "C16H12O6",
+   "cid": 5281612,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q1649664",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281612",
+   "sinonimos": [
+    "Diosmetin",
+    "Luteolin 4'-methyl ether",
+    "Salinigricoflavonol",
+    "4'-Methylluteolin",
+    "Diosmetine",
+    "3',5,7-trihydroxy-4'-methoxyflavone",
+    "5,7,3'-Trihydroxy-4'-methoxyflavone",
+    "5,7-dihydroxy-2-(3-hydroxy-4-methoxyphenyl)chromen-4-one"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q3060386",
+   "nombre": "eupatorin",
+   "nombre_en": "eupatorin",
+   "formula": "C18H16O7",
+   "cid": 97214,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q3060386",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/97214",
+   "sinonimos": [
+    "Eupatorin",
+    "3',5-Dihydroxy-4',6,7-trimethoxyflavone",
+    "Eupatorine",
+    "5,3'-Dihydroxy-6,7,4'-trimethoxyflavone",
+    "Flavone, 3',5-dihydroxy-4',6,7-trimethoxy-",
+    "Bulk Inquiry",
+    "Eupatorin (Standard)",
+    "Eupatorin - 94%"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q15410994",
+   "nombre": "Hispidulina",
+   "nombre_en": "hispidulin",
+   "formula": "C16H12O6",
+   "cid": 5281628,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q15410994",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281628",
+   "sinonimos": [
+    "Hispidulin",
+    "Dinatin",
+    "Scutellarein 6-methyl ether",
+    "4',5,7-Trihydroxy-6-methoxyflavone",
+    "Salvitin",
+    "5,7-dihydroxy-2-(4-hydroxyphenyl)-6-methoxychromen-4-one",
+    "4',5,7-trihydroxy-6-methoxy-flavone",
+    "5,7-Dihydroxy-2-(4-hydroxyphenyl)-6-methoxy-4H-chromen-4-one"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27134618",
+   "nombre": "jaceosidin",
+   "nombre_en": "jaceosidin",
+   "formula": "C17H14O7",
+   "cid": 5379096,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27134618",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5379096",
+   "sinonimos": [
+    "Jaceosidin",
+    "4',5,7-Trihydroxy-3',6-dimethoxyflavone",
+    "Jaceosidin (Standard)",
+    "GLAAQZFBFGEBPS-UHFFFAOYSA-N",
+    "JACEOSIDINE",
+    "JASEOCIDIN",
+    "5,7,4'-trihydroxy-6,3'-dimethoxyflavone",
+    "FLAVONE, 4',5,7-TRIHYDROXY-3',6-DIMETHOXY-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q3347189",
+   "nombre": "Nepetín",
+   "nombre_en": "nepetin",
+   "formula": "C16H12O7",
+   "cid": 5317284,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q3347189",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5317284",
+   "sinonimos": [
+    "Nepetin",
+    "6-Methoxyluteolin",
+    "EUPAFOLIN",
+    "2-(3,4-dihydroxyphenyl)-5,7-dihydroxy-6-methoxychromen-4-one",
+    "I3O7LF3GED",
+    "Flavone, 3',4',5,7-tetrahydroxy-6-methoxy-",
+    "5,7,3',4'-TETRAHYDROXY-6-METHOXY FLAVONE",
+    "?6-METHOXYLUTEOLIN"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q15425293",
+   "nombre": "Pectolinarigenin",
+   "nombre_en": "Pectolinarigenin",
+   "formula": "C17H14O6",
+   "cid": 5320438,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q15425293",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5320438",
+   "sinonimos": [
+    "Pectolinarigenin",
+    "Pectolinaringenin",
+    "5,7-Dihydroxy-4',6-dimethoxyflavone",
+    "6-methoxyacacetin",
+    "4'-Methylcapillarisin",
+    "4U3UZ1K35N",
+    "5,7-dihydroxy-6-methoxy-2-(4-methoxyphenyl)chromen-4-one",
+    "Flavone, 5,7-dihydroxy-4',6-dimethoxy-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q63398893",
+   "nombre": "Salvigenin",
+   "nombre_en": "Salvigenin",
+   "formula": "C18H16O6",
+   "cid": 161271,
+   "familia": "Compuestos fenólicos",
+   "wikidata": "https://www.wikidata.org/wiki/Q63398893",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/161271",
+   "sinonimos": [
+    "Salvigenin",
+    "psathyrotin",
+    "5-Hydroxy-6,7,4'-trimethoxyflavone",
+    "7-O-methylpectolinarigenin",
+    "5-hydroxy-6,7-dimethoxy-2-(4-methoxyphenyl)chromen-4-one",
+    "5-hydroxy-6,7,4'-trimethoxy-flavone",
+    "5-Hydroxy-6,7-dimethoxy-2-(4-methoxyphenyl)-4H-chromen-4-one",
+    "5-hydroxy-4',6,7-trimethoxyflavone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q23055354",
+   "nombre": "6-hydroxyluteolin",
+   "nombre_en": "6-hydroxyluteolin",
+   "formula": "C15H10O7",
+   "cid": 5281642,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q23055354",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281642",
+   "sinonimos": [
+    "6-Hydroxyluteolin",
+    "Demethylpedalitin",
+    "5,6,7,3',4'-Pentahydroxyflavone",
+    "6-OH-Luteolin",
+    "2-(3,4-dihydroxyphenyl)-5,6,7-trihydroxychromen-4-one",
+    "3',4',5,6,7-Pentahydroxyflavone",
+    "2-(3,4-dihydroxyphenyl)-5,6,7-trihydroxy-4H-chromen-4-one",
+    "NORNEPETIN"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q424567",
+   "nombre": "Apigenina",
+   "nombre_en": "apigenin",
+   "formula": "C15H10O5",
+   "cid": 5280443,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q424567",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5280443",
+   "sinonimos": [
+    "apigenin",
+    "5,7-Dihydroxy-2-(4-hydroxyphenyl)-4H-chromen-4-one",
+    "Apigenol",
+    "Versulin",
+    "4',5,7-Trihydroxyflavone",
+    "Apigenine",
+    "Spigenin",
+    "C.I. Natural Yellow 1"
+   ],
+   "pmids_confirmacion": [
+    "42545798"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q2317288",
+   "nombre": "Cynarosida",
+   "nombre_en": "luteoloside",
+   "formula": "C21H20O11",
+   "cid": 5280637,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q2317288",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5280637",
+   "sinonimos": [
+    "Cynaroside",
+    "Luteoloside",
+    "Luteolin 7-glucoside",
+    "Luteolin 7-O-glucoside",
+    "Cinaroside",
+    "Glucoluteolin",
+    "Luteolin-7-glucoside",
+    "7-Glucoluteolin"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27127061",
+   "nombre": "luteolin-7-O-[β-D-glucuronosyl-(1→2)-β-D-glucuronide]",
+   "nombre_en": "luteolin-7-O-[β-D-glucuronosyl-(1→2)-β-D-glucuronide]",
+   "formula": "C27H26O18",
+   "cid": 5282153,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27127061",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5282153",
+   "sinonimos": [
+    "luteolin-7-O-[beta-D-glucuronosyl-(1->2)-beta-D-glucuronide]",
+    "luteolin-7-O-(beta-D-glucuronosyl-(1->2)-beta-D-glucuronide)",
+    "Luteolin 7-diglucuronide",
+    "Luteolin 7-O-beta-D-diglucuronide",
+    "luteolin-7-O-[beta-glucuronosyl-(1->2)-beta-glucuronide]",
+    "C27H26O18",
+    "Luteolin Impurity 1",
+    "Luteolin 7-glucuronosyl-(1->2)-glucuronide"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q415011",
+   "nombre": "Luteolina",
+   "nombre_en": "luteolin",
+   "formula": "C15H10O6",
+   "cid": 5280445,
+   "familia": "Flavonoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q415011",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5280445",
+   "sinonimos": [
+    "luteolin",
+    "3',4',5,7-Tetrahydroxyflavone",
+    "Digitoflavone",
+    "Luteolol",
+    "Luteoline",
+    "Flacitran",
+    "2-(3,4-Dihydroxyphenyl)-5,7-dihydroxy-4H-chromen-4-one",
+    "Salifazide"
+   ],
+   "pmids_confirmacion": [
+    "37446789",
+    "31817196",
+    "42545798"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q105158291",
+   "nombre": "(2E,6E)-3,7-dimethylnona-2,6-dienoic acid",
+   "nombre_en": "(2E,6E)-3,7-dimethylnona-2,6-dienoic acid",
+   "formula": "C11H18O2",
+   "cid": 21561550,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q105158291",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21561550",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104376114",
+   "nombre": "1-ethoxy-2-methoxy-4-(prop-2-en-1-yl)benzene",
+   "nombre_en": "1-ethoxy-2-methoxy-4-(prop-2-en-1-yl)benzene",
+   "formula": "C12H16O2",
+   "cid": 6429690,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q104376114",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6429690",
+   "sinonimos": [
+    "1-Ethoxy-2-methoxy-4-(2-propen-1-yl)benzene",
+    "Benzene, 1-ethoxy-2-methoxy-4-(2-propen-1-yl)-",
+    "Ethyleugenol",
+    "1-ethoxy-2-methoxy-4-(prop-2-en-1-yl)benzene",
+    "1-ethoxy-2-methoxy-4-(2-propen-1-yl)-benzene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27154917",
+   "nombre": "3-octanol",
+   "nombre_en": "3-octanol",
+   "formula": "C8H18O",
+   "cid": 11527,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q27154917",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11527",
+   "sinonimos": [
+    "3-OCTANOL",
+    "Octan-3-ol",
+    "1-Ethylhexanol",
+    "Ethylamylcarbinol",
+    "Amyl ethyl carbinol",
+    "Ethyl-n-amylcarbinol",
+    "D-n-Octanol",
+    "Octanol-3"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q3209146",
+   "nombre": "6-methyl-5-hepten-2-one",
+   "nombre_en": "6-methyl-5-hepten-2-one",
+   "formula": "C8H14O",
+   "cid": 9862,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q3209146",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9862",
+   "sinonimos": [
+    "6-METHYL-5-HEPTEN-2-ONE",
+    "6-Methylhept-5-en-2-one",
+    "Sulcatone",
+    "METHYL HEPTENONE",
+    "5-HEPTEN-2-ONE, 6-METHYL-",
+    "2-Oxo-6-methylhept-5-ene",
+    "Methylheptenone",
+    "2-Methyl-2-hepten-6-one"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q52858",
+   "nombre": "etano",
+   "nombre_en": "ethane",
+   "formula": "C2H6",
+   "cid": 6324,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q52858",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6324",
+   "sinonimos": [
+    "ETHANE",
+    "Bimethyl",
+    "Dimethyl",
+    "Methylmethane",
+    "Ethyl hydride",
+    "SCHEMBL45",
+    "ETHANE (1-13C)",
+    "Humulene monoxide"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q5533206",
+   "nombre": "geniposidic acid",
+   "nombre_en": "geniposidic acid",
+   "formula": "C16H22O10",
+   "cid": 443354,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q5533206",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/443354",
+   "sinonimos": [
+    "Geniposidic acid",
+    "genioisidic acid",
+    "Geniposidinsaure",
+    "geniposidic-acid",
+    "Geniposidic acid (Standard)",
+    "Geniposidic acid, >=98% (HPLC)",
+    "Cyclopenta[c]pyran-4-carboxylic acid, 1-(beta-D-gluco"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27291087",
+   "nombre": "hexyl 2-methylbutyrate",
+   "nombre_en": "hexyl 2-methylbutyrate",
+   "formula": "C11H22O2",
+   "cid": 24838,
+   "familia": "Otros",
+   "wikidata": "https://www.wikidata.org/wiki/Q27291087",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/24838",
+   "sinonimos": [
+    "Hexyl 2-methylbutanoate",
+    "Hexyl 2-methylbutyrate",
+    "Butanoic acid, 2-methyl-, hexyl ester",
+    "BUTYRIC ACID, 2-METHYL-, HEXYL ESTER",
+    "2-Methylbutanoic acid, n-hexyl ester",
+    "Hexyl 2-methylbutanoate (natural)",
+    "UI17LL5Q4P",
+    "N-HEXYL 2-METHYLBUTYRATE"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27106709",
+   "nombre": "geniposide",
+   "nombre_en": "geniposide",
+   "formula": "C17H24O10",
+   "cid": 107848,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q27106709",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/107848",
+   "sinonimos": [
+    "Geniposide",
+    "Jasminoidin",
+    "Geniposide CRS",
+    "Genipin 1-glucoside;",
+    "Geniposide, >=98% (HPLC)"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q72493344",
+   "nombre": "Mussaenoside",
+   "nombre_en": "Mussaenoside",
+   "formula": "C17H26O10",
+   "cid": 182423,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q72493344",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/182423",
+   "sinonimos": [
+    "Mussaenoside"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q411426",
+   "nombre": "Verbascoside",
+   "nombre_en": "verbascoside",
+   "formula": "C29H36O15",
+   "cid": 5281800,
+   "familia": "Saponinas y glucósidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q411426",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281800",
+   "sinonimos": [
+    "Verbascoside",
+    "Acteoside",
+    "Kusaginin",
+    "3TGX09BD5B",
+    "acetoside",
+    "Verbacoside",
+    "Reh-acteoside",
+    "RUSSETINOL"
+   ],
+   "pmids_confirmacion": [
+    "30898358",
+    "31330819",
+    "34945462",
+    "30556324",
+    "31817196",
+    "42352023",
+    "34054843",
+    "31104252",
+    "43088491",
+    "43038781",
+    "33456321",
+    "30362172"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q412435",
+   "nombre": "(+)-borneol",
+   "nombre_en": "(+)-borneol",
+   "formula": "C10H18O",
+   "cid": 6552009,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q412435",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6552009",
+   "sinonimos": [
+    "(+)-Borneol",
+    "d-Borneol",
+    "Dexborneol",
+    "(1R,2S,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
+    "Borneol, (+)-",
+    "D-CAMPHANOL",
+    "BORNEOL, D-",
+    "8D24LWT4FK"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27889969",
+   "nombre": "(+)-carvone",
+   "nombre_en": "(+)-carvone",
+   "formula": "C10H14O",
+   "cid": 16724,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27889969",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/16724",
+   "sinonimos": [
+    "d-Carvone",
+    "(S)-(+)-Carvone",
+    "(+)-Carvone",
+    "(S)-Carvone",
+    "Carvone, (+)-",
+    "D(+)-Carvone",
+    "D-(+)-Carvone",
+    "S-(+)-carvone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27105233",
+   "nombre": "(+)-linalool",
+   "nombre_en": "(+)-linalool",
+   "formula": "C10H18O",
+   "cid": 67179,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27105233",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/67179",
+   "sinonimos": [
+    "(+)-Linalool",
+    "coriandrol",
+    "(3S)-Linalool",
+    "Linalool, (+)-",
+    "LINALOOL, D-",
+    "LINALOOL S-(+)-FORM",
+    "F4VNO44C09",
+    "(+)-beta-LINALOOL"
+   ],
+   "pmids_confirmacion": [
+    "34706007",
+    "34338951",
+    "41373415",
+    "35704068",
+    "40649363"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27105214",
+   "nombre": "(+)-β-phellandrene",
+   "nombre_en": "(+)-β-phellandrene",
+   "formula": "C10H16",
+   "cid": 442484,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27105214",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/442484",
+   "sinonimos": [
+    "(+)-beta-Phellandrene",
+    "D-beta-Phellandrene",
+    "beta-Phellandrene, (+)-",
+    "p-Mentha-1(7),2-diene, (+)-",
+    "Cyclohexene, 3-methylene-6-(1-methylethyl)-, (+)-",
+    "Cyclohexene, 3-methylene-6-(1-methylethyl)-, (6S)-",
+    "(6S)-3-methylidene-6-propan-2-ylcyclohexene",
+    "beta-phellandrene d-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27132468",
+   "nombre": "(+)-γ-cadinene",
+   "nombre_en": "(+)-γ-cadinene",
+   "formula": "C15H24",
+   "cid": 6432404,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27132468",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6432404",
+   "sinonimos": [
+    "GAMMA-CADINENE",
+    "(+)-gamma-cadinene",
+    "epi-muurolene",
+    "D-gamma-cadinene",
+    "gamma-Cadinene, (+)-",
+    ".gamma.-Cadinene",
+    "Epimuurolene",
+    "WRHGORWNJGOVQY-KKUMJFAQSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27089406",
+   "nombre": "(+)-δ-cadinene",
+   "nombre_en": "(+)-δ-cadinene",
+   "formula": "C15H24",
+   "cid": 441005,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27089406",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/441005",
+   "sinonimos": [
+    "(+)-delta-Cadinene",
+    "DELTA-CADINENE",
+    "delta-Cadinene, (+)-",
+    "D-Cadinene",
+    "(+)-D-Cadinene",
+    "Cadina-1(10),4-diene",
+    ".delta.-Cadinene, (+)-",
+    "D-Amorphene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27108606",
+   "nombre": "(-)-alpha-curcumene",
+   "nombre_en": "(-)-alpha-curcumene",
+   "formula": "C15H22",
+   "cid": 442360,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27108606",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/442360",
+   "sinonimos": [
+    "(-)-alpha-curcumene",
+    "1-methyl-4-[(2R)-6-methylhept-5-en-2-yl]benzene",
+    "4-[(1R)-1,5-dimethylhex-4-enyl]-1-methylbenzene",
+    "1-methyl-4-((2R)-6-methylhept-5-en-2-yl)benzene",
+    "4-((1R)-1,5-dimethylhex-4-enyl)-1-methylbenzene",
+    "l-alpha-Curcumene",
+    "(R)-(-)-curcumene",
+    "(R)-curcumene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27131296",
+   "nombre": "(-)-alpha-gurjunene",
+   "nombre_en": "(-)-alpha-gurjunene",
+   "formula": "C15H24",
+   "cid": 15560276,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27131296",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/15560276",
+   "sinonimos": [
+    "(-)-alpha-Gurjunene",
+    "(-)-.alpha.-Gurjunene",
+    "alpha-Gurjunene",
+    "Gurjunene",
+    "(-)-a-Gurjunene",
+    "alpha-gurjenene",
+    "alpha-gurujene",
+    "iota-gurjunene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27103655",
+   "nombre": "(-)-beta-pinene",
+   "nombre_en": "(-)-beta-pinene",
+   "formula": "C10H16",
+   "cid": 440967,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27103655",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/440967",
+   "sinonimos": [
+    "(-)-beta-Pinene",
+    "(-)-nopinene",
+    "(1S,5S)-6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane",
+    "Bicyclo[3.1.1]heptane, 6,6-dimethyl-2-methylene-, (1S,5S)-",
+    "(1S,5S)-6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane",
+    "(-)-(1S,5S)-beta-pinene",
+    "Bicyclo(3.1.1)heptane, 6,6-dimethyl-2-methylene-, (1S,5S)-",
+    "(1S,5S)-6,6-DIMETHYL-2-METHYLENEBICYCLO(3.1.1)HEPTANE"
+   ],
+   "pmids_confirmacion": [
+    "41373415",
+    "35704068",
+    "40649363"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27121450",
+   "nombre": "(-)-germacrene D",
+   "nombre_en": "(-)-germacrene D",
+   "formula": "C15H24",
+   "cid": 5317570,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27121450",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5317570",
+   "sinonimos": [
+    "Germacrene D",
+    "V2I9ATG34E",
+    "1-Methyl-5-methylene-8-(1-methylethyl)-1,6-cyclodecadiene",
+    "(1E,5E,7xi)-germacra-1(10),4(15),5-triene",
+    "(-)-Germacrene D",
+    "(1E,5E)-germacra-1(10),4(15),5-triene",
+    "d-germacrene",
+    "germacrene-d"
+   ],
+   "pmids_confirmacion": [
+    "35704068",
+    "40649363"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27132466",
+   "nombre": "(-)-γ-cadinene",
+   "nombre_en": "(-)-γ-cadinene",
+   "formula": "C15H24",
+   "cid": 92313,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27132466",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/92313",
+   "sinonimos": [
+    "(-)-gamma-cadinene",
+    "gamma-Cadinene, (-)-",
+    "2GHT32E0JU",
+    "(R)-gamma-cadinene",
+    "(-)-?-Cadinene",
+    "g-Cadinene",
+    "D-g-Cadinene",
+    "trans-gamma-cadinene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104253249",
+   "nombre": "(1aS,4aS,7S,7aR,7bS)-1,1,7-trimethyl-4-methylidene-1a,2,3,4a,5,6,7a,7b-octahydrocyclopropa[h]azulen-7-ol",
+   "nombre_en": "(1aS,4aS,7S,7aR,7bS)-1,1,7-trimethyl-4-methylidene-1a,2,3,4a,5,6,7a,7b-octahydrocyclopropa[h]azulen-7-ol",
+   "formula": "C15H24O",
+   "cid": 97032059,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104253249",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/97032059",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104249531",
+   "nombre": "(1R,2S,7S,8S)-1,3-dimethyl-8-propan-2-yltricyclo[4.4.0.02,7]dec-3-ene",
+   "nombre_en": "(1R,2S,7S,8S)-1,3-dimethyl-8-propan-2-yltricyclo[4.4.0.02,7]dec-3-ene",
+   "formula": "C15H24",
+   "cid": 92042749,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104249531",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/92042749",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105150076",
+   "nombre": "(1r,3s,5r)-6,6-Dimethyl-2-methylidenebicyclo[3.1.1]heptan-3-ol",
+   "nombre_en": "(1r,3s,5r)-6,6-Dimethyl-2-methylidenebicyclo[3.1.1]heptan-3-ol",
+   "formula": "C10H16O",
+   "cid": 88302,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105150076",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/88302",
+   "sinonimos": [
+    "trans-Pinocarveol",
+    "PINOCARVEOL, TRANS-(A+-)-",
+    "Pinocarveol, trans-(+)-",
+    "Pinocarveol, trans-(+/-)-",
+    "(1R,3S,5R)-6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptan-3-ol",
+    "2(10)-Pinen-3-ol, trans-",
+    "trans-Isopinocarveol",
+    "(+)-PINOCARVEOL"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104252720",
+   "nombre": "(1S,2E,10R)-3,7,11,11-tetramethylbicyclo[8.1.0]undeca-2,6-diene",
+   "nombre_en": "(1S,2E,10R)-3,7,11,11-tetramethylbicyclo[8.1.0]undeca-2,6-diene",
+   "formula": "C15H24",
+   "cid": 44583886,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104252720",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44583886",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27132237",
+   "nombre": "(1S,2S,4R)-β-elemene",
+   "nombre_en": "(1S,2S,4R)-β-elemene",
+   "formula": "C15H24",
+   "cid": 6918391,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27132237",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6918391",
+   "sinonimos": [
+    "BETA-ELEMENE",
+    "2QG8CX6LXD",
+    "(-)-beta-Elemene",
+    "beta-Elemen",
+    "Levo-beta-elemene",
+    "(+/-)-beta-Elemene",
+    "(-)-b-Elemene",
+    "E- .beta.-Elemene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104998010",
+   "nombre": "(1S,2S,5S,8S)-1,4,4,8-tetramethyl-12-oxatricyclo[6.3.1.02,5]dodecane",
+   "nombre_en": "(1S,2S,5S,8S)-1,4,4,8-tetramethyl-12-oxatricyclo[6.3.1.02,5]dodecane",
+   "formula": "C15H26O",
+   "cid": 162910564,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104998010",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162910564",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q4381113",
+   "nombre": "(2E)-geranic acid",
+   "nombre_en": "(2E)-geranic acid",
+   "formula": "C10H16O2",
+   "cid": 5275520,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q4381113",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5275520",
+   "sinonimos": [
+    "trans-geranic acid",
+    "Geranic acid a",
+    "Geranic acid, (2E)-",
+    "2,6-Octadienoic acid, 3,7-dimethyl-, (2E)-",
+    "GERANIC ACID, TRANS-",
+    "GERANIC ACID, (E)-",
+    "decaprenoic acid, (E)-",
+    "GERANIC ACID"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104249589",
+   "nombre": "(2S,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
+   "nombre_en": "(2S,4R)-1,7,7-trimethylbicyclo[2.2.1]heptan-2-ol",
+   "formula": "C10H18O",
+   "cid": 44630107,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104249589",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/44630107",
+   "sinonimos": [
+    "(2S,4R)-1,7,7-trimethylbicyclo(2.2.1)heptan-2-ol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q26777012",
+   "nombre": "(3E)-β-ocimene",
+   "nombre_en": "(3E)-β-ocimene",
+   "formula": "C10H16",
+   "cid": 5281553,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q26777012",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281553",
+   "sinonimos": [
+    "trans-beta-Ocimene",
+    "(E)-beta-ocimene",
+    "(3E)-3,7-dimethylocta-1,3,6-triene",
+    "Ocimene trans-beta-form",
+    "1,3,6-Octatriene, 3,7-dimethyl-, (E)-",
+    "3,7-dimethyl-1,3E,6-octatriene",
+    "beta-OCIMENE, (3E)-",
+    "trans-3,7-Dimethyl-1,3,6-Octatriene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104249128",
+   "nombre": "(4E,7E)-1,5,9,9-Tetramethyl-12-oxabicyclo[9.1.0]dodeca-4,7-diene",
+   "nombre_en": "(4E,7E)-1,5,9,9-Tetramethyl-12-oxabicyclo[9.1.0]dodeca-4,7-diene",
+   "formula": "C15H24O",
+   "cid": 22559443,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104249128",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/22559443",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27104318",
+   "nombre": "(4R)-limonene 1,2-epoxide",
+   "nombre_en": "(4R)-limonene 1,2-epoxide",
+   "formula": "C10H16O",
+   "cid": 441245,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27104318",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/441245",
+   "sinonimos": [
+    "Limonene-1,2-epoxide",
+    "(4R)-Limonene-1,2-epoxide",
+    "(4R)-1-methyl-4-prop-1-en-2-yl-7-oxabicyclo[4.1.0]heptane",
+    "limoxide",
+    "(4R)-1-methyl-4-prop-1-en-2-yl-7-oxabicyclo(4.1.0)heptane",
+    "limonene-1,2-oxide",
+    "1,2-Epoxy-p-menth-8-ene",
+    "1,2-Epoxylimonene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q110184887",
+   "nombre": "(5R)-1-isopropyl-4-methylidenebicyclo[3.1.0]hexane",
+   "nombre_en": "(5R)-1-isopropyl-4-methylidenebicyclo[3.1.0]hexane",
+   "formula": "C10H16",
+   "cid": 25086832,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q110184887",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/25086832",
+   "sinonimos": [
+    "cis-sabinene",
+    "(5R)-4-methylidene-1-propan-2-ylbicyclo(3.1.0)hexane",
+    "NDVASEGYNIMXJL-YHMJZVADSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105177734",
+   "nombre": "(5S)-1-isopropyl-4-methylidenebicyclo[3.1.0]hexane",
+   "nombre_en": "(5S)-1-isopropyl-4-methylidenebicyclo[3.1.0]hexane",
+   "formula": "C10H16",
+   "cid": 6429260,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q105177734",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6429260",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27126989",
+   "nombre": "(6E)-(-)-nerolidol",
+   "nombre_en": "(6E)-(-)-nerolidol",
+   "formula": "C15H26O",
+   "cid": 11241545,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27126989",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11241545",
+   "sinonimos": [
+    "(3R,6E)-nerolidol",
+    "(3R,6E)-3,7,11-trimethyldodeca-1,6,10-trien-3-ol",
+    "trans-(R)-Nerolidol",
+    "Nerolidol, (6E)-(-)-",
+    "(3R)-(6E)-nerolidol",
+    "1,6,10-Dodecatrien-3-ol, 3,7,11-trimethyl-, (3R,6E)-",
+    "(E)-nerolidol",
+    "(-)-Nerolidol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27269256",
+   "nombre": "(6Z)-(+/-)-nerolidol",
+   "nombre_en": "(6Z)-(+/-)-nerolidol",
+   "formula": "C15H26O",
+   "cid": 5320128,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27269256",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5320128",
+   "sinonimos": [
+    "1,6,10-Dodecatrien-3-ol, 3,7,11-trimethyl-, [S-(Z)]-",
+    "1,6,10-Dodecatrien-3-ol, 3,7,11-trimethyl-, (S-(Z))-",
+    "cis-Nerolidol",
+    "Nerolidol cis-form",
+    "(6Z)-3,7,11-trimethyldodeca-1,6,10-trien-3-ol",
+    "(Z)-3,7,11-Trimethyldodeca-1,6,10-trien-3-ol",
+    "(6Z)-nerolidol",
+    "Teprenone Impurity 23"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27121556",
+   "nombre": "(E)-alpha-bisabolene",
+   "nombre_en": "(E)-alpha-bisabolene",
+   "formula": "C15H24",
+   "cid": 5315468,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27121556",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5315468",
+   "sinonimos": [
+    "(E)-alpha-bisabolene",
+    "1-methyl-4-[(2E)-6-methylhepta-2,5-dien-2-yl]cyclohexene",
+    "alpha-(E)-Bisabolene",
+    "alpha-Bisabolene, (E)-",
+    "1-methyl-4-((2E)-6-methylhepta-2,5-dien-2-yl)cyclohexene",
+    "Cyclohexene, 4-(1,5-dimethyl-1,4-hexadienyl)-1-methyl-, (E)-",
+    "1-Methyl-4-[(2E)-6-methyl-2,5-heptadien-2-yl]cyclohexene",
+    "trans-.alpha.-Bisabolene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27105290",
+   "nombre": "(R)-(+)-alpha-terpineol",
+   "nombre_en": "(R)-(+)-alpha-terpineol",
+   "formula": "C10H18O",
+   "cid": 442501,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27105290",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/442501",
+   "sinonimos": [
+    "(+)-alpha-Terpineol",
+    "(+)-(4R)-alpha-terpineol",
+    "(R)-(+)-alpha-Terpineol",
+    "(R)-p-Menth-1-en-8-ol",
+    "2-[(1R)-4-methylcyclohex-3-en-1-yl]propan-2-ol",
+    "(R)-2-(4-Methylcyclohex-3-en-1-yl)propan-2-ol",
+    "(R)-alpha-terpineol",
+    "(+)-|A-Terpineol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q36502089",
+   "nombre": "(S,1Z,6Z)-8-Isopropyl-1-methyl-5-methylenecyclodeca-1,6-diene",
+   "nombre_en": "(S,1Z,6Z)-8-Isopropyl-1-methyl-5-methylenecyclodeca-1,6-diene",
+   "formula": "C15H24",
+   "cid": 91723653,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q36502089",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91723653",
+   "sinonimos": [
+    "germacrene-d",
+    "Isogermacrene D",
+    "(-)-Isogermacrene D",
+    "GAIBLDCXCZKKJE-ACWLMNNXSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27121555",
+   "nombre": "(Z)-alpha-bisabolene",
+   "nombre_en": "(Z)-alpha-bisabolene",
+   "formula": "C15H24",
+   "cid": 5352653,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27121555",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5352653",
+   "sinonimos": [
+    "(Z)-alpha-Bisabolene",
+    "cis-alpha-Bisabolene",
+    "cis-.alpha.-Bisabolene",
+    "(Z)-.alpha.-Bisabolene",
+    ".alpha.-Bisabolene (Z)",
+    "4-[(1Z)-1,5-Dimethyl-1,4-hexadienyl]-1-methyl-1-cyclohexene",
+    "Cyclohexene, 4-(1,5-dimethyl-1,4-hexadienyl)-1-methyl-, (Z)-",
+    "(9Z)-bisabola-4,7(11),9-triene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q67865683",
+   "nombre": "10-epi-alpha-cadinol",
+   "nombre_en": "10-epi-alpha-cadinol",
+   "formula": "C15H26O",
+   "cid": 160799,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q67865683",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/160799",
+   "sinonimos": [
+    "T-Cadinol",
+    "epi-alpha-Cadinol",
+    "Cedrelanol",
+    "tau-Cadinol",
+    "T Cadinol",
+    "10-Epi-alpha-Cadinol",
+    "10-Epicadinol",
+    "10beta-cadin-4-en-10-ol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q426437",
+   "nombre": "acetato de geranilo",
+   "nombre_en": "geranyl acetate",
+   "formula": "C12H20O2",
+   "cid": 1549026,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q426437",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1549026",
+   "sinonimos": [
+    "GERANYL ACETATE",
+    "Geranyl ethanoate",
+    "Geranyl acetate A",
+    "Acetic acid, geraniol ester",
+    "[(2E)-3,7-dimethylocta-2,6-dienyl] acetate",
+    "trans-Geraniol acetate",
+    "trans-3,7-Dimethyl-2,6-octadien-1-yl acetate",
+    "trans-geranyl acetate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q1368877",
+   "nombre": "Acetato de nerilo",
+   "nombre_en": "neryl acetate",
+   "formula": "C12H20O2",
+   "cid": 1549025,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1368877",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1549025",
+   "sinonimos": [
+    "Neryl acetate",
+    "Nerol acetate",
+    "cis-Geranyl acetate",
+    "Neryl ethanoate",
+    "(Z)-3,7-Dimethylocta-2,6-dien-1-yl acetate",
+    "[(2Z)-3,7-dimethylocta-2,6-dienyl] acetate",
+    "(2Z)-3,7-dimethylocta-2,6-dien-1-yl acetate",
+    "Neryl acetate (natural)"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q181559",
+   "nombre": "alcanfor",
+   "nombre_en": "camphor",
+   "formula": "C10H16O",
+   "cid": 2537,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q181559",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/2537",
+   "sinonimos": [
+    "camphor",
+    "DL-Camphor",
+    "2-Camphanone",
+    "2-Bornanone",
+    "1,7,7-Trimethylbicyclo[2.2.1]heptan-2-one",
+    "Kampfer",
+    "Bornan-2-one",
+    "Alphanon"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27104380",
+   "nombre": "alfa-pineno",
+   "nombre_en": "alpha-pinene",
+   "formula": "C10H16",
+   "cid": 6654,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27104380",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6654",
+   "sinonimos": [
+    "ALPHA-PINENE",
+    "2,6,6-Trimethylbicyclo[3.1.1]hept-2-ene",
+    "Acintene A",
+    "pin-2(3)-ene",
+    "alfa-Pinene",
+    "Sylvapine A",
+    "PINENE, ALPHA",
+    "Leavo-95"
+   ],
+   "pmids_confirmacion": [
+    "40649363"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27109437",
+   "nombre": "alfa-terpineol",
+   "nombre_en": "alpha-terpineol",
+   "formula": "C10H18O",
+   "cid": 17100,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27109437",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/17100",
+   "sinonimos": [
+    "alpha-TERPINEOL",
+    "2-(4-methylcyclohex-3-en-1-yl)propan-2-ol",
+    "p-Menth-1-en-8-ol",
+    "alpha-Terpinenol",
+    "1-p-Menthen-8-ol",
+    "1-Menthene-8-ol",
+    "Terpenol",
+    "Terpineol schlechthin"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104249395",
+   "nombre": "Alloaromadendren",
+   "nombre_en": "Alloaromadendren",
+   "formula": "C15H24",
+   "cid": 91746537,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104249395",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91746537",
+   "sinonimos": [
+    "Alloaromadendren",
+    "L-alloaromadendrene",
+    "Aromadendrene (allo)",
+    "Aromadendrene, allo-",
+    "ITYNGVSTWVVPIC-NSIINPIOSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27108624",
+   "nombre": "beta-cubebene",
+   "nombre_en": "beta-cubebene",
+   "formula": "C15H24",
+   "cid": 93081,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27108624",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/93081",
+   "sinonimos": [
+    "beta-Cubebene",
+    "b-Cubebene",
+    "(-)-b-Cubebene",
+    ".beta.-Cubebene",
+    "FSRZGYRCMPZNJF-MDKBLUTQSA-N",
+    "FSRZGYRCMPZNJF-UHFFFAOYSA-N",
+    "(-)-beta-cubebene",
+    "FSRZGYRCMPZNJF-KHMAMNHCSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q300928",
+   "nombre": "beta-pineno",
+   "nombre_en": "β-pinene",
+   "formula": "C10H16",
+   "cid": 14896,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q300928",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14896",
+   "sinonimos": [
+    "BETA-PINENE",
+    "Nopinene",
+    "Terebenthene",
+    "Terbenthene",
+    "2(10)-Pinene",
+    "Pseudopinen",
+    "6,6-Dimethyl-2-methylenebicyclo[3.1.1]heptane",
+    "6,6-dimethyl-2-methylidenebicyclo[3.1.1]heptane"
+   ],
+   "pmids_confirmacion": [
+    "41373415",
+    "35704068",
+    "40649363"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27132747",
+   "nombre": "bicyclogermacrene",
+   "nombre_en": "bicyclogermacrene",
+   "formula": "C15H24",
+   "cid": 13894537,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27132747",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/13894537",
+   "sinonimos": [
+    "Bicyclogermacrene",
+    "(2E,6E)-3,7,11,11-tetramethylbicyclo(8.1.0)undeca-2,6-diene",
+    "Bicyclo[8.1.0]undeca-2,6-diene, 3,7,11,11-tetramethyl-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q780165",
+   "nombre": "bornyl acetate",
+   "nombre_en": "bornyl acetate",
+   "formula": "C12H20O2",
+   "cid": 6448,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q780165",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6448",
+   "sinonimos": [
+    "Acetic acid 1,7,7-trimethyl-bicyclo(2.2.1)hept-2-yl ester",
+    "Acetic acid 1,7,7-trimethyl-bicyclo[2.2.1]hept-2-yl ester",
+    "BORNYL ACETATE",
+    "1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl acetate",
+    "D,L-Isobornyl Acetate",
+    "Borneol, acetate",
+    "Bornyl acetic ether",
+    "2-Camphanol acetate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q416775",
+   "nombre": "Canfeno",
+   "nombre_en": "camphene",
+   "formula": "C10H16",
+   "cid": 6616,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q416775",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6616",
+   "sinonimos": [
+    "CAMPHENE",
+    "Comphene",
+    "DL-Camphene",
+    "2,2-Dimethyl-3-methylenenorbornane",
+    "2,2-Dimethyl-3-methylenebicyclo[2.2.1]heptane",
+    "2,2-dimethyl-3-methylidenebicyclo[2.2.1]heptane",
+    "3,3-Dimethyl-2-methylenenorbornane",
+    "3,3-Dimethyl-2-methylenenorcamphane"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q421614",
+   "nombre": "Cariofileno",
+   "nombre_en": "caryophyllene",
+   "formula": "C15H24",
+   "cid": 5281515,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q421614",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281515",
+   "sinonimos": [
+    "BETA-CARYOPHYLLENE",
+    "Caryophyllene",
+    "(-)-trans-Caryophyllene",
+    "L-Caryophyllene",
+    "trans-beta-caryophyllene",
+    "beta-Caryophyllen",
+    "(-)-Caryophyllene",
+    "(-)-E-Caryophyllene"
+   ],
+   "pmids_confirmacion": [
+    "34338951",
+    "41373415",
+    "40649363"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q225543",
+   "nombre": "carvacrol",
+   "nombre_en": "carvacrol",
+   "formula": "C10H14O",
+   "cid": 10364,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q225543",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10364",
+   "sinonimos": [
+    "CARVACROL",
+    "5-Isopropyl-2-methylphenol",
+    "Isopropyl-o-cresol",
+    "Antioxine",
+    "5-Isopropyl-o-cresol",
+    "2-p-Cymenol",
+    "2-Hydroxy-p-cymene",
+    "Phenol, 2-methyl-5-(1-methylethyl)-"
+   ],
+   "pmids_confirmacion": [
+    "35704068",
+    "41918408",
+    "43009955"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27108601",
+   "nombre": "cedr-8-ene",
+   "nombre_en": "cedr-8-ene",
+   "formula": "C15H24",
+   "cid": 6431015,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27108601",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6431015",
+   "sinonimos": [
+    "ALPHA-CEDRENE",
+    "(-)-cedrene",
+    "Levo-alpha-cedrene",
+    "50D4A81G8T",
+    "(-)-alpha-cedrene",
+    "Cedr-8-ene",
+    "Laevo-alpha-cedrene",
+    "(?)-|A-Cedrene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q1052617",
+   "nombre": "Cedrol",
+   "nombre_en": "cedrol",
+   "formula": "C15H26O",
+   "cid": 65575,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1052617",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/65575",
+   "sinonimos": [
+    "Cedrol",
+    "alpha-Cedrol",
+    "a-Cedrol",
+    "cedar camphor",
+    "8betaH-Cedran-8-ol",
+    "(8R)-cedran-8-ol",
+    "8-betaH-Cedran-8-ol",
+    "CYPRESS CAMPHOR"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27891515",
+   "nombre": "cis-(-)-carveol",
+   "nombre_en": "cis-(-)-carveol",
+   "formula": "C10H16O",
+   "cid": 330573,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27891515",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/330573",
+   "sinonimos": [
+    "(-)-cis-Carveol",
+    "cis-(-)-Carveol",
+    "(1R)-cis-Carveol",
+    "L-cis-Carveol",
+    "Carveol, cis-(-)-",
+    "(1R,5R)-(-)-cis-Carveol",
+    "CARVEOL, L-CIS-",
+    "(1R,5R)-2-methyl-5-(prop-1-en-2-yl)cyclohex-2-en-1-ol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q60176530",
+   "nombre": "citral",
+   "nombre_en": "citral",
+   "formula": "C10H16O",
+   "cid": 8843,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q60176530",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/8843",
+   "sinonimos": [
+    "3,7-Dimethylocta-2,6-Dienal",
+    "Lemarome n",
+    "lime octadienal",
+    "cis,trans-Citral",
+    "(2Z)-3,7-Dimethyl-2,6-octadienal",
+    "Citral (cis + trans)",
+    "3,7-dimethyl-2,6-octandienal",
+    "3,7-dimethyl-octa-2,6-dienal"
+   ],
+   "pmids_confirmacion": [
+    "40565163",
+    "34706007",
+    "40003832",
+    "31024689",
+    "34338951",
+    "41373415",
+    "38041055",
+    "43009955",
+    "34852962"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q413787",
+   "nombre": "Citronelal",
+   "nombre_en": "(R)-(+)-citronellal",
+   "formula": "C10H18O",
+   "cid": 75427,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q413787",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/75427",
+   "sinonimos": [
+    "(R)-3,7-Dimethyloct-6-enal",
+    "6-Octenal, 3,7-dimethyl-, (3R)-",
+    "6-Octenal, 3,7-dimethyl-, (R)-",
+    "6-Octenal, 3,7-dimethyl-, (theta)-",
+    "(R)-(+)-Citronellal",
+    "(+)-Citronellal",
+    "(3R)-3,7-dimethyloct-6-enal",
+    "(R)-citronellal"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27122080",
+   "nombre": "Citronelol",
+   "nombre_en": "(±)-β-citronellol",
+   "formula": "C10H20O",
+   "cid": 8842,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27122080",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/8842",
+   "sinonimos": [
+    "Citronellol",
+    "3,7-Dimethyloct-6-en-1-ol",
+    "Cephrol",
+    "3,7-DIMETHYL-6-OCTEN-1-OL",
+    "Elenol",
+    "6-Octen-1-ol, 3,7-dimethyl-",
+    "Rodinol",
+    "2,3-Dihydrogeraniol"
+   ],
+   "pmids_confirmacion": [
+    "41373415"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104249690",
+   "nombre": "Compuesto C15H24",
+   "nombre_en": "CID 16396350",
+   "formula": "C15H24",
+   "cid": 16396350,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104249690",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/16396350",
+   "sinonimos": [],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27253858",
+   "nombre": "cuparene",
+   "nombre_en": "cuparene",
+   "formula": "C15H22",
+   "cid": 86895,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27253858",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/86895",
+   "sinonimos": [
+    "Cuparene",
+    "1-methyl-4-[(1R)-1,2,2-trimethylcyclopentyl]benzene",
+    "Benzene, 1-methyl-4-(1,2,2-trimethylcyclopentyl)-, (R)-",
+    "24IR5X2B93",
+    "Benzene, 1-methyl-4-(1,2,2-trimethylcyclopentyl)-, (theta)-",
+    "1-methyl-4-((1R)-1,2,2-trimethylcyclopentyl)benzene",
+    "(+)-Cuparene",
+    "(R)-Cuparene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q5254530",
+   "nombre": "delta-cadinol",
+   "nombre_en": "delta-cadinol",
+   "formula": "C15H26O",
+   "cid": 3084311,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q5254530",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3084311",
+   "sinonimos": [
+    "delta-Cadinol",
+    "Muurolol",
+    "(-)-TORREYOL",
+    "1beta-Cadin-4-en-10-ol",
+    "LHYHMMRYTDARSZ-ZQDZILKHSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q414784",
+   "nombre": "fenchona",
+   "nombre_en": "fenchone",
+   "formula": "C10H16O",
+   "cid": 14525,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q414784",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14525",
+   "sinonimos": [
+    "Fenchone",
+    "1,3,3-Trimethylbicyclo[2.2.1]heptan-2-one",
+    "dl-fenchone",
+    "Fenchon",
+    "2-Norbornanone, 1,3,3-trimethyl-",
+    "1,3,3-Trimethyl-2-norcamphanone",
+    "1,3,3-Trimethyl-2-norbornanone",
+    "1,3,3-Trimethylnorcamphor"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q410888",
+   "nombre": "Geranial",
+   "nombre_en": "geranial",
+   "formula": "C10H16O",
+   "cid": 638011,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q410888",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/638011",
+   "sinonimos": [
+    "Citral",
+    "geranialdehyde",
+    "Lemsyn GB",
+    "3,7-Dimethyl-2,6-octadienal",
+    "2,6-Octadienal, 3,7-dimethyl-",
+    "3,7-Dimethyl-trans-2,6-octadienal",
+    "T7EU0O9VPP",
+    "GERANIAL"
+   ],
+   "pmids_confirmacion": [
+    "40565163",
+    "34706007",
+    "38163838",
+    "37299006",
+    "40003832",
+    "31024689",
+    "34338951",
+    "41373415",
+    "35704068",
+    "38041055",
+    "43009955",
+    "34680663",
+    "34136175",
+    "34852962"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q410836",
+   "nombre": "Geraniol",
+   "nombre_en": "geraniol",
+   "formula": "C10H18O",
+   "cid": 637566,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q410836",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/637566",
+   "sinonimos": [
+    "GERANIOL",
+    "Geranyl alcohol",
+    "Lemonol",
+    "trans-Geraniol",
+    "(E)-Geraniol",
+    "(E)-3,7-Dimethylocta-2,6-dien-1-ol",
+    "(2E)-3,7-dimethylocta-2,6-dien-1-ol",
+    "beta-Geraniol"
+   ],
+   "pmids_confirmacion": [
+    "34338951",
+    "41373415"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27286284",
+   "nombre": "geranyl isobutyrate",
+   "nombre_en": "geranyl isobutyrate",
+   "formula": "C14H24O2",
+   "cid": 6086514,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27286284",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6086514",
+   "sinonimos": [
+    "Geranyl isobutyrate",
+    "geranyl isobutanoate",
+    "Geraniol isobutyrate",
+    "Geranyl isobutyrate (natural)",
+    "[(2E)-3,7-dimethylocta-2,6-dienyl] 2-methylpropanoate",
+    "3,7-Dimethyl-2,6-octadienyl isobutyrate, (E)-",
+    "Isobutyric acid, 3,7-dimethyl-2,6-octadienyl ester, (E)-",
+    "Isobutyric acid, 3,7-dimethyl-2,6-octadienyl ester, trans-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q10869283",
+   "nombre": "geranyl propionate",
+   "nombre_en": "geranyl propionate",
+   "formula": "C13H22O2",
+   "cid": 5355853,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q10869283",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5355853",
+   "sinonimos": [
+    "Geranyl propionate",
+    "Geranyl propanoate",
+    "Geranyl propionate (natural)",
+    "Propionic acid, geranyl ester",
+    "[(2E)-3,7-dimethylocta-2,6-dienyl] propanoate",
+    "2,6-OCTADIEN-1-OL, 3,7-DIMETHYL-, PROPANOATE, (E)-",
+    "2,6-Octadien-1-ol, 3,7-dimethyl-, propionate, (E)-",
+    "2,6-Octadien-1-ol, 3,7-dimethyl-, propanoate, (2E)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q1995108",
+   "nombre": "Humuleno",
+   "nombre_en": "humulene",
+   "formula": "C15H24",
+   "cid": 5281520,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1995108",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281520",
+   "sinonimos": [
+    "Humulene",
+    "alpha-Humulene",
+    "ALPHA-CARYOPHYLLENE",
+    "(1E,4E,8E)-2,6,6,9-tetramethylcycloundeca-1,4,8-triene",
+    "1,4,8-Cycloundecatriene, 2,6,6,9-tetramethyl-, (E,E,E)-",
+    "(1E,4E,8E)-2,6,6,9-tetramethyl-1,4,8-cycloundecatriene",
+    "54W56MD2WD",
+    "a-humulene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27158228",
+   "nombre": "ipsdienone",
+   "nombre_en": "ipsdienone",
+   "formula": "C10H14O",
+   "cid": 6430826,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27158228",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6430826",
+   "sinonimos": [
+    "ipsdienone",
+    "Myrcenone",
+    "2-methyl-6-methylideneocta-2,7-dien-4-one",
+    "myrcenon",
+    "2-methyl-6-methylene-2,7-octadien-4-one",
+    "2,7-Octadien-4-one, 2-methyl-6-methylene-",
+    "2-Methyl-6-methyleneocta-2,7-dien-4-one",
+    "RPDIIOSMVGHNKJ-UHFFFAOYSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27106968",
+   "nombre": "isocaryophyllene",
+   "nombre_en": "isocaryophyllene",
+   "formula": "C15H24",
+   "cid": 5281522,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27106968",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5281522",
+   "sinonimos": [
+    "Isocaryophyllene",
+    "(-)-ISOCARYOPHYLLENE",
+    "NRY8I0KNIR",
+    "Cis-caryophyllene",
+    "Isocaryophyllene (80per cent)",
+    "Isocaryophyllene (80%)",
+    "g-Caryophyllene",
+    "E-Caryophyllene"
+   ],
+   "pmids_confirmacion": [
+    "41373415"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q67879947",
+   "nombre": "isocaryophyllene oxide",
+   "nombre_en": "isocaryophyllene oxide",
+   "formula": "C15H24O",
+   "cid": 1742211,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q67879947",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1742211",
+   "sinonimos": [
+    "(1R,4R,5R,9S)-4,5-epoxycaryophyllan-8(13)-ene",
+    "isocaryophyllene oxide",
+    "NVEQFIOZRFFVFW-GUIRCDHDSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q67880147",
+   "nombre": "isospathulenol",
+   "nombre_en": "isospathulenol",
+   "formula": "C15H24O",
+   "cid": 14038848,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q67880147",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14038848",
+   "sinonimos": [
+    "Isosparthulenol",
+    "iso-spathulenol",
+    "(+)-Isospathulenol",
+    "FPRYGNYXOFHMLF-UHFFFAOYSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104249622",
+   "nombre": "levo-α-cedrene",
+   "nombre_en": "levo-α-cedrene",
+   "formula": "C15H24",
+   "cid": 10878276,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104249622",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10878276",
+   "sinonimos": [
+    "1,7-di-epi-alpha-Cedrene",
+    "1,7-di-epi-.alpha.-Cedrene",
+    "IRAQOCYXUMOFCW-UKTARXLSSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q278809",
+   "nombre": "limoneno",
+   "nombre_en": "(±)-limonene",
+   "formula": "C10H16",
+   "cid": 22311,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q278809",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/22311",
+   "sinonimos": [
+    "1-methyl-4-prop-1-en-2-ylcyclohexene",
+    "LIMONENE",
+    "Dipentene",
+    "Cinene",
+    "Cajeputene",
+    "DL-Limonene",
+    "Kautschin",
+    "Dipenten"
+   ],
+   "pmids_confirmacion": [
+    "31024689",
+    "34338951",
+    "41373415",
+    "41918408",
+    "40649363",
+    "34680663",
+    "34136175"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q410932",
+   "nombre": "Linalool",
+   "nombre_en": "linalool",
+   "formula": "C10H18O",
+   "cid": 6549,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q410932",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6549",
+   "sinonimos": [
+    "Linalool",
+    "3,7-Dimethylocta-1,6-dien-3-ol",
+    "Linalol",
+    "LINALYL ALCOHOL",
+    "beta-Linalool",
+    "3,7-Dimethyl-1,6-octadien-3-ol",
+    "allo-Ocimenol",
+    "dl-Linalool"
+   ],
+   "pmids_confirmacion": [
+    "34706007",
+    "34338951",
+    "41373415",
+    "35704068",
+    "40649363"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q104375811",
+   "nombre": "Lippifoli-1(6)-en-5-one",
+   "nombre_en": "Lippifoli-1(6)-en-5-one",
+   "formula": "C15H22O",
+   "cid": 91750065,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104375811",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91750065",
+   "sinonimos": [
+    "Lippifoli-1(6)-en-5-one",
+    "GGVZJDBDOZDSMR-HFBDOXOYSA-N"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27254138",
+   "nombre": "methyl geranate",
+   "nombre_en": "methyl geranate",
+   "formula": "C11H18O2",
+   "cid": 5365910,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27254138",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5365910",
+   "sinonimos": [
+    "Methyl geranate",
+    "methyl (2E)-3,7-dimethylocta-2,6-dienoate",
+    "E-Methylgeranate",
+    "methyl geraniate",
+    "Geranic acid methyl ester",
+    "Methyl trans-geranate",
+    "Methyl (E)-geranate",
+    "Methyl 3,7-dimethyl-2,6-octadienoate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q424577",
+   "nombre": "Mirceno",
+   "nombre_en": "myrcene",
+   "formula": "C10H16",
+   "cid": 31253,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q424577",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/31253",
+   "sinonimos": [
+    "MYRCENE",
+    "beta-Myrcene",
+    "7-Methyl-3-methylene-1,6-octadiene",
+    "1,6-Octadiene, 7-methyl-3-methylene-",
+    "7-methyl-3-methylideneocta-1,6-diene",
+    "beta-geraniolene",
+    "3-Methylene-7-methyl-1,6-octadiene",
+    "3M39CZS25B"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q15425810",
+   "nombre": "Mirtenol",
+   "nombre_en": "myrtenol",
+   "formula": "C10H16O",
+   "cid": 10582,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q15425810",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10582",
+   "sinonimos": [
+    "Myrtenol",
+    "2-PINEN-10-OL",
+    "Bicyclo[3.1.1]hept-2-ene-2-methanol, 6,6-dimethyl-",
+    "6,6-Dimethylbicyclo(3.1.1)hept-2-ene-2-methanol",
+    "6,6-Dimethylbicyclo[3.1.1]hept-2-ene-2-methanol",
+    "(6,6-dimethyl-2-bicyclo[3.1.1]hept-2-enyl)methanol",
+    "Bicyclo(3.1.1)hept-2-ene-2-methanol, 6,6-dimethyl-",
+    "pin-2-ene-10-ol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104253270",
+   "nombre": "myrtenal",
+   "nombre_en": "myrtenal",
+   "formula": "C10H14O",
+   "cid": 61130,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104253270",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/61130",
+   "sinonimos": [
+    "Myrtenal",
+    "(1R)-(-)-Myrtenal",
+    "6,6-Dimethylbicyclo[3.1.1]hept-2-ene-2-carbaldehyde",
+    "Bicyclo[3.1.1]hept-2-ene-2-carboxaldehyde, 6,6-dimethyl-",
+    "D-myrtenal",
+    "(+/-)-MYRTENAL",
+    "(+)-Myrtenal",
+    "(1S)-Myrtenal"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27104033",
+   "nombre": "neral",
+   "nombre_en": "neral",
+   "formula": "C10H16O",
+   "cid": 643779,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27104033",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/643779",
+   "sinonimos": [
+    "NERAL",
+    "cis-Citral",
+    "Citral b",
+    "(2Z)-3,7-dimethylocta-2,6-dienal",
+    "(Z)-Citral",
+    "lemonal",
+    "2,6-Octadienal, 3,7-dimethyl-, (2Z)-",
+    "(Z)-3,7-Dimethylocta-2,6-dienal"
+   ],
+   "pmids_confirmacion": [
+    "40565163",
+    "34706007",
+    "38163838",
+    "37299006",
+    "40003832",
+    "31024689",
+    "34338951",
+    "41373415",
+    "38041055",
+    "43009955",
+    "34680663",
+    "34136175",
+    "34852962"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q415359",
+   "nombre": "Nerol",
+   "nombre_en": "nerol",
+   "formula": "C10H18O",
+   "cid": 643820,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q415359",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/643820",
+   "sinonimos": [
+    "nerol",
+    "Neryl alcohol",
+    "cis-Geraniol",
+    "(Z)-3,7-dimethylocta-2,6-dien-1-ol",
+    "(2Z)-3,7-dimethylocta-2,6-dien-1-ol",
+    "(Z)-Geraniol",
+    "(Z)-Nerol",
+    "cis-3,7-Dimethyl-2,6-octadien-1-ol"
+   ],
+   "pmids_confirmacion": [
+    "34338951",
+    "41373415"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27283713",
+   "nombre": "neryl isobutyrate",
+   "nombre_en": "neryl isobutyrate",
+   "formula": "C14H24O2",
+   "cid": 5365991,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27283713",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5365991",
+   "sinonimos": [
+    "Neryl isobutyrate",
+    "Neryl isobutyrate (natural)",
+    "Neryl 2-methylpropanoate, cis-",
+    "cis-3,7-Dimethyl-2,6-octadien-1-yl isobutyrate",
+    "3,7-Dimethyl-2,6-octadienyl isobutyrate, (Z)-",
+    "3,7-Dimethyl-2,6-octadienyl 2-methylpropanoate, cis-",
+    "3,7-Dimethyl-2,6-octadienyl 2-methylpropanoate, (Z)-",
+    "[(2Z)-3,7-dimethylocta-2,6-dienyl] 2-methylpropanoate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104171726",
+   "nombre": "oleanolic acid",
+   "nombre_en": "oleanolic acid",
+   "formula": "C30H48O3",
+   "cid": 619166,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104171726",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/619166",
+   "sinonimos": [
+    "3-Hydroxyolean-12-en-28-oic acid",
+    "Araligenin",
+    "OLEANOICACID",
+    "Olean-12-en-28-oic acid, 3.beta.-hydroxy-",
+    "Olean-12-en-28-oic acid, 3-hydroxy-, (3.beta.)-",
+    "3hydroxyolean12en28oicacid",
+    "MIJYXULNPSFWEK-UHFFFAOYSA-N",
+    "OLEAN12EN28OICACID3BETAHYDROXY"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q284072",
+   "nombre": "p-Cimeno",
+   "nombre_en": "p-cymene",
+   "formula": "C10H14",
+   "cid": 7463,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q284072",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7463",
+   "sinonimos": [
+    "P-CYMENE",
+    "4-Isopropyltoluene",
+    "p-Isopropyltoluene",
+    "Dolcymene",
+    "1-Isopropyl-4-methylbenzene",
+    "p-Cymol",
+    "Para-cymene",
+    "Camphogen"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q2095629",
+   "nombre": "Pineno",
+   "nombre_en": "(+)-α-pinene",
+   "formula": "C10H16",
+   "cid": 82227,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q2095629",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/82227",
+   "sinonimos": [
+    "(+)-alpha-Pinene",
+    "(1R,5R)-2,6,6-Trimethylbicyclo[3.1.1]hept-2-ene",
+    "(1R)-(+)-alpha-Pinene",
+    "alpha-Pinene, (+)-",
+    "d-.alpha.-Pinene",
+    "alpha-Pinene(dextro)",
+    "(1R)-alpha-Pinene",
+    "(+)-2-Pinene"
+   ],
+   "pmids_confirmacion": [
+    "40649363"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27102310",
+   "nombre": "piperitenone",
+   "nombre_en": "piperitenone",
+   "formula": "C10H14O",
+   "cid": 381152,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27102310",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/381152",
+   "sinonimos": [
+    "Piperitenone",
+    "3-Terpinolenone",
+    "Pulespenone",
+    "p-Mentha-1,4(8)-dien-3-one",
+    "2-CYCLOHEXEN-1-ONE, 3-METHYL-6-(1-METHYLETHYLIDENE)-",
+    "3-Methyl-6-(1-methylethylidene)cyclohex-2-en-1-one",
+    "1-Methyl-4-isopropylidene-1-cyclohexen-3-one",
+    "3-Methyl-6-(propan-2-ylidene)cyclohex-2-enone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q421278",
+   "nombre": "sabinena",
+   "nombre_en": "sabinene",
+   "formula": "C10H16",
+   "cid": 18818,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q421278",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/18818",
+   "sinonimos": [
+    "SABINENE",
+    "Sabinen",
+    "1-Isopropyl-4-methylenebicyclo[3.1.0]hexane",
+    "Bicyclo[3.1.0]hexane, 4-methylene-1-(1-methylethyl)-",
+    "THUJENE, 4(10)-",
+    "4-methylidene-1-propan-2-ylbicyclo[3.1.0]hexane",
+    "Bicyclo(3.1.0)hexane, 4-methylene-1-(1-methylethyl)-",
+    "4-methylidene-1-propan-2-ylbicyclo(3.1.0)hexane"
+   ],
+   "pmids_confirmacion": [
+    "40868783",
+    "38695450",
+    "34104096",
+    "38089415",
+    "38595123"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q1376658",
+   "nombre": "spathulenol",
+   "nombre_en": "spathulenol",
+   "formula": "C15H24O",
+   "cid": 92231,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q1376658",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/92231",
+   "sinonimos": [
+    "Spathulenol",
+    "(+)-Spathulenol",
+    "7XV9L96SJJ",
+    "espatulenol",
+    "Spatulenol",
+    "sphatulenol",
+    "Spathulenol?",
+    "spathulenol,(+)-spathulenol,espatulenol"
+   ],
+   "pmids_confirmacion": [
+    "31024689",
+    "34136175"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q416114",
+   "nombre": "Terpinen-4-ol",
+   "nombre_en": "(+/-)-4-terpineol",
+   "formula": "C10H18O",
+   "cid": 11230,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q416114",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11230",
+   "sinonimos": [
+    "Terpinen-4-ol",
+    "4-Carvomenthenol",
+    "4-Terpineol",
+    "1-Terpinen-4-ol",
+    "Terpinenol-4",
+    "1-p-Menthen-4-ol",
+    "Terpene-4-ol",
+    "TERPINENE-4-OL"
+   ],
+   "pmids_confirmacion": [
+    "38163838"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q2405051",
+   "nombre": "terpinolene",
+   "nombre_en": "terpinolene",
+   "formula": "C10H16",
+   "cid": 11463,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q2405051",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11463",
+   "sinonimos": [
+    "TERPINOLENE",
+    "Isoterpinene",
+    "Terpinolen",
+    "alpha-Terpinolene",
+    "p-Mentha-1,4(8)-diene",
+    "4-Isopropylidene-1-methylcyclohexene",
+    "1,4(8)-p-Menthadiene",
+    "Nofmer TP"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q408883",
+   "nombre": "Timol",
+   "nombre_en": "thymol",
+   "formula": "C10H14O",
+   "cid": 6989,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q408883",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6989",
+   "sinonimos": [
+    "THYMOL",
+    "2-Isopropyl-5-methylphenol",
+    "5-Methyl-2-(1-methylethyl)phenol",
+    "Thyme camphor",
+    "5-Methyl-2-isopropylphenol",
+    "6-Isopropyl-m-cresol",
+    "m-Thymol",
+    "3-p-Cymenol"
+   ],
+   "pmids_confirmacion": [
+    "43009955"
+   ],
+   "verificacion": "Confirmado en papers"
+  },
+  {
+   "qid": "Q27089409",
+   "nombre": "trans-(-)-carveol",
+   "nombre_en": "trans-(-)-carveol",
+   "formula": "C10H16O",
+   "cid": 94221,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27089409",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/94221",
+   "sinonimos": [
+    "(-)-trans-Carveol",
+    "L-TRANS-CARVEOL",
+    "Carveol, trans-(-)-",
+    "(1S,5R)-2-methyl-5-prop-1-en-2-ylcyclohex-2-en-1-ol",
+    "(4R,6S)-trans-carveol",
+    "CARVEOL, L-TRANS-",
+    "CARVEOL, (-)-TRANS-",
+    "(-)-(4R,6S)-trans-carveol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q421838",
+   "nombre": "Tujona",
+   "nombre_en": "(−)-α-thujone",
+   "formula": "C10H16O",
+   "cid": 261491,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q421838",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/261491",
+   "sinonimos": [
+    "alpha-Thujone",
+    "THUJONE",
+    "(-)-alpha-thujone",
+    "l-Thujone",
+    "(-)-3-thujanone",
+    "(1S,4R,5R)-4-methyl-1-(propan-2-yl)bicyclo[3.1.0]hexan-3-one",
+    "R0SQ9G0DU5",
+    "3-Thujanone, (1S,4R,5R)-(-)-"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27280014",
+   "nombre": "viridiflorol",
+   "nombre_en": "viridiflorol",
+   "formula": "C15H26O",
+   "cid": 11996452,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27280014",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/11996452",
+   "sinonimos": [
+    "Viridiflorol",
+    "(+)-Viridiflorol",
+    "d-Viridiflorol",
+    "Himbaccol",
+    "HN71V2CRMY",
+    "viridiflor",
+    "viridi florol",
+    "VERIDIFLOROL"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q19606345",
+   "nombre": "α-phellandrene",
+   "nombre_en": "α-phellandrene",
+   "formula": "C10H16",
+   "cid": 7460,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q19606345",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7460",
+   "sinonimos": [
+    "ALPHA-PHELLANDRENE",
+    "p-Mentha-1,5-diene",
+    "Menthadiene",
+    "alpha-Fellandrene",
+    "Dihydro-p-cymene",
+    "Phellandrene, alpha-",
+    "alpha Phellandrene",
+    "5-Isopropyl-2-methyl-1,3-cyclohexadiene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104249272",
+   "nombre": "α-thujene",
+   "nombre_en": "α-thujene",
+   "formula": "C10H16",
+   "cid": 6451618,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104249272",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6451618",
+   "sinonimos": [
+    "alpha thujene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q104667257",
+   "nombre": "β-bourbonene",
+   "nombre_en": "β-bourbonene",
+   "formula": "C15H24",
+   "cid": 62566,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q104667257",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/62566",
+   "sinonimos": [
+    "beta-Bourbonene",
+    "KIZ51R7NTL",
+    "Bourbonene, beta-",
+    "(-)-.beta.-Bourbonene",
+    "(E)-.beta.-Bourbonene",
+    "beta-bourbenene",
+    "(Z)-beta-bourbonene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27136294",
+   "nombre": "β-caryophyllene oxide",
+   "nombre_en": "β-caryophyllene oxide",
+   "formula": "C15H24O",
+   "cid": 1742210,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27136294",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1742210",
+   "sinonimos": [
+    "Caryophyllene oxide",
+    "beta-Caryophyllene oxide",
+    "Caryophylene oxide",
+    "Epoxycaryophyllene",
+    "trans-caryophyllene oxide",
+    "(-)-BETA-CARYOPHYLLENE EPOXIDE",
+    "(-)-Caryophyllene oxide",
+    "(-)Carophyllene oxide"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q27121861",
+   "nombre": "β-thujone",
+   "nombre_en": "β-thujone",
+   "formula": "C10H16O",
+   "cid": 91456,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q27121861",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91456",
+   "sinonimos": [
+    "beta-Thujone",
+    "(+)-Isothujone",
+    "(+)-Thujone",
+    "(+)-3-Thujone",
+    "Isothujone",
+    "(+)-beta-Thujone",
+    "D-beta-Thujone",
+    "(1S,4S,5R)-(+)-3-thujanone"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q423975",
+   "nombre": "γ‑terpineno",
+   "nombre_en": "γ‑terpinene",
+   "formula": "C10H16",
+   "cid": 7461,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q423975",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7461",
+   "sinonimos": [
+    "GAMMA-TERPINENE",
+    "p-Mentha-1,4-diene",
+    "Crithmene",
+    "Moslene",
+    "gamma-Terpinen",
+    "4-Isopropyl-1-methyl-1,4-cyclohexadiene",
+    "1,4-p-Menthadiene",
+    "1-Isopropyl-4-methyl-1,4-cyclohexadiene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q63409802",
+   "nombre": "δ-elemene",
+   "nombre_en": "δ-elemene",
+   "formula": "C15H24",
+   "cid": 12309449,
+   "familia": "Terpenos y terpenoides",
+   "wikidata": "https://www.wikidata.org/wiki/Q63409802",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/12309449",
+   "sinonimos": [
+    "Elemene",
+    "delta-Elemene",
+    "(1R,2R)-delta-elemene"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q105286945",
+   "nombre": "1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl butanoate",
+   "nombre_en": "1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl butanoate",
+   "formula": "C14H24O2",
+   "cid": 97897,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q105286945",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/97897",
+   "sinonimos": [
+    "1,7,7-trimethylbicyclo[2.2.1]heptan-2-yl butanoate",
+    "1,7,7-Trimethylbicyclo(2.2.1)heptan-2-yl butanoate",
+    "Borneol, butyrate",
+    "1,7,7-Trimethylbicyclo[2.2.1]heptan-2-yl butyrate",
+    "Bornyl ester of n-butanoic acid",
+    "bornylbutyrat",
+    "Butyric acid, 2-bornyl ester (8CI)",
+    "1,7,7-Trimethylbicyclo[2.2.1]hept-2-yl butyrate"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  },
+  {
+   "qid": "Q161667",
+   "nombre": "1-octen-3-ol",
+   "nombre_en": "oct-1-en-3-ol",
+   "formula": "C8H16O",
+   "cid": 18827,
+   "familia": "Ácidos grasos y lípidos",
+   "wikidata": "https://www.wikidata.org/wiki/Q161667",
+   "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/18827",
+   "sinonimos": [
+    "1-OCTEN-3-OL",
+    "Oct-1-en-3-ol",
+    "Vinyl amyl carbinol",
+    "Amyl vinyl carbinol",
+    "1-Vinylhexanol",
+    "3-Hydroxy-1-octene",
+    "Matsuica alcohol",
+    "Mushroom alcohol"
+   ],
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
+  }
+ ],
+ "criterios_propiedades": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Aloysia citrodora\"[tiab] OR \"Aloysia citridora\"[tiab] OR \"Aloysia sleumeri\"[tiab] OR \"Aloysia triphylla\"[tiab] OR \"Cordia microcephala\"[tiab] OR \"Lippia citriodora\"[tiab] OR \"Lippia citrodora\"[tiab] OR \"Lippia triphylla\"[tiab] OR \"Lithocardium microcephalum\"[tiab] OR \"Varronia microcephala\"[tiab] OR \"Verbena citriodora\"[tiab] OR \"Verbena citrodora\"[tiab] OR \"Verbena fragrans\"[tiab] OR \"Verbena triphylla\"[tiab] OR \"Zapania citrodora\"[tiab] OR \"Zappania citriodora\"[tiab]) AND (\"pharmacological activity\"[tiab] OR \"biological activity\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2"
+  ],
+  "encontrados": 4,
+  "revisados": 4,
+  "cumplen": 3,
+  "etapas": [
+   [
+    "Sección «propiedades»",
+    4
+   ],
+   [
+    "Revista Q1-Q2",
+    3
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ },
+ "ia_modelo_real": "gemini-3.6-flash",
+ "ia_avisos": [],
+ "referencias": {
+  "35011093": {
+   "pmid": "35011093",
+   "titulo": "Anxiolytic Effect and Improved Sleep Quality in Individuals Taking Lippia citriodora Extract.",
+   "autores": [
+    "Martínez-Rodríguez A",
+    "Martínez-Olcina M",
+    "Mora J",
+    "Navarro P",
+    "Caturla N",
+    "Jones J"
+   ],
+   "revista": "Nutrients",
+   "revista_abrev": "Nutrients",
+   "volumen": "14",
+   "numero": "1",
+   "paginas": "",
+   "anio": 2022,
+   "doi": "10.3390/nu14010218",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
+   "issn": [
+    "2072-6643"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35011093/",
+   "url_doi": "https://doi.org/10.3390/nu14010218",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3390/nu14010218",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Ensayo clínico (humanos)",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Alta"
+  },
+  "35336667": {
+   "pmid": "35336667",
+   "titulo": "Antioxidant and Antiproliferation Activities of Lemon Verbena (Aloysia citrodora): An In Vitro and In Vivo Study.",
+   "autores": [
+    "Rashid HM",
+    "Mahmod AI",
+    "Afifi FU",
+    "Talib WH"
+   ],
+   "revista": "Plants (Basel, Switzerland)",
+   "revista_abrev": "Plants (Basel)",
+   "volumen": "11",
+   "numero": "6",
+   "paginas": "",
+   "anio": 2022,
+   "doi": "10.3390/plants11060785",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Ecology (Q1); Ecology, Evolution, Behavior and Systematics (Q1); Plant Science (Q1)",
+   "issn": [
+    "2223-7747"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35336667/",
+   "url_doi": "https://doi.org/10.3390/plants11060785",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3390/plants11060785",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Estudio en animales",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  },
+  "34591168": {
+   "pmid": "34591168",
+   "titulo": "Effectiveness of a polyphenolic extract (Lippia citriodora and Hibiscus sabdariffa) on appetite regulation in overweight and obese grade I population: an 8-week randomized, double-blind, cross-over, placebo-controlled trial.",
+   "autores": [
+    "Serna A",
+    "Marhuenda J",
+    "Arcusa R",
+    "Pérez-Piñero S",
+    "Sánchez-Macarro M",
+    "García-Muñoz AM",
+    "Victoria-Montesinos D",
+    "Cánovas F",
+    "López-Román FJ"
+   ],
+   "revista": "European journal of nutrition",
+   "revista_abrev": "Eur J Nutr",
+   "volumen": "61",
+   "numero": "2",
+   "paginas": "825-841",
+   "anio": 2022,
+   "doi": "10.1007/s00394-021-02678-x",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Medicine (miscellaneous) (Q1); Nutrition and Dietetics (Q1)",
+   "issn": [
+    "1436-6215",
+    "1436-6207"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34591168/",
+   "url_doi": "https://doi.org/10.1007/s00394-021-02678-x",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.1007/s00394-021-02678-x",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Ensayo clínico (humanos)",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Alta"
+  },
+  "36186928": {
+   "pmid": "36186928",
+   "titulo": "Protective effect of aqueous and ethanolic extracts of Lippia citriodora Kunth. on acrylamide-induced neurotoxicity.",
+   "autores": [
+    "Tandisehpanah Z",
+    "Foroutanfar A",
+    "Aziminia A",
+    "Ghasemzadeh Rahbardar M",
+    "Razavi BM",
+    "Hosseinzadeh H"
+   ],
+   "revista": "Avicenna journal of phytomedicine",
+   "revista_abrev": "Avicenna J Phytomed",
+   "volumen": "12",
+   "numero": "3",
+   "paginas": "281-294",
+   "anio": 2022,
+   "doi": "10.22038/AJP.2021.19173",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Complementary and Alternative Medicine (Q1); Drug Discovery (Q2)",
+   "issn": [
+    "2228-7930"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36186928/",
+   "url_doi": "https://doi.org/10.22038/AJP.2021.19173",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.22038/AJP.2021.19173",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Estudio en animales",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  },
+  "37299006": {
+   "pmid": "37299006",
+   "titulo": "Volatile Compounds and Biological Activity of the Essential Oil of Aloysia citrodora Paláu: Comparison of Hydrodistillation and Microwave-Assisted Hydrodistillation.",
+   "autores": [
+    "Sprea RM",
+    "Fernandes LHM",
+    "Pires TCSP",
+    "Calhelha RC",
+    "Rodrigues PJ",
+    "Amaral JS"
+   ],
+   "revista": "Molecules (Basel, Switzerland)",
+   "revista_abrev": "Molecules",
+   "volumen": "28",
+   "numero": "11",
+   "paginas": "",
+   "anio": 2023,
+   "doi": "10.3390/molecules28114528",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Analytical Chemistry (Q1); Chemistry (miscellaneous) (Q1); Medicine (miscellaneous) (Q1); Organic Chemistry (Q1); Pharmaceutical Science (Q1); Physical and Theoretical Chemistry (Q1); Drug Discovery (Q2); Molecular Medicine (Q2)",
+   "issn": [
+    "1420-3049"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37299006/",
+   "url_doi": "https://doi.org/10.3390/molecules28114528",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3390/molecules28114528",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "In vitro / in silico",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  },
+  "43038781": {
+   "pmid": "43038781",
+   "titulo": "Top-down strategy for discovering bioavailable and bioactive natural compounds targeting aging and obesity: A human-to-cellular investigation.",
+   "autores": [
+    "Sánchez-Marzo N",
+    "Bonet-García R",
+    "Echeberria ML",
+    "Olivares-Vicente M",
+    "Ruiz-Torres V",
+    "Martínez FJÁ",
+    "Del Carmen Villegas Aguilar M",
+    "Arráez-Román D",
+    "Ramón-López A",
+    "Nalda-Molina R",
+    "Borrás-Rocher F",
+    "Collado MC",
+    "Encinar JA",
+    "Micol V",
+    "Herranz-López M",
+    "Barrajón-Catalán E"
+   ],
+   "revista": "Food chemistry",
+   "revista_abrev": "Food Chem",
+   "volumen": "533",
+   "numero": "Pt 3",
+   "paginas": "151530",
+   "anio": 2026,
+   "doi": "10.1016/j.foodchem.2026.151530",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Analytical Chemistry (Q1); Food Science (Q1); Medicine (miscellaneous) (Q1)",
+   "issn": [
+    "1873-7072",
+    "0308-8146"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43038781/",
+   "url_doi": "https://doi.org/10.1016/j.foodchem.2026.151530",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.1016/j.foodchem.2026.151530",
+   "sciencedirect": "sin verificar",
+   "wos": "sin verificar",
+   "tipo_estudio": "Ensayo clínico (humanos)",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Alta"
+  }
+ },
+ "sin_evidencia": false,
+ "principio": {
+  "nombre": "geranial",
+  "nombre_ingles": "geranial",
+  "motivo": "Es uno de los componentes volátiles mayoritarios (18.7-21.1%) identificados en el aceite esencial de la especie con amplia confirmación bibliográfica.",
+  "pmids": [
+   "40565163",
+   "34706007",
+   "38163838",
+   "37299006",
+   "40003832",
+   "31024689",
+   "34338951",
+   "41373415",
+   "35704068",
+   "38041055"
+  ],
+  "cid": 638011,
+  "en_lotus": true,
+  "verificacion": "Confirmado en papers",
+  "pubchem": {
+   "cid": 638011,
+   "nombre": "Citral",
+   "formula": "C10H16O",
+   "peso_molecular": 152.23,
+   "masa_exacta": 152.12011513,
+   "xlogp": 3.0,
+   "tpsa": 17.1,
+   "donadores_h": 0,
+   "aceptores_h": 1,
+   "enlaces_rotables": 4,
+   "iupac": "(2E)-3,7-dimethylocta-2,6-dienal",
+   "smiles": "CC(=CCC/C(=C/C=O)/C)C",
+   "smiles_conectividad": "CC(=CCCC(=CC=O)C)C",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/638011",
+   "imagen_2d": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/638011/PNG?image_size=500x500",
+   "lipinski": {
+    "cumple": true,
+    "violaciones": 0,
+    "detalle": [
+     {
+      "regla": "Peso molecular ≤ 500 g/mol",
+      "valor": 152.23,
+      "cumple": true
+     },
+     {
+      "regla": "XLogP ≤ 5",
+      "valor": 3.0,
+      "cumple": true
+     },
+     {
+      "regla": "Donadores de H ≤ 5",
+      "valor": 0,
+      "cumple": true
+     },
+     {
+      "regla": "Aceptores de H ≤ 10",
+      "valor": 1,
+      "cumple": true
+     }
+    ]
+   }
+  },
+  "sdf_3d": "638011\n  -OEChem-12112606153D\n\n 27 26  0     0  0  0  0  0  0999 V2000\n   -3.9102   -1.3533    0.2222 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2255    1.8055    0.7006 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.2716    1.6169    0.4210 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.1145    0.8320   -0.0468 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.7628    0.2455    0.7937 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.4207   -0.6400    0.0216 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.0442    0.9377   -1.5500 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.9511   -0.0609    0.5124 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8424   -1.9720    0.5828 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.7849   -0.4332   -1.4212 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.8368   -0.9782   -0.2363 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.5156    2.8297    0.4348 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.4034    1.7117    1.7801 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4821    1.8708   -0.6208 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.8269    2.3458    1.0246 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.5675   -0.0304    1.8297 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.9846    0.6847   -2.0481 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.2507    0.2947   -1.9429 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.8236    1.9688   -1.8495 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.9302   -2.0815    0.5214 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.3782   -2.7858    0.0161 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.5555   -2.0935    1.6327 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.8691   -0.5197   -1.5492 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.4905    0.5393   -1.8187 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.3045   -1.1975   -2.0414 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.0507   -0.0994    1.5935 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.4954   -1.2870   -1.2366 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1 11  2  0  0  0  0\n  2  3  1  0  0  0  0\n  2  4  1  0  0  0  0\n  2 12  1  0  0  0  0\n  2 13  1  0  0  0  0\n  3  5  1  0  0  0  0\n  3 14  1  0  0  0  0\n  3 15  1  0  0  0  0\n  4  7  1  0  0  0  0\n  4  8  2  0  0  0  0\n  5  6  2  0  0  0  0\n  5 16  1  0  0  0  0\n  6  9  1  0  0  0  0\n  6 10  1  0  0  0  0\n  7 17  1  0  0  0  0\n  7 18  1  0  0  0  0\n  7 19  1  0  0  0  0\n  8 11  1  0  0  0  0\n  8 26  1  0  0  0  0\n  9 20  1  0  0  0  0\n  9 21  1  0  0  0  0\n  9 22  1  0  0  0  0\n 10 23  1  0  0  0  0\n 10 24  1  0  0  0  0\n 10 25  1  0  0  0  0\n 11 27  1  0  0  0  0\nM  END\n> <PUBCHEM_COMPOUND_CID>\n638011\n\n> <PUBCHEM_CONFORMER_RMSD>\n0.6\n\n> <PUBCHEM_CONFORMER_DIVERSEORDER>\n1\n39\n42\n26\n33\n22\n14\n16\n35\n6\n32\n34\n23\n3\n41\n20\n15\n8\n38\n49\n7\n5\n48\n44\n17\n2\n19\n25\n40\n18\n46\n13\n31\n10\n9\n27\n4\n45\n12\n11\n36\n47\n24\n29\n37\n28\n43\n30\n21\n\n> <PUBCHEM_MMFF94_PARTIAL_CHARGES>\n14\n1 -0.57\n10 0.14\n11 0.5\n16 0.15\n2 0.14\n26 0.15\n27 0.06\n3 0.14\n4 -0.28\n5 -0.29\n6 -0.28\n7 0.14\n8 -0.14\n9 0.14\n\n> <PUBCHEM_EFFECTIVE_ROTOR_COUNT>\n4\n\n> <PUBCHEM_PHARMACOPHORE_FEATURES>\n4\n1 1 acceptor\n1 7 hydrophobe\n3 6 9 10 hydrophobe\n4 2 3 4 5 hydrophobe\n\n> <PUBCHEM_HEAVY_ATOM_COUNT>\n11\n\n> <PUBCHEM_ATOM_DEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ATOM_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_DEF_STEREO_COUNT>\n1\n\n> <PUBCHEM_BOND_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ISOTOPIC_ATOM_COUNT>\n0\n\n> <PUBCHEM_COMPONENT_COUNT>\n1\n\n> <PUBCHEM_CACTVS_TAUTO_COUNT>\n1\n\n> <PUBCHEM_CONFORMER_ID>\n0009BC3B00000001\n\n> <PUBCHEM_MMFF94_ENERGY>\n13.2141\n\n> <PUBCHEM_FEATURE_SELFOVERLAP>\n20.317\n\n> <PUBCHEM_SHAPE_FINGERPRINT>\n12897270 3 16298395647140465504\n14115302 16 18046345223807376684\n14252887 29 17917438665213562858\n15276787 5 13182747987563794326\n18186145 218 13840268069908732045\n18522851 12 18194705703460944994\n18522851 268 17531806844687676022\n19766037 51 18337122231849919783\n20201158 50 18335415815626072170\n20281407 28 18334858324855444251\n20645477 70 18200308961235525063\n20711978 78 18057872726851040289\n20711983 138 18200022928728703617\n20820808 20 11891599257078783405\n20871998 22 18202569470862922288\n23500284 5 18269556052690821707\n23557571 272 17458888405875221964\n528862 383 18057882639619592308\n58734985 102 17313950860537541829\n59915604 170 15575009406490709748\n81228 2 17413303564690091040\n94968 8 18337677519650367307\n\n> <PUBCHEM_SHAPE_MULTIPOLES>\n220.51\n5.42\n1.93\n1.21\n1.77\n0.02\n0.51\n-4.01\n0.13\n-0.12\n-0.4\n-0.38\n0.17\n0.11\n\n> <PUBCHEM_SHAPE_SELFOVERLAP>\n411.401\n\n> <PUBCHEM_SHAPE_VOLUME>\n138.6\n\n> <PUBCHEM_COORDINATE_TYPE>\n2\n5\n10\n\n$$$$\n"
+ },
+ "composicion_origen": {
+  "muestras": [
+   {
+    "pmid": "42356568",
+    "doi": "10.3390/ph19060951",
+    "revista": "Pharmaceuticals (Basel)",
+    "anio": 2026,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.3390/ph19060951",
+    "lugar": {
+     "pais": "Perú",
+     "departamento": "Amazonas",
+     "provincia": "",
+     "distrito": "",
+     "localidad": "",
+     "altitud": ""
+    },
+    "frase_lugar": "Healthy and fully expanded plant material from six species (Table 5) was collected in September 2025 during the dry season in the Amazonas region, Peru (WGS84 coordinates detailed in Table 4).",
+    "parte_planta": "planta entera",
+    "tipo_muestra": "aceite esencial",
+    "solvente": "",
+    "concentracion_solvente": "",
+    "frase_muestra": "Methods: We chemically characterized six EOs from Aloysia citrodora, Arracacia xanthorrhiza (two cultivars), Baccharis genistelloides, Piper acutifolium, and Piper lanceifolium using GC-MS and assessed their antibacterial activity against Escherichia coli (ATCC 25922), Salmonella enterica (ATCC 14028), Enterococcus faecalis (ATCC 29212), and Staphylococcus aureus (ATCC 49476).",
+    "metodo_extraccion": "",
+    "frase_metodo": "",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": 0.87,
+    "unidad_rendimiento": "%",
+    "rendimiento_pct": 0.87,
+    "frase_rendimiento": "Extraction yields ranged from 0.52 ± 0.03% to 1.36 ± 0.04% across the species analyzed, with values of 0.87 ± 0.02% for A. citrodora, 0.63 ± 0.01% and 0.62 ± 0.02% for A. xanthorrhiza cv. Yellow and cv. Purple, 0.52 ± 0.03% for B. genistelloides, and 1.36 ± 0.04% and 1.05 ± 0.05% for P. acutifolium and P. lanceifolium, respectively.",
+    "tecnica_identificacion": "GC-MS",
+    "tecnica_cuantificacion": "",
+    "tecnica_analitica": "GC-MS",
+    "instrumento": "",
+    "equipo": "",
+    "frase_equipo": "Methods: We chemically characterized six EOs from Aloysia citrodora, Arracacia xanthorrhiza (two cultivars), Baccharis genistelloides, Piper acutifolium, and Piper lanceifolium using GC-MS and assessed their antibacterial activity against Escherichia coli (ATCC 25922), Salmonella enterica (ATCC 14028), Enterococcus faecalis (ATCC 29212), and Staphylococcus aureus (ATCC 49476).",
+    "compuestos": [
+     {
+      "nombre": "limonene",
+      "familia": "monoterpeno",
+      "concentracion": 17.33,
+      "unidad": "%",
+      "porcentaje": 17.33,
+      "frase": "The EO of A. citrodora was mainly characterized by limonene (17.33 ± 0.18%), (R)-citronellol (15.06 ± 0.01%), and cuparene (10.11 ± 0.07%), followed by β-caryophyllene (8.09 ± 0.11%) and sulcatone (5.53 ± 0.11%) (Table 1).",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "(R)-citronellol",
+      "familia": "monoterpeno",
+      "concentracion": 15.06,
+      "unidad": "%",
+      "porcentaje": 15.06,
+      "frase": "The EO of A. citrodora was mainly characterized by limonene (17.33 ± 0.18%), (R)-citronellol (15.06 ± 0.01%), and cuparene (10.11 ± 0.07%), followed by β-caryophyllene (8.09 ± 0.11%) and sulcatone (5.53 ± 0.11%) (Table 1).",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "cuparene",
+      "familia": "sesquiterpeno",
+      "concentracion": 10.11,
+      "unidad": "%",
+      "porcentaje": 10.11,
+      "frase": "The EO of A. citrodora was mainly characterized by limonene (17.33 ± 0.18%), (R)-citronellol (15.06 ± 0.01%), and cuparene (10.11 ± 0.07%), followed by β-caryophyllene (8.09 ± 0.11%) and sulcatone (5.53 ± 0.11%) (Table 1).",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "β-caryophyllene",
+      "familia": "sesquiterpeno",
+      "concentracion": 8.09,
+      "unidad": "%",
+      "porcentaje": 8.09,
+      "frase": "The EO of A. citrodora was mainly characterized by limonene (17.33 ± 0.18%), (R)-citronellol (15.06 ± 0.01%), and cuparene (10.11 ± 0.07%), followed by β-caryophyllene (8.09 ± 0.11%) and sulcatone (5.53 ± 0.11%) (Table 1).",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "sulcatone",
+      "familia": "otro",
+      "concentracion": 5.53,
+      "unidad": "%",
+      "porcentaje": 5.53,
+      "frase": "The EO of A. citrodora was mainly characterized by limonene (17.33 ± 0.18%), (R)-citronellol (15.06 ± 0.01%), and cuparene (10.11 ± 0.07%), followed by β-caryophyllene (8.09 ± 0.11%) and sulcatone (5.53 ± 0.11%) (Table 1).",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     }
+    ],
+    "calidad": [],
+    "factores": [
+     {
+      "factor": "species and origin",
+      "frase": "Essential oils (EOs) are promising natural antimicrobials against food-borne pathogens, yet their efficacy depends on complex chemical profiles that vary by species and origin.",
+      "origen_dato": "resumen"
+     }
+    ],
+    "comparacion_tecnicas": [],
+    "origen_frases": {
+     "frase_lugar": "texto completo",
+     "frase_muestra": "resumen",
+     "frase_rendimiento": "texto completo",
+     "frase_equipo": "resumen"
+    },
+    "origen_dato": "texto completo"
+   },
+   {
+    "pmid": "43009955",
+    "doi": "10.1186/s12906-026-05508-x",
+    "revista": "BMC Complement Med Ther",
+    "anio": 2026,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.1186/s12906-026-05508-x",
+    "lugar": {
+     "pais": "Palestine",
+     "departamento": "",
+     "provincia": "Nablus",
+     "distrito": "",
+     "localidad": "Til",
+     "altitud": "2,087 ft above sea level"
+    },
+    "frase_lugar": "Aerial parts (combined above-ground biomass) of seven aromatic plant species, namely, Origanum syriacum var. syriacum (voucher no. BERC-H-OSS-028), Salvia fruticosa (BERC-H-SF-006), Aloysia citrodora (BERC-H-AC-604), Salvia officinalis (BERC-H-SO-605), Chiliadenus iphionoides (BERC-H-CI-135), Clinopodium serpyllifolium (BERC-H-CS-024), and Rosmarinus officinalis (BERC-H-RO-018), were collected during flowering stages from the BERC Experimental Station in Til, Nablus, Palestine (32°1 × 908˝ N, 35°12 × 270˝ E, 2,087 ft above sea level) from October to March.",
+    "parte_planta": "partes aéreas",
+    "tipo_muestra": "aceite esencial",
+    "solvente": "",
+    "concentracion_solvente": "",
+    "frase_muestra": "Seven EOs from Origanum syriacum, Aloysia citrodora, Chiliadenus iphionoides, Salvia officinalis, S. fruticosa, Clinopodium serpyllifolium, and Rosmarinus officinalis were hydrodistilled and analyzed by gas chromatography–mass spectrometry (GC‒MS).",
+    "metodo_extraccion": "hidrodestilación",
+    "frase_metodo": "Seven EOs from Origanum syriacum, Aloysia citrodora, Chiliadenus iphionoides, Salvia officinalis, S. fruticosa, Clinopodium serpyllifolium, and Rosmarinus officinalis were hydrodistilled and analyzed by gas chromatography–mass spectrometry (GC‒MS).",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": null,
+    "unidad_rendimiento": "",
+    "rendimiento_pct": null,
+    "frase_rendimiento": "",
+    "tecnica_identificacion": "GC-MS",
+    "tecnica_cuantificacion": "GC-MS",
+    "tecnica_analitica": "GC-MS",
+    "instrumento": "HP‒GCD",
+    "equipo": "",
+    "frase_equipo": "The GC‒MS system used was an HP‒GCD equipped with an Rtx‒5SIL MS fused-silica capillary column (30 m × 0.25 mm i.d., film thickness 0.25 μm; Restek).",
+    "compuestos": [
+     {
+      "nombre": "geranial",
+      "familia": "monoterpeno",
+      "concentracion": 28.19,
+      "unidad": "%",
+      "porcentaje": 28.19,
+      "frase": "The analysis of A. citrodora (lemon verbena) EOs identified 35 compounds dominated by the citral isomers geranial (28.19%) and neral (23.17%), followed by limonene (8.32%) and ar-curcumene (6.97%).",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "neral",
+      "familia": "monoterpeno",
+      "concentracion": 23.17,
+      "unidad": "%",
+      "porcentaje": 23.17,
+      "frase": "The analysis of A. citrodora (lemon verbena) EOs identified 35 compounds dominated by the citral isomers geranial (28.19%) and neral (23.17%), followed by limonene (8.32%) and ar-curcumene (6.97%).",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "limonene",
+      "familia": "monoterpeno",
+      "concentracion": 8.32,
+      "unidad": "%",
+      "porcentaje": 8.32,
+      "frase": "The analysis of A. citrodora (lemon verbena) EOs identified 35 compounds dominated by the citral isomers geranial (28.19%) and neral (23.17%), followed by limonene (8.32%) and ar-curcumene (6.97%).",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "ar-curcumene",
+      "familia": "sesquiterpeno",
+      "concentracion": 6.97,
+      "unidad": "%",
+      "porcentaje": 6.97,
+      "frase": "The analysis of A. citrodora (lemon verbena) EOs identified 35 compounds dominated by the citral isomers geranial (28.19%) and neral (23.17%), followed by limonene (8.32%) and ar-curcumene (6.97%).",
+      "terpenoide": true,
+      "origen_dato": "texto completo"
+     }
+    ],
+    "calidad": [],
+    "factores": [
+     {
+      "factor": "chemotypic variability",
+      "frase": "However, chemotypic variability has been documented with Moroccan accessions showing reduced citral and increased sesquiterpenes, while Argentine genotypes exhibit α-pinene- or sabinene-dominant profiles",
+      "origen_dato": "texto completo"
+     }
+    ],
+    "comparacion_tecnicas": [],
+    "origen_frases": {
+     "frase_lugar": "texto completo",
+     "frase_muestra": "resumen",
+     "frase_metodo": "resumen",
+     "frase_equipo": "texto completo"
+    },
+    "origen_dato": "texto completo"
+   }
+  ],
+  "errores": {},
+  "papers_revisados": 6,
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"Aloysia citrodora\"[tiab] OR \"Aloysia citridora\"[tiab] OR \"Aloysia sleumeri\"[tiab] OR \"Aloysia triphylla\"[tiab] OR \"Cordia microcephala\"[tiab] OR \"Lippia citriodora\"[tiab] OR \"Lippia citrodora\"[tiab] OR \"Lippia triphylla\"[tiab] OR \"Lithocardium microcephalum\"[tiab] OR \"Varronia microcephala\"[tiab] OR \"Verbena citriodora\"[tiab] OR \"Verbena citrodora\"[tiab] OR \"Verbena fragrans\"[tiab] OR \"Verbena triphylla\"[tiab] OR \"Zapania citrodora\"[tiab] OR \"Zappania citriodora\"[tiab]) AND (\"chemical composition\"[tiab] OR \"phytochemical profile\"[tiab] OR \"major compounds\"[tiab] OR \"bioactive compounds\"[tiab] OR \"terpenes\"[tiab] OR \"terpenoids\"[tiab] OR \"essential oil\"[tiab] OR \"volatile compounds\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2021,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "encontrados": 51,
+   "revisados": 51,
+   "cumplen": 39,
+   "etapas": [
+    [
+     "Sección «composicion»",
+     39
+    ],
+    [
+     "Sección «metodos»",
+     29
+    ],
+    [
+     "Sección «geografia»",
+     2
+    ],
+    [
+     "Revista Q1-Q3",
+     39
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": true
+  },
+  "version": 2
+ },
+ "resumenes_es": {
+  "42191680": "Revisión sistemática y metaanálisis de 11 ensayos clínicos aleatorizados (503 participantes) sobre los efectos del extracto de *Lippia citriodora* en factores de riesgo cardiometabólico. La suplementación redujo significativamente el peso corporal, el índice de masa corporal, la masa grasa, el colesterol total y la presión arterial sistólica y diastólica, además de elevar el colesterol HDL. Los mayores beneficios se observaron en intervenciones de corta duración y en sujetos con síndrome metabólico.",
+  "42352023": "Estudio in vitro que evaluó el efecto de la digestión gastrointestinal simulada sobre la composición fenólica y la bioactividad de una infusión de *Aloysia triphylla*. La digestión degradó parcialmente el verbascósido aumentando el isoverbascósido y el ácido cafeico, al tiempo que mantuvo o incrementó la capacidad antioxidante y la actividad antiglicación. Los análisis confirmaron al verbascósido y sus derivados como los principales agentes atrapadores de radicales y metilglioxal.",
+  "42121404": "Investigación sobre el desarrollo de un recubrimiento comestible activo combinando almidón de yuca (*Manihot esculenta*) y aceite esencial de *Aloysia citrodora*. La formulación óptima con 10% de almidón y 3% de aceite esencial presentó la mayor aceptabilidad sensorial. Asimismo, logró extender la vida útil del fruto de *Physalis peruviana* hasta por 27 días a 10 °C, manteniendo la estabilidad del pH y la acidez.",
+  "41565136": "Desarrollo de hidrogeles biocompatibles de quitosano y goma xantana incorporando subproductos de destilación (hidrosoles y aguas residuales) de *Aloysia citrodora* Paláu. El pH neutro maximizó la retención de hidrosol (70.3%), y el proceso de recarga aumentó la capacidad antioxidante gracias al elevado contenido de fenoles. El sistema demostró ser una alternativa efectiva para la liberación de compuestos bioactivos.",
+  "38794761": "Ensayo clínico aleatorizado y controlado con placebo en 71 sujetos sanos con alteraciones del sueño que recibieron un extracto de *Aloysia citrodora* durante 90 días. El grupo suplementado mostró mejoras significativas en la calidad del sueño, latencia y eficiencia evaluadas por el índice PSQI y actigrafía. Además, se registró un aumento significativo en los niveles plasmáticos nocturnos de melatonina en comparación con el placebo.",
+  "35011093": "Ensayo clínico controlado con placebo de 8 semanas que evaluó un extracto de *Lippia citriodora* purificado en fenilpropanoides en personas con estrés y problemas de sueño. Los participantes con la intervención redujeron significativamente la percepción del estrés y los niveles de cortisol, manteniendo el efecto tras un periodo de lavado. Asimismo, el monitoreo por dispositivos portátiles confirmó un aumento en el porcentaje de tiempo transcurrido en fases de sueño profundo y REM.",
+  "34591168": "Ensayo clínico aleatorizado, cruzado y controlado con placebo en 33 sujetos con sobrepeso u obesidad para evaluar una combinación de extractos de *Lippia citriodora* e *Hibiscus sabdariffa*. El tratamiento redujo la sensación de apetito y produjo un cociente de saciedad significativamente mayor frente a placebo. De igual forma, se constató un menor consumo de energía durante una comida libre ofrecida tras la prueba.",
+  "33810049": "Ensayo clínico aleatorizado y controlado con placebo en 80 participantes prehipertensos e hipertensos tipo 1 suplementados con una mezcla de *Hibiscus sabdariffa* y *Lippia citriodora* durante 84 días. La monitorización ambulatoria de la presión arterial evidenció una reducción significativa en los valores diurnos de presión arterial sistólica y diastólica en el grupo tratado, sin variaciones significativas en el grupo placebo."
+ },
+ "kpi": {
+  "papers": 69,
+  "mejor_nivel": "Alta",
+  "compuestos": 122,
+  "compuestos_confirmados": 24,
+  "registros_peru": 19,
+  "altitud": "3 100–3 380 m"
+ },
+ "version": 2,
+ "enlaces_extra": {
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Aloysia+citrodora%22%5Btiab%5D+OR+%22Aloysia+citrodora%22%5Bmh%5D+OR+%22Aloysia+citridora%22%5Btiab%5D+OR+%22Aloysia+sleumeri%22%5Btiab%5D+OR+%22Aloysia+triphylla%22%5Btiab%5D+OR+%22Cordia+microcephala%22%5Btiab%5D+OR+%22Lippia+citriodora%22%5Btiab%5D+OR+%22Lippia+citrodora%22%5Btiab%5D+OR+%22Lippia+triphylla%22%5Btiab%5D+OR+%22Lithocardium+microcephalum%22%5Btiab%5D+OR+%22Varronia+microcephala%22%5Btiab%5D+OR+%22Verbena+citriodora%22%5Btiab%5D+OR+%22Verbena+citrodora%22%5Btiab%5D+OR+%22Verbena+fragrans%22%5Btiab%5D+OR+%22Verbena+triphylla%22%5Btiab%5D+OR+%22Zapania+citrodora%22%5Btiab%5D+OR+%22Zappania+citriodora%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+ },
+ "incompleto": false,
+ "en_cache": true
+}

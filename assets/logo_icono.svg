@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Plantas Medicinales del Perú">
+<circle cx="32" cy="32" r="32" fill="#2E7D32"/>
+<path d="M32 0A32 32 0 0 1 32 64Z" fill="#276B2B"/>
+<path d="M28 28.6h8v2.4h-1v6l9.5 13.4c1.6 2.3 0 3.6-2.5 3.6H22c-2.5 0-4.1-1.3-2.5-3.6L29 37v-6h-1z" fill="#FFFFFF"/>
+<path d="M23.4 45h17.2l3.9 5.4c1.6 2.3 0 3.6-2.5 3.6H22c-2.5 0-4.1-1.3-2.5-3.6z" fill="#C5EDA0"/>
+<path d="M32 28.6V17" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M32 22.5c-6 0-10-4-11-9.5 6-.5 10 3.5 11 9.5z" fill="#FFFFFF"/>
+<path d="M32 19.5c5 0 10-4 11-10.5-6 0-10 4-11 10.5z" fill="#FFFFFF"/>
+</svg>

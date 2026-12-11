@@ -1,6 +1,7 @@
 """Catálogo local: plantas (CSV) y enfermedades del libro (JSON). Búsqueda sin tildes."""
 import json
 from concurrent.futures import ThreadPoolExecutor
+import re
 import unicodedata
 from functools import lru_cache
 
@@ -147,6 +148,20 @@ def cita_libro(fila: dict | None) -> str:
     return (fila or {}).get("cita_libro") or CITA_PENDIENTE
 
 
+def nombres_exactos(nombre_comun: str) -> set[str]:
+    """Formas normalizadas que cuentan como coincidencia exacta de un nombre común.
+
+    «Kion (jengibre)» → {"kion (jengibre)", "kion", "jengibre"}: el alias entre paréntesis
+    también es un nombre de la planta.
+    """
+    completo = normalizar(nombre_comun)
+    nombres = {completo}
+    if "(" in completo and completo.endswith(")"):
+        base, alias = completo[:-1].split("(", 1)
+        nombres |= {n.strip() for n in [base, *re.split(r"[,/]", alias)] if n.strip()}
+    return nombres
+
+
 def buscar_en_catalogo(texto: str) -> pd.DataFrame:
     q = normalizar(texto)
     if not q:
@@ -154,7 +169,7 @@ def buscar_en_catalogo(texto: str) -> pd.DataFrame:
     df = cargar_plantas()
     comun = df["nombre_comun"].apply(normalizar)
     cient = df["nombre_cientifico"].apply(normalizar)
-    exacto = (comun == q) | (cient == q)
+    exacto = df["nombre_comun"].apply(lambda n: q in nombres_exactos(n)) | (cient == q)
     if exacto.any():
         return df[exacto]
     return df[comun.str.contains(q, regex=False) | cient.str.contains(q, regex=False)]
@@ -172,10 +187,11 @@ def resolver_nombre(texto: str) -> list[dict]:
 
     for _, f in buscar_en_catalogo(texto).iterrows():
         agregar(f["nombre_cientifico"], f["nombre_comun"], "Catálogo", f["familia"])
-    if candidatos and any(normalizar(c["nombre_comun"]) == normalizar(texto) or
+    if candidatos and any(normalizar(texto) in nombres_exactos(c["nombre_comun"]) or
                           normalizar(c["nombre_cientifico"]) == normalizar(texto) for c in candidatos):
         return candidatos[:1]
     del_catalogo = len(candidatos)
+    caidas = []  # fuentes que no respondieron: sin candidatos, es un fallo de red y no «sin resultados»
 
     try:
         t = taxonomia.buscar_taxon(texto)
@@ -186,19 +202,23 @@ def resolver_nombre(texto: str) -> list[dict]:
                          "clave_gbif": t["clave_gbif"]}]
             agregar(t["nombre_cientifico"], "", f"GBIF (nombre científico, {t['tipo_coincidencia'].lower()})",
                     t["familia"], t["clave_gbif"])
-    except (http.ErrorFuente, KeyError):
+    except http.ErrorFuente:
+        caidas.append("GBIF")
+    except KeyError:
         pass
     try:
         for c in taxonomia.buscar_inaturalist(texto):
             agregar(c["nombre_cientifico"], c["nombre_comun"], "iNaturalist (nombre común)")
     except http.ErrorFuente:
-        pass
+        caidas.append("iNaturalist")
     try:
         for c in taxonomia.buscar_por_nombre_comun(texto):
             agregar(c["nombre_cientifico"], c["nombres_comunes"], "GBIF (nombre común)", c["familia"],
                     c.get("clave_gbif"))
     except http.ErrorFuente:
-        pass
+        caidas.append("GBIF (nombres comunes)")
+    if not candidatos and caidas:
+        raise http.ErrorFuente(f"No se pudo consultar {', '.join(caidas)}: la búsqueda no está completa.")
 
     externos = candidatos[del_catalogo:][:12]
 

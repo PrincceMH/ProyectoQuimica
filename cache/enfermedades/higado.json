@@ -1,70 +1,87 @@
 {
  "enfermedad": {
   "codigo": "13.32",
-  "nombre": "Hígado, males del (incluye hígado graso)",
+  "nombre": "Hígado graso y males del hígado",
   "clave": "higado",
   "consulta_pubmed": "(\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab])",
   "senales_alarma": [
    "Piel u ojos amarillos (ictericia)",
    "Dolor intenso en el lado derecho del abdomen",
    "Algunas plantas pueden dañar el hígado en dosis altas; consultar antes de usarlas"
+  ],
+  "sistema": "Digestivo",
+  "terminos_libres": "fatty liver OR NAFLD OR MASLD OR Non-alcoholic Fatty Liver Disease OR hepatoprotective OR liver injury",
+  "categoria": "Hepáticas y renales",
+  "nombre_medico": "Liver disease (fatty liver disease)",
+  "sinonimos": [
+   "enfermedad hepática",
+   "hígado graso",
+   "esteatosis hepática"
   ]
  },
  "libro": "Química y medicina nutricional — Capítulo 13: Enfermedades (Illness)",
  "errores": {},
- "generado": "2026-12-10T19:08",
+ "generado": "2026-12-11T06:31",
+ "parametros": {
+  "n_papers": 3,
+  "anios_recientes": 7,
+  "cuartiles": [
+   "Q1",
+   "Q2"
+  ]
+ },
  "ia_proveedor": "Gemini · gemini-3.6-flash",
  "ia": {
-  "resumen": "Diversas plantas medicinales presentan evidencia científica de distinto nivel para el abordaje de enfermedades hepáticas como el hígado graso no alcohólico. Las especies con mayor respaldo en ensayos clínicos controlados en humanos son *Cynara scolymus*, *Phyllanthus niruri* y *Silybum marianum*, las cuales han demostrado capacidad para modular enzimas hepáticas y mejorar parámetros lipídicos o de esteatosis. Por su parte, la curcumina de *Curcuma longa* cuenta con sustento a nivel de revisiones narrativas que destacan su actividad antioxidante y hepatoprotectora. Especies como *Peumus boldus*, *Plukenetia volubilis* y *Tessaria integrifolia* disponen de evidencia preliminar respaldada principalmente por estudios en animales y revisiones farmacológicas, mientras que para *Gentianella alborosea* no se registraron estudios clínicos o preclínicos específicos en la información provista.",
+  "resumen": "El análisis de la evidencia científica disponible para el manejo del hígado graso y males hepáticos muestra que varias plantas tradicionales poseen respaldo preclínico y clínico. Entre ellas, *Silybum marianum* cuenta con el mayor nivel de evidencia, respaldada por ensayos clínicos y metaanálisis que demuestran su efecto en la reducción de enzimas hepáticas. Otras especies como *Phyllanthus niruri*, *Cynara scolymus*, *Curcuma longa*, *Peumus boldus*, *Plukenetia volubilis* y *Tessaria integrifolia* presentan evidencia de nivel variable que abarca desde estudios experimentales en animales hasta ensayos clínicos en humanos.",
   "ranking": [
    {
-    "planta": "Cynara scolymus",
-    "justificacion": "Ocupa la primera posición por presentar el mayor nivel de evidencia en humanos, respaldada por dos ensayos clínicos aleatorizados y una revisión sistemática que demuestran beneficios en lípidos séricos y marcadores de hígado graso no alcohólico.",
+    "planta": "Silybum marianum",
+    "justificacion": "Ocupa el primer lugar debido a la gran cantidad de estudios clínicos, revisiones sistemáticas y metaanálisis que avalan su actividad hepatoprotectora y su capacidad para modular enzimas hepáticas en humanos.",
     "pmids": [
-     "38892519",
-     "33465383",
-     "29520889"
+     "40221681",
+     "39789561",
+     "32877720"
+    ]
+   },
+   {
+    "planta": "Cynara scolymus",
+    "justificacion": "Posee evidencia sólida proveniente de metaanálisis y revisiones clínicas que demuestran reducciones significativas en los niveles de transaminasas (AST y ALT).",
+    "pmids": [
+     "38474726",
+     "36234842",
+     "34383355"
     ]
    },
    {
     "planta": "Phyllanthus niruri",
-    "justificacion": "Cuenta con alta evidencia clínica fundamentada en dos ensayos clínicos aleatorizados en humanos (evaluando su extracto solo o en combinación con *Silybum marianum*) para el manejo de esteatosis hepática y marcadores de fibrosis, complementada por una revisión narrativa.",
+    "justificacion": "Cuenta con ensayos clínicos en humanos y estudios en modelos animales que evalúan su eficacia sobre la esteatosis hepática y los marcadores metabólicos.",
     "pmids": [
+     "42045980",
      "39789561",
-     "37313177",
-     "28512988"
-    ]
-   },
-   {
-    "planta": "Silybum marianum",
-    "justificacion": "Posee evidencia sólida que incluye un ensayo clínico aleatorizado en humanos con esteatohepatitis no alcohólica y dos revisiones narrativas que detallan los efectos antioxidantes, antiinflamatorios y hepatoprotectores de la silimarina y la silibina.",
-    "pmids": [
-     "36014565",
-     "28419855",
-     "28125040"
+     "37313177"
     ]
    },
    {
     "planta": "Curcuma longa",
-    "justificacion": "Presenta evidencia de nivel medio respaldada por tres revisiones narrativas que describen las propiedades hepatoprotectoras, antioxidantes e inmunomoduladoras del polifenol curcumina.",
+    "justificacion": "Dispone de múltiples revisiones y ensayos clínicos enfocados en su potencial en hepatología, aunque también se han documentado reportes de casos de hepatotoxicidad asociados a su consumo en suplementos.",
     "pmids": [
-     "39620006",
-     "35883772",
-     "34443381"
+     "40437595",
+     "39941855",
+     "32656820"
     ]
    },
    {
     "planta": "Peumus boldus",
-    "justificacion": "Ubicada en este nivel por contar con dos revisiones narrativas sobre las propiedades farmacológicas del alcaloide boldina y un estudio in vivo en animales que demostró protección frente a hepatotoxicidad inducida.",
+    "justificacion": "Su evidencia se basa en revisiones narrativas y estudios farmacológicos sobre su alcaloide principal, la boldina, destacando sus propiedades antioxidantes y hepatoprotectoras preclínicas.",
     "pmids": [
      "42947455",
      "38234264",
-     "1891491"
+     "37462836"
     ]
    },
    {
     "planta": "Plukenetia volubilis",
-    "justificacion": "Presenta evidencia preclínica y narrativa que demuestra que el aceite de sus semillas, rico en ácidos grasos ω-3, previene la acumulación de grasa hepática en modelos animales.",
+    "justificacion": "Cuenta con estudios en modelos animales que demuestran el efecto de sus aceites ricos en ácidos grasos omega-3 en la prevención de la acumulación de grasa hepática.",
     "pmids": [
      "38399435",
      "36615843"
@@ -72,7 +89,7 @@
    },
    {
     "planta": "Tessaria integrifolia",
-    "justificacion": "Ofrece evidencia de nivel bajo, limitada a un estudio preclínico en animales (ratas) donde su extracto metanólico mostró efectos hepatoprotectores contra el daño inducido por diclofenaco.",
+    "justificacion": "Su nivel de evidencia es preliminar, sustentado principalmente por estudios preclínicos en roedores que evalúan su efecto protector frente a agentes tóxicos.",
     "pmids": [
      "37859960"
     ]
@@ -86,43 +103,191 @@
    },
    {
     "paso": 2,
-    "accion": "Valorar el uso de complementos a base de *Cynara scolymus* o *Silybum marianum* bajo supervisión médica para coadyuvar en la reducción de lípidos hepáticos y optimizar los niveles de enzimas del hígado.",
+    "accion": "Revisar la historia clínica y los valores de enzimas hepáticas (AST, ALT) junto con el médico tratante.",
     "pmids": [
-     "28419855",
-     "29520889"
+     "40221681"
     ]
    },
    {
     "paso": 3,
-    "accion": "Integrar en el patrón alimentario fuentes de ácidos grasos insaturados como los presentes en *Plukenetia volubilis*, los cuales han demostrado inhibir la acumulación de grasa en el tejido hepático en estudios preclínicos.",
+    "accion": "Considerar la incorporación de suplementos basados en evidencia como *Silybum marianum* o *Cynara scolymus* bajo supervisión profesional como complemento al manejo nutricional.",
     "pmids": [
-     "38399435"
+     "39789561",
+     "34383355"
     ]
    },
    {
     "paso": 4,
-    "accion": "Realizar seguimiento periódico con pruebas de función hepática y ecografías para monitorear la evolución del hígado graso tras la intervención fitoterapéutica y los cambios dietéticos.",
+    "accion": "Monitorear posibles signos de alarma hepática como ictericia o dolor abdominal e interrumpir el uso de suplementos herbales ante cualquier anomalía.",
     "pmids": [
-     "39789561",
-     "37313177"
+     "32656820"
     ]
    }
   ],
   "precauciones": [
    {
-    "texto": "Acudir a urgencias inmediatamente si se identifican signos de alarma como ictericia (coloración amarilla en piel u ojos) o dolor intenso y persistente en el lado derecho del abdomen.",
-    "pmids": []
-   },
-   {
-    "texto": "Evitar el consumo excesivo o prolongado de fitoterapéuticos sin control profesional, ya que algunas plantas pueden resultar hepatotóxicas a dosis elevadas.",
-    "pmids": []
-   },
-   {
-    "texto": "No extrapolar directamente los hallazgos de hepatoprotección obtenidos en modelos de laboratorio o animales (como los de *Peumus boldus* o *Tessaria integrifolia*) a la eficacia o seguridad en seres humanos sin la debida confirmación clínica.",
+    "texto": "Se han reportado casos de lesión hepática aguda (hepatotoxicidad) asociados al consumo de complementos alimenticios que contienen *Curcuma longa*, por lo que se recomienda precaución y supervisión profesional.",
     "pmids": [
-     "1891491",
-     "37859960"
+     "32656820"
     ]
+   },
+   {
+    "texto": "Algunas preparaciones de plantas medicinales pueden interactuar con tratamientos farmacológicos o generar efectos adversos en dosis elevadas; es fundamental consultar antes de su uso.",
+    "pmids": [
+     "40221681"
+    ]
+   }
+  ],
+  "evidencias": [
+   {
+    "planta": "Silybum marianum",
+    "actividad": "Efecto hepatoprotector y reducción de enzimas hepáticas",
+    "principios_activos": "silymarin",
+    "mecanismo": "anti-inflammatory and antioxidant activities",
+    "preparacion": "silymarin / powdered extract",
+    "resultados": "This meta-analysis investigated the effects of silymarin administration on serum levels of liver enzymes including AST, ALT and ALP.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "40221681",
+      "fragmento": "It is widely believed that Silybum marianum (Silymarin) alleviates liver injury arising from various etiologies with different degrees of damage through its anti-inflammatory and antioxidant activities.",
+      "fragmento_es": "Se cree ampliamente que Silybum marianum (silimarina) alivia la lesión hepática derivada de diversas etiologías con diferentes grados de daño a través de sus actividades antiinflamatorias y antioxidantes.",
+      "termino": "alleviates liver injury",
+      "nivel": "Metaanálisis",
+      "en_humanos": true
+     }
+    ],
+    "pmids": [
+     "40221681"
+    ],
+    "nivel": "Metaanálisis",
+    "evidencia": "Evidencia clínica",
+    "aviso": ""
+   },
+   {
+    "planta": "Phyllanthus niruri",
+    "actividad": "Protección contra la esteatosis hepática inducida por obesidad",
+    "principios_activos": "polyphenols and lignans",
+    "mecanismo": "modulating MALAT1/miR-206/GLP-1R signaling and hepatic lipid metabolism",
+    "preparacion": "niosomal nanocarriers extract (PHYLN-NIO)",
+    "resultados": "PHYLN-NIO markedly reduced body weight and body mass index, hepatic steatosis, and inflammation",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "42045980",
+      "fragmento": "Phyllanthus niruri niosomes ameliorate obesity-induced hepatic steatosis in rats via modulating MALAT1/miR-206/GLP-1R signaling and hepatic lipid metabolism.",
+      "fragmento_es": "Los niosomas de Phyllanthus niruri mejoran la esteatosis hepática inducida por obesidad en ratas mediante la modulación de la señalización MALAT1/miR-206/GLP-1R y el metabolismo lipídico hepático.",
+      "termino": "ameliorate obesity-induced hepatic steatosis",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "42045980"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   },
+   {
+    "planta": "Curcuma longa",
+    "actividad": "Hepatotoxicidad y casos de hepatitis colestásica aguda",
+    "principios_activos": "No reportado en el artículo",
+    "mecanismo": "No reportado en el artículo",
+    "preparacion": "dietary supplements",
+    "resultados": "Several cases of acute non-infectious cholestatic hepatitis recently appeared in Italy following consumption of Curcuma longa-containing dietary supplements.",
+    "toxicidad": "Acute non-infectious cholestatic hepatitis / hepatotoxicity",
+    "referencias": [
+     {
+      "pmid": "32656820",
+      "fragmento": "Several cases of acute non-infectious cholestatic hepatitis recently appeared in Italy following consumption of Curcuma longa-containing dietary supplements.",
+      "fragmento_es": "Varios casos de hepatitis colestásica aguda no infecciosa aparecieron recientemente en Italia tras el consumo de complementos alimenticios que contienen Curcuma longa.",
+      "termino": "acute non-infectious cholestatic hepatitis",
+      "nivel": "Revisión sistemática",
+      "en_humanos": true
+     }
+    ],
+    "pmids": [
+     "32656820"
+    ],
+    "nivel": "Revisión sistemática",
+    "evidencia": "Evidencia clínica",
+    "aviso": ""
+   },
+   {
+    "planta": "Peumus boldus",
+    "actividad": "Acción antioxidante y hepatoprotectora del alcaloide boldina",
+    "principios_activos": "boldine",
+    "mecanismo": "potent free radical scavenging activity, thereby reducing oxidative stress",
+    "preparacion": "isolated compound / extracts",
+    "resultados": "It exhibits a wide range of pharmacological effects such as antioxidant, anticancer, hepatoprotective, neuroprotective, and anti-diabetic properties.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "37462836",
+      "fragmento": "It exhibits a wide range of pharmacological effects such as antioxidant, anticancer, hepatoprotective, neuroprotective, and anti-diabetic properties.",
+      "fragmento_es": "Muestra una amplia gama de efectos farmacológicos como propiedades antioxidantes, anticancerosas, hepatoprotectoras, neuroprotectoras y antidiabéticas.",
+      "termino": "hepatoprotective",
+      "nivel": "No determinado",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "37462836"
+    ],
+    "nivel": "No determinado",
+    "evidencia": "Evidencia no determinada",
+    "aviso": "Nivel de evidencia no determinado — no comprobada en humanos"
+   },
+   {
+    "planta": "Plukenetia volubilis",
+    "actividad": "Prevención de la acumulación de grasa en el hígado",
+    "principios_activos": "omega-3 fatty acids",
+    "mecanismo": "scavenging activity",
+    "preparacion": "Cold-Pressed Sacha Inchi Oil",
+    "resultados": "The results of the chemical compound analysis showed that Sacha inchi is an abundant source of ω-3 fatty acids, with a content of 44.73%, and exhibits scavenging activity",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "38399435",
+      "fragmento": "The ability of oil supplementation to inhibit various metabolic syndromes has been recognized. However, there are currently no studies determining the effects of oil supplements on healthy conditions.",
+      "fragmento_es": "Se ha reconocido la capacidad de la suplementación con aceite para inhibir diversos síndromes metabólicos. Sin embargo, actualmente no existen estudios que determinen los efectos de los suplementos de aceite en condiciones saludables.",
+      "termino": "inhibit various metabolic syndromes",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "38399435"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   },
+   {
+    "planta": "Tessaria integrifolia",
+    "actividad": "Efecto hepatoprotector frente a toxicidad inducida",
+    "principios_activos": "No reportado en el artículo",
+    "mecanismo": "No reportado en el artículo",
+    "preparacion": "methanolic extract",
+    "resultados": "Therefore, we aimed to evaluate its hepatoprotective and nephroprotective effects using a rat model of diclofenac-induced toxicity.",
+    "toxicidad": "No reportado en el artículo",
+    "referencias": [
+     {
+      "pmid": "37859960",
+      "fragmento": "Therefore, we aimed to evaluate its hepatoprotective and nephroprotective effects using a rat model of diclofenac-induced toxicity.",
+      "fragmento_es": "Por lo tanto, nuestro objetivo fue evaluar sus efectos hepatoprotectores y nefroprotectores utilizando un modelo en rata de toxicidad inducida por diclofenaco.",
+      "termino": "hepatoprotective and nephroprotective effects",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "37859960"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
    }
   ]
  },
@@ -131,6 +296,11 @@
    "seccion": "ranking",
    "texto": "Gentianella alborosea",
    "motivo": "no cita ningún PMID"
+  },
+  {
+   "seccion": "evidencias",
+   "texto": "Reducción de enzimas hepáticas (AST y ALT)",
+   "motivo": "PMID 34383355: la cita no menciona la actividad estudiada"
   }
  ],
  "ranking": [
@@ -140,219 +310,29 @@
    "region": "Cultivada",
    "origen": "Introducida",
    "cita_libro": "Sin cita registrada",
-   "papers": 293,
+   "papers": 25,
    "mejor_nivel": "Alta",
    "articulos": [
     {
-     "pmid": "36014565",
-     "titulo": "Mechanistic Insights into the Pharmacological Significance of Silymarin.",
+     "pmid": "40221681",
+     "titulo": "Are alterations needed in Silybum marianum (Silymarin) administration practices? A novel outlook and meta-analysis on randomized trials targeting liver injury.",
      "autores": [
-      "Wadhwa K",
-      "Pahwa R",
-      "Kumar M",
-      "Kumar S",
-      "Sharma PC",
-      "Singh G",
-      "Verma R",
-      "Mittal V",
-      "Singh I",
-      "Kaushik D",
-      "Jeandet P"
+      "Shahsavari K",
+      "Ardekani SS",
+      "Ardekani MRS",
+      "Esfahani MM",
+      "Kazemizadeh H",
+      "Jamialahmadi T",
+      "Iranshahi M",
+      "Khanavi M",
+      "Hasanpour M"
      ],
-     "revista": "Molecules (Basel, Switzerland)",
-     "revista_abrev": "Molecules",
-     "volumen": "27",
-     "numero": "16",
-     "paginas": "",
-     "anio": 2022,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Review"
-     ],
-     "mesh": [
-      "Antioxidants",
-      "Flavonoids",
-      "Fruit",
-      "Silybum marianum",
-      "Silymarin"
-     ],
-     "tipo_estudio": "Revisión narrativa",
-     "nivel_evidencia": "Media",
-     "resumen": "Medicinal plants are considered the reservoir of diverse therapeutic agents and have been traditionally employed worldwide to heal various ailments for several decades. Silymarin is a plant-derived mixture of polyphenolic flavonoids originating from the fruits and akenes of Silybum marianum and contains three flavonolignans, silibinins (silybins), silychristin and silydianin, along with taxifolin. Silybins are the major constituents in silymarin with almost 70-80% abundance and are accountable for most of the observed therapeutic activity. Silymarin has also been acknowledged from the ancient period and is utilized in European and Asian systems of traditional medicine for treating various liver disorders. The contemporary literature reveals that silymarin is employed significantly as a neuroprotective, hepatoprotective, cardioprotective, antioxidant, anti-cancer, anti-diabetic, anti-viral, anti-hypertensive, immunomodulator, anti-inflammatory, photoprotective and detoxification agent by targeting various cellular and molecular pathways, including MAPK, mTOR, β-catenin and Akt, different receptors and growth factors, as well as inhibiting numerous enzymes and the gene expression of several apoptotic proteins and inflammatory cytokines. Therefore, the current review aims to recapitulate and update the existing knowledge regarding the pharmacological potential of silymarin as evidenced by vast cellular, animal, and clinical studies, with a particular emphasis on its mechanisms of action.",
-     "doi": "10.3390/molecules27165327",
-     "pmcid": "PMC9414257",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36014565/",
-     "url_doi": "https://doi.org/10.3390/molecules27165327",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9414257/",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "28419855",
-     "titulo": "A Randomized Trial of Silymarin for the Treatment of Nonalcoholic Steatohepatitis.",
-     "autores": [
-      "Wah Kheong C",
-      "Nik Mustapha NR",
-      "Mahadeva S"
-     ],
-     "revista": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
-     "revista_abrev": "Clin Gastroenterol Hepatol",
-     "volumen": "15",
-     "numero": "12",
-     "paginas": "1940-1949.e8",
-     "anio": 2017,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Randomized Controlled Trial"
-     ],
-     "mesh": [
-      "Adult",
-      "Aged",
-      "Antioxidants",
-      "Double-Blind Method",
-      "Female",
-      "Gastrointestinal Agents",
-      "Humans",
-      "Malaysia",
-      "Male",
-      "Middle Aged",
-      "Non-alcoholic Fatty Liver Disease",
-      "Placebos",
-      "Silymarin",
-      "Treatment Outcome"
-     ],
-     "tipo_estudio": "Ensayo clínico (humanos)",
-     "nivel_evidencia": "Alta",
-     "resumen": "BACKGROUND & AIMS: Silymarin is a complex mixture of 6 major flavonolignans and other minor polyphenolic compounds derived from the milk thistle plant Silybum marianum; it has shown antioxidant, anti-inflammatory and antifibrotic effects, and may be useful in patients with nonalcoholic fatty liver disease (NAFLD). We aimed to study the efficacy of silymarin in patients with nonalcoholic steatohepatitis (NASH)-the more severe form of NAFLD.\nMETHODS: We performed a randomized, double-blind, placebo-controlled trial of consecutive adults with biopsy-proven NASH and a NAFLD activity score (NAS) of 4 or more at a tertiary care hospital in Kuala Lumpur, Malaysia, from November 2012 through August 2014. Patients were randomly assigned to groups given silymarin (700 mg; n = 49 patients) or placebo (n = 50 patients) 3 times daily for 48 weeks. After this 48-week period, liver biopsies were repeated. The primary efficacy outcome was a decrease of 30% or more in NAS; findings from 48-week liver biopsies were compared with those from the baseline biopsy. Secondary outcomes included changes in steatosis, lobular inflammation, hepatocyte ballooning, NAS and fibrosis score, and anthropometric measurements, as well as glycemic, lipid, and liver profiles and liver stiffness measurements.\nRESULTS: The percentage of patients achieving the primary efficacy outcome did not differ significantly between the groups (32.7% in the silymarin group vs 26.0% in the placebo group; P = .467). A significantly higher proportion of patients in the silymarin group had reductions in fibrosis based on histology (reductions of 1 point or more; 22.4%) than did the placebo group (6.0%; P = .023), and based on liver stiffness measurements (decrease of 30% or more; 24.2%) than did the placebo group (2.3%; P = .002). The silymarin group also had significant reductions in mean aspartate aminotransferase to platelet ratio index (reduction of 0.14, P = .011 compared with baseline), fibrosis-4 score (reduction of 0.20, P = .041 compared with baseline), and NAFLD fibrosis score (reduction of 0.30, P < .001 compared with baseline); these changes were not observed in the placebo group (reduction of 0.07, P = .154; increase of 0.18, P = .389; and reduction of 0.05, P = .845, respectively). There was no significant difference between groups in number of adverse events; adverse events that occurred were not attributed to silymarin.\nCONCLUSIONS: In a randomized trial of 99 patients, we found that silymarin (700 mg, given 3 times daily for 48 weeks) did not reduce NAS scores by 30% or more in a significantly larger proportion of patients with NASH than placebo. Silymarin may reduce liver fibrosis but this remains to be confirmed in a larger trial. It appears to be safe and well tolerated. ClinicalTrials.gov: NCT02006498.",
-     "doi": "10.1016/j.cgh.2017.04.016",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28419855/",
-     "url_doi": "https://doi.org/10.1016/j.cgh.2017.04.016",
-     "url_pmc": "",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "28125040",
-     "titulo": "Silymarin/Silybin and Chronic Liver Disease: A Marriage of Many Years.",
-     "autores": [
-      "Federico A",
-      "Dallio M",
-      "Loguercio C"
-     ],
-     "revista": "Molecules (Basel, Switzerland)",
-     "revista_abrev": "Molecules",
-     "volumen": "22",
-     "numero": "2",
-     "paginas": "",
-     "anio": 2017,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Review"
-     ],
-     "mesh": [
-      "Animals",
-      "Anti-Inflammatory Agents",
-      "Antioxidants",
-      "Antiviral Agents",
-      "Chronic Disease",
-      "Humans",
-      "Liver Diseases",
-      "Silybin",
-      "Silymarin"
-     ],
-     "tipo_estudio": "Revisión narrativa",
-     "nivel_evidencia": "Media",
-     "resumen": "Silymarin is the extract of Silybum marianum, or milk thistle, and its major active compound is silybin, which has a remarkable biological effect. It is used in different liver disorders, particularly chronic liver diseases, cirrhosis and hepatocellular carcinoma, because of its antioxidant, anti-inflammatory and antifibrotic power. Indeed, the anti-oxidant and anti-inflammatory effect of silymarin is oriented towards the reduction of virus-related liver damages through inflammatory cascade softening and immune system modulation. It also has a direct antiviral effect associated with its intravenous administration in hepatitis C virus infection. With respect to alcohol abuse, silymarin is able to increase cellular vitality and to reduce both lipid peroxidation and cellular necrosis. Furthermore, silymarin/silybin use has important biological effects in non-alcoholic fatty liver disease. These substances antagonize the progression of non-alcoholic fatty liver disease, by intervening in various therapeutic targets: oxidative stress, insulin resistance, liver fat accumulation and mitochondrial dysfunction. Silymarin is also used in liver cirrhosis and hepatocellular carcinoma that represent common end stages of different hepatopathies by modulating different molecular patterns. Therefore, the aim of this review is to examine scientific studies concerning the effects derived from silymarin/silybin use in chronic liver diseases, cirrhosis and hepatocellular carcinoma.",
-     "doi": "10.3390/molecules22020191",
-     "pmcid": "PMC6155865",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28125040/",
-     "url_doi": "https://doi.org/10.3390/molecules22020191",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6155865/",
-     "termino_alternativo": ""
-    }
-   ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Silybum+marianum%22%5Btiab%5D+OR+%22Silybum+marianum%22%5Bmh%5D+OR+%22Carduus+lactifolius%22%5Btiab%5D+OR+%22Carduus+mariae%22%5Btiab%5D+OR+%22Carduus+marianus%22%5Btiab%5D+OR+%22Carduus+versicolor%22%5Btiab%5D+OR+%22Carthamus+maculatus%22%5Btiab%5D+OR+%22Centaurea+dalmatica%22%5Btiab%5D+OR+%22Cirsium+maculatum%22%5Btiab%5D+OR+%22Mariacantha+maculosa%22%5Btiab%5D+OR+%22Mariana+lactea%22%5Btiab%5D+OR+%22Mariana+mariana%22%5Btiab%5D+OR+%22Marianus+marianus%22%5Btiab%5D+OR+%22Silybum+intermedium%22%5Btiab%5D+OR+%22Silybum+leucanthum%22%5Btiab%5D+OR+%22Silybum+maculatum%22%5Btiab%5D+OR+%22Silybum+mariae%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
-  },
-  {
-   "nombre_comun": "Alcachofa",
-   "nombre_cientifico": "Cynara scolymus",
-   "region": "Sierra",
-   "origen": "Introducida",
-   "cita_libro": "Sin cita registrada",
-   "papers": 54,
-   "mejor_nivel": "Alta",
-   "articulos": [
-    {
-     "pmid": "38892519",
-     "titulo": "A Randomized, Double-Blind, Placebo-Controlled Clinical Trial on the Effect of a Dietary Supplement Containing Dry Artichoke and Bergamot Extracts on Metabolic and Vascular Risk Factors in Individuals with Suboptimal Cholesterol Levels.",
-     "autores": [
-      "Fogacci F",
-      "Giovannini M",
-      "Di Micoli A",
-      "Fiorini G",
-      "Grandi E",
-      "Borghi C",
-      "Cicero AFG"
-     ],
-     "revista": "Nutrients",
-     "revista_abrev": "Nutrients",
-     "volumen": "16",
-     "numero": "11",
-     "paginas": "",
-     "anio": 2024,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Randomized Controlled Trial"
-     ],
-     "mesh": [
-      "Humans",
-      "Cynara scolymus",
-      "Dietary Supplements",
-      "Male",
-      "Female",
-      "Double-Blind Method",
-      "Plant Extracts",
-      "Middle Aged",
-      "Adult",
-      "Non-alcoholic Fatty Liver Disease",
-      "Cholesterol",
-      "C-Reactive Protein",
-      "Insulin Resistance",
-      "Triglycerides"
-     ],
-     "tipo_estudio": "Ensayo clínico (humanos)",
-     "nivel_evidencia": "Alta",
-     "resumen": "The aim of this study was to assess whether dietary supplementation with a nutraceutical blend comprising extracts of bergamot and artichoke-both standardized in their characteristic polyphenolic fractions-could positively affect serum lipid concentration and insulin sensitivity, high-sensitivity C-reactive protein (hs-CRP), and indexes of non-alcoholic fatty liver disease (NAFLD) in 90 healthy individuals with suboptimal cholesterol levels. Participants were randomly allocated to treatment with a pill of either active treatment or placebo. After 6 weeks, the active-treated group experienced significant improvements in levels of triglycerides (TG), apolipoprotein B-100 (Apo B-100), and apolipoprotein AI (Apo AI) versus baseline. Total cholesterol (TC), low-density lipoprotein cholesterol (LDL-C), non-high density lipoprotein cholesterol (Non-HDL-C), and hs-CRP also significantly decreased in the active-treated group compared to both baseline and placebo. At the 12-week follow-up, individuals allocated to the combined nutraceutical experienced a significant improvement in TC, LDL-C, Non-HDL-C, TG, Apo B-100, Apo AI, glucose, alanine transaminase (ALT), gamma-glutamyl transferase (gGT), hs-CRP, several indexes of NAFLD, and brachial pulse volume (PV) in comparison with baseline. Improvements in TC, LDL-C, Non-HDL-C, TG, fatty liver index (FLI), hs-CRP, and endothelial reactivity were also detected compared to placebo (p < 0.05 for all). Overall, these findings support the use of the tested dietary supplement containing dry extracts of bergamot and artichoke as a safe and effective approach for the prevention and management of a broad spectrum of cardiometabolic disorders.",
-     "doi": "10.3390/nu16111587",
-     "pmcid": "PMC11174436",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38892519/",
-     "url_doi": "https://doi.org/10.3390/nu16111587",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11174436/",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "33465383",
-     "titulo": "Effects of artichoke on blood pressure: A systematic review and meta-analysis.",
-     "autores": [
-      "Moradi M",
-      "Sohrabi G",
-      "Golbidi M",
-      "Yarmohammadi S",
-      "Hemati N",
-      "Campbell MS",
-      "Moradi S",
-      "Kermani MAH",
-      "Farzaei MH"
-     ],
-     "revista": "Complementary therapies in medicine",
-     "revista_abrev": "Complement Ther Med",
-     "volumen": "57",
-     "numero": "",
-     "paginas": "102668",
-     "anio": 2021,
+     "revista": "BMC complementary medicine and therapies",
+     "revista_abrev": "BMC Complement Med Ther",
+     "volumen": "25",
+     "numero": "1",
+     "paginas": "134",
+     "anio": 2025,
      "idioma": "Inglés",
      "tipos_publicacion": [
       "Journal Article",
@@ -360,80 +340,40 @@
       "Systematic Review"
      ],
      "mesh": [
-      "Blood Pressure",
-      "Cynara scolymus",
-      "Dietary Supplements",
       "Humans",
-      "Hypertension"
+      "Silymarin",
+      "Silybum marianum",
+      "Randomized Controlled Trials as Topic",
+      "Chemical and Drug Induced Liver Injury",
+      "Liver",
+      "Protective Agents",
+      "Aspartate Aminotransferases",
+      "Alanine Transaminase"
      ],
      "tipo_estudio": "Revisión sistemática / metaanálisis",
      "nivel_evidencia": "Alta",
-     "resumen": "PURPOSE: Clinical trials considering the effects of artichoke supplementation on blood pressure have yielded different and contradictory outcomes. Thus, a systematic review and meta-analysis were performed to assess effects of artichoke administration on blood pressure.\nMETHODS: Related studies were detected by searching the Cochrane Library, PubMed, Embase and Scopus databases up to 15 March 2020. Weighted Mean Differences (WMD) were pooled using a random-effects model. Heterogeneity, sensitivity analyses, and publication bias were evaluated using standard methods.\nRESULTS: Pooled analysis of eight randomized controlled trials revealed that artichoke supplementation did not have an effect on systolic blood pressure (SBP), (WMD: -0.77 mmHg, 95 % CI: -2.76 to 1.22) or diastolic blood pressure (DBP) (WMD: -0.11 mmHg, 95 % CI: -1.72 to 1.50) when compared to the placebo group. However, subgroup analyses based on health status suggested that artichoke administration among hypertensive patients may significantly reduce SBP (WMD: -3.19 mmHg, 95 % CI: -3.32 to -3.06) and DBP (WMD: -2.33 mmHg, 95 % CI: -2.23 to -2.43), but no such reduction was found in NAFLD patients. Furthermore, our results indicated that artichoke supplementation for 12 weeks led to a significantly decreased DBP (WMD: -2.33 mmHg, 95 % CI: -2.43 to -2.23), but 8 weeks of intervention did not (WMD: 0.80 mmHg, 95 % CI: -1.06 to 2.66).\nCONCLUSION: Artichoke supplementation may potentially lead to SBP and DBP reduction in hypertensive patients. In addition, artichoke supplementation for 12 weeks may significantly improve DBP.",
-     "doi": "10.1016/j.ctim.2021.102668",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33465383/",
-     "url_doi": "https://doi.org/10.1016/j.ctim.2021.102668",
-     "url_pmc": "",
+     "resumen": "It is widely believed that Silybum marianum (Silymarin) alleviates liver injury arising from various etiologies with different degrees of damage through its anti-inflammatory and antioxidant activities. This meta-analysis investigated the effects of silymarin administration on serum levels of liver enzymes including AST, ALT and ALP. From inception to November, 2023, a comprehensive literature search was conducted. Inclusion criteria for this study were randomized trials that provided sufficient data for each group at the beginning and end of the follow-up period. Ultimately, 55 studies with a total of 3545 patients were included. Comprehensive Meta-Analysis (CMA) V4 software was used for meta-analysis. Begg's funnel plot symmetry status, Begg's rank correlation, and Egger's weighted regression tests were used to examine potential publication bias. According to the findings of this meta-analysis silymarin administration showed a significant reduction in AST (SMD [95% CI]: - 0.670 [- 0.931, - 0.408], p-value = 0.000), and ALT (SMD [95% CI]: - 0.912 [- 1.177, - 0.646], p-value = 0.000) levels. While it had no statistically significant effect on ALP level (SMD [95% CI]: - 0.236 [- 1.929, 1.458], p-value = 0.159). Meta-regression analysis showed that there is no significant association between dose, age, BMI, treatment duration and hepatoprotective effects of silymarin. In subgroup analysis, a greater reduction in liver enzymes levels was observed in patients under 50 years old. The subgroup analysis was also showed significant decrease in AST and ALT levels for patients with BMI less than 30, while silymarin treatment had no significant effects on AST and ALT levels in patients with BMI ≥ 30. Silymarin at a dose of less than 400 mg and treatment duration ≤ 2 months showed greater decreasing effects on AST and ALT levels compared to its high doses and longer treatment duration. AST and ALT levels significantly decreased in patients with NAFLD and viral hepatitis, while it had no significant hepatoprotective effects in patients with drugs induced liver injury and alcohol-related liver disease. Modifying the dose and treatment duration with silymarin is recommended in patients with various causes of liver damage.",
+     "doi": "10.1186/s12906-025-04886-y",
+     "issn": [
+      "2662-7671"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC11992775",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40221681/",
+     "url_doi": "https://doi.org/10.1186/s12906-025-04886-y",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11992775/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1186/s12906-025-04886-y",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Complementary and Alternative Medicine (Q1)",
      "termino_alternativo": ""
     },
-    {
-     "pmid": "29520889",
-     "titulo": "Efficacy of artichoke leaf extract in non-alcoholic fatty liver disease: A pilot double-blind randomized controlled trial.",
-     "autores": [
-      "Panahi Y",
-      "Kianpour P",
-      "Mohtashami R",
-      "Atkin SL",
-      "Butler AE",
-      "Jafari R",
-      "Badeli R",
-      "Sahebkar A"
-     ],
-     "revista": "Phytotherapy research : PTR",
-     "revista_abrev": "Phytother Res",
-     "volumen": "32",
-     "numero": "7",
-     "paginas": "1382-1387",
-     "anio": 2018,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Randomized Controlled Trial"
-     ],
-     "mesh": [
-      "Cynara scolymus",
-      "Double-Blind Method",
-      "Female",
-      "Humans",
-      "Male",
-      "Middle Aged",
-      "Non-alcoholic Fatty Liver Disease",
-      "Pilot Projects",
-      "Plant Leaves",
-      "Triglycerides"
-     ],
-     "tipo_estudio": "Ensayo clínico (humanos)",
-     "nivel_evidencia": "Alta",
-     "resumen": "Non-alcoholic fatty liver disease (NAFLD) is the most common cause of chronic liver disease worldwide and is potentially treatable, though there are few therapeutic agents available. Artichoke leaf extract (ALE) has shown potential as a hepatoprotective agent. This study sought to determine if ALE had therapeutic utility in patients with established NAFLD. In this randomized double-blind placebo-controlled parallel-group trial, 100 subjects with ultrasound-diagnosed NAFLD were randomized to either ALE 600 mg daily or placebo for a 2-month period. NAFLD response was assessed by liver ultrasound and serological markers including the aspartate aminotransferase (AST)/alanine aminotransferase (ALT) ratio and AST to platelet ratio index (APRI) score. Ninety patients completed the study (49 ALE and 41 placebo) with no side effects reported. ALE treatment compared with placebo: Doppler sonography showed increased hepatic vein flow (p < .001), reduced portal vein diameter (p < .001) and liver size (p < .001), reduction in serum ALT (p < .001) and AST (p < .001) levels, improvement in AST/ALT ratio and APRI scores (p < .01), and reduction in total bilirubin. ALE supplementation reduced total cholesterol, low-density lipoprotein cholesterol, high-density lipoprotein cholesterol, non-high-density lipoprotein cholesterol, and triglyceride concentrations (p = .01). This study has shown beneficial effects of ALE supplementation on both ultrasound liver parameters and liver serum parameters (ALT, AST, APRI ratio, and total bilirubin) in patients with NAFLD.",
-     "doi": "10.1002/ptr.6073",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/29520889/",
-     "url_doi": "https://doi.org/10.1002/ptr.6073",
-     "url_pmc": "",
-     "termino_alternativo": ""
-    }
-   ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Cynara+scolymus%22%5Btiab%5D+OR+%22Cynara+scolymus%22%5Bmh%5D+OR+%22Carduus+scolymus%22%5Btiab%5D+OR+%22Cynara+esculenta%22%5Btiab%5D+OR+%22Cynara+hortensis%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
-  },
-  {
-   "nombre_comun": "Chancapiedra",
-   "nombre_cientifico": "Phyllanthus niruri",
-   "region": "Selva",
-   "origen": "Nativa",
-   "cita_libro": "Sin cita registrada",
-   "papers": 42,
-   "mejor_nivel": "Alta",
-   "articulos": [
     {
      "pmid": "39789561",
      "titulo": "The activity of a herbal medicinal product of Phyllanthus niruri and Silybum marianum powdered extracts (Heptex®) in patients with apparent risk factors for nonalcoholic steatohepatitis: a phase II, multicentered, randomized, double-blind, placebo-controlled clinical trial.",
@@ -477,10 +417,744 @@
      "nivel_evidencia": "Alta",
      "resumen": "BACKGROUND: Nonalcoholic steatohepatitis (NASH) is a severe form of nonalcoholic fatty liver disease (NAFLD) characterized by damage and inflammation of hepatocytes. Some medicinal plants have shown antioxidant and anti-inflammatory effects on liver cells. We aimed to investigate the hepatoprotective effect of Heptex® capsules containing 200 mg of Dukung Anak (a powdered extract from aerial parts of Phyllanthus niruri) and 100 mg of Milk Thistle (a powdered extract from fruits of Silybum marianum) in patients with an apparent risk factor for NASH.\nMETHODS: This was a phase II, randomized, double-blind, placebo-controlled, three-arm, interventional clinical trial. Patients were randomized in a 1:1:1 ratio to receive placebo, low dose (one capsule) of Heptex®, or high dose (two capsules) of Heptex®. After 36 weeks, liver enzymes, Fib-4 score, lipid profile, CAP score, and kPa score were evaluated. Patients were monitored for safety throughout the treatment duration.\nRESULTS: A total of 146 patients were enrolled in the study. A significant decrease was observed in ALT levels in the low-dose group (57 IU/L to 40 IU/L, p = 0.026) and the high-dose group (61 IU/L to 47.5 IU/L, p < 0.0001) and in AST levels in the high-dose group (43.5 IU/L to 32 IU/L, p = 0.001), with no significant difference between the relative percent change in ALT (p = 0.465) or AST (p = 0.632) between the three groups. No significant difference was revealed between the three groups regarding the median change in Fib-4 score at the end of treatment (p = 0.985). No significant change in the lipid profile was observed in any of the three groups except for the total cholesterol level, which significantly decreased from 210 IU/L to 187 IU/L, p = 0.031 in the low-dose group.\nCONCLUSION: Heptex® capsules were safe and well tolerated over a treatment period of 36 weeks. However, the hepatoprotective effect in patients at risk of NASH still needs further assessment using more accurate investigation tools, a larger sample size, and/ or higher doses of the combination.\nTRIAL REGISTRATION: Retrospectively registered (registration date: 25/04/2022; trial registration number: NCT05343780).",
      "doi": "10.1186/s12906-024-04692-y",
+     "issn": [
+      "2662-7671"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC11715200",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39789561/",
      "url_doi": "https://doi.org/10.1186/s12906-024-04692-y",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11715200/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1186/s12906-024-04692-y",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Complementary and Alternative Medicine (Q1)",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "32877720",
+     "titulo": "The food plant Silybum marianum (L.) Gaertn.: Phytochemistry, Ethnopharmacology and clinical evidence.",
+     "autores": [
+      "Marmouzi I",
+      "Bouyahya A",
+      "Ezzat SM",
+      "El Jemli M",
+      "Kharbach M"
+     ],
+     "revista": "Journal of ethnopharmacology",
+     "revista_abrev": "J Ethnopharmacol",
+     "volumen": "265",
+     "numero": "",
+     "paginas": "113303",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Animals",
+      "Dietary Supplements",
+      "Ethnopharmacology",
+      "Humans",
+      "Medicine, Traditional",
+      "Silybum marianum",
+      "Plant Extracts",
+      "Seeds",
+      "Silymarin"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Silybum marianum (L.) Gaertn. or Milk thistle is a medicinal plant native to Northern Africa, Southern Europe, Southern Russia and Anatolia. It also grows in South Australia, North and South America. In traditional knowledge, people have used S. marianum for liver disorders such as hepatitis, liver cirrhosis and gallbladder diseases. The main active compound of the plant seeds is silymarin, which is the most commonly used herbal supplement in the United States for liver problems. Nowadays, S. marianum products are available as capsules, powders, and extracts.\nAIM OF STUDY: The aim of our study is to draw a more comprehensive overview of the traditional heritage, pharmacological benefits and chemical fingerprint of S. marianum extracts and metabolites; as well as their metabolism and bioavailability.\nMATERIALS AND METHODS: An extensive literature search has been conducted using relavant keywords and papers with rationale methodology and robust data were selected and discussed. Studies involving S. marianum or its main active ingredients with regards to hepatoprotective, antidiabetic, cardiovascular protection, anticancer and antimicrobial activities as well as the clinical trials performed on the plant, were discussed here.\nRESULTS: S. marianum was subjected to thousands of ethnopharmacological, experimental and clinical investigations. Although, the plant is available for use as a dietary supplement, the FDA did not yet approve its use for cancer therapy. Nowadays, clinical investigations are in progress where a global evidence of its real efficiency is needed.\nCONCLUSION: S. marianum is a worldwide used herb with unlimited number of investigations focusing on its benefits and properties, however, little is known about its clinical efficiency. Moreover, few studies have discussed its metabolism, pharmacokinetics and bioavailability, so that all future studies on S. marianum should focus on such areas.",
+     "doi": "10.1016/j.jep.2020.113303",
+     "issn": [
+      "1872-7573",
+      "0378-8741"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32877720/",
+     "url_doi": "https://doi.org/10.1016/j.jep.2020.113303",
+     "url_pmc": "",
+     "sciencedirect": "sin verificar",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1016/j.jep.2020.113303",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Drug Discovery (Q1); Pharmacology (Q1)",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Silybum+marianum%22%5Btiab%5D+OR+%22Silybum+marianum%22%5Bmh%5D+OR+%22Carduus+lactifolius%22%5Btiab%5D+OR+%22Carduus+mariae%22%5Btiab%5D+OR+%22Carduus+marianus%22%5Btiab%5D+OR+%22Carduus+versicolor%22%5Btiab%5D+OR+%22Carthamus+maculatus%22%5Btiab%5D+OR+%22Centaurea+dalmatica%22%5Btiab%5D+OR+%22Cirsium+maculatum%22%5Btiab%5D+OR+%22Mariacantha+maculosa%22%5Btiab%5D+OR+%22Mariana+lactea%22%5Btiab%5D+OR+%22Mariana+mariana%22%5Btiab%5D+OR+%22Marianus+marianus%22%5Btiab%5D+OR+%22Silybum+intermedium%22%5Btiab%5D+OR+%22Silybum+leucanthum%22%5Btiab%5D+OR+%22Silybum+maculatum%22%5Btiab%5D+OR+%22Silybum+mariae%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Silybum marianum\"[tiab] OR \"Silybum marianum\"[mh] OR \"Carduus lactifolius\"[tiab] OR \"Carduus mariae\"[tiab] OR \"Carduus marianus\"[tiab] OR \"Carduus versicolor\"[tiab] OR \"Carthamus maculatus\"[tiab] OR \"Centaurea dalmatica\"[tiab] OR \"Cirsium maculatum\"[tiab] OR \"Mariacantha maculosa\"[tiab] OR \"Mariana lactea\"[tiab] OR \"Mariana mariana\"[tiab] OR \"Marianus marianus\"[tiab] OR \"Silybum intermedium\"[tiab] OR \"Silybum leucanthum\"[tiab] OR \"Silybum maculatum\"[tiab] OR \"Silybum mariae\"[tiab]) AND (\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 142,
+    "revisados": 40,
+    "cumplen": 25,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      1490
+     ],
+     [
+      "Además con el tema de búsqueda",
+      299
+     ],
+     [
+      "Además en inglés",
+      293
+     ],
+     [
+      "Publicados desde 2019",
+      142
+     ],
+     [
+      "Revista Q1-Q2",
+      25
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Carduus lactifolius",
+    "Carduus mariae",
+    "Carduus marianus",
+    "Carduus versicolor",
+    "Carthamus maculatus",
+    "Centaurea dalmatica",
+    "Cirsium maculatum",
+    "Mariacantha maculosa",
+    "Mariana lactea",
+    "Mariana mariana",
+    "Marianus marianus",
+    "Silybum intermedium",
+    "Silybum leucanthum",
+    "Silybum maculatum",
+    "Silybum mariae"
+   ],
+   "nivel": "Metaanálisis",
+   "evidencia": "Evidencia clínica"
+  },
+  {
+   "nombre_comun": "Alcachofa",
+   "nombre_cientifico": "Cynara scolymus",
+   "region": "Sierra",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 23,
+   "mejor_nivel": "Alta",
+   "articulos": [
+    {
+     "pmid": "38474726",
+     "titulo": "An Overview of the Versatility of the Parts of the Globe Artichoke (Cynara scolymus L.), Its By-Products and Dietary Supplements.",
+     "autores": [
+      "Olas B"
+     ],
+     "revista": "Nutrients",
+     "revista_abrev": "Nutrients",
+     "volumen": "16",
+     "numero": "5",
+     "paginas": "",
+     "anio": 2024,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [
+      "Cynara scolymus",
+      "Antioxidants",
+      "Dietary Supplements",
+      "Flavonoids",
+      "Phenols",
+      "Plant Extracts",
+      "Plant Leaves"
+     ],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Cynara scolymus, also known as the globe artichoke or artichoke, is grown as a food, mainly in the Mediterranean, Canary Islands, and Egypt, as well as in Asia and South America. It has also been associated with various health benefits and is used in plant-based dietary supplements and herbal infusions. Its edible parts, consisting of the head or capitula, flower, and leaves, have shown various biological activities, including anti-cancer, hepatoprotective and antimicrobial potential. The leaves are mainly used in infusions and extracts for their health-promoting properties, although all their edible parts may also be consumed as fresh, frozen, or canned foods. However, its primary health-promoting activity is associated with its antioxidant potential, which has been linked to its chemical composition, particularly its phenolic compounds (representing 96 mg of gallic acid equivalent per 100 g of raw plant material) and dietary fiber. The main phenolic compounds in the heads and leaves are caffeic acid derivatives, while the flavonoids luteolin and apigenin (both present as glucosides and rutinosides) have also been identified. In addition, heat-treated artichokes (i.e., boiled, steamed or fried), their extracts, and waste from artichoke processing also have antioxidant activity. The present paper reviews the current literature concerning the biological properties of different parts of C. scolymus, its by-products and dietary supplements, as well as their chemical content and toxicity. The literature was obtained by a search of PubMed/Medline, Google Scholar, Web of Knowledge, ScienceDirect, and Scopus, with extra papers being identified by manually reviewing the references.",
+     "doi": "10.3390/nu16050599",
+     "issn": [
+      "2072-6643"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC10934119",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38474726/",
+     "url_doi": "https://doi.org/10.3390/nu16050599",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10934119/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/nu16050599",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "36234842",
+     "titulo": "Silver Nanoparticles Formulation of Flower Head's Polyphenols of Cynara scolymus L.: A Promising Candidate against Prostate (PC-3) Cancer Cell Line through Apoptosis Activation.",
+     "autores": [
+      "Khedr AIM",
+      "Goda MS",
+      "Farrag AFS",
+      "Nasr AM",
+      "Swidan SA",
+      "Nafie MS",
+      "Abdel-Kader MS",
+      "Badr JM",
+      "Abdelhameed RFA"
+     ],
+     "revista": "Molecules (Basel, Switzerland)",
+     "revista_abrev": "Molecules",
+     "volumen": "27",
+     "numero": "19",
+     "paginas": "",
+     "anio": 2022,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Antioxidants",
+      "Apoptosis",
+      "Ascorbic Acid",
+      "Cell Line",
+      "Cynara scolymus",
+      "Doxorubicin",
+      "Inflorescence",
+      "Metal Nanoparticles",
+      "Neoplasms",
+      "Phenols",
+      "Plant Extracts",
+      "Polyphenols",
+      "Silver"
+     ],
+     "tipo_estudio": "In vitro / in silico",
+     "nivel_evidencia": "Baja",
+     "resumen": "Cynara scolymus L. (Family: Compositae) or artichoke is a nutritious edible plant widely used for its hepatoprotective effect. Crude extracts of flower, bract, and stem were prepared and evaluated for their in vitro antioxidant activity and phenolic content. The flower crude extract exhibited the highest phenolic content (74.29 mg GAE/gm) as well as the best in vitro antioxidant activity using total antioxidant capacity (TAC), ferric reducing antioxidant power (FEAP), and 1,1-diphenyl-2-picrylhyazyl (DPPH) scavenging assays compared with ascorbic acid. Phenolic fractions of the crude extracts of different parts were separated and identified using high-performance liquid chromatography HPLC-DAD analysis. The silver nanoparticles of these phenolic fractions were established and tested for their cytotoxicity and apoptotic activity. Results showed that silver nanoparticles of a polyphenolic fraction of flower extract (Nano-TP/Flowers) exhibited potent cytotoxicity against prostate (PC-3) and lung (A549) cancer cell lines with IC50 values of 0.85 μg/mL and 0.94 μg/mL, respectively, compared with doxorubicin as a standard. For apoptosis-induction, Nano-TP/Flowers exhibited apoptosis in PC-3 with a higher ratio than in A549 cells. It induced total prostate apoptotic cell death by 227-fold change while it induced apoptosis in A549 cells by 15.6-fold change. Nano-TP/Flowers upregulated both pro-apoptotic markers and downregulated the antiapoptotic genes using RT-PCR. Hence, this extract may serve as a promising source for anti-prostate cancer candidates.",
+     "doi": "10.3390/molecules27196304",
+     "issn": [
+      "1420-3049"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC9572662",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36234842/",
+     "url_doi": "https://doi.org/10.3390/molecules27196304",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9572662/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/molecules27196304",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Analytical Chemistry (Q1); Chemistry (miscellaneous) (Q1); Medicine (miscellaneous) (Q1); Organic Chemistry (Q1); Pharmaceutical Science (Q1); Physical and Theoretical Chemistry (Q1); Drug Discovery (Q2); Molecular Medicine (Q2)",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "34383355",
+     "titulo": "The effects of Cynara scolymus L. supplementation on liver enzymes: A systematic review and meta-analysis.",
+     "autores": [
+      "Moradi S",
+      "Shokri-Mashhadi N",
+      "Saraf-Bank S",
+      "Mohammadi H",
+      "Zobeiri M",
+      "Clark CCT",
+      "Rouhani MH"
+     ],
+     "revista": "International journal of clinical practice",
+     "revista_abrev": "Int J Clin Pract",
+     "volumen": "75",
+     "numero": "11",
+     "paginas": "e14726",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Meta-Analysis",
+      "Systematic Review",
+      "Journal Article"
+     ],
+     "mesh": [
+      "Alanine Transaminase",
+      "Aspartate Aminotransferases",
+      "Cynara scolymus",
+      "Dietary Supplements",
+      "Humans",
+      "Liver",
+      "Non-alcoholic Fatty Liver Disease"
+     ],
+     "tipo_estudio": "Revisión sistemática / metaanálisis",
+     "nivel_evidencia": "Alta",
+     "resumen": "OBJECTIVE: A systematic review and meta-analysis was conducted to summarise studies conducted on the effects of artichoke supplementation on liver enzymes.\nMETHODS: Suitable studies were detected by searching online databases, including Medline, Embase, Cochrane Library, and Scopus databases, until 05 June 2021. As liver enzymes were reported in different units, standardised mean differences (SMD) were used and data were pooled using a random-effects model. Heterogeneity, publication bias, and sensitivity analysis were also assessed.\nRESULTS: Pooled analysis, of eight clinical trials, revealed that artichoke supplementation significantly reduced the concentration of aspartate aminotransferase (AST) (P = .001) and alanine transaminase (ALT) (P = .016), in comparison with placebo. Subgroup analysis suggested that artichoke administration significantly reduces AST and ALT in patients with non-alcoholic fatty liver disease (P = .003 for AST and P < .001 for ALT), and ALT among overweight/obese subjects (P = .025).\nCONCLUSIONS: Artichoke supplementation elicited significant reductions in liver enzymes, especially among patients with non-alcoholic fatty liver disease.",
+     "doi": "10.1111/ijcp.14726",
+     "issn": [
+      "1742-1241",
+      "1368-5031"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34383355/",
+     "url_doi": "https://doi.org/10.1111/ijcp.14726",
+     "url_pmc": "",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1111/ijcp.14726",
+     "origen_dato": "resumen",
+     "cuartil": "Q2",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Medicine (miscellaneous) (Q2)",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Cynara+scolymus%22%5Btiab%5D+OR+%22Cynara+scolymus%22%5Bmh%5D+OR+%22Carduus+scolymus%22%5Btiab%5D+OR+%22Cynara+esculenta%22%5Btiab%5D+OR+%22Cynara+hortensis%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Cynara scolymus\"[tiab] OR \"Cynara scolymus\"[mh] OR \"Carduus scolymus\"[tiab] OR \"Cynara esculenta\"[tiab] OR \"Cynara hortensis\"[tiab]) AND (\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 33,
+    "revisados": 33,
+    "cumplen": 23,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      642
+     ],
+     [
+      "Además con el tema de búsqueda",
+      59
+     ],
+     [
+      "Además en inglés",
+      54
+     ],
+     [
+      "Publicados desde 2019",
+      33
+     ],
+     [
+      "Revista Q1-Q2",
+      23
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Carduus scolymus",
+    "Cynara esculenta",
+    "Cynara hortensis"
+   ],
+   "nivel": "Metaanálisis",
+   "evidencia": "Evidencia clínica"
+  },
+  {
+   "nombre_comun": "Palillo (cúrcuma)",
+   "nombre_cientifico": "Curcuma longa",
+   "region": "Selva",
+   "origen": "Introducida",
+   "cita_libro": "Sin cita registrada",
+   "papers": 19,
+   "mejor_nivel": "Alta",
+   "articulos": [
+    {
+     "pmid": "40437595",
+     "titulo": "Curcuma Longa (turmeric): from traditional applications to modern plant medicine research hotspots.",
+     "autores": [
+      "Tian WW",
+      "Liu L",
+      "Chen P",
+      "Yu DM",
+      "Li QM",
+      "Hua H",
+      "Zhao JN"
+     ],
+     "revista": "Chinese medicine",
+     "revista_abrev": "Chin Med",
+     "volumen": "20",
+     "numero": "1",
+     "paginas": "76",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Ensayo clínico (humanos)",
+     "nivel_evidencia": "Media",
+     "resumen": "Turmeric, derived from the dried rhizome of Curcuma longa L., receives widespread attention because of its applications in pharmaceutical, food, cosmetic and other industries. Traditionally, it has been widely used in Ayurveda medicine and traditional Asian medicine such as traditional Chinese medicine, for treatment of digestive, respiratory and circulatory diseases, as well as skin diseases. However, a comprehensive review of traditional applications, modern clinical applications, and related products remains largely unexplored. Here, we conduct a systematic summary of its pharmacological activities, including anti-inflammatory activity, anti-oxidant activity, anti-diabetic activity, anti-tumor activity, neuroprotective activity, hepatoprotective activity, anti-microbial activity and others. Additionally, we explore the randomized controlled trials, guiding future preventive healthcare strategies and clinical practices. Furthermore, we also discuss the turmeric-related products, involving medicines, health foods, herbal dietary supplements, and cosmetics, offering novel insights into relevant product development. Totally, this review provides a comprehensive understanding of turmeric on botany, history and traditional applications, pharmacological activities, clinical applications, and related products. Finally, based on the generalized science of Chinese material madica and advanced front technologies, the future research opportunities of turmeric are briefly explored.",
+     "doi": "10.1186/s13020-025-01115-z",
+     "issn": [
+      "1749-8546"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC12117689",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40437595/",
+     "url_doi": "https://doi.org/10.1186/s13020-025-01115-z",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12117689/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1186/s13020-025-01115-z",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Complementary and Alternative Medicine (Q1); Pharmacology (Q1)",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "39941855",
+     "titulo": "Curcumin and Its Derivatives in Hepatology: Therapeutic Potential and Advances in Nanoparticle Formulations.",
+     "autores": [
+      "Karatayli E",
+      "Sadiq SC",
+      "Schattenberg JM",
+      "Grabbe S",
+      "Biersack B",
+      "Kaps L"
+     ],
+     "revista": "Cancers",
+     "revista_abrev": "Cancers (Basel)",
+     "volumen": "17",
+     "numero": "3",
+     "paginas": "",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Review"
+     ],
+     "mesh": [],
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Curcumin, a plant-derived polyphenol, shows promise in hepatology for treating both malignant and non-malignant liver diseases and a subset of extrahepatic cancers. Curcumin has hepatoprotective, anti-inflammatory, antifibrotic, and antiproliferative properties, as is evident in preclinical and clinical studies. This highlights its potential as an adjunct to established cancer therapies, especially in the context of hepatocellular carcinoma and secondary liver malignancies. Curcumin also demonstrates potential in metabolic dysfunction-associated steatotic liver disease (MASLD), owing to its antifibrotic and lipid-lowering effects. However, its clinical use is limited, relating to its poor bioavailability and rapid metabolism. Nanotechnology, including liposomal and polymeric carriers, alongside synthetic curcumin derivatives, offers strategies to enhance the bioavailability and pharmacokinetic properties. We propose to revisit the use of curcumin in nanoparticle preparations in chronic liver disease and summarize current evidence in this review article.",
+     "doi": "10.3390/cancers17030484",
+     "issn": [
+      "2072-6694"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC11816286",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39941855/",
+     "url_doi": "https://doi.org/10.3390/cancers17030484",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11816286/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/cancers17030484",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Oncology (Q1); Cancer Research (Q2)",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "32656820",
+     "titulo": "Acute liver injury following turmeric use in Tuscany: An analysis of the Italian Phytovigilance database and systematic review of case reports.",
+     "autores": [
+      "Lombardi N",
+      "Crescioli G",
+      "Maggini V",
+      "Ippoliti I",
+      "Menniti-Ippolito F",
+      "Gallo E",
+      "Brilli V",
+      "Lanzi C",
+      "Mannaioni G",
+      "Firenzuoli F",
+      "Vannacci A"
+     ],
+     "revista": "British journal of clinical pharmacology",
+     "revista_abrev": "Br J Clin Pharmacol",
+     "volumen": "87",
+     "numero": "3",
+     "paginas": "741-753",
+     "anio": 2021,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Systematic Review"
+     ],
+     "mesh": [
+      "Curcuma",
+      "Curcumin",
+      "Dietary Supplements",
+      "Humans",
+      "Italy",
+      "Liver",
+      "Plant Extracts"
+     ],
+     "tipo_estudio": "Revisión sistemática / metaanálisis",
+     "nivel_evidencia": "Alta",
+     "resumen": "AIMS: Several cases of acute non-infectious cholestatic hepatitis recently appeared in Italy following consumption of Curcuma longa-containing dietary supplements. The aim of this research was to describe the Tuscan (Italy) cases of acute hepatitis and to compare them with similar cases of hepatotoxicity published in the literature by performing a systematic review.\nMETHODS: Records of Tuscan cases of acute hepatitis were obtained from the Italian Phytovigilance system. Each spontaneous report was analysed in order to collect all relevant clinical information of patients and information concerning the Curcuma longa-containing dietary supplement. Moreover, both the RUCAM and WHO-UMC systems were used to evaluate the causal relationship between the use of dietary supplement and acute hepatitis. A systematic literature review was performed in MEDLINE and Embase and all case-reports and case-series published in English were included.\nRESULTS: Seven cases of acute hepatitis occurring in Tuscany up to September 2019 are described. In all cases, hepatotoxicity was associated with Curcuma longa formulations with high bioavailability and high dosage of curcumin/curcuminoids. The causal relationship was also supported by the positive dechallenge observed in most cases. In the 23 cases identified through the systematic review, the majority of patients were concomitantly exposed to at least one other medication and 16 of them experienced a positive dechallenge.\nCONCLUSIONS: Within the frame of poorly controlled and regulated products, such as dietary supplements, the evaluation of Italian cases of Curcuma longa-induced acute hepatitis and the systematic review of literature confirmed the association between Curcuma longa and liver injury.",
+     "doi": "10.1111/bcp.14460",
+     "issn": [
+      "1365-2125",
+      "0306-5251"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/32656820/",
+     "url_doi": "https://doi.org/10.1111/bcp.14460",
+     "url_pmc": "",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1111/bcp.14460",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Pharmacology (medical) (Q1); Pharmacology (Q2)",
+     "termino_alternativo": ""
+    }
+   ],
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Curcuma+longa%22%5Btiab%5D+OR+%22Curcuma+longa%22%5Bmh%5D+OR+%22Amomum+curcuma%22%5Btiab%5D+OR+%22Curcuma+brog%22%5Btiab%5D+OR+%22Curcuma+domestica%22%5Btiab%5D+OR+%22Curcuma+ochrorhiza%22%5Btiab%5D+OR+%22Curcuma+soloensis%22%5Btiab%5D+OR+%22Curcuma+tinctoria%22%5Btiab%5D+OR+%22Kua+domestica%22%5Btiab%5D+OR+%22Stissera+curcuma%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Curcuma longa\"[tiab] OR \"Curcuma longa\"[mh] OR \"Amomum curcuma\"[tiab] OR \"Curcuma brog\"[tiab] OR \"Curcuma domestica\"[tiab] OR \"Curcuma ochrorhiza\"[tiab] OR \"Curcuma soloensis\"[tiab] OR \"Curcuma tinctoria\"[tiab] OR \"Kua domestica\"[tiab] OR \"Stissera curcuma\"[tiab]) AND (\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 77,
+    "revisados": 39,
+    "cumplen": 19,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      4241
+     ],
+     [
+      "Además con el tema de búsqueda",
+      132
+     ],
+     [
+      "Además en inglés",
+      130
+     ],
+     [
+      "Publicados desde 2019",
+      77
+     ],
+     [
+      "Revista Q1-Q2",
+      19
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Amomum curcuma",
+    "Curcuma brog",
+    "Curcuma domestica",
+    "Curcuma ochrorhiza",
+    "Curcuma soloensis",
+    "Curcuma tinctoria",
+    "Kua domestica",
+    "Stissera curcuma"
+   ],
+   "nivel": "Revisión sistemática",
+   "evidencia": "Evidencia clínica"
+  },
+  {
+   "nombre_comun": "Chancapiedra",
+   "nombre_cientifico": "Phyllanthus niruri",
+   "region": "Selva",
+   "origen": "Nativa",
+   "cita_libro": "Sin cita registrada",
+   "papers": 10,
+   "mejor_nivel": "Alta",
+   "articulos": [
+    {
+     "pmid": "42045980",
+     "titulo": "Phyllanthus niruri niosomes ameliorate obesity-induced hepatic steatosis in rats via modulating MALAT1/miR-206/GLP-1R signaling and hepatic lipid metabolism.",
+     "autores": [
+      "Khater SI",
+      "Hussein MMA",
+      "Abdel-Magied SS",
+      "Lotfy MM",
+      "Khamis T",
+      "Abdelaziz S",
+      "Mostafa M",
+      "El-Shaer NO",
+      "El-Emam MMA"
+     ],
+     "revista": "Biological research",
+     "revista_abrev": "Biol Res",
+     "volumen": "59",
+     "numero": "1",
+     "paginas": "",
+     "anio": 2026,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article"
+     ],
+     "mesh": [
+      "Animals",
+      "Lipid Metabolism",
+      "Obesity",
+      "Phyllanthus",
+      "Rats",
+      "Male",
+      "Signal Transduction",
+      "Fatty Liver",
+      "Glucagon-Like Peptide-1 Receptor",
+      "Liver",
+      "Plant Extracts",
+      "Semaglutide",
+      "MicroRNAs",
+      "RNA, Long Noncoding",
+      "Rats, Sprague-Dawley",
+      "Liposomes"
+     ],
+     "tipo_estudio": "Estudio en animales",
+     "nivel_evidencia": "Baja",
+     "resumen": "Metabolic dysfunction associated fatty liver disease (MAFLD) is a rapidly growing global health burden characterized by hepatic lipid accumulation, insulin resistance, oxidative stress, and inflammation. Phyllanthus niruri (PHYLN) is rich in polyphenols and lignans with known antioxidant and anti-inflammatory properties; however, its therapeutic efficacy is limited by poor bioavailability. This study investigated the protective potential of PHYLN extract loaded into niosomal nanocarriers (PHYLN-NIO) against obesity-induced hepatic steatosis and explored its mechanistic similarity to glucagon-like peptide-1 receptor agonists (GLP-1RAs). Rats were divided into seven groups: control, PHYLN-NIO, HFD, HFD + Semaglutide, HFD + Semaglutide + exendin 9–39, HFD + PHYLN-NIO, and HFD + PHYLN-NIO + exendin 9–39. PHYLN-NIO markedly reduced body weight and body mass index, hepatic steatosis, and inflammation, while enhancing antioxidant status, insulin sensitivity, and lipid profiles. Mechanistically, PHYLN-NIO modulated the lncRNA-MALAT1/miR-206 axis, restored GLP-1/GLP-1R signaling, and downregulated key hepatic lipogenic regulators (LXR-α, SREBP-1c, FASN, ACC-1), while upregulating genes involved in fatty acid oxidation and metabolic homeostasis (FXR, PPAR-α, FOXA2). Notably, co-administration of exendin 9–39 reversed these effects, confirming a GLP-1R-dependent mechanism. These findings suggest that PHYLN-NIO effectively targets MALAT1/miR-206/GLP-1R signaling pathways, demonstrating its potential as a promising nanotherapeutic candidate for MAFLD management.",
+     "doi": "10.1186/s40659-026-00682-1",
+     "issn": [
+      "0717-6287",
+      "0716-9760"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC13130705",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42045980/",
+     "url_doi": "https://doi.org/10.1186/s40659-026-00682-1",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13130705/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1186/s40659-026-00682-1",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Agricultural and Biological Sciences (miscellaneous) (Q1); Biochemistry, Genetics and Molecular Biology (miscellaneous) (Q1); Medicine (miscellaneous) (Q1)",
+     "termino_alternativo": ""
+    },
+    {
+     "pmid": "39789561",
+     "titulo": "The activity of a herbal medicinal product of Phyllanthus niruri and Silybum marianum powdered extracts (Heptex®) in patients with apparent risk factors for nonalcoholic steatohepatitis: a phase II, multicentered, randomized, double-blind, placebo-controlled clinical trial.",
+     "autores": [
+      "Shaker MK",
+      "Hassany M",
+      "Eysa B",
+      "Adel A",
+      "Zidan A",
+      "Mohamed S"
+     ],
+     "revista": "BMC complementary medicine and therapies",
+     "revista_abrev": "BMC Complement Med Ther",
+     "volumen": "25",
+     "numero": "1",
+     "paginas": "8",
+     "anio": 2025,
+     "idioma": "Inglés",
+     "tipos_publicacion": [
+      "Journal Article",
+      "Randomized Controlled Trial",
+      "Clinical Trial, Phase II",
+      "Multicenter Study"
+     ],
+     "mesh": [
+      "Humans",
+      "Double-Blind Method",
+      "Male",
+      "Female",
+      "Non-alcoholic Fatty Liver Disease",
+      "Phyllanthus",
+      "Plant Extracts",
+      "Middle Aged",
+      "Silybum marianum",
+      "Adult",
+      "Risk Factors",
+      "Aged",
+      "Phytotherapy"
+     ],
+     "tipo_estudio": "Ensayo clínico (humanos)",
+     "nivel_evidencia": "Alta",
+     "resumen": "BACKGROUND: Nonalcoholic steatohepatitis (NASH) is a severe form of nonalcoholic fatty liver disease (NAFLD) characterized by damage and inflammation of hepatocytes. Some medicinal plants have shown antioxidant and anti-inflammatory effects on liver cells. We aimed to investigate the hepatoprotective effect of Heptex® capsules containing 200 mg of Dukung Anak (a powdered extract from aerial parts of Phyllanthus niruri) and 100 mg of Milk Thistle (a powdered extract from fruits of Silybum marianum) in patients with an apparent risk factor for NASH.\nMETHODS: This was a phase II, randomized, double-blind, placebo-controlled, three-arm, interventional clinical trial. Patients were randomized in a 1:1:1 ratio to receive placebo, low dose (one capsule) of Heptex®, or high dose (two capsules) of Heptex®. After 36 weeks, liver enzymes, Fib-4 score, lipid profile, CAP score, and kPa score were evaluated. Patients were monitored for safety throughout the treatment duration.\nRESULTS: A total of 146 patients were enrolled in the study. A significant decrease was observed in ALT levels in the low-dose group (57 IU/L to 40 IU/L, p = 0.026) and the high-dose group (61 IU/L to 47.5 IU/L, p < 0.0001) and in AST levels in the high-dose group (43.5 IU/L to 32 IU/L, p = 0.001), with no significant difference between the relative percent change in ALT (p = 0.465) or AST (p = 0.632) between the three groups. No significant difference was revealed between the three groups regarding the median change in Fib-4 score at the end of treatment (p = 0.985). No significant change in the lipid profile was observed in any of the three groups except for the total cholesterol level, which significantly decreased from 210 IU/L to 187 IU/L, p = 0.031 in the low-dose group.\nCONCLUSION: Heptex® capsules were safe and well tolerated over a treatment period of 36 weeks. However, the hepatoprotective effect in patients at risk of NASH still needs further assessment using more accurate investigation tools, a larger sample size, and/ or higher doses of the combination.\nTRIAL REGISTRATION: Retrospectively registered (registration date: 25/04/2022; trial registration number: NCT05343780).",
+     "doi": "10.1186/s12906-024-04692-y",
+     "issn": [
+      "2662-7671"
+     ],
+     "bases": [
+      "PubMed"
+     ],
+     "pmcid": "PMC11715200",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39789561/",
+     "url_doi": "https://doi.org/10.1186/s12906-024-04692-y",
+     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11715200/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1186/s12906-024-04692-y",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Complementary and Alternative Medicine (Q1)",
      "termino_alternativo": ""
     },
     {
@@ -510,179 +1184,81 @@
      "nivel_evidencia": "Media",
      "resumen": "BACKGROUND AND PURPOSE: and purpose: Non-alcoholic fatty liver disease (NAFLD) is a significant global health concern with limited pharmacotherapy options. This study aimed to evaluate the effectiveness of a standardized extract of Phyllanthus niruri in mild-to-moderate NAFLD.\nMATERIALS AND METHODS: This was a 12-month randomized controlled trial, in which adults with a controlled attenuation parameter (CAP) score >250 dB/m and a fibrosis score <10 kPa were randomly assigned to receive a standardized P. niruri extract at a dose of 3,000 mg daily (n = 112) or a placebo (n = 114). The primary outcomes were changes in CAP score and liver enzyme levels, while the secondary outcomes were changes in other metabolic parameters. The analysis was performed on an intention-to-treat basis.\nRESULTS: After 12 months, there was no significant difference in the change of CAP score between the intervention and control groups (-15.05 ± 36.76 dB/m vs. -14.74 ± 41.08 dB/m; p = 0.869). There was also no significant difference in the changes of liver enzyme levels between the two groups. However, the intervention group showed a significant reduction in fibrosis score, which was not observed in the control group (-0.64 ± 1.66 kPa versus 0.10 ± 1.61 kPa; p = 0.001). No major adverse events were reported in either group.\nCONCLUSION: This study showed that P. niruri did not significantly reduce CAP score and liver enzyme levels in patients with mild-to-moderate NAFLD. However, a significant improvement in fibrosis score was observed. Further research is needed to determine its clinical benefits at different dosages for NAFLD treatment.",
      "doi": "10.1016/j.heliyon.2023.e16652",
+     "issn": [
+      "2405-8440"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC10258366",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37313177/",
      "url_doi": "https://doi.org/10.1016/j.heliyon.2023.e16652",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10258366/",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "28512988",
-     "titulo": "Phytochemistry and Pharmacology of Phyllanthus niruri L.: A Review.",
-     "autores": [
-      "Kaur N",
-      "Kaur B",
-      "Sirhindi G"
-     ],
-     "revista": "Phytotherapy research : PTR",
-     "revista_abrev": "Phytother Res",
-     "volumen": "31",
-     "numero": "7",
-     "paginas": "980-1004",
-     "anio": 2017,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Review"
-     ],
-     "mesh": [
-      "Animals",
-      "Humans",
-      "Medicine, Traditional",
-      "Phyllanthus",
-      "Phytochemicals",
-      "Plant Extracts"
-     ],
-     "tipo_estudio": "Revisión narrativa",
-     "nivel_evidencia": "Media",
-     "resumen": "Phyllanthus niruri, a typical member of family Euphorbiaceae, is a small annual herb found throughout the tropical and subtropical regions of both hemispheres. The genus Phyllanthus has been used in traditional medicine for its wide range of pharmacological activities like antimicrobial, antioxidant, anticancer, antiinflammatory, antiplasmodial, antiviral, diuretic and hepatoprotective. This review summarizes the information about morphological, biochemical, ethanobotanical, pharmacological, biological and toxicological activities with special emphasis on mechanism of anticancer activity of P. niruri. Gaps in previous studies such as taxonomic inconsistency of P. niruri, novel phytochemicals and their therapeutic properties, especially mechanisms of anticancerous activity and market products available, have been looked into and addressed. Scientific information related to 83 phytochemicals (including many novel compounds detected recently by the authors) has been provided in a very comprehensive manner. Copyright © 2017 John Wiley & Sons, Ltd.",
-     "doi": "10.1002/ptr.5825",
-     "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/28512988/",
-     "url_doi": "https://doi.org/10.1002/ptr.5825",
-     "url_pmc": "",
+     "sciencedirect": "sin verificar",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1016/j.heliyon.2023.e16652",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Multidisciplinary (Q1)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Phyllanthus+niruri%22%5Btiab%5D+OR+%22Phyllanthus+niruri%22%5Bmh%5D+OR+%22Diasperus+niruri%22%5Btiab%5D+OR+%22Niruris+annua%22%5Btiab%5D+OR+%22Nymphanthus+niruri%22%5Btiab%5D+OR+%22Phyllanthus+lathyroides%22%5Btiab%5D+OR+%22Phyllanthus+nirurui%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
-  },
-  {
-   "nombre_comun": "Palillo (cúrcuma)",
-   "nombre_cientifico": "Curcuma longa",
-   "region": "Selva",
-   "origen": "Introducida",
-   "cita_libro": "Sin cita registrada",
-   "papers": 130,
-   "mejor_nivel": "Media",
-   "articulos": [
-    {
-     "pmid": "39620006",
-     "titulo": "On the health effects of curcumin and its derivatives.",
-     "autores": [
-      "Ayub H",
-      "Islam M",
-      "Saeed M",
-      "Ahmad H",
-      "Al-Asmari F",
-      "Ramadan MF",
-      "Alissa M",
-      "Arif MA",
-      "Rana MUJ",
-      "Subtain M",
-      "Rahim MA",
-      "Zongo E",
-      "Ahmad N"
-     ],
-     "revista": "Food science & nutrition",
-     "revista_abrev": "Food Sci Nutr",
-     "volumen": "12",
-     "numero": "11",
-     "paginas": "8623-8650",
-     "anio": 2024,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Review"
-     ],
-     "mesh": [],
-     "tipo_estudio": "Revisión narrativa",
-     "nivel_evidencia": "Media",
-     "resumen": "Turmeric (Curcuma longa) is an herbaceous plant that contains a phytochemical which is bright yellow and is known as curcumin. Turmeric, a member of Zingiberaceae family, has extensive application worldwide due to its beneficial medicinal attributes and is extensively used as a medicinal plant. Most people use turmeric as a spice, and it is a chief source of polyphenol curcumin. Curcuma longa has therapeutic properties, and since the initial extraction of curcumin from this plant, it has gained prodigious consideration from scientists in the medical field. The biological properties of curcumin, also known as 1,7-bis (4-hydroxy-3-methoxyphenyl)-1,6-heptadiene-3,5-dione, or diferuloylmethane, include anti-inflammatory, anti-oxidant, anti-cancer, anti-asthmatic, anti-arthritic, neuroprotective, anti-diabetic, anti-obesity, wound-healing, hepatoprotective, skin curative, reproductive role, etc. This work has reviewed many clinical trials and their findings about these activities. The focus of this review manuscript is concentrated on the presently existing clinical and animal studies, which exposed the possible anti-retroviral activities of curcumin and its by-products.",
-     "doi": "10.1002/fsn3.4469",
-     "pmcid": "PMC11606848",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39620006/",
-     "url_doi": "https://doi.org/10.1002/fsn3.4469",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11606848/",
-     "termino_alternativo": ""
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Phyllanthus+niruri%22%5Btiab%5D+OR+%22Phyllanthus+niruri%22%5Bmh%5D+OR+%22Diasperus+niruri%22%5Btiab%5D+OR+%22Niruris+annua%22%5Btiab%5D+OR+%22Nymphanthus+niruri%22%5Btiab%5D+OR+%22Phyllanthus+lathyroides%22%5Btiab%5D+OR+%22Phyllanthus+nirurui%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
     },
-    {
-     "pmid": "35883772",
-     "titulo": "Bioactive Compounds from the Zingiberaceae Family with Known Antioxidant Activities for Possible Therapeutic Uses.",
-     "autores": [
-      "Alolga RN",
-      "Wang F",
-      "Zhang X",
-      "Li J",
-      "Tran LP",
-      "Yin X"
+    "consulta": "(\"Phyllanthus niruri\"[tiab] OR \"Phyllanthus niruri\"[mh] OR \"Diasperus niruri\"[tiab] OR \"Niruris annua\"[tiab] OR \"Nymphanthus niruri\"[tiab] OR \"Phyllanthus lathyroides\"[tiab] OR \"Phyllanthus nirurui\"[tiab]) AND (\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 18,
+    "revisados": 18,
+    "cumplen": 10,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      258
      ],
-     "revista": "Antioxidants (Basel, Switzerland)",
-     "revista_abrev": "Antioxidants (Basel)",
-     "volumen": "11",
-     "numero": "7",
-     "paginas": "",
-     "anio": 2022,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Review"
+     [
+      "Además con el tema de búsqueda",
+      42
      ],
-     "mesh": [],
-     "tipo_estudio": "Revisión narrativa",
-     "nivel_evidencia": "Media",
-     "resumen": "The Zingiberaceae family is a rich source of diverse bioactive phytochemicals. It comprises about 52 genera and 1300 species of aromatic flowering perennial herbs with characteristic creeping horizontal or tuberous rhizomes. Notable members of this family include ginger (Zingiber officinale Roscoe), turmeric (Curcuma longa L.), Javanese ginger (Curcuma zanthorrhiza Roxb.), and Thai ginger (Alpinia galanga L.). This review focuses on two main classes of bioactive compounds: the gingerols (and their derivatives) and the curcuminoids. These compounds are known for their antioxidant activity against several maladies. We highlight the centrality of their antioxidant activities with notable biological activities, including anti-inflammatory, antidiabetic, hepatoprotective, neuroprotective, antimicrobial, and anticancer effects. We also outline various strategies that have been applied to enhance these activities and make suggestions for research areas that require attention.",
-     "doi": "10.3390/antiox11071281",
-     "pmcid": "PMC9311506",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35883772/",
-     "url_doi": "https://doi.org/10.3390/antiox11071281",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9311506/",
-     "termino_alternativo": ""
-    },
-    {
-     "pmid": "34443381",
-     "titulo": "Curcumin as Prospective Anti-Aging Natural Compound: Focus on Brain.",
-     "autores": [
-      "Benameur T",
-      "Soleti R",
-      "Panaro MA",
-      "La Torre ME",
-      "Monda V",
-      "Messina G",
-      "Porro C"
+     [
+      "Además en inglés",
+      42
      ],
-     "revista": "Molecules (Basel, Switzerland)",
-     "revista_abrev": "Molecules",
-     "volumen": "26",
-     "numero": "16",
-     "paginas": "",
-     "anio": 2021,
-     "idioma": "Inglés",
-     "tipos_publicacion": [
-      "Journal Article",
-      "Review"
+     [
+      "Publicados desde 2019",
+      18
      ],
-     "mesh": [
-      "Aging",
-      "Animals",
-      "Biological Products",
-      "Brain",
-      "Curcumin",
-      "Humans",
-      "Neuroprotective Agents",
-      "Telomerase"
-     ],
-     "tipo_estudio": "Revisión narrativa",
-     "nivel_evidencia": "Media",
-     "resumen": "The nutrients and their potential benefits are a new field of study in modern medicine for their positive impact on health. Curcumin, the yellow polyphenolic compound extracted from Curcuma longa species, is widely used in traditional Ayurvedic medicine to prevent and contrast many diseases, considering its antioxidant, immunomodulatory, anti-inflammatory, anti-microbial, cardio-protective, nephron-protective, hepato-protective, anti-neoplastic, and anti-rheumatic proprieties. In recent years, the investigations of curcumin have been focused on its application to aging and age-associated diseases. Aging is a physiological process in which there is a decreasing of cellular function due to internal or external stimuli. Oxidative stress is one of the most important causes of aging and age-related diseases. Moreover, many age-related disorders such as cancer, neuroinflammation, and infections are due to a low-grade chronic systemic inflammation. Curcumin acting on different proteins is able to contrast both oxidative stress than inflammation. In the brain, curcumin is able to modulate inflammation induced by microglia. Finally in brain tumors curcumin is able to reduce tumor growth by inhibition of telomerase activity. This review emphasizes the anti-aging role of curcumin focusing on its mechanism to counteract aging in the brain. Moreover, new formulations to increase the bioavailability of curcumin are discussed.",
-     "doi": "10.3390/molecules26164794",
-     "pmcid": "PMC8398038",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34443381/",
-     "url_doi": "https://doi.org/10.3390/molecules26164794",
-     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8398038/",
-     "termino_alternativo": ""
-    }
+     [
+      "Revista Q1-Q2",
+      10
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Diasperus niruri",
+    "Niruris annua",
+    "Nymphanthus niruri",
+    "Phyllanthus lathyroides",
+    "Phyllanthus nirurui"
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Curcuma+longa%22%5Btiab%5D+OR+%22Curcuma+longa%22%5Bmh%5D+OR+%22Amomum+curcuma%22%5Btiab%5D+OR+%22Curcuma+brog%22%5Btiab%5D+OR+%22Curcuma+domestica%22%5Btiab%5D+OR+%22Curcuma+ochrorhiza%22%5Btiab%5D+OR+%22Curcuma+soloensis%22%5Btiab%5D+OR+%22Curcuma+tinctoria%22%5Btiab%5D+OR+%22Kua+domestica%22%5Btiab%5D+OR+%22Stissera+curcuma%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "nivel": "Ensayo clínico en humanos",
+   "evidencia": "Evidencia clínica"
   },
   {
    "nombre_comun": "Boldo",
@@ -690,7 +1266,7 @@
    "region": "Importada",
    "origen": "Introducida",
    "cita_libro": "Sin cita registrada",
-   "papers": 6,
+   "papers": 5,
    "mejor_nivel": "Media",
    "articulos": [
     {
@@ -734,10 +1310,25 @@
      "nivel_evidencia": "Media",
      "resumen": "Peumus boldus Molina (boldo) is a slow-growing tree endemic to central Chile and the only South American representative of the Monimiaceae family. Adapted to Mediterranean climatic conditions, it possesses sclerophyllous leaves and deep root systems that allow tolerance to drought and high solar radiation. Ecologically, plays an important role in the Chilean sclerophyllous forest and contributes to post-fire regeneration processes. The species is widely recognized for its medicinal value due to its rich phytochemical composition, particularly the presence of boldine, an aporphine alkaloid associated with several pharmacological properties. In addition, contains phenolic compounds and terpenoid rich volatile fractions that contribute to its biological activity. Studies have demonstrated antioxidant, anti-inflammatory, and antimicrobial properties of its extracts and isolated compounds. These effects are mainly associated with free radical scavenging, modulation of inflammatory pathways, and inhibitory activity against bacterial and fungal strains. Other potential activities, including hepatoprotective and neuroprotective effects, have also been reported. This review also integrates current knowledge on the molecular mechanisms underlying these effects, highlighting the modulation of oxidative stress and inflammatory signaling pathways. In addition, extraction technologies, safety considerations, and existing knowledge gaps are critically discussed. Future pharmaceutical development should focus on isolating beneficial compounds like boldine to minimise systemic risks. At the same time, public health guidelines should emphasize avoiding self-medication with concentrated extracts and the strict monitoring of patients with pre-existing liver conditions or who are pregnant.",
      "doi": "10.1002/cbdv.71690",
+     "issn": [
+      "1612-1880",
+      "1612-1872"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC13714436",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42947455/",
      "url_doi": "https://doi.org/10.1002/cbdv.71690",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13714436/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1002/cbdv.71690",
+     "origen_dato": "resumen",
+     "cuartil": "Q2",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Chemistry (miscellaneous) (Q2); Biochemistry (Q3); Bioengineering (Q3); Medicine (miscellaneous) (Q3); Molecular Medicine (Q3); Molecular Biology (Q4)",
      "termino_alternativo": ""
     },
     {
@@ -765,60 +1356,142 @@
      "nivel_evidencia": "Media",
      "resumen": "OBJECTIVE: Boldine is a plant-derived bioactive compound that has a beneficial impact on human health. Boldine is an aporphine alkaloid mainly obtained from the leaves and bark of the Chilean Boldo tree (Peumus boldus, Family: Monimiaceae). There are plenty of preclinical evidence supports that boldine exerts its beneficial effects against various diseases. Lumiskin™, a patented and marketed formulation by Revitol Skincare for skin brightening, contains Dicetyl boldine, a boldine derivative.\nCONTENT: All the available information on the Chilean boldo tree (P. boldus Molina) species was actualized by systematically searching the scientific databases (PubMed, SciFinder, Web of Science, Google Scholar, Scopus and others) and scientific literature. This article covers the recent advances in pharmacokinetic, toxicological, pharmacological/biological activities, and molecular mechanisms of the bioactive compound to understand health benefits of boldine better.\nSUMMARY: Boldine exerts antioxidant, hepatoprotective, anti-atherosclerotic, anti-diabetic, analgesic, antipyretic, anti-inflammatory, anti-epileptic, neuroprotective, nephroprotective, anti-arthritis, anticancer and nootropic effects. Moreover, boldine exhibits its various pharmacological activities by altering antioxidant parameters (MDA, superoxide dismutase, glutathione), peroxynitrite, inflammatory markers apoptotic index, caspase-3, acetyl-cholinesterase, myeloperoxidase, TNF-α (Tumor necrosis factor-α), iNOS, Bcl-2-associated X protein (BAX), ACE-1(Angiotensin-converting enzyme-1), dopamine D2 receptors and nicotinic acetylcholine receptor. Boldine has the potential to modulate a variety of biological networks.\nOUTLOOK: Due to its versatile pharmacological effects reported in various experimental animals as well as in randomized clinical trials for the treatment of facial melasma and for treatment of urinary stone lithotripsy in children as a complementary phytotherapy; in the future, this compound might be developed as a novel drug for a different indication.",
      "doi": "10.1515/jcim-2023-0224",
+     "issn": [
+      "1553-3840"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38234264/",
      "url_doi": "https://doi.org/10.1515/jcim-2023-0224",
      "url_pmc": "",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1515/jcim-2023-0224",
+     "origen_dato": "resumen",
+     "cuartil": "Q2",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Complementary and Alternative Medicine (Q2); Medicine (miscellaneous) (Q3)",
      "termino_alternativo": ""
     },
     {
-     "pmid": "1891491",
-     "titulo": "Hepatoprotective and anti-inflammatory effects of a traditional medicinal plant of Chile, Peumus boldus.",
+     "pmid": "37462836",
+     "titulo": "An Overview of Chemistry, Kinetics, Toxicity and Therapeutic Potential of Boldine in Neurological Disorders.",
      "autores": [
-      "Lanhers MC",
-      "Joyeux M",
-      "Soulimani R",
-      "Fleurentin J",
-      "Sayag M",
-      "Mortier F",
-      "Younos C",
-      "Pelt JM"
+      "Akotkar L",
+      "Aswar U",
+      "Ganeshpurkar A",
+      "Raj R",
+      "Pawar A"
      ],
-     "revista": "Planta medica",
-     "revista_abrev": "Planta Med",
-     "volumen": "57",
-     "numero": "2",
-     "paginas": "110-5",
-     "anio": 1991,
+     "revista": "Neurochemical research",
+     "revista_abrev": "Neurochem Res",
+     "volumen": "48",
+     "numero": "11",
+     "paginas": "3283-3295",
+     "anio": 2023,
      "idioma": "Inglés",
      "tipos_publicacion": [
-      "Journal Article"
+      "Journal Article",
+      "Review"
      ],
      "mesh": [
       "Animals",
-      "Anti-Inflammatory Agents, Non-Steroidal",
-      "Chile",
-      "Cholagogues and Choleretics",
-      "Hepatitis",
-      "Male",
-      "Medicine, Traditional",
-      "Mice",
-      "Peroxides",
-      "Plants, Medicinal",
-      "tert-Butylhydroperoxide"
+      "Kinetics",
+      "Antioxidants",
+      "Aporphines",
+      "Nervous System Diseases",
+      "Peumus"
      ],
-     "tipo_estudio": "Estudio en animales",
-     "nivel_evidencia": "Baja",
-     "resumen": "Dried hydro-alcoholic extract of Peumus boldus (Monimiaceae) has been evaluated for hepatoprotective, choleretic and anti-inflammatory effects in mice and rats, in order to validate or to invalidate traditional therapeutic indications. This extract exerted a significant hepatoprotection of tert-butyl hydroperoxide-induced hepatotoxicity in isolated rat hepatocytes (in vitro technique) by reducing the lipid peroxidation and the enzymatic leakage of LDH; this in vitro efficacy was reinforced by a significant hepatoprotection on CCl4-induced hepatotoxicity in mice (in vivo technique), the plant extract reducing the enzymatic leakage of ALAT. Boldine, the main alkaloid of P. boldus appears to be implicated in this hepatoprotective activity. Choleretic effects, often mentioned in traditional indications, have not been confirmed in rats. Finally, significant and dose-dependent anti-inflammatory effects were obtained on an acute inflammatory process (carrageenan-induced edema test in rats). Boldine does not appear to be involved in such properties.",
-     "doi": "10.1055/s-2006-960043",
+     "tipo_estudio": "Revisión narrativa",
+     "nivel_evidencia": "Media",
+     "resumen": "Boldine is an alkaloid obtained from the medicinal herb Peumus boldus (Mol.) (Chilean boldo tree; boldo) and belongs to the family Monimiaceae. It exhibits a wide range of pharmacological effects such as antioxidant, anticancer, hepatoprotective, neuroprotective, and anti-diabetic properties. There is a dearth of information regarding its pharmacokinetics and toxicity in addition to its potential pharmacological activity. Boldine belongs to the aporphine alkaloid class and possesses lipophilic properties which enable its efficient absorption and distribution throughout the body, including the central nervous system. It exhibits potent free radical scavenging activity, thereby reducing oxidative stress and preventing neuronal damage. Through a variety of neuroprotective mechanisms, including suppression of AChE and BuChE activity, blocking of connexin-43 hemichannels, pannexin 1 channel, reduction of NF-κβ mediated interleukin release, and glutamate excitotoxicity which successfully reduces neuronal damage. These results point to its probable application in reducing neuroinflammation and oxidative stress in epilepsy, Alzheimer's disease (AD), and Parkinson's disease (PD). Moreover, its effects on serotonergic, dopaminergic, opioid, and cholinergic receptors were further investigated in order to determine its applicability for neurobehavioral dysfunctions. The article investigates the pharmacokinetics of boldine and reveals that it has a low oral bioavailability and a short half-life, requiring regular dosage to maintain therapeutic levels. The review studies boldine's potential therapeutic uses and mode of action while summarizing its neuroprotective benefits.  Given the favorable results for boldine as a potential neurotherapeutic drug in laboratory animals, more research is required. However, in order to optimise its therapeutic potential, it must be more bioavailable with fewer detrimental side effects.",
+     "doi": "10.1007/s11064-023-03992-y",
+     "issn": [
+      "1573-6903",
+      "0364-3190"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "",
-     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/1891491/",
-     "url_doi": "https://doi.org/10.1055/s-2006-960043",
+     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37462836/",
+     "url_doi": "https://doi.org/10.1007/s11064-023-03992-y",
      "url_pmc": "",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.1007/s11064-023-03992-y",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Biochemistry (Q1); Medicine (miscellaneous) (Q1); Cellular and Molecular Neuroscience (Q2)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Peumus+boldus%22%5Btiab%5D+OR+%22Peumus+boldus%22%5Bmh%5D+OR+%22Boldea+boldus%22%5Btiab%5D+OR+%22Boldea+fragrans%22%5Btiab%5D+OR+%22Boldoa+fragrans%22%5Btiab%5D+OR+%22Boldu+boldus%22%5Btiab%5D+OR+%22Boldu+chilanum%22%5Btiab%5D+OR+%22Boldu+chilensis%22%5Btiab%5D+OR+%22Boldus+boldus%22%5Btiab%5D+OR+%22Boldus+chilense%22%5Btiab%5D+OR+%22Boldus+chilensis%22%5Btiab%5D+OR+%22Laurus+belloto%22%5Btiab%5D+OR+%22Peumus+fragrans%22%5Btiab%5D+OR+%22Ruizia+fragrans%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Peumus+boldus%22%5Btiab%5D+OR+%22Peumus+boldus%22%5Bmh%5D+OR+%22Boldea+boldus%22%5Btiab%5D+OR+%22Boldea+fragrans%22%5Btiab%5D+OR+%22Boldoa+fragrans%22%5Btiab%5D+OR+%22Boldu+boldus%22%5Btiab%5D+OR+%22Boldu+chilanum%22%5Btiab%5D+OR+%22Boldu+chilensis%22%5Btiab%5D+OR+%22Boldus+boldus%22%5Btiab%5D+OR+%22Boldus+chilense%22%5Btiab%5D+OR+%22Boldus+chilensis%22%5Btiab%5D+OR+%22Laurus+belloto%22%5Btiab%5D+OR+%22Peumus+fragrans%22%5Btiab%5D+OR+%22Ruizia+fragrans%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Peumus boldus\"[tiab] OR \"Peumus boldus\"[mh] OR \"Boldea boldus\"[tiab] OR \"Boldea fragrans\"[tiab] OR \"Boldoa fragrans\"[tiab] OR \"Boldu boldus\"[tiab] OR \"Boldu chilanum\"[tiab] OR \"Boldu chilensis\"[tiab] OR \"Boldus boldus\"[tiab] OR \"Boldus chilense\"[tiab] OR \"Boldus chilensis\"[tiab] OR \"Laurus belloto\"[tiab] OR \"Peumus fragrans\"[tiab] OR \"Ruizia fragrans\"[tiab]) AND (\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2021,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 5,
+    "revisados": 5,
+    "cumplen": 5,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      132
+     ],
+     [
+      "Además con el tema de búsqueda",
+      6
+     ],
+     [
+      "Además en inglés",
+      6
+     ],
+     [
+      "Publicados desde 2019",
+      5
+     ],
+     [
+      "Revista Q1-Q2",
+      5
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Boldea boldus",
+    "Boldea fragrans",
+    "Boldoa fragrans",
+    "Boldu boldus",
+    "Boldu chilanum",
+    "Boldu chilensis",
+    "Boldus boldus",
+    "Boldus chilense",
+    "Boldus chilensis",
+    "Laurus belloto",
+    "Peumus fragrans",
+    "Ruizia fragrans"
+   ],
+   "nivel": "No determinado",
+   "evidencia": "Evidencia no determinada"
   },
   {
    "nombre_comun": "Sacha inchi",
@@ -857,10 +1530,24 @@
      "nivel_evidencia": "Baja",
      "resumen": "The ability of oil supplementation to inhibit various metabolic syndromes has been recognized. However, there are currently no studies determining the effects of oil supplements on healthy conditions. Plukenetia volubilis L., also known as Sacha inchi, is a seed rich in essential unsaturated fatty acids that improves metabolic syndrome diseases, such as obesity and nonalcoholic fatty liver. However, the health benefits and effects of Sacha inchi oil (SIO) supplementation remain unclear. This study aims to evaluate the chemical effects and properties of Sacha inchi oil. The results of the chemical compound analysis showed that Sacha inchi is an abundant source of ω-3 fatty acids, with a content of 44.73%, and exhibits scavenging activity of 240.53 ± 11.74 and 272.41 ± 6.95 µg Trolox/g, determined via DPPH and ABTS assays, respectively, while both olive and lard oils exhibited lower scavenging activities compared with Sacha inchi. Regarding liver histology, rats given Sacha inchi supplements showed lower TG accumulation and fat droplet distribution in the liver than those given lard supplements, with fat areas of approximately 14.19 ± 6.49% and 8.15 ± 2.40%, respectively. In conclusion, our findings suggest that Sacha inchi oil is a plant source of ω-3 fatty acids and antioxidants and does not induce fatty liver and pathology in the kidney, pancreas, and spleen. Therefore, it has the potential to be used as a dietary supplement to improve metabolic syndrome diseases.",
      "doi": "10.3390/ph17020220",
+     "issn": [
+      "1424-8247"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC10892392",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38399435/",
      "url_doi": "https://doi.org/10.3390/ph17020220",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10892392/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/ph17020220",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Drug Discovery (Q1); Pharmaceutical Science (Q1); Molecular Medicine (Q2)",
      "termino_alternativo": ""
     },
     {
@@ -892,14 +1579,80 @@
      "nivel_evidencia": "Media",
      "resumen": "Seeds contain a variety of phytochemicals that exhibit a wide range of biological activities. Plant-derived compounds are often investigated for their antioxidant, anti-inflammatory, immunomodulatory, hypoglycemic, anti-hypercholesterolemic, anti-hypertensive, anti-platelet, anti-apoptotic, anti-nociceptive, antibacterial, antiviral, anticancer, hepatoprotective, or neuroprotective properties. In this review, we have described the chemical content and biological activity of seeds from eight selected plant species-blackberry (Rubus fruticosus L.), black raspberry (Rubus coreanus Miq.), grape (Vitis vinifera L.), Moringa oleifera Lam., sea buckthorn (Hippophae rhamnoides L.), Gac (Momordica cochinchinensis Sprenger), hemp (Cannabis sativa L.), and sacha inchi (Plukenetia volubilis L). This review is based on studies identified in electronic databases, including PubMed, ScienceDirect, and SCOPUS. Numerous preclinical, and some clinical studies have found that extracts, fractions, oil, flour, proteins, polysaccharides, or purified chemical compounds isolated from the seeds of these plants display promising, health-promoting effects, and could be utilized in drug development, or to make nutraceuticals and functional foods. Despite that, many of these properties have been studied only in vitro, and it's unsure if their effects would be relevant in vivo as well, so there is a need for more animal studies and clinical trials that would help determine if they could be applied in disease prevention or treatment.",
      "doi": "10.3390/nu15010187",
+     "issn": [
+      "2072-6643"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC9823554",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36615843/",
      "url_doi": "https://doi.org/10.3390/nu15010187",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9823554/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.3390/nu15010187",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Plukenetia+volubilis%22%5Btiab%5D+OR+%22Plukenetia+volubilis%22%5Bmh%5D+OR+%22Fragariopsis+paxii%22%5Btiab%5D+OR+%22Plukenetia+macrostyla%22%5Btiab%5D+OR+%22Plukenetia+peruviana%22%5Btiab%5D+OR+%22Sajorium+volubile%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Plukenetia+volubilis%22%5Btiab%5D+OR+%22Plukenetia+volubilis%22%5Bmh%5D+OR+%22Fragariopsis+paxii%22%5Btiab%5D+OR+%22Plukenetia+macrostyla%22%5Btiab%5D+OR+%22Plukenetia+peruviana%22%5Btiab%5D+OR+%22Sajorium+volubile%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Plukenetia volubilis\"[tiab] OR \"Plukenetia volubilis\"[mh] OR \"Fragariopsis paxii\"[tiab] OR \"Plukenetia macrostyla\"[tiab] OR \"Plukenetia peruviana\"[tiab] OR \"Sajorium volubile\"[tiab]) AND (\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2019,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 2,
+    "revisados": 2,
+    "cumplen": 2,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      147
+     ],
+     [
+      "Además con el tema de búsqueda",
+      2
+     ],
+     [
+      "Además en inglés",
+      2
+     ],
+     [
+      "Publicados desde 2019",
+      2
+     ],
+     [
+      "Revista Q1-Q2",
+      2
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Fragariopsis paxii",
+    "Plukenetia macrostyla",
+    "Plukenetia peruviana",
+    "Sajorium volubile"
+   ],
+   "nivel": "In vivo",
+   "evidencia": "Evidencia preclínica"
   },
   {
    "nombre_comun": "Pájaro bobo",
@@ -936,14 +1689,86 @@
      "nivel_evidencia": "Baja",
      "resumen": "BACKGROUND AND AIM: Tessaria integrifolia Ruiz and Pav. (also known as \"Pájaro bobo\") is known for its medicinal properties, including antiulcer, antiasthmatic, leishmanicidal, antipyretic, antispasmodic, diuretic, anti-inflammatory, analgesic, and hepatoprotective effects. Therefore, we aimed to evaluate its hepatoprotective and nephroprotective effects using a rat model of diclofenac-induced toxicity.\nMATERIALS AND METHODS: We administered three different doses of the methanolic extract of T. integrifolia (100, 200, and 400 mg/kg/day orally) and compared them with the commercial medicine silymarin (100 mg/kg orally). The rats received the T. integrifolia extracts for 5 days, and on days 3 and 4, 1 h after receiving the extracts, diclofenac was administered intraperitoneally at a dose of 50 mg/kg. The animals were euthanized 48 h after the last diclofenac injection, and blood samples were obtained to measure biochemical parameters related to liver and kidney function, such as alanine aminotransferase (ALT), aspartate aminotransferase (AST), bilirubin, cholesterol, triglycerides, creatinine, and urea. Kidney and liver tissues were preserved in 10% formaldehyde and sent for histopathological analysis.\nRESULTS: The results show that T. integrifolia has hepatoprotective and nephroprotective effects. These effects are verified by the lower blood levels of ALT, AST, urea, and creatinine compared to the diclofenac group, which exhibited elevated biochemical parameters. In addition, histopathological analysis showed that the groups that received T. integrifolia did not display necrosis or infiltration, which were observed in the diclofenac group.\nCONCLUSION: The methanolic extract of T. integrifolia has hepatoprotective and nephroprotective effects, with the highest protective activity observed at a dose of 400 mg/kg/day.",
      "doi": "10.14202/vetworld.2023.1933-1939",
+     "issn": [
+      "0972-8988"
+     ],
+     "bases": [
+      "PubMed"
+     ],
      "pmcid": "PMC10583873",
      "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37859960/",
      "url_doi": "https://doi.org/10.14202/vetworld.2023.1933-1939",
      "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10583873/",
+     "sciencedirect": "",
+     "wos": "sin verificar",
+     "enlace": "https://doi.org/10.14202/vetworld.2023.1933-1939",
+     "origen_dato": "resumen",
+     "cuartil": "Q1",
+     "cuartil_fuente": "SCImago Journal Rank",
+     "cuartil_anio": "No disponible en SJR",
+     "cuartil_categoria": "Veterinary (miscellaneous) (Q1)",
      "termino_alternativo": ""
     }
    ],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Tessaria+integrifolia%22%5Btiab%5D+OR+%22Tessaria+integrifolia%22%5Bmh%5D+OR+%22Conyza+riparia%22%5Btiab%5D+OR+%22Gynheteria+dentata%22%5Btiab%5D+OR+%22Gynheteria+incana%22%5Btiab%5D+OR+%22Gynheteria+salicifolia%22%5Btiab%5D+OR+%22Phalacromesus+riparia%22%5Btiab%5D+OR+%22Tessaria+absinthioides%22%5Btiab%5D+OR+%22Tessaria+absinthoides%22%5Btiab%5D+OR+%22Tessaria+dentata%22%5Btiab%5D+OR+%22Tessaria+legitima%22%5Btiab%5D+OR+%22Tessaria+mucronata%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Tessaria+integrifolia%22%5Btiab%5D+OR+%22Tessaria+integrifolia%22%5Bmh%5D+OR+%22Conyza+riparia%22%5Btiab%5D+OR+%22Gynheteria+dentata%22%5Btiab%5D+OR+%22Gynheteria+incana%22%5Btiab%5D+OR+%22Gynheteria+salicifolia%22%5Btiab%5D+OR+%22Phalacromesus+riparia%22%5Btiab%5D+OR+%22Tessaria+absinthioides%22%5Btiab%5D+OR+%22Tessaria+absinthoides%22%5Btiab%5D+OR+%22Tessaria+dentata%22%5Btiab%5D+OR+%22Tessaria+legitima%22%5Btiab%5D+OR+%22Tessaria+mucronata%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Tessaria integrifolia\"[tiab] OR \"Tessaria integrifolia\"[mh] OR \"Conyza riparia\"[tiab] OR \"Gynheteria dentata\"[tiab] OR \"Gynheteria incana\"[tiab] OR \"Gynheteria salicifolia\"[tiab] OR \"Phalacromesus riparia\"[tiab] OR \"Tessaria absinthioides\"[tiab] OR \"Tessaria absinthoides\"[tiab] OR \"Tessaria dentata\"[tiab] OR \"Tessaria legitima\"[tiab] OR \"Tessaria mucronata\"[tiab]) AND (\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2019,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 1,
+    "revisados": 1,
+    "cumplen": 1,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      26
+     ],
+     [
+      "Además con el tema de búsqueda",
+      1
+     ],
+     [
+      "Además en inglés",
+      1
+     ],
+     [
+      "Publicados desde 2019",
+      1
+     ],
+     [
+      "Revista Q1-Q2",
+      1
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Conyza riparia",
+    "Gynheteria dentata",
+    "Gynheteria incana",
+    "Gynheteria salicifolia",
+    "Phalacromesus riparia",
+    "Tessaria absinthioides",
+    "Tessaria absinthoides",
+    "Tessaria dentata",
+    "Tessaria legitima",
+    "Tessaria mucronata"
+   ],
+   "nivel": "In vivo",
+   "evidencia": "Evidencia preclínica"
   },
   {
    "nombre_comun": "Hercampuri",
@@ -954,145 +1779,106 @@
    "papers": 0,
    "mejor_nivel": "Sin datos",
    "articulos": [],
-   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Gentianella+alborosea%22%5Btiab%5D+OR+%22Gentianella+alborosea%22%5Bmh%5D+OR+%22Gentiana+alborosea%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+   "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Gentianella+alborosea%22%5Btiab%5D+OR+%22Gentianella+alborosea%22%5Bmh%5D+OR+%22Gentiana+alborosea%22%5Btiab%5D%29+AND+%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+   "criterios": {
+    "bases": [
+     "PubMed"
+    ],
+    "estado_bases": {
+     "PubMed": "Activa",
+     "ScienceDirect": "Sin clave",
+     "Web of Science": "Sin clave"
+    },
+    "consulta": "(\"Gentianella alborosea\"[tiab] OR \"Gentianella alborosea\"[mh] OR \"Gentiana alborosea\"[tiab]) AND (\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+    "anio_desde": 2019,
+    "anio_hasta": 2026,
+    "cuartiles": [
+     "Q1",
+     "Q2"
+    ],
+    "encontrados": 0,
+    "revisados": 0,
+    "cumplen": 0,
+    "etapas": [
+     [
+      "Coinciden con el nombre de la planta",
+      2
+     ],
+     [
+      "Además con el tema de búsqueda",
+      0
+     ],
+     [
+      "Además en inglés",
+      0
+     ],
+     [
+      "Publicados desde 2019",
+      0
+     ],
+     [
+      "Revista Q1-Q2",
+      0
+     ]
+    ],
+    "errores": {},
+    "sjr_disponible": true
+   },
+   "sinonimos": [
+    "Gentiana alborosea"
+   ],
+   "nivel": "Sin datos",
+   "evidencia": "Sin evidencia"
   }
  ],
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Plukenetia volubilis\"[tiab] OR \"Plukenetia volubilis\"[mh] OR \"Fragariopsis paxii\"[tiab] OR \"Plukenetia macrostyla\"[tiab] OR \"Plukenetia peruviana\"[tiab] OR \"Sajorium volubile\"[tiab]) AND (\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2"
+  ],
+  "encontrados": 278,
+  "revisados": 138,
+  "cumplen": 85,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    6938
+   ],
+   [
+    "Además con el tema de búsqueda",
+    541
+   ],
+   [
+    "Además en inglés",
+    528
+   ],
+   [
+    "Publicados desde 2019",
+    278
+   ],
+   [
+    "Revista Q1-Q2",
+    85
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ },
  "otras": {
-  "total": 13,
+  "total": 6,
   "consulta": "(\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
   "articulos": [
-   {
-    "pmid": "39889625",
-    "titulo": "Andean medicinal plants and their secondary metabolites: Connections between Aymara traditional medicine and modern pharmacology.",
-    "autores": [
-     "Cortés I",
-     "Ceric F",
-     "Navarrete H",
-     "Rodríguez-Díaz M",
-     "Otero MC"
-    ],
-    "revista": "Biochemical and biophysical research communications",
-    "revista_abrev": "Biochem Biophys Res Commun",
-    "volumen": "750",
-    "numero": "",
-    "paginas": "151328",
-    "anio": 2025,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article",
-     "Review",
-     "Research Support, Non-U.S. Gov't"
-    ],
-    "mesh": [
-     "Plants, Medicinal",
-     "Humans",
-     "Medicine, Traditional",
-     "Secondary Metabolism",
-     "Animals",
-     "Amaranthus",
-     "Antioxidants",
-     "Plant Extracts",
-     "Anti-Inflammatory Agents",
-     "Flavonoids"
-    ],
-    "tipo_estudio": "Revisión narrativa",
-    "nivel_evidencia": "Media",
-    "resumen": "This review examines Aymara traditional medicine, which is deeply rooted in cultural perceptions of health and disease, and its utilization of medicinal plants rich in secondary metabolites-such as flavonoids, alkaloids, and saponins-to support immune function, emphasizing the synergy between ancestral knowledge and modern scientific research. Adhering to PRISMA 2020 guidelines, this review incorporates empirical studies from 2013 to 2024 on secondary metabolites and Aymara medicine, with a focus on the immunomodulatory effects of plants, while excluding non-indexed or irrelevant studies. Potential limitations include publication bias and reliance on secondary data. Three key plant genera-Azorella, Centaurium, and Amaranthus-were identified for their traditional medicinal uses, highlighting their pharmacological benefits, such as anti-inflammatory, antioxidant, and hepatoprotective effects. Specifically, xanthones, a class of secondary metabolites found in Centaurium, exhibit notable antioxidant, anti-inflammatory, antitumoral, and cardioprotective properties, which support their traditional use in treating hypertension and related ailments. Centaurium spp. is characterized by its bioactive compounds (secoiridoids, flavonoids, phenolic acids, and xanthones), offering valuable immunomodulatory, anti-inflammatory, digestive, and antimicrobial properties recognized in both scientific and traditional Aymara medicine for treating diseases and maintaining physical and spiritual balance. Overall, the study of secondary metabolites in Andean medicinal plants like Azorella, Centaurium, and Amaranthus underscores their diverse bioactive compounds with pharmacological properties, highlighting the Aymara community's integration of traditional and modern medicine through holistic practices that promote health, balance, and resilience against disease, while emphasizing the potential of these practices to enhance contemporary healthcare.",
-    "doi": "10.1016/j.bbrc.2025.151328",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39889625/",
-    "url_doi": "https://doi.org/10.1016/j.bbrc.2025.151328",
-    "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "40774021",
-    "titulo": "Exploring the spasmolytic effect of peruvian nogal extract and its metabolite juglone. Potential mechanisms of action: In vitro and in silico studies.",
-    "autores": [
-     "Ybañez-Julca RO",
-     "Asunción-Alvarez D",
-     "Quispe-Díaz IM",
-     "Acuña-Tarrillo EE",
-     "Venegas-Casanova EA",
-     "Jara-Aguilar R",
-     "Mantilla-Rodríguez E",
-     "Enríquez C",
-     "Vásquez-Corales E",
-     "Catalán MA",
-     "Benites J"
-    ],
-    "revista": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
-    "revista_abrev": "Biomed Pharmacother",
-    "volumen": "190",
-    "numero": "",
-    "paginas": "118400",
-    "anio": 2025,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [
-     "Animals",
-     "Plant Extracts",
-     "Juglans",
-     "Parasympatholytics",
-     "Molecular Docking Simulation",
-     "Naphthoquinones",
-     "Rats",
-     "Male",
-     "Ileum",
-     "Computer Simulation",
-     "Rats, Wistar",
-     "Rats, Sprague-Dawley",
-     "Muscle Contraction"
-    ],
-    "tipo_estudio": "Estudio en animales",
-    "nivel_evidencia": "Baja",
-    "resumen": "Juglans neotropica (Peruvian walnut) has been widely used by Andean populations in the form of infusions and decoctions for its antioxidant, hypoglycemic, hepatoprotective, antifungal, and antibacterial properties. This study aimed to investigate the effect of Juglans neotropica extract (JNE) on the spasmolytic activity in rat ileum. Our experiments demonstrated that JNE displayed spasmolytic activity at high concentrations, but did not exhibit antispasmodic effects. Additionally, we determined the juglone concentration in JNE by HPLC-DAD, synthesized juglone using green chemistry and compared its spasmolytic activity with that displayed by JNE. Juglone displayed spasmolytic activity on isolated rat ileal sections. Juglone produced a relaxant effect after contraction by a mechanism involving the inhibition of M2 and M3 muscarinic receptors and the blockade of calcium channels, with no apparent effect on the opening of potassium channels. Finally, in silico molecular docking analyses showed that juglone displayed high docking scores for M2 and M3 muscarinic acetylcholine receptors and CaV1.2 voltage-gated calcium channels. In summary, JNE exhibits a spasmolytic, but not an antispasmodic, effect, whereas juglone demonstrates both spasmolytic and antispasmodic activities. These findings provide a scientific basis for the potential use of juglone for managing intestinal hypercontractility disorders. Further research is needed to elucidate the precise molecular interactions to explore its therapeutic applications in gastrointestinal dysfunction.",
-    "doi": "10.1016/j.biopha.2025.118400",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40774021/",
-    "url_doi": "https://doi.org/10.1016/j.biopha.2025.118400",
-    "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "40563277",
-    "titulo": "Phytochemical Profiling of Processed Açaí Pulp (Euterpe oleracea) Through Mass Spectrometry and Its Protective Effects Against Oxidative Stress in Cardiomyocytes and Rats.",
-    "autores": [
-     "Luz JRDD",
-     "Barbosa EA",
-     "Sousa RM",
-     "Oliveira MLA",
-     "Silva Dias MF",
-     "Alves IR",
-     "de Souza GC",
-     "Ferreira EFB",
-     "Guzmán-Pincheira C",
-     "Almeida MDG",
-     "Araujo-Silva G"
-    ],
-    "revista": "Antioxidants (Basel, Switzerland)",
-    "revista_abrev": "Antioxidants (Basel)",
-    "volumen": "14",
-    "numero": "6",
-    "paginas": "",
-    "anio": 2025,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [],
-    "tipo_estudio": "Estudio en animales",
-    "nivel_evidencia": "Baja",
-    "resumen": "The antioxidant capacity and modulation of oxidative stress by industrially processed açaí pulp extract from the Amazon (APEA) and its major anthocyanins, cyanidin 3-glucoside (C3G) and cyanidin-3-O-rutinoside (C3R), were evaluated as potential strategies for preventing cardiovascular diseases. The APEA was chemically characterized using ultrafast liquid chromatography-mass spectrometry (UFLC-MS), which revealed six main phenolic compounds. Notably, 9-(2,3-dihydroxypropoxy)-9-oxononanoic acid, acanthoside B, roseoside, cinchonine, and nonanedioate were identified for the first time in açaí extracts. In vitro antioxidant assays demonstrated that APEA exhibited strong DPPH- and ABTS-radical-scavenging activities (up to 80% inhibition and 65 mmol TE/100g DW, respectively) and showed ferrous- and copper-ion-chelating activities comparable to those of EDTA-Na2 at higher concentrations (up to 95% inhibition). Hydroxyl and superoxide radical scavenging activities reached 80% inhibition, similar to that of ascorbic acid. In H2O2-treated H9c2 cardiomyocytes, APEA significantly reduced the intracellular ROS levels by 46.9%, comparable to the effect of N-acetylcysteine. APEA also attenuated menadione-induced oxidative stress in H9c2 cells, as shown by a significant reduction in CellROX fluorescence (p < 0.05). In vivo, APEA (100 mg/kg) significantly reduced CCl-induced hepatic lipid peroxidation (MDA levels), restored glutathione (GSH), and increased the antioxidant enzymes CAT, GPx, and SOD, demonstrating superior effects to C3G and C3R, especially after 21 days of treatment (p < 0.001). These findings suggest that Amazonian açaí pulp (APEA) retains potent antioxidant activity after industrial processing, with protective effects against oxidative damage in cardiomyocytes and hepatic tissue, highlighting its potential as a functional food ingredient with cardioprotective and hepatoprotective properties.",
-    "doi": "10.3390/antiox14060642",
-    "pmcid": "PMC12189401",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40563277/",
-    "url_doi": "https://doi.org/10.3390/antiox14060642",
-    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12189401/",
-    "termino_alternativo": ""
-   },
    {
     "pmid": "39168095",
     "titulo": "Camu-camu decreases hepatic steatosis and liver injury markers in overweight, hypertriglyceridemic individuals: A randomized crossover trial.",
@@ -1147,51 +1933,24 @@
     "nivel_evidencia": "Alta",
     "resumen": "Non-alcoholic fatty liver disease (NAFLD) affects 25% of the adult population with no effective drug treatments available. Previous animal studies reported that a polyphenol-rich extract from the Amazonian berry camu-camu (CC) prevented hepatic steatosis in a mouse model of diet-induced obesity. This study aims to determine the impact of CC on hepatic steatosis (primary outcome) and evaluate changes in metabolic and gut microbiota profiles (exploratory outcomes). A randomized, double-blind, placebo-controlled crossover trial is conducted on 30 adults with overweight and hypertriglyceridemia, who consume 1.5 g of CC capsules or placebo daily for 12 weeks. CC treatment decreases liver fat by 7.43%, while it increases by 8.42% during the placebo intervention, showing a significant difference of 15.85%. CC decreases plasma aspartate and alanine aminotransferases levels and promotes changes in gut microbiota composition. These findings support that polyphenol-rich prebiotic may reduce liver fat in adults with overweight, reducing the risk of developing NAFLD.",
     "doi": "10.1016/j.xcrm.2024.101682",
+    "issn": [
+     "2666-3791"
+    ],
+    "bases": [
+     "PubMed"
+    ],
     "pmcid": "PMC11384942",
     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39168095/",
     "url_doi": "https://doi.org/10.1016/j.xcrm.2024.101682",
     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11384942/",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "34886735",
-    "titulo": "The genus Schinus (Anacardiaceae): a review on phytochemicals and biological aspects.",
-    "autores": [
-     "El-Nashar HAS",
-     "Mostafa NM",
-     "Abd El-Ghffar EA",
-     "Eldahshan OA",
-     "Singab ANB"
-    ],
-    "revista": "Natural product research",
-    "revista_abrev": "Nat Prod Res",
-    "volumen": "36",
-    "numero": "18",
-    "paginas": "4839-4857",
-    "anio": 2022,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article",
-     "Review"
-    ],
-    "mesh": [
-     "Anacardiaceae",
-     "Anti-Bacterial Agents",
-     "Anti-Infective Agents",
-     "Antifungal Agents",
-     "Oils, Volatile",
-     "Phytochemicals",
-     "Plant Extracts"
-    ],
-    "tipo_estudio": "Revisión narrativa",
-    "nivel_evidencia": "Media",
-    "resumen": "The genus Schinus belongs to family 'Anacardiaceae' and includes about 29 species originating from South America, distributed to Peru, Chile, Argentina, Brazil and Paraguay and cultivated in Egypt. Traditionally, Schinus plants are used to alleviate several and diverse diseases including rheumatism, hypertension, ulcers, gastric distress, menstrual disorders, gonorrhea, bronchitis, gingivitis, conjunctivitis, dysentery, wounds, urinary tract, and eye infections. Several phytochemical studies on the Schinus plants revealed presence of diverse bioactive compounds such as flavonoids, bioflavonoids, phenolic acids, tannins, catechins, terpenoids and essential oils. Besides, some Schinus species and their isolated active compounds showed important biological activities such as antibacterial, antifungal, insecticidal, antiparasitic, analgesic, cytotoxic, antitumor, antioxidant, antihypertensive, anti-inflammatory, antimycobacterial, anti-Parkinson, anti-allergic, antiviral, wound healing, chemoprotective, anthelmintic and hepatoprotective. This review attempts to summarize the phytochemical profile and biological activities of Schinus species that could guide researchers to undertake further investigation.",
-    "doi": "10.1080/14786419.2021.2012772",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34886735/",
-    "url_doi": "https://doi.org/10.1080/14786419.2021.2012772",
-    "url_pmc": "",
-    "termino_alternativo": ""
+    "sciencedirect": "sin verificar",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1016/j.xcrm.2024.101682",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Biochemistry, Genetics and Molecular Biology (miscellaneous) (Q1)"
    },
    {
     "pmid": "33919068",
@@ -1243,16 +2002,298 @@
     "nivel_evidencia": "Media",
     "resumen": "Annona squamosa L. (custard apple) belongs to the family Annonaceae and is an important tropical fruit cultivated in the West Indies, South and Central America, Ecuador, Peru, Brazil, India, Mexico, the Bahamas, Bermuda, and Egypt. Leaves of custard apple plants have been studied for their health benefits, which are attributed to a considerable diversity of phytochemicals. These compounds include phenol-based compounds, e.g., proanthocyanidins, comprising 18 different phenolic compounds, mainly alkaloids and flavonoids. Extracts from Annona squamosa leaves (ASLs) have been studied for their biological activities, including anticancer, antidiabetic, antioxidant, antimicrobial, antiobesity, lipid-lowering, and hepatoprotective functions. In the current article, we discussed the nutritional and phytochemical diversity of ASLs. Additionally, ASL extracts were discussed with respect to their biological activities, which were established by in vivo and in vitro experiments. A survey of the literature based on the phytochemical profile and health-promoting effects of ASLs showed that they can be used as potential ingredients for the development of pharmaceutical drugs and functional foods. Although there are sufficient findings available from in vitro and in vivo investigations, clinical trials are still needed to determine the exact effects of ASL extracts on human health.",
     "doi": "10.3390/biom11050614",
+    "issn": [
+     "2218-273X"
+    ],
+    "bases": [
+     "PubMed"
+    ],
     "pmcid": "PMC8143160",
     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33919068/",
     "url_doi": "https://doi.org/10.3390/biom11050614",
     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8143160/",
-    "termino_alternativo": ""
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/biom11050614",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Biochemistry (Q1); Molecular Biology (Q2)"
+   },
+   {
+    "pmid": "40774021",
+    "titulo": "Exploring the spasmolytic effect of peruvian nogal extract and its metabolite juglone. Potential mechanisms of action: In vitro and in silico studies.",
+    "autores": [
+     "Ybañez-Julca RO",
+     "Asunción-Alvarez D",
+     "Quispe-Díaz IM",
+     "Acuña-Tarrillo EE",
+     "Venegas-Casanova EA",
+     "Jara-Aguilar R",
+     "Mantilla-Rodríguez E",
+     "Enríquez C",
+     "Vásquez-Corales E",
+     "Catalán MA",
+     "Benites J"
+    ],
+    "revista": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+    "revista_abrev": "Biomed Pharmacother",
+    "volumen": "190",
+    "numero": "",
+    "paginas": "118400",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Animals",
+     "Plant Extracts",
+     "Juglans",
+     "Parasympatholytics",
+     "Molecular Docking Simulation",
+     "Naphthoquinones",
+     "Rats",
+     "Male",
+     "Ileum",
+     "Computer Simulation",
+     "Rats, Wistar",
+     "Rats, Sprague-Dawley",
+     "Muscle Contraction"
+    ],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "Juglans neotropica (Peruvian walnut) has been widely used by Andean populations in the form of infusions and decoctions for its antioxidant, hypoglycemic, hepatoprotective, antifungal, and antibacterial properties. This study aimed to investigate the effect of Juglans neotropica extract (JNE) on the spasmolytic activity in rat ileum. Our experiments demonstrated that JNE displayed spasmolytic activity at high concentrations, but did not exhibit antispasmodic effects. Additionally, we determined the juglone concentration in JNE by HPLC-DAD, synthesized juglone using green chemistry and compared its spasmolytic activity with that displayed by JNE. Juglone displayed spasmolytic activity on isolated rat ileal sections. Juglone produced a relaxant effect after contraction by a mechanism involving the inhibition of M2 and M3 muscarinic receptors and the blockade of calcium channels, with no apparent effect on the opening of potassium channels. Finally, in silico molecular docking analyses showed that juglone displayed high docking scores for M2 and M3 muscarinic acetylcholine receptors and CaV1.2 voltage-gated calcium channels. In summary, JNE exhibits a spasmolytic, but not an antispasmodic, effect, whereas juglone demonstrates both spasmolytic and antispasmodic activities. These findings provide a scientific basis for the potential use of juglone for managing intestinal hypercontractility disorders. Further research is needed to elucidate the precise molecular interactions to explore its therapeutic applications in gastrointestinal dysfunction.",
+    "doi": "10.1016/j.biopha.2025.118400",
+    "issn": [
+     "1950-6007",
+     "0753-3322"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40774021/",
+    "url_doi": "https://doi.org/10.1016/j.biopha.2025.118400",
+    "url_pmc": "",
+    "sciencedirect": "sin verificar",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1016/j.biopha.2025.118400",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Medicine (miscellaneous) (Q1); Pharmacology (Q1)"
+   },
+   {
+    "pmid": "40563277",
+    "titulo": "Phytochemical Profiling of Processed Açaí Pulp (Euterpe oleracea) Through Mass Spectrometry and Its Protective Effects Against Oxidative Stress in Cardiomyocytes and Rats.",
+    "autores": [
+     "Luz JRDD",
+     "Barbosa EA",
+     "Sousa RM",
+     "Oliveira MLA",
+     "Silva Dias MF",
+     "Alves IR",
+     "de Souza GC",
+     "Ferreira EFB",
+     "Guzmán-Pincheira C",
+     "Almeida MDG",
+     "Araujo-Silva G"
+    ],
+    "revista": "Antioxidants (Basel, Switzerland)",
+    "revista_abrev": "Antioxidants (Basel)",
+    "volumen": "14",
+    "numero": "6",
+    "paginas": "",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Estudio en animales",
+    "nivel_evidencia": "Baja",
+    "resumen": "The antioxidant capacity and modulation of oxidative stress by industrially processed açaí pulp extract from the Amazon (APEA) and its major anthocyanins, cyanidin 3-glucoside (C3G) and cyanidin-3-O-rutinoside (C3R), were evaluated as potential strategies for preventing cardiovascular diseases. The APEA was chemically characterized using ultrafast liquid chromatography-mass spectrometry (UFLC-MS), which revealed six main phenolic compounds. Notably, 9-(2,3-dihydroxypropoxy)-9-oxononanoic acid, acanthoside B, roseoside, cinchonine, and nonanedioate were identified for the first time in açaí extracts. In vitro antioxidant assays demonstrated that APEA exhibited strong DPPH- and ABTS-radical-scavenging activities (up to 80% inhibition and 65 mmol TE/100g DW, respectively) and showed ferrous- and copper-ion-chelating activities comparable to those of EDTA-Na2 at higher concentrations (up to 95% inhibition). Hydroxyl and superoxide radical scavenging activities reached 80% inhibition, similar to that of ascorbic acid. In H2O2-treated H9c2 cardiomyocytes, APEA significantly reduced the intracellular ROS levels by 46.9%, comparable to the effect of N-acetylcysteine. APEA also attenuated menadione-induced oxidative stress in H9c2 cells, as shown by a significant reduction in CellROX fluorescence (p < 0.05). In vivo, APEA (100 mg/kg) significantly reduced CCl-induced hepatic lipid peroxidation (MDA levels), restored glutathione (GSH), and increased the antioxidant enzymes CAT, GPx, and SOD, demonstrating superior effects to C3G and C3R, especially after 21 days of treatment (p < 0.001). These findings suggest that Amazonian açaí pulp (APEA) retains potent antioxidant activity after industrial processing, with protective effects against oxidative damage in cardiomyocytes and hepatic tissue, highlighting its potential as a functional food ingredient with cardioprotective and hepatoprotective properties.",
+    "doi": "10.3390/antiox14060642",
+    "issn": [
+     "2076-3921"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC12189401",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40563277/",
+    "url_doi": "https://doi.org/10.3390/antiox14060642",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12189401/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/antiox14060642",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Biochemistry (Q1); Cell Biology (Q1); Clinical Biochemistry (Q1); Food Science (Q1); Molecular Biology (Q1); Physiology (Q1)"
+   },
+   {
+    "pmid": "33152429",
+    "titulo": "Hepatoprotective species from the Chilean medicinal flora: Junellia spathulata (Verbenaceae).",
+    "autores": [
+     "Bridi R",
+     "Lino von Poser G",
+     "Gómez M",
+     "Andia ME",
+     "Oyarzún JE",
+     "Núñez P",
+     "Vasquez Arias AJ",
+     "Espinosa-Bustos C"
+    ],
+    "revista": "Journal of ethnopharmacology",
+    "revista_abrev": "J Ethnopharmacol",
+    "volumen": "267",
+    "numero": "",
+    "paginas": "113543",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Cell Survival",
+     "Chile",
+     "Cyclopentane Monoterpenes",
+     "Free Radical Scavengers",
+     "Glucosides",
+     "Hep G2 Cells",
+     "Hepatocytes",
+     "Humans",
+     "Oxidative Stress",
+     "Plant Extracts",
+     "Pyrans",
+     "Verbenaceae"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Chilean population relies on medicinal plants for treating a wide range of illnesses, especially those of the gastrointestinal system. Junellia spathulata (Gillies & Hook.) Moldenke var. spathulata (Verbenaceae), called as \"verbena-azul-de-cordilleira\", is a medicinal plant native to Argentina and Chile traditionally used for treating digestive disorders. Although the species of the genus are important as therapeutic resources for the Andean population, the plants are very scarcely studied.\nAIMS OF THE STUDY: The purpose of the present study was to find out the main constituents and investigate the protective effect of J. spathulata against oxidative stress induced by the potent oxidant 2,2'-azobis (2-amidinopropane) dihydrochloride (AAPH) in human hepatoblastoma cells.\nMATERIALS AND METHODS: The crude methanol extract of J. spathulata and an iridoid obtained by chromatographic processes were tested to access the hepatoprotective effect and cytotoxicity in HepG2 cell. In addition, the reducing power of the samples and their ability to scavenge free radicals were evaluated using FRAP and ORAC assay systems.\nRESULTS: The iridoid asperuloside, the main compound of the crude methanol extract of J. spathulata, was isolated and identified by means of NMR analysis. The crude methanol extract of J. spathulata and asperuloside protected HepG2 cells against oxidative damage triggered by AAPH-derived free radicals. This effect can be credited to the ability of the extract and asperuloside to protect the liver cells from chemical-induced injury, which might be correlated to their free radical scavenging potential.\nCONCLUSIONS: This study experimentally evidenced the ethnopharmacological usefulness of J. spathulata as a treatment of digestive disorders. Our result could stimulate further investigations of hepatoprotective agents in other Chilean Junellia species.",
+    "doi": "10.1016/j.jep.2020.113543",
+    "issn": [
+     "1872-7573",
+     "0378-8741"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/33152429/",
+    "url_doi": "https://doi.org/10.1016/j.jep.2020.113543",
+    "url_pmc": "",
+    "sciencedirect": "sin verificar",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1016/j.jep.2020.113543",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Drug Discovery (Q1); Pharmacology (Q1)"
+   },
+   {
+    "pmid": "39889625",
+    "titulo": "Andean medicinal plants and their secondary metabolites: Connections between Aymara traditional medicine and modern pharmacology.",
+    "autores": [
+     "Cortés I",
+     "Ceric F",
+     "Navarrete H",
+     "Rodríguez-Díaz M",
+     "Otero MC"
+    ],
+    "revista": "Biochemical and biophysical research communications",
+    "revista_abrev": "Biochem Biophys Res Commun",
+    "volumen": "750",
+    "numero": "",
+    "paginas": "151328",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review",
+     "Research Support, Non-U.S. Gov't"
+    ],
+    "mesh": [
+     "Plants, Medicinal",
+     "Humans",
+     "Medicine, Traditional",
+     "Secondary Metabolism",
+     "Animals",
+     "Amaranthus",
+     "Antioxidants",
+     "Plant Extracts",
+     "Anti-Inflammatory Agents",
+     "Flavonoids"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "This review examines Aymara traditional medicine, which is deeply rooted in cultural perceptions of health and disease, and its utilization of medicinal plants rich in secondary metabolites-such as flavonoids, alkaloids, and saponins-to support immune function, emphasizing the synergy between ancestral knowledge and modern scientific research. Adhering to PRISMA 2020 guidelines, this review incorporates empirical studies from 2013 to 2024 on secondary metabolites and Aymara medicine, with a focus on the immunomodulatory effects of plants, while excluding non-indexed or irrelevant studies. Potential limitations include publication bias and reliance on secondary data. Three key plant genera-Azorella, Centaurium, and Amaranthus-were identified for their traditional medicinal uses, highlighting their pharmacological benefits, such as anti-inflammatory, antioxidant, and hepatoprotective effects. Specifically, xanthones, a class of secondary metabolites found in Centaurium, exhibit notable antioxidant, anti-inflammatory, antitumoral, and cardioprotective properties, which support their traditional use in treating hypertension and related ailments. Centaurium spp. is characterized by its bioactive compounds (secoiridoids, flavonoids, phenolic acids, and xanthones), offering valuable immunomodulatory, anti-inflammatory, digestive, and antimicrobial properties recognized in both scientific and traditional Aymara medicine for treating diseases and maintaining physical and spiritual balance. Overall, the study of secondary metabolites in Andean medicinal plants like Azorella, Centaurium, and Amaranthus underscores their diverse bioactive compounds with pharmacological properties, highlighting the Aymara community's integration of traditional and modern medicine through holistic practices that promote health, balance, and resilience against disease, while emphasizing the potential of these practices to enhance contemporary healthcare.",
+    "doi": "10.1016/j.bbrc.2025.151328",
+    "issn": [
+     "1090-2104",
+     "0006-291X"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39889625/",
+    "url_doi": "https://doi.org/10.1016/j.bbrc.2025.151328",
+    "url_pmc": "",
+    "sciencedirect": "sin verificar",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1016/j.bbrc.2025.151328",
+    "origen_dato": "resumen",
+    "cuartil": "Q2",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Biochemistry (Q2); Biophysics (Q2); Cell Biology (Q3); Molecular Biology (Q3)"
    }
   ],
-  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22fatty+liver%22%5Btiab%5D+OR+NAFLD%5Btiab%5D+OR+MASLD%5Btiab%5D+OR+%22Non-alcoholic+Fatty+Liver+Disease%22%5Bmh%5D+OR+hepatoprotective%5Btiab%5D+OR+%22liver+injury%22%5Btiab%5D%29+AND+%28Peru%5Btiab%5D+OR+Peruvian%5Btiab%5D+OR+Andean%5Btiab%5D+OR+Andes%5Btiab%5D+OR+Amazonian%5Btiab%5D%29+AND+%28plant%5Btiab%5D+OR+plants%5Btiab%5D+OR+extract%5Btiab%5D+OR+medicinal%5Btiab%5D%29+AND+english%5BLanguage%5D"
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"fatty liver\"[tiab] OR NAFLD[tiab] OR MASLD[tiab] OR \"Non-alcoholic Fatty Liver Disease\"[mh] OR hepatoprotective[tiab] OR \"liver injury\"[tiab]) AND (Peru[tiab] OR Peruvian[tiab] OR Andean[tiab] OR Andes[tiab] OR Amazonian[tiab]) AND (plant[tiab] OR plants[tiab] OR extract[tiab] OR medicinal[tiab]) AND english[Language]",
+   "anio_desde": 2021,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2"
+   ],
+   "encontrados": 9,
+   "revisados": 8,
+   "cumplen": 6,
+   "etapas": [
+    [
+     "Publicados desde 2019",
+     9
+    ],
+    [
+     "Revista Q1-Q2",
+     6
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": true
+  }
  },
- "ia_modelo_real": "gemini-3.6-flash",
- "ia_avisos": [],
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 503"
+ ],
+ "incompleto": false,
+ "version": 2,
  "en_cache": true
 }

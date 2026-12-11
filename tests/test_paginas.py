@@ -239,3 +239,23 @@ def test_enfermedades_muestra_evidencia_por_planta(app, monkeypatch, enfermedad_
     textos = " ".join(m.value for m in at.markdown) + " ".join(c.value for c in at.caption)
     assert "Evidencia por planta" in textos and "Actividad farmacológica estudiada" in textos
     assert "no comprobada en humanos" in textos
+
+
+def _buscar(at, texto):
+    next(t for t in at.text_input if t.label.startswith("Buscar planta")).input(texto)
+    return next(b for b in at.button if b.label == "Buscar").click().run()
+
+
+def test_ficha_busqueda_sin_red_avisa_y_no_queda_en_cache(app, monkeypatch):
+    def sin_red(texto):
+        raise http.ErrorFuente("Error de red: sin conexión")
+    monkeypatch.setattr(catalogo, "resolver_nombre", sin_red)
+    at = _buscar(app.switch_page("app_pages/ficha.py").run(), "planta sin red 7f3a")
+    assert not at.exception
+    assert any("No se pudo conectar" in e.value for e in at.error)
+    assert not any("Sin resultados" in w.value for w in at.warning)
+    # Vuelve la red: la misma búsqueda se consulta otra vez (el fallo no quedó en caché)
+    monkeypatch.setattr(catalogo, "resolver_nombre", lambda texto: [])
+    at = _buscar(at, "planta sin red 7f3a")
+    assert any("Sin resultados" in w.value for w in at.warning)
+    assert not any("No se pudo conectar" in e.value for e in at.error)

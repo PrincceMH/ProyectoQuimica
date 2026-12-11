@@ -10,7 +10,7 @@
    "Q3"
   ]
  },
- "generado": "2026-12-10T23:05",
+ "generado": "2026-12-11T06:16",
  "catalogo": {
   "nombre_comun": "Uña de gato",
   "nombre_cientifico": "Uncaria tomentosa",
@@ -34,60 +34,169 @@
  "errores": {},
  "ia_proveedor": "Gemini · gemini-3.6-flash",
  "ia": {
-  "resumen_ejecutivo": "*Uncaria tomentosa*, conocida comúnmente como uña de gato, es una planta medicinal perteneciente a la familia Rubiaceae. En el Perú, crece principalmente en departamentos amazónicos como Loreto, San Martín, Amazonas y Ucayali, abarcando un rango altitudinal que llega hasta los 1277 m s. n. m. Actualmente, no se dispone de estudios clínicos en PubMed que respalden formalmente sus propiedades curativas a partir de los datos analizados.",
-  "evaluacion_evidencia": "No se encontró evidencia científica en las bases consultadas que respalde propiedades curativas de esta planta.",
-  "habitat": "En el Perú, la especie *Uncaria tomentosa* se distribuye principalmente en la región amazónica y estribaciones andinas, con registros en departamentos como Loreto, San Martín, Amazonas, Ucayali, Cusco, Madre de Dios, Junín, Huánuco, La Libertad, Lambayeque y Pasco. Los datos de GBIF indican una altitud que varía desde los 26 hasta los 1277 m s. n. m., con una mediana de 325 m s. n. m.",
+  "resumen_ejecutivo": "*Uncaria tomentosa* es una planta medicinal arbustiva trepadora perteneciente a la familia Rubiaceae, tradicionalmente conocida como uña de gato. Crece principalmente en los bosques tropicales de la región amazónica y de baja montaña en el Perú, con registros distribuidos en departamentos como Loreto, San Martín, Amazonas y Ucayali, a altitudes que varían entre 26 y 1277 m s. n. m. La evidencia científica actual incluye diversos estudios in vitro, modelos animales y revisiones que documentan actividades biológicas como efectos antiinflamatorios, antioxidantes y moduladores de transportadores, con un nivel de evidencia predominantemente bajo a moderado.",
+  "evaluacion_evidencia": "Existe un número considerable de estudios preclínicos in vitro y en modelos animales que evalúan sus extractos y compuestos mayoritarios, respaldados por varias revisiones sistemáticas y narrativas. Sin embargo, se requieren más ensayos clínicos robustos en humanos para confirmar sus aplicaciones terapéuticas.",
+  "habitat": "*Uncaria tomentosa* se distribuye principalmente en la región tropical y subtropical de América Central y del Sur. En el Perú, los datos de GBIF muestran su presencia en 80 registros distribuidos en departamentos amazónicos y andinos orientales como Loreto, San Martín, Amazonas, Ucayali, Cusco, Madre de Dios, Junín, Huánuco, La Libertad, Lambayeque y Pasco. Su rango altitudinal de desarrollo abarca desde los 26 hasta los 1277 m s. n. m., con una mediana de 325 m s. n. m.",
   "grupos_quimicos": [
-   {
-    "grupo": "Alcaloides",
-    "compuestos": [
-     "mitrafilina",
-     "pteropodina",
-     "isopteropodina",
-     "rincofilina"
-    ],
-    "comentario": "Alcaloides oxindólicos y tetrahidroisoquinolínicos característicos del género *Uncaria*.",
-    "fuente": "LOTUS/Wikidata"
-   },
    {
     "grupo": "Terpenos y terpenoides",
     "compuestos": [
-     "ácido ursólico",
-     "ácido oleanólico"
+     "mitrafilina",
+     "rincofilina",
+     "isomitrafilina",
+     "isopteropodina",
+     "corinoxeína",
+     "isorrincofilina",
+     "isocorinoxeína",
+     "pteropodina"
     ],
-    "comentario": "Triterpenos pentacíclicos reportados en la biomasa de la especie.",
-    "fuente": "LOTUS/Wikidata"
-   },
-   {
-    "grupo": "Saponinas y glucósidos",
-    "compuestos": [
-     "tomentsido A",
-     "tomentsido B"
-    ],
-    "comentario": "Glucósidos de ácido quinovico y saponinas triterpénicas.",
+    "comentario": "Alcaloides oxindólicos pentacíclicos y tetracíclicos característicos de la especie con actividad farmacológica documentada.",
     "fuente": "LOTUS/Wikidata"
    },
    {
     "grupo": "Flavonoides",
     "compuestos": [
-     "(+)-catequina",
-     "(-)-epicatequina"
+     "(-)-epicatequina",
+     "catequina",
+     "(+)-catequina"
     ],
-    "comentario": "Compuestos fenólicos con actividad antioxidante general.",
+    "comentario": "Compuestos fenólicos con propiedades antioxidantes reportadas.",
     "fuente": "LOTUS/Wikidata"
    }
   ],
   "principio_prioritario": {
-   "nombre": "",
-   "nombre_ingles": "",
-   "motivo": "",
-   "pmids": []
+   "nombre": "mitrafilina",
+   "nombre_ingles": "mitraphylline",
+   "motivo": "Es uno de los alcaloides oxindólicos más estudiados y confirmados en múltiples investigaciones analizadas en la literatura científica por su interacción con vías de señalización inflamatoria e insulínica.",
+   "pmids": [
+    "42737621",
+    "39598486",
+    "36797057",
+    "40286093"
+   ]
   },
-  "propiedades": [],
-  "resumenes": [],
-  "precauciones": []
+  "propiedades": [
+   {
+    "propiedad": "Modulación de transportadores y potencial interacción fármaco-hierba",
+    "descripcion": "Se evaluó el efecto del extracto y sus alcaloides oxindólicos sobre transportadores de solutos y casetes de unión a ATP en líneas celulares.",
+    "principio_activo": "mitrafilina",
+    "parte_planta": "No reportado en el artículo",
+    "preparacion": "extracto y alcaloides purificados",
+    "metodo": "estudios in vitro en líneas celulares sobreexpresantes de transportadores SLC y vesículas ABC",
+    "resultados": "El extracto de *Uncaria tomentosa* y sus alcaloides inhibieron significativamente diversos transportadores intestinales clave, sugiriendo posibles interacciones farmacocinéticas.",
+    "referencias": [
+     {
+      "pmid": "39598486",
+      "fragmento": "UT extract significantly inhibited all ABC transporters and the majority of the SLC transporters tested.",
+      "fragmento_es": "El extracto de UT inhibió significativamente todos los transportadores ABC y la mayoría de los transportadores SLC probados.",
+      "termino": "inhibited",
+      "nivel": "In vivo",
+      "en_humanos": false
+     }
+    ],
+    "pmids": [
+     "39598486"
+    ],
+    "nivel": "In vivo",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
+   }
+  ],
+  "resumenes": [
+   {
+    "pmid": "42737621",
+    "resumen_es": "Se investigó mediante modelado in silico el mecanismo de 14 compuestos de *Uncaria tomentosa* sobre la señalización de insulina y vías proinflamatorias asociadas a la diabetes tipo 2. Los resultados demostraron interacciones estables entre proteínas diana y compuestos como mitrafilina, epicatequina y cinchonain."
+   },
+   {
+    "pmid": "42943177",
+    "resumen_es": "Se estableció un cultivo in vitro de raíces de *Uncaria tomentosa* para estudiar la biosíntesis de ácidos cafeoilquínicos mediante marcaje isotópico con glucosa. El estudio confirmó la producción sostenible de ácido clorogénico y ácido 3,4-di-O-cafeoilquínico a través de la vía del shikimato."
+   },
+   {
+    "pmid": "43030342",
+    "resumen_es": "Se caracterizó químicamente un extracto acuoso de corteza de tallo de *Uncaria tomentosa*, evaluando su capacidad antioxidante y su efecto en queratinocitos. El extracto mostró compuestos fenólicos y alcaloides, preservó la viabilidad celular y redujo la citoquina IL-1β en ensayos celulares."
+   },
+   {
+    "pmid": "40438596",
+    "resumen_es": "Se realizó una revisión sistemática para evaluar los efectos citotóxicos de diversos extractos de *Uncaria tomentosa* en células normales y cancerosas. Los extractos acuosos crudos y ricos en alcaloides mostraron citotoxicidad selectiva en algunas líneas celulares tumorales sin afectar significativamente a las células normales."
+   },
+   {
+    "pmid": "40725012",
+    "resumen_es": "Se revisaron los usos etnomedicinales, la fitoquímica y la farmacología de *Uncaria tomentosa*, destacando sus actividades biológicas principales como antioxidante, antiinflamatoria, antiproliferativa y antiviral. El trabajo enfatiza su potencial en el desarrollo de nuevos nutracéuticos preventivos."
+   },
+   {
+    "pmid": "38881881",
+    "resumen_es": "Se condujo una revisión sistemática y metaanálisis de estudios in vivo para evaluar la actividad antiinflamatoria e inmunomoduladora de extractos de *Uncaria tomentosa*. Los resultados indicaron una disminución significativa en mediadores inflamatorios como la interleucina-6 y el factor nuclear kappa-B."
+   },
+   {
+    "pmid": "37968654",
+    "resumen_es": "Se evaluó el efecto del extracto acuoso de *Uncaria tomentosa* frente a la lipotoxicidad inducida por palmitato en células musculares esqueléticas en cultivo. El tratamiento con el extracto incrementó la viabilidad celular y redujo el daño inducido por estrés oxidativo."
+   },
+   {
+    "pmid": "35174562",
+    "resumen_es": "Se evaluó la eficacia y tolerancia de un spray dermo-cosmético con extractos de *Uncaria tomentosa* en pacientes con dolor cutáneo leve a moderado. Tras el uso continuado, una alta proporción de pacientes reportó reducción del dolor y una mejoría general en su calidad de vida."
+   },
+   {
+    "pmid": "37630255",
+    "resumen_es": "Se analizaron los compuestos fenólicos y las actividades antioxidantes y enzimáticas de varias plantas adaptógenas, incluyendo a *Uncaria tomentosa*. Se evaluaron su capacidad antioxidante y su inhibición de enzimas relevantes en ensayos in vitro."
+   },
+   {
+    "pmid": "36479862",
+    "resumen_es": "Se revisó el potencial antioxidante de numerosas plantas medicinales, destacando el papel de especies como *Uncaria tomentosa* en la disminución del estrés oxidativo celular y en la prevención de enfermedades inflamatorias y crónicas."
+   },
+   {
+    "pmid": "34247854",
+    "resumen_es": "Se realizó una revisión sistemática sobre la eficacia de productos naturales para el tratamiento de la estomatitis protésica. Los análisis sugirieron que extractos como el de *Uncaria tomentosa* presentan perfiles comparables a tratamientos convencionales, aunque la certeza de la evidencia sigue siendo baja."
+   },
+   {
+    "pmid": "34174506",
+    "resumen_es": "Se revisaron los avances recientes en las actividades biológicas de derivados de oxindol aislados originalmente de plantas como *Uncaria tomentosa*. Los estudios destacan múltiples propiedades farmacológicas prometedoras para el diseño de fármacos."
+   },
+   {
+    "pmid": "39683250",
+    "resumen_es": "Se estudiaron las interacciones de nanopartículas de óxido de hierro preparadas con extractos de *Uncaria tomentosa* y albúmina sérica humana mediante espectroscopía. Los análisis termodinámicos confirmaron interacciones espontáneas de tipo estático."
+   },
+   {
+    "pmid": "39598486",
+    "resumen_es": "Se determinó el potencial de interacción farmacológica del extracto de *Uncaria tomentosa* y sus alcaloides sobre transportadores multiespecíficos. Los resultados demostraron que los componentes inhiben de manera importante transportadores intestinales, lo que sugiere posibles interacciones fármaco-hierba."
+   },
+   {
+    "pmid": "40286093",
+    "resumen_es": "Se revisaron moléculas bioactivas de plantas tropicales americanas con potencial antiinflamatorio para el manejo de la tormenta de citocinas. Entre los compuestos destacados figuran alcaloides como la mitrafilina de *Uncaria tomentosa* por su capacidad para regular respuestas inflamatorias."
+   },
+   {
+    "pmid": "36078953",
+    "resumen_es": "Se examinaron las aplicaciones de extractos de *Uncaria tomentosa* en endodoncia y medicina oral mediante una revisión exploratoria. Se documentaron propiedades antibacterianas y antiinflamatorias útiles en la reducción de fallos endodónticos."
+   },
+   {
+    "pmid": "34378668",
+    "resumen_es": "Se evaluaron las propiedades fisicoquímicas, antimicrobianas y de citotoxicidad de selladores endodónticos incorporados con *Uncaria tomentosa*. La adición del extracto redujo la citotoxicidad de los selladores y disminuyó la carga bacteriana frente a *Enterococcus faecalis*."
+   },
+   {
+    "pmid": "39430457",
+    "resumen_es": "Se evaluó la eficacia in vitro e in vivo de películas orales de rápida disolución con extracto de corteza de *Uncaria tomentosa* en modelos de osteoartritis. Los ensayos demostraron efectos beneficiosos sobre los tejidos articulares afectados."
+   },
+   {
+    "pmid": "36797057",
+    "resumen_es": "Se identificaron activadores del receptor pregnano X (PXR) en extractos de *Uncaria tomentosa* mediante técnicas metabolómicas. Se descubrió que varios alcaloides oxindólicos actúan como activadores potentes de PXR, induciendo potencialmente la expresión de enzimas metabolizadas."
+   }
+  ],
+  "precauciones": [
+   {
+    "texto": "Los extractos de la planta y sus alcaloides principales han demostrado inhibir diversos transportadores celulares de tipo ABC y SLC in vitro, lo que indica un riesgo potencial de interacciones farmacocinéticas (interacciones fármaco-hierba) al coadministrarse con medicamentos convencionales.",
+    "pmids": [
+     "39598486",
+     "36797057"
+    ]
+   }
+  ]
  },
- "ia_descartadas": [],
+ "ia_descartadas": [
+  {
+   "seccion": "propiedades",
+   "texto": "Antiinflamatoria y antioxidante",
+   "motivo": "PMID 43030342 fuera de los papers Q1-Q2 que cumplen los criterios"
+  }
+ ],
  "taxonomia": {
   "clave_gbif": 5338267,
   "clave_coincidencia": 5338267,
@@ -108,6 +217,561 @@
   "especie": "Uncaria tomentosa",
   "basionimo": "Nauclea tomentosa Willd. ex Schult.",
   "url": "https://www.gbif.org/species/5338267"
+ },
+ "terminos_alternativos": [
+  "Cinchona globifera",
+  "Nauclea aculeata",
+  "Nauclea polycephala",
+  "Nauclea surinamensis",
+  "Nauclea tomentosa",
+  "Ourouparia polycephala",
+  "Ourouparia tomentosa",
+  "Uncaria surinamensis"
+ ],
+ "papers": {
+  "total": 55,
+  "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "articulos": [
+   {
+    "pmid": "42737621",
+    "titulo": "Targeting Insulin Signaling and TRAF2/JNK Pathway: A Comprehensive In Silico Study of Uncaria tomentosa Compounds.",
+    "autores": [
+     "Marchi BF",
+     "Parate S",
+     "Jha V",
+     "Chambergo FS",
+     "Eriksson LA",
+     "Nunes VA"
+    ],
+    "revista": "International journal of molecular sciences",
+    "revista_abrev": "Int J Mol Sci",
+    "volumen": "27",
+    "numero": "17",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Humans",
+     "Insulin",
+     "Cat's Claw",
+     "Signal Transduction",
+     "TNF Receptor-Associated Factor 2",
+     "Plant Extracts",
+     "Molecular Docking Simulation",
+     "Molecular Dynamics Simulation",
+     "MAP Kinase Signaling System",
+     "Computer Simulation",
+     "Diabetes Mellitus, Type 2",
+     "Unfolded Protein Response"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "Type 2 diabetes (T2D) is a metabolic syndrome frequently associated with obesity and endoplasmic reticulum stress-mediated inflammation, which can trigger the unfolded protein response (UPR), impair insulin signaling, and promote apoptosis. To identify potential natural therapeutic candidates, this study investigated the mechanisms of action of 14 compounds from Uncaria tomentosa (UT), a medicinal plant from the Amazon rainforest, using in silico modeling. The study focused on the UPR, TRAF2/JNK pro-inflammatory signaling pathway, and insulin signaling pathways, which play key roles in T2D. Some of the UT compounds were docked against several human proteins involved in these pathways, and molecular dynamics simulations confirmed stable interactions between the target proteins (PERK, TRAF2, JNK, TNF-α, IRS-1, PI3K, AKT, GSK3β, and PPARγ) and four of the UT compounds, 5-Carboxystrictosidine, Cinchonain, Epicatechin and Mitraphylline. Additionally, absorption, distribution, metabolism, excretion, and toxicity (ADMET) properties analyses were conducted to predict the four compounds, revealing suitable pharmacokinetic properties. These findings suggest that specific UT compounds may be used in experimental tests to whether investigate their therapeutic potential in managing T2D by modulating signaling pathways related to the conditions UPR, inflammation, and insulin resistance.",
+    "doi": "10.3390/ijms27177724",
+    "issn": [
+     "1422-0067"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13566028",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42737621/",
+    "url_doi": "https://doi.org/10.3390/ijms27177724",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13566028/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/ijms27177724",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Catalysis (Q1); Computer Science Applications (Q1); Inorganic Chemistry (Q1); Medicine (miscellaneous) (Q1); Organic Chemistry (Q1); Physical and Theoretical Chemistry (Q1); Spectroscopy (Q1); Molecular Biology (Q2)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "42943177",
+    "titulo": "Insights into the Biosynthesis of Caffeoylquinic Acids in Uncaria tomentosa Root Cultures.",
+    "autores": [
+     "Coppede JDS",
+     "Pavão LMO",
+     "Rodrigues BS",
+     "Pereira AMS",
+     "Lopes AA"
+    ],
+    "revista": "Plants (Basel, Switzerland)",
+    "revista_abrev": "Plants (Basel)",
+    "volumen": "15",
+    "numero": "20",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "The DNA repair action of Uncaria tomentosa has been attributed to chlorogenic acid and 3,4-di-O-caffeoylquinic acid present in the bark and roots of the plant. Extractive harvesting of the species has compromised its survival in natural environments. Thus, establishing in vitro root production and investigating the biosynthetic pathway of these compounds could make their production sustainable. In this context, an in vitro growth curve of U. tomentosa roots was established in culture medium supplemented with glucose and 5.37 μM 1-naphthaleneacetic acid. Subsequently, the root culture was grown in 1-13C-glucose. Production of labeled chlorogenic acid and 3,4-di-O-caffeoylquinic acid was confirmed by spectroscopic methods, and their contents were determined by HPLC. U. tomentosa root cultures produced 2.03 mg·g-1 dry weight (DW) of chlorogenic acid at 27 days of cultivation and 3.44 mg·g-1 DW of 3,4-di-O-caffeoylquinic acid at day 18. These compounds were isotopically labeled, exhibiting an incorporation pattern consistent with the shikimate pathway. The established U. tomentosa root culture represents a promising biotechnological platform for obtaining these compounds.",
+    "doi": "10.3390/plants15203224",
+    "issn": [
+     "2223-7747"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13709219",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42943177/",
+    "url_doi": "https://doi.org/10.3390/plants15203224",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13709219/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/plants15203224",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Ecology (Q1); Ecology, Evolution, Behavior and Systematics (Q1); Plant Science (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "43030342",
+    "titulo": "Chemical Characterization and Effects of Aqueous Uncaria tomentosa Stem-Bark Extract on Keratinocyte Scratch Closure and Inflammatory and Redox Responses.",
+    "autores": [
+     "Ribeiro-Filho E",
+     "Azzolin VF",
+     "Azzolin VF",
+     "Maia-Ribeiro EA",
+     "Cruz SD",
+     "do Nascimento M",
+     "Moraes JBX",
+     "Amazonas JDN",
+     "Conceição Santos ADD",
+     "Chelotti ME",
+     "Pulcinelli DF",
+     "Barbisan F",
+     "Mânica da Cruz IB"
+    ],
+    "revista": "Nutrients",
+    "revista_abrev": "Nutrients",
+    "volumen": "18",
+    "numero": "21",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Plant Extracts",
+     "Keratinocytes",
+     "Cat's Claw",
+     "Humans",
+     "Oxidation-Reduction",
+     "Plant Bark",
+     "Cell Survival",
+     "Plant Stems",
+     "Flavonoids"
+    ],
+    "tipo_estudio": "In vitro / in silico",
+    "nivel_evidencia": "Baja",
+    "resumen": "BACKGROUND: Plant-derived bioactive compounds are increasingly investigated as modulators of cellular processes associated with healthy aging. Uncaria tomentosa is traditionally consumed as a botanical preparation, but the effects of its aqueous stem-bark extract on keratinocyte repair-related responses remain insufficiently characterized.\nMETHODS: The extract was examined using colorimetric assays, DPPH radical scavenging, and untargeted LC-HRMS/MS with molecular networking and in silico class prediction. Cell viability, membrane integrity, extracellular NDUFS7, superoxide, nitric oxide-related products, and cell-cycle distribution were assessed at 1-100 µg/mL. Scratch closure, cytomorphology, IL-1β, and TNF-α were evaluated at 1, 3, and 10 µg/mL.\nRESULTS: The aqueous extract contained phenolic compounds, flavonoids, tannins, and alkaloids and exhibited DPPH-scavenging activity. LC-HRMS/MS supported a diverse profile including flavonoid glycosides, caffeoylquinic acids, procyanidins, iridoids, and putative triterpenoid glycosides. The extract preserved viability and membrane integrity and did not produce marked basal redox imbalance or increased extracellular NDUFS7. It moderately redistributed cell-cycle phases without a classical arrest pattern. Scratch closure increased at 6 and 24 h. IL-1β decreased at 1 and 3 µg/mL, whereas TNF-α remained broadly stable.\nCONCLUSIONS: The aqueous extract enhanced keratinocyte monolayer closure and selectively modulated inflammatory and redox-metabolic responses relevant to inflammaging. Cellular senescence and the senescence-associated secretory phenotype were not directly demonstrated.",
+    "doi": "10.3390/nu18213715",
+    "issn": [
+     "2072-6643"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13766030",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/43030342/",
+    "url_doi": "https://doi.org/10.3390/nu18213715",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13766030/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/nu18213715",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "40438596",
+    "titulo": "Cytotoxic effect of different Uncaria tomentosa (cat's claw) extracts, fractions on normal and cancer cells: a systematic review.",
+    "autores": [
+     "Lopes AA",
+     "Coppede JDS",
+     "Amatto PPG",
+     "Aragon DC",
+     "França SC",
+     "Carmona F",
+     "Pereira AMS"
+    ],
+    "revista": "Frontiers in pharmacology",
+    "revista_abrev": "Front Pharmacol",
+    "volumen": "16",
+    "numero": "",
+    "paginas": "1584840",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Systematic Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "BACKGROUND: Uncaria tomentosa (cat's claw) is a medicinal plant with documented immunomodulatory and anti-inflammatory properties. Recent studies suggest potential anticancer effects, but evidence remains fragmented.\nOBJECTIVE: This systematic review aimed to assess the cytotoxic effects of different U. tomentosa extracts or fractions on normal and cancer cells, summarizing in vitro studies.\nMETHODS: A systematic search was conducted in PubMed, Embase, and Scielo up to January 2025, following PRISMA guidelines. Inclusion criteria comprised in vitro studies evaluating U. tomentosa extracts or fractions on normal and cancer cells, reporting IC50 values or equivalent measures. Data on plant part, extraction method, and chemical composition were collected. Risk of bias was assessed using the modified CAMARADES checklist.\nRESULTS: Thirteen studies met the eligibility criteria. U. tomentosa extracts exhibited selective cytotoxicity in some cancer cell lines. The most promising findings were observed for crude aqueous bark extracts (72 h incubation) against squamous cell carcinoma and pentacyclic oxindole alkaloid (POA)-rich extracts against prostate cancer and leukemia. In contrast, tetracyclic oxindole alkaloid (TOA)- and proanthocyanidin (PAC)-rich fractions showed limited cytotoxicity. Most extracts were non-toxic to normal cells, except for the crude aqueous bark extract, which exhibited cytotoxicity in keratinocytes.\nCONCLUSION: U. tomentosa has potential as a source of selective anticancer agents, particularly through crude aqueous bark and POA-rich extracts. The observed cytotoxic effects vary considerably depending on the extraction method and chemical composition, underscoring the need for standardization in future studies. Further standardized studies and mechanistic investigations are required to validate its therapeutic potential for cancer treatment.\nSYSTEMATIC REVIEW REGISTRATION: https://osf.io/hfazq/.",
+    "doi": "10.3389/fphar.2025.1584840",
+    "issn": [
+     "1663-9812"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC12116528",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40438596/",
+    "url_doi": "https://doi.org/10.3389/fphar.2025.1584840",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12116528/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3389/fphar.2025.1584840",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Pharmacology (Q1); Pharmacology (medical) (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "40725012",
+    "titulo": "Uncaria tomentosa as a Promising Natural Source of Molecules with Multiple Activities: Review of Its Ethnomedicinal Uses, Phytochemistry and Pharmacology.",
+    "autores": [
+     "Marques O",
+     "Figueirinha A",
+     "Pina ME",
+     "Batista MT"
+    ],
+    "revista": "International journal of molecular sciences",
+    "revista_abrev": "Int J Mol Sci",
+    "volumen": "26",
+    "numero": "14",
+    "paginas": "",
+    "anio": 2025,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [
+     "Humans",
+     "Phytochemicals",
+     "Medicine, Traditional",
+     "Plant Extracts",
+     "Animals",
+     "Cat's Claw",
+     "Anti-Inflammatory Agents",
+     "Antioxidants",
+     "Uncaria"
+    ],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Uncaria tomentosa (Ut) is a Rubiaceae widely used in Peru's traditional medicine. It is mainly known by the vernacular name of Cat's claw due to its morphological aspects and is found in tropical low mountain forests of Central and South America. A decoction of Ut bark, root and leaves is used traditionally for different health problems, including arthritis, weakness, viral infections, skin disorders, abscesses, allergies, asthma, cancer, fevers, gastric ulcers, haemorrhages, inflammations, menstrual irregularity, rheumatism, urinary tract inflammation and wounds, among others, which gave rise to scientific and commercial interest. The present paper reviews research progress relating to the ethnobotany, phytochemistry and pharmacology of Ut, and some promising research routes are also discussed. We highlight the centrality of its different biological activities, such as antioxidant, anti-inflammatory, antiproliferative, antiviral, and antinociceptive, among others. Recently, studies of the health effects of this plant suggest that novel nutraceuticals can be obtained from it and applied as a preventive or prophylaxis strategy before the start of conventional drug therapy, especially for patients who are not prone to conventional pharmacological approaches to diseases. The present work emphasizes the current pharmacological properties of Uncaria tomentosa, evidencing its therapeutic benefits and encouraging further research on this medicinal plant.",
+    "doi": "10.3390/ijms26146758",
+    "issn": [
+     "1422-0067"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC12296035",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/40725012/",
+    "url_doi": "https://doi.org/10.3390/ijms26146758",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12296035/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/ijms26146758",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Catalysis (Q1); Computer Science Applications (Q1); Inorganic Chemistry (Q1); Medicine (miscellaneous) (Q1); Organic Chemistry (Q1); Physical and Theoretical Chemistry (Q1); Spectroscopy (Q1); Molecular Biology (Q2)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "38881881",
+    "titulo": "Anti-inflammatory and/or immunomodulatory activities of Uncaria tomentosa (cat's claw) extracts: A systematic review and meta-analysis of in vivo studies.",
+    "autores": [
+     "Arado GM",
+     "Amatto PPG",
+     "Marins M",
+     "Rizzi ES",
+     "França SC",
+     "Coppede JDS",
+     "Carmona F",
+     "Pereira AMS"
+    ],
+    "revista": "Frontiers in pharmacology",
+    "revista_abrev": "Front Pharmacol",
+    "volumen": "15",
+    "numero": "",
+    "paginas": "1378408",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Systematic Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "BACKGROUND: Uncaria tomentosa (Willd. ex Schult.) DC. (Rubiaceae) is traditionally used by Amazonian indigenous groups to treat inflammatory diseases. To date, there are no systematic reviews and meta-analyses on the use of U. tomentosa for inflammation control in animals supporting the traditional knowledge about this species. This study was conducted to evaluate the effect of U. tomentosa extracts in modulating inflammatory mediators and to determine which types of inflammatory diseases can be treated by this species.\nMETHODS: We conducted a systematic review and meta-analysis of preclinical studies published before 26 July 2023, identified in PubMed, Embase, and Scopus. Four independent reviewers extracted the data and assessed the risks of bias. The effects of U. tomentosa on inflammatory diseases and the inflammatory mediators involved were extracted from the studies. Standardized mean differences (SMD) and 95% confidence intervals (95%CI) of the outcomes were estimated. The meta-analyses were conducted using RevMan 5.4 (Cochrane Collaboration). This protocol was registered in PROSPERO (CRD42023450869).\nRESULTS: Twenty-four of 523 studies were included. U. tomentosa extracts decreased the cytokines interleukin (IL)-6 (SMD: -0.72, 95%CI: -1.15, -0.29, p = 0.001) and transcription factor nuclear factor kappa-B (NF-κB) (SMD: -1.19, 95%CI: -1.89, -0.48, p = 0.001). However, the extracts did not significantly alter IL-1 (SMD: -0.16, 95%CI: -0.87, +0.56, p = 0.67), IL-10 (SMD: -0.05, 95%CI:-0.35, 0.45, p = 0.80), or tumor necrosis factor-alpha (TNF-α) levels (SMD: 0.18, 95%CI: -0.25, 0.62, p = 0.41).\nCONCLUSION: Many extracts of stem bark, roots, and leaves of U. tomentosa, mostly aqueous and hydroethanolic, exhibited anti-inflammatory and/or immunomodulatory activities and low toxicity. The extracts decreased NF-κB and IL-6. These findings suggest that this species has the potential to treat inflammatory diseases in which these markers are increased, according to the ethnopharmacological use. These activities are not related to a specific class of compounds.\nUNLABELLED: Systematic Review Registration: https://www.crd.york.ac.uk/prospero/display_record.php?RecordID=450869, Identifier CRD42023450869.",
+    "doi": "10.3389/fphar.2024.1378408",
+    "issn": [
+     "1663-9812"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC11176511",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38881881/",
+    "url_doi": "https://doi.org/10.3389/fphar.2024.1378408",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11176511/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3389/fphar.2024.1378408",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Pharmacology (Q1); Pharmacology (medical) (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "37968654",
+    "titulo": "Effect of Uncaria tomentosa aqueous extract on the response to palmitate-induced lipotoxicity in cultured skeletal muscle cells.",
+    "autores": [
+     "de Freitas-Marchi BL",
+     "Dos Santos JF",
+     "Reigado GR",
+     "Fernandes MTP",
+     "Alcalde FSC",
+     "de Oliveira Carvalho CR",
+     "Nunes VA"
+    ],
+    "revista": "BMC complementary medicine and therapies",
+    "revista_abrev": "BMC Complement Med Ther",
+    "volumen": "23",
+    "numero": "1",
+    "paginas": "412",
+    "anio": 2023,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Humans",
+     "Reactive Oxygen Species",
+     "Palmitates",
+     "Diabetes Mellitus, Type 2",
+     "Cat's Claw",
+     "Muscle, Skeletal",
+     "Water",
+     "Dyslipidemias"
+    ],
+    "tipo_estudio": "Estudio en humanos",
+    "nivel_evidencia": "Media",
+    "resumen": "BACKGROUND: Type 2 diabetes mellitus (T2DM) is frequently associated with dyslipidemia, which corresponds to the increase in the triglycerides and fatty acid concentrations in tissues, such as the skeletal muscle. Also, T2DM molecular mechanism involves increasing in reactive oxygen species (ROS) production and oxidative stress. The use of herbal medicines such as Uncaria tomentosa (Ut) has been proposed as an auxiliary treatment for patients with T2DM. In this study, it was evaluated the effect of Ut aqueous extract on cell viability and ROS production, in skeletal myoblasts from C2C12 lineage exposed to the free fatty acid palmitate (PA).\nMETHODS: Cells were incubated with PA in different concentrations ranging from 10 to 1000 μM, for 24 or 48 h, for cytotoxicity assay. Cell death, DNA fragmentation and ROS production assays were performed in cell cultures incubated with PA for 24 h, in the pre (preventive condition) or post treatment (therapeutic condition) with 250 μg/ml Ut aqueous extract, for 2 or 6 h. Cell death was evaluated by MTT method or flow cytometry. ROS generation was measured by fluorescence spectroscopy using the DCFDA probe.\nRESULTS: Cell viability was reduced to approximately 44% after the incubation with PA for 24 h from the concentration of 500 µM. In the incubation of cells with 500 μM PA and Ut extract for 6 h, in both conditions (preventive or therapeutic), it was observed an increase of 27 and 70% in cell viability respectively, in comparison to the cultures incubated with only PA. Also, the incubation of cultures with 500 μM PA, for 24 h, increased 20-fold the ROS formation, while the treatment with Ut extract, for 6 h, both in the preventive or therapeutic conditions, promoted decrease of 21 and 55%, respectively.\nCONCLUSION: The Ut extract was efficient in promoting cell protection against PA lipotoxicity and ROS generation, potentially preventing oxidative stress in C2C12 skeletal muscle cells. Since T2DM molecular mechanism involves oxidative stress condition and it is often associated with dyslipidemia and fatty acid accumulation in muscle tissue, these results open perspectives for the use of Ut as an auxiliary strategy for T2DM management.",
+    "doi": "10.1186/s12906-023-04204-4",
+    "issn": [
+     "2662-7671"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC10647034",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37968654/",
+    "url_doi": "https://doi.org/10.1186/s12906-023-04204-4",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10647034/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1186/s12906-023-04204-4",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Complementary and Alternative Medicine (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "35174562",
+    "titulo": "Dermo-cosmetic spray containing Rhealba oat plantlets and Uncaria tomentosa extract in patients with mild-to-moderate cutaneous pain.",
+    "autores": [
+     "Stockman A",
+     "Belpaire A",
+     "Hadshiew IM",
+     "Žemličkova M",
+     "Vergou T",
+     "Navarro Triviño F",
+     "Márquez García A",
+     "Vasco M",
+     "Vazharova BK",
+     "Carballido F"
+    ],
+    "revista": "Journal of the European Academy of Dermatology and Venereology : JEADV",
+    "revista_abrev": "J Eur Acad Dermatol Venereol",
+    "volumen": "36 Suppl 4",
+    "numero": "",
+    "paginas": "3-11",
+    "anio": 2022,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article"
+    ],
+    "mesh": [
+     "Avena",
+     "Cat's Claw",
+     "Child",
+     "Cosmetics",
+     "Humans",
+     "Infant, Newborn",
+     "Pain",
+     "Plant Extracts",
+     "Quality of Life"
+    ],
+    "tipo_estudio": "Estudio en humanos",
+    "nivel_evidencia": "Media",
+    "resumen": "BACKGROUND: Chronic cutaneous pain has a substantial negative impact on quality of life (QoL). Dermo-cosmetics can support therapies for treatment of chronic skin diseases, providing symptomatic relief from chronic cutaneous pain and improved QoL.\nOBJECTIVES: To assess the global tolerance and efficacy of a dermo-cosmetic spray containing Rhealba® Oat Plantlet and Uncaria tomentosa extracts in reducing cutaneous pain when used as a monotherapy or in association with drug or dermo-cosmetic treatments in patients with an underlying skin pathology.\nMETHODS: Patients aged ≥1 month with a cutaneous pain level ≥3 and an underlying skin pathology were provided with the spray to use up to six times daily for 6-8 weeks. Immediate effect on cutaneous pain and patient satisfaction were assessed after the first application. Global efficacy and tolerance, reduction in symptoms, improvement in QoL, pain reduction and patient overall satisfaction were assessed after 6-8 weeks.\nRESULTS: Immediately after the first application, significant reductions in cutaneous pain were observed across all age groups (P < 0.0001), with 94% of patients reporting a reduction in pain. After 6-8 weeks, global tolerance was rated 'very good' or 'good' for 97% of patients, and the spray was efficacious in 95% of patients. Patient satisfaction with the efficacy of the spray was 95%. QoL scores improved in 86% and 94% of patients aged ≥12 and <12 years, respectively. Findings were similar across underlying pathology and therapy types (monotherapy or in association with another therapy).\nCONCLUSIONS: The spray was well-tolerated and efficacious in providing symptom relief in patients with mild-to-moderate cutaneous pain, irrespective of the underlying pathology or therapy type.",
+    "doi": "10.1111/jdv.17876",
+    "issn": [
+     "1468-3083",
+     "0926-9959"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35174562/",
+    "url_doi": "https://doi.org/10.1111/jdv.17876",
+    "url_pmc": "",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1111/jdv.17876",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Dermatology (Q1); Infectious Diseases (Q1)",
+    "termino_alternativo": ""
+   }
+  ],
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Uncaria+tomentosa%22%5Btiab%5D+OR+%22Uncaria+tomentosa%22%5Bmh%5D+OR+%22Cinchona+globifera%22%5Btiab%5D+OR+%22Nauclea+aculeata%22%5Btiab%5D+OR+%22Nauclea+polycephala%22%5Btiab%5D+OR+%22Nauclea+surinamensis%22%5Btiab%5D+OR+%22Nauclea+tomentosa%22%5Btiab%5D+OR+%22Ourouparia+polycephala%22%5Btiab%5D+OR+%22Ourouparia+tomentosa%22%5Btiab%5D+OR+%22Uncaria+surinamensis%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2021,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "encontrados": 74,
+   "revisados": 73,
+   "cumplen": 55,
+   "etapas": [
+    [
+     "Coinciden con el nombre de la planta",
+     247
+    ],
+    [
+     "Además con el tema de búsqueda",
+     231
+    ],
+    [
+     "Además en inglés",
+     225
+    ],
+    [
+     "Publicados desde 2019",
+     74
+    ],
+    [
+     "Revista Q1-Q3",
+     55
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": true
+  }
+ },
+ "papers_recientes": 55,
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2021,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ],
+  "encontrados": 74,
+  "revisados": 73,
+  "cumplen": 55,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    247
+   ],
+   [
+    "Además con el tema de búsqueda",
+    231
+   ],
+   [
+    "Además en inglés",
+    225
+   ],
+   [
+    "Publicados desde 2019",
+    74
+   ],
+   [
+    "Revista Q1-Q3",
+    55
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ },
+ "corpus_total": 71,
+ "papers_por_anio": {
+  "2019": 6,
+  "2020": 9,
+  "2021": 12,
+  "2022": 10,
+  "2023": 11,
+  "2024": 7,
+  "2025": 7,
+  "2026": 9
  },
  "nombres_comunes": {
   "Inglés": [
@@ -230,576 +894,1110 @@
   },
   "puntos": [
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Satipo, PE-JU, PE",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2025-07-27",
+    "institucion": "iNaturalist",
+    "altitud": "",
     "lat": -12.187269,
     "lon": -73.972128,
     "clave": 6251570215,
-    "departamento": "Junín",
-    "provincia": "Satipo",
-    "localidad": "",
-    "altitud": "",
-    "fecha": "2025-07-27",
-    "institucion": "iNaturalist"
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Maynas, Perú",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2022-10-24",
+    "institucion": "iNaturalist",
+    "altitud": "",
     "lat": -4.333104,
     "lon": -73.305763,
     "clave": 4405255482,
-    "departamento": "Loreto",
-    "provincia": "Maynas",
-    "localidad": "",
-    "altitud": "",
-    "fecha": "2022-10-24",
-    "institucion": "iNaturalist"
+    "incertidumbre_m": 2244.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "San Martín",
+    "provincia": "Bellavista",
+    "distrito": "",
+    "localidad": "Distrito Alto Biavo. Sector Las Palmas. Parque Nacional Cordillera Azul. Puesto de Control 20 \"Mojarra\".",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2019-09-15",
+    "institucion": "USM",
+    "altitud": "800 m",
     "lat": -7.589444,
     "lon": -76.191389,
     "clave": 2869177441,
-    "departamento": "San Martín",
-    "provincia": "Bellavista",
-    "localidad": "Distrito Alto Biavo. Sector Las Palmas. Parque Nacional Cordillera Azul. Puesto de Control 20 \"Mojarra\".",
-    "altitud": "800 m",
-    "fecha": "2019-09-15",
-    "institucion": "USM"
+    "incertidumbre_m": null,
+    "altitud_m": 800,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "San Martín",
+    "provincia": "Bellavista",
+    "distrito": "",
+    "localidad": "Distrito Alto Biavo. Sector Las Palmas. Parque Nacional Cordillera Azul. Puesto de Control 20 \"Mojarra\".",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2019-09-15",
+    "institucion": "MO",
+    "altitud": "800 m",
     "lat": -7.589444,
     "lon": -76.191389,
     "clave": 4031824263,
-    "departamento": "San Martín",
-    "provincia": "Bellavista",
-    "localidad": "Distrito Alto Biavo. Sector Las Palmas. Parque Nacional Cordillera Azul. Puesto de Control 20 \"Mojarra\".",
-    "altitud": "800 m",
-    "fecha": "2019-09-15",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 800,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "San Martín",
+    "provincia": "Bellavista",
+    "distrito": "",
+    "localidad": "Distrito Alto Biavo. Sector Las Palmas. Parque Nacional Cordillera Azul. Puesto de Control 20 \"Mojarra\".",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2019-09-15",
+    "institucion": "HOXA",
+    "altitud": "800 m",
     "lat": -7.589444,
     "lon": -76.191389,
     "clave": 4061858124,
-    "departamento": "San Martín",
-    "provincia": "Bellavista",
-    "localidad": "Distrito Alto Biavo. Sector Las Palmas. Parque Nacional Cordillera Azul. Puesto de Control 20 \"Mojarra\".",
-    "altitud": "800 m",
-    "fecha": "2019-09-15",
-    "institucion": "HOXA"
+    "incertidumbre_m": null,
+    "altitud_m": 800,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Ucayali",
+    "distrito": "",
+    "localidad": "Distrito Pampa Hermosa. Parque Nacional Cordilleras Azul. Sector Shanshuico.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2018-09-08",
+    "institucion": "USM",
+    "altitud": "479 m",
     "lat": -7.341667,
     "lon": -76.008611,
     "clave": 2558280465,
-    "departamento": "Loreto",
-    "provincia": "Ucayali",
-    "localidad": "Distrito Pampa Hermosa. Parque Nacional Cordilleras Azul. Sector Shanshuico.",
-    "altitud": "479 m",
-    "fecha": "2018-09-08",
-    "institucion": "USM"
+    "incertidumbre_m": null,
+    "altitud_m": 479,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Ucayali",
+    "distrito": "",
+    "localidad": "Distrito Pampa Hermosa. Parque Nacional Cordilleras Azul. Sector Shanshuico.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2018-09-08",
+    "institucion": "MO",
+    "altitud": "479 m",
     "lat": -7.341667,
     "lon": -76.008611,
     "clave": 4031507755,
-    "departamento": "Loreto",
-    "provincia": "Ucayali",
-    "localidad": "Distrito Pampa Hermosa. Parque Nacional Cordilleras Azul. Sector Shanshuico.",
-    "altitud": "479 m",
-    "fecha": "2018-09-08",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 479,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Ucayali",
+    "distrito": "",
+    "localidad": "Distrito Pampa Hermosa. Parque Nacional Cordilleras Azul. Sector Shanshuico.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2018-09-08",
+    "institucion": "HOXA",
+    "altitud": "479 m",
     "lat": -7.341667,
     "lon": -76.008611,
     "clave": 4062049572,
-    "departamento": "Loreto",
-    "provincia": "Ucayali",
-    "localidad": "Distrito Pampa Hermosa. Parque Nacional Cordilleras Azul. Sector Shanshuico.",
-    "altitud": "479 m",
-    "fecha": "2018-09-08",
-    "institucion": "HOXA"
+    "incertidumbre_m": null,
+    "altitud_m": 479,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "San Martín",
+    "provincia": "Tocache",
+    "distrito": "",
+    "localidad": "Distrito Pólvora. Sector Buenos Aires. Parque Nacional Cordillera Azul.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2017-08-29",
+    "institucion": "USM",
+    "altitud": "1277 m",
     "lat": -7.924722,
     "lon": -76.607222,
     "clave": 2268976548,
-    "departamento": "San Martín",
-    "provincia": "Bellavista",
-    "localidad": "Distrito Pólvora. Sector Buenos Aires. Parque Nacional Cordillera Azul.",
-    "altitud": "1277 m",
-    "fecha": "2017-08-29",
-    "institucion": "USM"
+    "incertidumbre_m": null,
+    "altitud_m": 1277,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "San Martín",
+    "provincia": "Tocache",
+    "distrito": "",
+    "localidad": "Distrito Pólvora. Sector Buenos Aires. Parque Nacional Cordillera Azul.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2017-08-29",
+    "institucion": "MO",
+    "altitud": "1277 m",
     "lat": -7.924722,
     "lon": -76.607222,
     "clave": 4031935870,
-    "departamento": "San Martín",
-    "provincia": "Bellavista",
-    "localidad": "Distrito Pólvora. Sector Buenos Aires. Parque Nacional Cordillera Azul.",
-    "altitud": "1277 m",
-    "fecha": "2017-08-29",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 1277,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "San Martín",
+    "provincia": "Tocache",
+    "distrito": "",
+    "localidad": "Distrito Pólvora. Sector Buenos Aires. Parque Nacional Cordillera Azul.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2017-08-29",
+    "institucion": "HOXA",
+    "altitud": "1277 m",
     "lat": -7.924722,
     "lon": -76.607222,
     "clave": 4062207277,
-    "departamento": "San Martín",
-    "provincia": "Bellavista",
-    "localidad": "Distrito Pólvora. Sector Buenos Aires. Parque Nacional Cordillera Azul.",
-    "altitud": "1277 m",
-    "fecha": "2017-08-29",
-    "institucion": "HOXA"
+    "incertidumbre_m": null,
+    "altitud_m": 1277,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Madre de Dios",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Inkaterra Hacienda Concepcion Oxbow lake",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2014-10-02",
+    "institucion": "iNaturalist",
+    "altitud": "",
     "lat": -12.60687,
     "lon": -69.07937,
     "clave": 4126908419,
-    "departamento": "Madre de Dios",
-    "provincia": "Tambopata",
-    "localidad": "",
-    "altitud": "",
-    "fecha": "2014-10-02",
-    "institucion": "iNaturalist"
+    "incertidumbre_m": 1.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "Padre Abad",
+    "localidad": "Km 5 de la carretera marginal. Distrito de Irazola",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2012-02-21",
+    "institucion": "UFRGS",
+    "altitud": "227 m",
     "lat": -8.870833,
     "lon": -75.041944,
     "clave": 1095339817,
-    "departamento": "Ucayali",
-    "provincia": "Padre Abad",
-    "localidad": "Km 5 de la carretera marginal. Distrito de Irazola",
-    "altitud": "227 m",
-    "fecha": "2012-02-21",
-    "institucion": "UFRGS"
+    "incertidumbre_m": null,
+    "altitud_m": 227,
+    "precision_altitud_m": 0.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Huánuco",
+    "provincia": "",
+    "distrito": "Puerto Inca",
+    "localidad": "Caseiro Nuevo Porvenir Km 36 de la carreta Marginal S/N",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2012-02-19",
+    "institucion": "UFRGS",
+    "altitud": "250 m",
     "lat": -9.135,
     "lon": -75.008889,
     "clave": 1095339851,
-    "departamento": "Huánuco",
-    "provincia": "Puerto Inca",
-    "localidad": "Caseiro Nuevo Porvenir Km 36 de la carreta Marginal S/N",
-    "altitud": "250 m",
-    "fecha": "2012-02-19",
-    "institucion": "UFRGS"
+    "incertidumbre_m": null,
+    "altitud_m": 250,
+    "precision_altitud_m": 0.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "La Libertad",
+    "provincia": "Trujillo",
+    "distrito": "",
+    "localidad": "Purchased at the Mercado Mayorista in Trujillo. Psta. \"Blanquita\" 057E.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2012-04-25",
+    "institucion": "Tropicos",
+    "altitud": "",
     "lat": -8.116667,
     "lon": -79.016667,
     "clave": 4061091120,
-    "departamento": "La Libertad",
-    "provincia": "Trujillo",
-    "localidad": "Purchased at the Mercado Mayorista in Trujillo. Psta. \"Blanquita\" 057E.",
-    "altitud": "",
-    "fecha": "2012-04-25",
-    "institucion": "Tropicos"
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "Padre Abad",
+    "localidad": "Sector Aguaytía - San Alejandro del Km 158, Caserio La Punta, Distrito de Padre Abad",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2012-05-10",
+    "institucion": "UFRGS",
+    "altitud": "346 m",
     "lat": -9.017778,
     "lon": -75.488889,
     "clave": 1095339812,
-    "departamento": "Ucayali",
-    "provincia": "Padre Abad",
-    "localidad": "Sector Aguaytía - San Alejandro del Km 158, Caserio La Punta, Distrito de Padre Abad",
-    "altitud": "346 m",
-    "fecha": "2012-05-10",
-    "institucion": "UFRGS"
+    "incertidumbre_m": null,
+    "altitud_m": 346,
+    "precision_altitud_m": 0.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "Padre Abad",
+    "localidad": "Caseiro três de Octubre Km 203 de la carretera Federico Basadre",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2012-05-10",
+    "institucion": "UFRGS",
+    "altitud": "1030 m",
     "lat": -9.145,
     "lon": -75.777778,
     "clave": 1095339818,
-    "departamento": "Ucayali",
-    "provincia": "Padre Abad",
-    "localidad": "Caseiro três de Octubre Km 203 de la carretera Federico Basadre",
-    "altitud": "1030 m",
-    "fecha": "2012-05-10",
-    "institucion": "UFRGS"
+    "incertidumbre_m": null,
+    "altitud_m": 1030,
+    "precision_altitud_m": 0.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Huánuco",
+    "provincia": "",
+    "distrito": "Puerto Inca",
+    "localidad": "Estação Experimental La Molina, caserío Dantas, Km 99 ruta hacia Zungáro, Distrito de Yuyapichis",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2012-05-13",
+    "institucion": "UFRGS",
+    "altitud": "238 m",
     "lat": -9.668889,
     "lon": -75.021944,
     "clave": 1095339849,
-    "departamento": "Huánuco",
-    "provincia": "Puerto Inca",
-    "localidad": "Estação Experimental La Molina, caserío Dantas, Km 99 ruta hacia Zungáro, Distrito de Yuyapichis",
-    "altitud": "238 m",
-    "fecha": "2012-05-13",
-    "institucion": "UFRGS"
+    "incertidumbre_m": null,
+    "altitud_m": 238,
+    "precision_altitud_m": 0.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Madre de Dios",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Hacienda Conception mit Ufer des Rio Madre de Dios",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2012-10-31",
+    "institucion": "NABU|naturgucker",
+    "altitud": "",
     "lat": -12.607466,
     "lon": -69.078087,
     "clave": 5026294358,
-    "departamento": "Madre de Dios",
-    "provincia": "Tambopata",
-    "localidad": "Hacienda Conception mit Ufer des Rio Madre de Dios",
-    "altitud": "",
-    "fecha": "2012-10-31",
-    "institucion": "NABU|naturgucker"
+    "incertidumbre_m": 250.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Madre de Dios",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Hacienda Conception mit Ufer des Rio Madre de Dios",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2012-11-01",
+    "institucion": "NABU|naturgucker",
+    "altitud": "",
     "lat": -12.607466,
     "lon": -69.078087,
     "clave": 5020237307,
-    "departamento": "Madre de Dios",
-    "provincia": "Tambopata",
-    "localidad": "Hacienda Conception mit Ufer des Rio Madre de Dios",
-    "altitud": "",
-    "fecha": "2012-11-01",
-    "institucion": "NABU|naturgucker"
+    "incertidumbre_m": 250.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Pasco",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Huampal; HPL",
+    "habitat": "Tropical Premontane Moist Forest, soil order: Inceptisol",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2010-02-09",
+    "institucion": "ASU",
+    "altitud": "1040 m",
     "lat": -10.18729,
     "lon": -75.5773,
     "clave": 3762876523,
-    "departamento": "Pasco",
-    "provincia": "Oxapampa",
-    "localidad": "Huampal; HPL",
-    "altitud": "1040 m",
-    "fecha": "2010-02-09",
-    "institucion": "ASU"
+    "incertidumbre_m": null,
+    "altitud_m": 1040,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Lambayeque",
+    "provincia": "Chiclayo",
+    "distrito": "",
+    "localidad": "Purchased at Mercado Moshequeque Booth: Herbarios Adriano Cubas.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2008-07-03",
+    "institucion": "MO",
+    "altitud": "26 m",
     "lat": -6.766667,
     "lon": -79.833333,
     "clave": 1257581119,
-    "departamento": "Lambayeque",
-    "provincia": "Chiclayo",
-    "localidad": "Purchased at Mercado Moshequeque Booth: Herbarios Adriano Cubas.",
-    "altitud": "26 m",
-    "fecha": "2008-07-03",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 26,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "distrito": "",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2008-11-15",
+    "institucion": "AMAZ",
+    "altitud": "111 m",
     "lat": -4.895278,
     "lon": -74.350556,
     "clave": 1257658007,
-    "departamento": "Loreto",
-    "provincia": "Loreto",
-    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
-    "altitud": "111 m",
-    "fecha": "2008-11-15",
-    "institucion": "AMAZ"
+    "incertidumbre_m": null,
+    "altitud_m": 111,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "distrito": "",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2008-11-15",
+    "institucion": "MO",
+    "altitud": "111 m",
     "lat": -4.895278,
     "lon": -74.350556,
     "clave": 4031676289,
-    "departamento": "Loreto",
-    "provincia": "Loreto",
-    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
-    "altitud": "111 m",
-    "fecha": "2008-11-15",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 111,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "distrito": "",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2008-11-15",
+    "institucion": "HUT",
+    "altitud": "111 m",
     "lat": -4.895278,
     "lon": -74.350556,
     "clave": 4061084789,
-    "departamento": "Loreto",
-    "provincia": "Loreto",
-    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
-    "altitud": "111 m",
-    "fecha": "2008-11-15",
-    "institucion": "HUT"
+    "incertidumbre_m": null,
+    "altitud_m": 111,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "distrito": "",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2008-11-15",
+    "institucion": "HOXA",
+    "altitud": "111 m",
     "lat": -4.895278,
     "lon": -74.350556,
     "clave": 4061797707,
-    "departamento": "Loreto",
-    "provincia": "Loreto",
-    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
-    "altitud": "111 m",
-    "fecha": "2008-11-15",
-    "institucion": "HOXA"
+    "incertidumbre_m": null,
+    "altitud_m": 111,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Loreto",
+    "distrito": "",
+    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2008-11-15",
+    "institucion": "USM",
+    "altitud": "111 m",
     "lat": -4.895278,
     "lon": -74.350556,
     "clave": 4061822166,
-    "departamento": "Loreto",
-    "provincia": "Loreto",
-    "localidad": "Dist. Parinari. Reserva Nacional Pacaya-Samiria, Atuncocha.",
-    "altitud": "111 m",
-    "fecha": "2008-11-15",
-    "institucion": "USM"
+    "incertidumbre_m": null,
+    "altitud_m": 111,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Pasco",
+    "provincia": "Oxapampa",
+    "distrito": "",
+    "localidad": "Distrito Pozuzo. Fundo de Agustin Egg Schuller.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2006-05-29",
+    "institucion": "HOXA",
+    "altitud": "840 m",
     "lat": -10.0725,
     "lon": -75.550556,
     "clave": 3946794303,
-    "departamento": "Pasco",
-    "provincia": "Oxapampa",
-    "localidad": "Distrito Pozuzo. Fundo de Agustin Egg Schuller.",
-    "altitud": "840 m",
-    "fecha": "2006-05-29",
-    "institucion": "HOXA"
+    "incertidumbre_m": null,
+    "altitud_m": 840,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "distrito": "",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2006-08-21",
+    "institucion": "AMAZ",
+    "altitud": "1100 m",
     "lat": -12.72972,
     "lon": -73.36444,
     "clave": 1260748340,
-    "departamento": "Cusco",
-    "provincia": "La Convención",
-    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
-    "altitud": "1100 m",
-    "fecha": "2006-08-21",
-    "institucion": "AMAZ"
+    "incertidumbre_m": null,
+    "altitud_m": 1100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "distrito": "",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2006-08-21",
+    "institucion": "MO",
+    "altitud": "1100 m",
     "lat": -12.72972,
     "lon": -73.36444,
     "clave": 4031615958,
-    "departamento": "Cusco",
-    "provincia": "La Convención",
-    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
-    "altitud": "1100 m",
-    "fecha": "2006-08-21",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 1100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "distrito": "",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2006-08-21",
+    "institucion": "USM",
+    "altitud": "1100 m",
     "lat": -12.72972,
     "lon": -73.36444,
     "clave": 4060920330,
-    "departamento": "Cusco",
-    "provincia": "La Convención",
-    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
-    "altitud": "1100 m",
-    "fecha": "2006-08-21",
-    "institucion": "USM"
+    "incertidumbre_m": null,
+    "altitud_m": 1100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "distrito": "",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2006-08-21",
+    "institucion": "CUZ",
+    "altitud": "1100 m",
     "lat": -12.72972,
     "lon": -73.36444,
     "clave": 4060923707,
-    "departamento": "Cusco",
-    "provincia": "La Convención",
-    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
-    "altitud": "1100 m",
-    "fecha": "2006-08-21",
-    "institucion": "CUZ"
+    "incertidumbre_m": null,
+    "altitud_m": 1100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cusco",
+    "provincia": "La Convención",
+    "distrito": "",
+    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2006-08-21",
+    "institucion": "HUT",
+    "altitud": "1100 m",
     "lat": -12.72972,
     "lon": -73.36444,
     "clave": 4061419708,
-    "departamento": "Cusco",
-    "provincia": "La Convención",
-    "localidad": "Dist. Echarate, Santa Ana, Kepashiato, Bosque primario intervenido",
-    "altitud": "1100 m",
-    "fecha": "2006-08-21",
-    "institucion": "HUT"
+    "incertidumbre_m": null,
+    "altitud_m": 1100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cusco",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "La Convención. Echarate, Santa Ana, Kepashiato.",
+    "habitat": "Bosque primario intervenido.",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2006-08-21",
+    "institucion": "K",
+    "altitud": "1100 m",
     "lat": -12.729722,
     "lon": -73.364444,
     "clave": 6115623091,
-    "departamento": "Cusco",
-    "provincia": "La Convención",
-    "localidad": "La Convención. Echarate, Santa Ana, Kepashiato.",
-    "altitud": "1100 m",
-    "fecha": "2006-08-21",
-    "institucion": "K"
+    "incertidumbre_m": null,
+    "altitud_m": 1100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "San Martín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú. Departament de San Martín. Districte de Chazuta. Llucanayacu",
+    "habitat": "Bosc tropical sec",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2005-05-24",
+    "institucion": "BCN",
+    "altitud": "300 m",
     "lat": -6.56,
     "lon": -76.06,
     "clave": 3033617263,
-    "departamento": "San Martín",
-    "provincia": "San Martín",
-    "localidad": "Perú. Departament de San Martín. Districte de Chazuta. Llucanayacu",
-    "altitud": "300 m",
-    "fecha": "2005-05-24",
-    "institucion": "BCN"
+    "incertidumbre_m": 3421.0,
+    "altitud_m": 300,
+    "precision_altitud_m": 0.0,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "San Martín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú. Departament de San Martín. Districte de Chazuta. Llucanayacu",
+    "habitat": "Bosc tropical sec",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2004-11-03",
+    "institucion": "BCN",
+    "altitud": "300 m",
     "lat": -6.56,
     "lon": -76.06,
     "clave": 3033622280,
-    "departamento": "San Martín",
-    "provincia": "San Martín",
-    "localidad": "Perú. Departament de San Martín. Districte de Chazuta. Llucanayacu",
-    "altitud": "300 m",
-    "fecha": "2004-11-03",
-    "institucion": "BCN"
+    "incertidumbre_m": 3421.0,
+    "altitud_m": 300,
+    "precision_altitud_m": 0.0,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "Purus",
+    "distrito": "",
+    "localidad": "Dtto. Purús. Río la Novia, margen derecha del caserio de la comunidad nativa San José.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2002-02-26",
+    "institucion": "MO",
+    "altitud": "189 m",
     "lat": -10.2,
     "lon": -70.95,
     "clave": 1260295664,
-    "departamento": "Ucayali",
-    "provincia": "Purús",
-    "localidad": "Dtto. Purús. Río la Novia, margen derecha del caserio de la comunidad nativa San José.",
-    "altitud": "189 m",
-    "fecha": "2002-02-26",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 189,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Amazonas",
+    "provincia": "Condorcanqui",
+    "distrito": "",
+    "localidad": "Saasa, Río Domingusa. Primary forest",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1998-04-03",
+    "institucion": "MO",
+    "altitud": "269 m",
     "lat": -4.439167,
     "lon": -78.002222,
     "clave": 1258461607,
-    "departamento": "Amazonas",
-    "provincia": "Condorcanqui",
-    "localidad": "Saasa, Río Domingusa. Primary forest",
-    "altitud": "269 m",
-    "fecha": "1998-04-03",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 269,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Amazonas",
+    "provincia": "Condorcanqui",
+    "distrito": "",
+    "localidad": "Saasa, Río Domingusa. Primary forest",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1998-04-03",
+    "institucion": "MO",
+    "altitud": "269 m",
     "lat": -4.439167,
     "lon": -78.002222,
     "clave": 1258461640,
-    "departamento": "Amazonas",
-    "provincia": "Condorcanqui",
-    "localidad": "Saasa, Río Domingusa. Primary forest",
-    "altitud": "269 m",
-    "fecha": "1998-04-03",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 269,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Amazonas",
+    "provincia": "Condorcanqui",
+    "distrito": "",
+    "localidad": "Distrito El Cenepa, Comunidad de Wawaim. Bosque primario, ribera del río Cenepa.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1997-02-20",
+    "institucion": "MO",
+    "altitud": "250 m",
     "lat": -4.05972,
     "lon": -78.17611,
     "clave": 1258372798,
-    "departamento": "Amazonas",
-    "provincia": "Condorcanqui",
-    "localidad": "Distrito El Cenepa, Comunidad de Wawaim. Bosque primario, ribera del río Cenepa.",
-    "altitud": "250 m",
-    "fecha": "1997-02-20",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 250,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Amazonas",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Condorcanqui Province. Distrito El Cenepa, Comunidad de Wawaim; ribera del río Cenepa.",
+    "habitat": "Bosque primario, ribera del río",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1997-02-20",
+    "institucion": "K",
+    "altitud": "250 m",
     "lat": -4.059722,
     "lon": -78.176111,
     "clave": 6115644203,
-    "departamento": "Amazonas",
-    "provincia": "Condorcanqui",
-    "localidad": "Condorcanqui Province. Distrito El Cenepa, Comunidad de Wawaim; ribera del río Cenepa.",
-    "altitud": "250 m",
-    "fecha": "1997-02-20",
-    "institucion": "K"
+    "incertidumbre_m": null,
+    "altitud_m": 250,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "Purus",
+    "distrito": "",
+    "localidad": "rio Curanja, Colombiana. Terreno inundable, bosque primario",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1997-10-28",
+    "institucion": "MO",
+    "altitud": "325 m",
     "lat": -10.06666,
     "lon": -71.1,
     "clave": 1260652781,
-    "departamento": "Ucayali",
-    "provincia": "Purús",
-    "localidad": "rio Curanja, Colombiana. Terreno inundable, bosque primario",
-    "altitud": "325 m",
-    "fecha": "1997-10-28",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 325,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Maynas",
+    "distrito": "",
+    "localidad": "Indiana Explorma Lodge Bosque Primario.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1996-02-09",
+    "institucion": "Tropicos",
+    "altitud": "110 m",
     "lat": -3.41666,
     "lon": -72.9,
     "clave": 4060902263,
-    "departamento": "Loreto",
-    "provincia": "Maynas",
-    "localidad": "Indiana Explorma Lodge Bosque Primario.",
-    "altitud": "110 m",
-    "fecha": "1996-02-09",
-    "institucion": "Tropicos"
+    "incertidumbre_m": null,
+    "altitud_m": 110,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Amazonas",
+    "provincia": "Bagua",
+    "distrito": "",
+    "localidad": "Dtto. Imaza. Comunidad Aguaruna de Kusú-Listra. Cerro Apág, margen derecha Quebrada Kusú.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1996-09-16",
+    "institucion": "MO",
+    "altitud": "650 m",
     "lat": -4.916667,
     "lon": -78.316667,
     "clave": 1258443319,
-    "departamento": "Amazonas",
-    "provincia": "Bagua",
-    "localidad": "Dtto. Imaza. Comunidad Aguaruna de Kusú-Listra. Cerro Apág, margen derecha Quebrada Kusú.",
-    "altitud": "650 m",
-    "fecha": "1996-09-16",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 650,
+    "precision_altitud_m": 50.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Ucayali",
+    "distrito": "",
+    "localidad": "Along the lower Ucayali river, approx.. 16km north of the large village Jenaro Herrera, downstream from Iricahua, the channals Huacarayco and Ajuasi toward the lake Ajuasi. Vegetation along channal through flood plain forest, canopy fairly closed above much of the channal. Flooded by a mixture of white water from the Ucayali river abd black water from akes and rivers within the Pacaya-Samiria reserve",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1995-03-27",
+    "institucion": "MO",
+    "altitud": "120 m",
     "lat": -4.75,
     "lon": -73.7,
     "clave": 1260654446,
-    "departamento": "Loreto",
-    "provincia": "Requena",
-    "localidad": "Along the lower Ucayali river, approx.. 16km north of the large village Jenaro Herrera, downstream from Iricahua, the channals Huacarayco and Ajuasi toward the lake Ajuasi. Vegetation along channal through flood plain forest, canopy fairly closed above much of the channal. Flooded by a mixture of white water from the Ucayali river abd black water from akes and rivers within the Pacaya-Samiria reserve",
-    "altitud": "120 m",
-    "fecha": "1995-03-27",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 120,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Maynas",
+    "distrito": "",
+    "localidad": "Reserva Nacional Pacaya-Samiria, Estaø ción Biológica Pithecia, Río Samiø ria. Bosque primario, suelo arcilloso.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1990-10-19",
+    "institucion": "MO",
+    "altitud": "130 m",
     "lat": -3.3,
     "lon": -74.83333,
     "clave": 1261253863,
-    "departamento": "Loreto",
-    "provincia": "Loreto",
-    "localidad": "Reserva Nacional Pacaya-Samiria, Estaø ción Biológica Pithecia, Río Samiø ria. Bosque primario, suelo arcilloso.",
-    "altitud": "130 m",
-    "fecha": "1990-10-19",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 130,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Road to Tournavista, 30-50 km S of Pucallpa-Aguaytia Highway near Río Pachitea.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1987-06-15",
+    "institucion": "MO",
+    "altitud": "200 m",
     "lat": -8.83333,
     "lon": -74.75,
     "clave": 1261234106,
-    "departamento": "Huánuco",
-    "provincia": "Puerto Inca",
-    "localidad": "Road to Tournavista, 30-50 km S of Pucallpa-Aguaytia Highway near Río Pachitea.",
-    "altitud": "200 m",
-    "fecha": "1987-06-15",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 200,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Madre de Dios",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Madre de Dios",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1984-10-18",
+    "institucion": "F",
+    "altitud": "",
     "lat": -11.849152,
     "lon": -70.639074,
     "clave": 1228551626,
-    "departamento": "Madre de Dios",
-    "provincia": "Tambopata",
-    "localidad": "Madre de Dios",
-    "altitud": "",
-    "fecha": "1984-10-18",
-    "institucion": "F"
+    "incertidumbre_m": 230928.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "incertidumbre de ±231 km"
    },
    {
+    "departamento": "Madre de Dios",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Madre de Dios",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1983-12-09",
+    "institucion": "F",
+    "altitud": "",
     "lat": -11.849152,
     "lon": -70.639074,
     "clave": 1228261684,
-    "departamento": "Madre de Dios",
-    "provincia": "Tambopata",
-    "localidad": "Madre de Dios",
-    "altitud": "",
-    "fecha": "1983-12-09",
-    "institucion": "F"
+    "incertidumbre_m": 230928.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "incertidumbre de ±231 km"
    },
    {
+    "departamento": "Madre de Dios",
+    "provincia": "Manu",
+    "distrito": "",
+    "localidad": "Atalaya. Vicinity of Hacienda Amazonia, 2-3 km west of village, across Río Alto Madre. Edge of clearing on old floodplain.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1983-12-09",
+    "institucion": "MO",
+    "altitud": "500 m",
     "lat": -12.916667,
     "lon": -71.2,
     "clave": 1261223755,
-    "departamento": "Madre de Dios",
-    "provincia": "Manu",
-    "localidad": "Atalaya. Vicinity of Hacienda Amazonia, 2-3 km west of village, across Río Alto Madre. Edge of clearing on old floodplain.",
-    "altitud": "500 m",
-    "fecha": "1983-12-09",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 500,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Alto Amazonas",
+    "distrito": "",
+    "localidad": "Quebrada Nucuray (tributario del Río Marañon), a media hora arriba de la boca de la quebrada en Jonhson 40 Hp.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1979-01-23",
+    "institucion": "MO",
+    "altitud": "",
     "lat": -4.983333,
     "lon": -75.583333,
     "clave": 1261215947,
-    "departamento": "Loreto",
-    "provincia": "Alto Amazonas",
-    "localidad": "Quebrada Nucuray (tributario del Río Marañon), a media hora arriba de la boca de la quebrada en Jonhson 40 Hp.",
-    "altitud": "",
-    "fecha": "1979-01-23",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Loreto",
+    "provincia": "Maynas",
+    "distrito": "",
+    "localidad": "Rio Yubineto, tributary of Rio Putumayo. Escuela Vieja. A. Purma.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1978-03-08",
+    "institucion": "MO",
+    "altitud": "150 m",
     "lat": -1.0,
     "lon": -74.33333,
     "clave": 1261222330,
-    "departamento": "Loreto",
-    "provincia": "Maynas",
-    "localidad": "Rio Yubineto, tributary of Rio Putumayo. Escuela Vieja. A. Purma.",
-    "altitud": "150 m",
-    "fecha": "1978-03-08",
-    "institucion": "MO"
+    "incertidumbre_m": null,
+    "altitud_m": 150,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    }
   ],
   "altitud": {
@@ -877,8 +2075,10 @@
     "5beta-Carboxy-3-isovincoside",
     "Strictosidine, 5beta-carboxy-"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "42737621"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q105255381",
@@ -949,8 +2149,11 @@
     ".DELTA.18-RHYNCOPHYLLINE",
     ".DELTA.18-RHYNCHOPHYLLINE"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "36797057",
+    "38310572"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q15634135",
@@ -1003,8 +2206,10 @@
     "7-Isocorynoxeine",
     "Isocorynoxeine (Standard)"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "36797057"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q27293881",
@@ -1024,8 +2229,12 @@
     "Isomitraphylline (constituent of cat's claw)",
     "Isomitraphylline (constituent of cat's claw) [DSC]"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "31510078",
+    "38056537",
+    "31383908"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q27155150",
@@ -1045,8 +2254,12 @@
     "Isopteropodine (Standard)",
     "ISOPTEROPODINE [USP-RS]"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "39598486",
+    "36797057",
+    "35312681"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q27138409",
@@ -1067,8 +2280,11 @@
     "isrhynchophylline",
     "Isorhynchophylline CRS"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "36797057",
+    "31383908"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q117835352",
@@ -1196,8 +2412,17 @@
     "Rubradinin",
     "Rubradinine"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "39598486",
+    "40286093",
+    "36797057",
+    "31510078",
+    "31769108",
+    "42737621",
+    "38056537",
+    "31383908"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q27155148",
@@ -1218,8 +2443,10 @@
     "PTEROPODIN",
     "UNCARIN C"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "36797057"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q18394240",
@@ -1255,8 +2482,13 @@
     "Rhynocophylline",
     "C22H28N2O4"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "36797057",
+    "38310572",
+    "31383908",
+    "41134448"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q27155149",
@@ -1429,8 +2661,13 @@
     "l-Acacatechin",
     "(-)-Epicatechol"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "42737621",
+    "38310572",
+    "30728442",
+    "39591209"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q51617472",
@@ -1451,8 +2688,13 @@
     "2-(3,4-Dihydroxyphenyl)chromane-3,5,7-triol",
     "(+/-)-Catechin hydrate"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "42737621",
+    "38310572",
+    "30728442",
+    "39591209"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q415007",
@@ -1473,8 +2715,10 @@
     "(+)-Catechol",
     "(+)-Cyanidanol"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "39591209"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q393339",
@@ -2079,21 +3323,443 @@
    "verificacion": "Solo LOTUS (sin confirmar)"
   }
  ],
- "terminos_alternativos": [
-  "Cinchona globifera",
-  "Nauclea aculeata",
-  "Nauclea polycephala",
-  "Nauclea surinamensis",
-  "Nauclea tomentosa",
-  "Ourouparia polycephala",
-  "Ourouparia tomentosa",
-  "Uncaria surinamensis"
+ "criterios_propiedades": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (\"pharmacological activity\"[tiab] OR \"biological activity\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2"
+  ],
+  "encontrados": 1,
+  "revisados": 1,
+  "cumplen": 1,
+  "etapas": [
+   [
+    "Sección «propiedades»",
+    1
+   ],
+   [
+    "Revista Q1-Q2",
+    1
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ },
+ "ia_modelo_real": "gemini-3.5-flash-lite",
+ "ia_avisos": [
+  "gemini-3.6-flash: HTTP 503"
  ],
- "papers": {
-  "total": 0,
-  "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
-  "articulos": [],
-  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Uncaria+tomentosa%22%5Btiab%5D+OR+%22Uncaria+tomentosa%22%5Bmh%5D+OR+%22Cinchona+globifera%22%5Btiab%5D+OR+%22Nauclea+aculeata%22%5Btiab%5D+OR+%22Nauclea+polycephala%22%5Btiab%5D+OR+%22Nauclea+surinamensis%22%5Btiab%5D+OR+%22Nauclea+tomentosa%22%5Btiab%5D+OR+%22Ourouparia+polycephala%22%5Btiab%5D+OR+%22Ourouparia+tomentosa%22%5Btiab%5D+OR+%22Uncaria+surinamensis%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+ "referencias": {
+  "39598486": {
+   "pmid": "39598486",
+   "titulo": "Modulation of Multispecific Transporters by Uncaria tomentosa Extract and Its Major Phytoconstituents.",
+   "autores": [
+    "Szilvásy N",
+    "Lajer P",
+    "Horváth A",
+    "Veres K",
+    "Hohmann J",
+    "Schelz Z",
+    "Minorics R",
+    "Zupkó I",
+    "Gáborik Z",
+    "Kis E",
+    "Temesszentandrási-Ambrus C"
+   ],
+   "revista": "Pharmaceutics",
+   "revista_abrev": "Pharmaceutics",
+   "volumen": "16",
+   "numero": "11",
+   "paginas": "",
+   "anio": 2024,
+   "doi": "10.3390/pharmaceutics16111363",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Pharmaceutical Science (Q1)",
+   "issn": [
+    "1999-4923"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39598486/",
+   "url_doi": "https://doi.org/10.3390/pharmaceutics16111363",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3390/pharmaceutics16111363",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Estudio en animales",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  },
+  "36797057": {
+   "pmid": "36797057",
+   "titulo": "Identification of PXR Activators from Uncaria Rhynchophylla (Gou Teng) and Uncaria Tomentosa (Cat's Claw).",
+   "autores": [
+    "Lei S",
+    "Lu J",
+    "Cheng A",
+    "Hussain Z",
+    "Tidgewell K",
+    "Zhu J",
+    "Ma X"
+   ],
+   "revista": "Drug metabolism and disposition: the biological fate of chemicals",
+   "revista_abrev": "Drug Metab Dispos",
+   "volumen": "51",
+   "numero": "5",
+   "paginas": "629-636",
+   "anio": 2023,
+   "doi": "10.1124/dmd.122.001234",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Pharmaceutical Science (Q1); Pharmacology (Q1)",
+   "issn": [
+    "1521-009X",
+    "0090-9556"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36797057/",
+   "url_doi": "https://doi.org/10.1124/dmd.122.001234",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.1124/dmd.122.001234",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "In vitro / in silico",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  }
+ },
+ "sin_evidencia": false,
+ "principio": {
+  "nombre": "mitrafilina",
+  "nombre_ingles": "mitraphylline",
+  "motivo": "Es uno de los alcaloides oxindólicos más estudiados y confirmados en múltiples investigaciones analizadas en la literatura científica por su interacción con vías de señalización inflamatoria e insulínica.",
+  "pmids": [
+   "39598486",
+   "40286093",
+   "36797057",
+   "31510078",
+   "31769108",
+   "42737621",
+   "38056537",
+   "31383908"
+  ],
+  "cid": 94160,
+  "en_lotus": true,
+  "verificacion": "Confirmado en papers",
+  "pubchem": {
+   "cid": 94160,
+   "nombre": "Mitraphylline",
+   "formula": "C21H24N2O4",
+   "peso_molecular": 368.4,
+   "masa_exacta": 368.17360725,
+   "xlogp": 1.6,
+   "tpsa": 67.9,
+   "donadores_h": 1,
+   "aceptores_h": 5,
+   "enlaces_rotables": 2,
+   "iupac": "methyl (1S,4aS,5aS,6R,10aR)-1-methyl-2'-oxospiro[1,4a,5,5a,7,8,10,10a-octahydropyrano[3,4-f]indolizine-6,3'-1H-indole]-4-carboxylate",
+   "smiles": "C[C@H]1[C@H]2CN3CC[C@]4([C@@H]3C[C@@H]2C(=CO1)C(=O)OC)C5=CC=CC=C5NC4=O",
+   "smiles_conectividad": "CC1C2CN3CCC4(C3CC2C(=CO1)C(=O)OC)C5=CC=CC=C5NC4=O",
+   "url": "https://pubchem.ncbi.nlm.nih.gov/compound/94160",
+   "imagen_2d": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/compound/cid/94160/PNG?image_size=500x500",
+   "lipinski": {
+    "cumple": true,
+    "violaciones": 0,
+    "detalle": [
+     {
+      "regla": "Peso molecular ≤ 500 g/mol",
+      "valor": 368.4,
+      "cumple": true
+     },
+     {
+      "regla": "XLogP ≤ 5",
+      "valor": 1.6,
+      "cumple": true
+     },
+     {
+      "regla": "Donadores de H ≤ 5",
+      "valor": 1,
+      "cumple": true
+     },
+     {
+      "regla": "Aceptores de H ≤ 10",
+      "valor": 5,
+      "cumple": true
+     }
+    ]
+   }
+  },
+  "sdf_3d": "94160\n  -OEChem-12112606163D\n\n 51 55  0     1  0  0  0  0  0999 V2000\n    4.7020   -0.5472   -0.2825 O   0  0  0  0  0  0  0  0  0  0  0  0\n   -1.4017   -1.3462   -2.6326 O   0  0  0  0  0  0  0  0  0  0  0  0\n    1.5375    2.7616    0.5337 O   0  0  0  0  0  0  0  0  0  0  0  0\n    3.0622    3.1790   -1.1576 O   0  0  0  0  0  0  0  0  0  0  0  0\n    0.1342   -2.2783   -0.0268 N   0  0  1  0  0  0  0  0  0  0  0  0\n   -2.9347    0.2419   -1.8441 N   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.4233   -0.9656    0.3212 C   0  0  2  0  0  0  0  0  0  0  0  0\n   -1.8568   -1.1014   -0.2049 C   0  0  1  0  0  0  0  0  0  0  0  0\n    0.4425    0.1737   -0.2304 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.3979   -1.3893   -0.0332 C   0  0  2  0  0  0  0  0  0  0  0  0\n    1.8761    0.0270    0.3221 C   0  0  1  0  0  0  0  0  0  0  0  0\n   -2.1973   -2.5828    0.0579 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4700   -2.4800    0.5297 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.8621   -3.2472    0.4171 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.8312   -0.1286    0.4036 C   0  0  0  0  0  0  0  0  0  0  0  0\n    3.8786   -1.5410    0.3632 C   0  0  2  0  0  0  0  0  0  0  0  0\n   -1.9975   -0.7884   -1.7230 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.8765    1.0350   -0.1644 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.4250    0.6298   -0.6034 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.1738    0.0862    1.7275 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.1639   -1.5162    1.8641 C   0  0  0  0  0  0  0  0  0  0  0  0\n    4.1456    0.6985   -0.4343 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.3618    1.6113   -0.3463 C   0  0  0  0  0  0  0  0  0  0  0  0\n    2.5258    2.4448   -0.3413 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.1204    1.0746    2.0159 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.7092    1.8311    0.9871 C   0  0  0  0  0  0  0  0  0  0  0  0\n    1.0819    4.1176    0.4815 C   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.4490   -0.8643    1.4177 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.0213    1.1196    0.0602 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.4733    0.1586   -1.3268 H   0  0  0  0  0  0  0  0  0  0  0  0\n    2.3721   -1.4785   -1.1327 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.8187    0.1254    1.4155 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.6319   -3.0611   -0.8281 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.9068   -2.7156    0.8827 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.8479   -3.4654    0.2332 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.4469   -2.4470    1.6256 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.8134   -3.4124    1.5008 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -0.7463   -4.2118   -0.0868 H   0  0  0  0  0  0  0  0  0  0  0  0\n    4.2328   -2.5069   -0.0178 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -3.2308    0.6575   -2.7194 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -2.7249   -0.4930    2.5271 H   0  0  0  0  0  0  0  0  0  0  0  0\n    5.2390   -1.6329    2.0421 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.8810   -0.5617    2.3187 H   0  0  0  0  0  0  0  0  0  0  0  0\n    3.6441   -2.3224    2.3885 H   0  0  0  0  0  0  0  0  0  0  0  0\n    4.8998    1.3819   -0.8027 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.8142    2.1922   -1.1419 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -4.4054    1.2615    3.0479 H   0  0  0  0  0  0  0  0  0  0  0  0\n   -5.4423    2.5938    1.2353 H   0  0  0  0  0  0  0  0  0  0  0  0\n    1.9014    4.8019    0.7207 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.2924    4.2395    1.2278 H   0  0  0  0  0  0  0  0  0  0  0  0\n    0.6681    4.3395   -0.5068 H   0  0  0  0  0  0  0  0  0  0  0  0\n  1 16  1  0  0  0  0\n  1 22  1  0  0  0  0\n  2 17  2  0  0  0  0\n  3 24  1  0  0  0  0\n  3 27  1  0  0  0  0\n  4 24  2  0  0  0  0\n  5  7  1  0  0  0  0\n  5 13  1  0  0  0  0\n  5 14  1  0  0  0  0\n  6 17  1  0  0  0  0\n  6 19  1  0  0  0  0\n  6 40  1  0  0  0  0\n  7  8  1  0  0  0  0\n  7  9  1  0  0  0  0\n  7 28  1  0  0  0  0\n  8 12  1  0  0  0  0\n  8 15  1  0  0  0  0\n  8 17  1  0  0  0  0\n  9 11  1  0  0  0  0\n  9 29  1  0  0  0  0\n  9 30  1  0  0  0  0\n 10 11  1  0  0  0  0\n 10 13  1  0  0  0  0\n 10 16  1  0  0  0  0\n 10 31  1  0  0  0  0\n 11 18  1  0  0  0  0\n 11 32  1  0  0  0  0\n 12 14  1  0  0  0  0\n 12 33  1  0  0  0  0\n 12 34  1  0  0  0  0\n 13 35  1  0  0  0  0\n 13 36  1  0  0  0  0\n 14 37  1  0  0  0  0\n 14 38  1  0  0  0  0\n 15 19  1  0  0  0  0\n 15 20  2  0  0  0  0\n 16 21  1  0  0  0  0\n 16 39  1  0  0  0  0\n 18 22  2  0  0  0  0\n 18 24  1  0  0  0  0\n 19 23  2  0  0  0  0\n 20 25  1  0  0  0  0\n 20 41  1  0  0  0  0\n 21 42  1  0  0  0  0\n 21 43  1  0  0  0  0\n 21 44  1  0  0  0  0\n 22 45  1  0  0  0  0\n 23 26  1  0  0  0  0\n 23 46  1  0  0  0  0\n 25 26  2  0  0  0  0\n 25 47  1  0  0  0  0\n 26 48  1  0  0  0  0\n 27 49  1  0  0  0  0\n 27 50  1  0  0  0  0\n 27 51  1  0  0  0  0\nM  END\n> <PUBCHEM_COMPOUND_CID>\n94160\n\n> <PUBCHEM_CONFORMER_RMSD>\n0.8\n\n> <PUBCHEM_CONFORMER_DIVERSEORDER>\n1\n4\n3\n2\n\n> <PUBCHEM_MMFF94_PARTIAL_CHARGES>\n29\n1 -0.36\n11 0.14\n13 0.27\n14 0.27\n15 -0.14\n16 0.28\n17 0.57\n18 -0.12\n19 0.12\n2 -0.57\n20 -0.15\n22 -0.07\n23 -0.15\n24 0.71\n25 -0.15\n26 -0.15\n27 0.28\n3 -0.43\n4 -0.57\n40 0.37\n41 0.15\n45 0.15\n46 0.15\n47 0.15\n48 0.15\n5 -0.81\n6 -0.55\n7 0.27\n8 0.2\n\n> <PUBCHEM_EFFECTIVE_ROTOR_COUNT>\n3.4\n\n> <PUBCHEM_PHARMACOPHORE_FEATURES>\n10\n1 1 acceptor\n1 2 acceptor\n1 4 acceptor\n1 5 cation\n1 6 donor\n5 5 7 8 12 14 rings\n5 6 8 15 17 19 rings\n6 1 10 11 16 18 22 rings\n6 15 19 20 23 25 26 rings\n6 5 7 9 10 11 13 rings\n\n> <PUBCHEM_HEAVY_ATOM_COUNT>\n27\n\n> <PUBCHEM_ATOM_DEF_STEREO_COUNT>\n5\n\n> <PUBCHEM_ATOM_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_DEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_BOND_UDEF_STEREO_COUNT>\n0\n\n> <PUBCHEM_ISOTOPIC_ATOM_COUNT>\n0\n\n> <PUBCHEM_COMPONENT_COUNT>\n1\n\n> <PUBCHEM_CACTVS_TAUTO_COUNT>\n2\n\n> <PUBCHEM_CONFORMER_ID>\n00016FD000000001\n\n> <PUBCHEM_MMFF94_ENERGY>\n81.3036\n\n> <PUBCHEM_FEATURE_SELFOVERLAP>\n50.948\n\n> <PUBCHEM_SHAPE_FINGERPRINT>\n10165383 225 18041295312729241463\n10906281 52 18411991282506678108\n1100329 8 18410859862849669512\n11135926 11 18187358840870547806\n11640471 11 17774436080131795259\n12173636 292 18123753311903487775\n12236239 1 17845363363394809979\n12422481 6 17480570556231853114\n12553582 1 18337952295073915850\n12633257 1 18335977597554149438\n12788726 201 18268999687661119888\n13140716 1 18335979843948750106\n13583140 156 18187091641779541035\n14022347 108 18193008027981302050\n14178342 30 17904759226208634232\n14223421 5 17975694209968079026\n14466204 15 18119238463609283960\n14790565 3 18337966584256614384\n14955137 171 18264785276128282058\n151778 21 18115039605049719684\n15238133 3 18117006476579734340\n15475509 8 17984725337092047574\n1601671 61 18411141299467079802\n17980427 23 17987497326090830488\n1813 80 17122267174561179583\n18219364 16 18186796968014817055\n19930381 70 17186438487061680361\n20739085 24 18051703139616838522\n21033648 29 17531515521525152485\n21033650 10 15482131395892088033\n21857420 4 12157701660868019939\n21864079 5 18411140276673824850\n22122407 14 18267600017965168825\n23227448 37 18412268345940403399\n23558518 356 18046629181296348474\n238 59 17756663603860126095\n3459 110 18115606931938670035\n350125 39 18337115678194173403\n392239 28 18339944679211154611\n474 4 18341894031111087219\n5081480 168 17269783242141994623\n5104073 3 18334007329000253898\n5252454 2 18115880765852153604\n5895379 119 17489602129584267312\n6287921 2 17683535304435016140\n9981440 41 17479708951369155960\n\n> <PUBCHEM_SHAPE_MULTIPOLES>\n522.21\n8.89\n3.86\n1.59\n0.17\n2.18\n0.26\n2.85\n-1.96\n-1.88\n-0.29\n1.25\n-0.17\n-1.55\n\n> <PUBCHEM_SHAPE_SELFOVERLAP>\n1154.592\n\n> <PUBCHEM_SHAPE_VOLUME>\n279.3\n\n> <PUBCHEM_COORDINATE_TYPE>\n2\n5\n10\n\n$$$$\n"
+ },
+ "composicion_origen": {
+  "muestras": [
+   {
+    "pmid": "42943177",
+    "doi": "10.3390/plants15203224",
+    "revista": "Plants (Basel)",
+    "anio": 2026,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.3390/plants15203224",
+    "lugar": {
+     "pais": "Brazil",
+     "departamento": "Pará State",
+     "provincia": "",
+     "distrito": "",
+     "localidad": "Bannach",
+     "altitud": ""
+    },
+    "frase_lugar": "The U. tomentosa plant material used in this study originated from Bannach, Pará State, Brazil.",
+    "parte_planta": "raíz",
+    "tipo_muestra": "extracto total/crudo",
+    "solvente": "",
+    "concentracion_solvente": "",
+    "frase_muestra": "HPLC-UV analysis of the crude extract obtained from U. tomentosa root cultures revealed the production of 1.82 mg·g−1 dry weight (DW) of compound 1, with peak accumulation observed at 9 days of culture.",
+    "metodo_extraccion": "otra",
+    "frase_metodo": "Thus, establishing in vitro root production and investigating the biosynthetic pathway of these compounds could make their production sustainable.",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": null,
+    "unidad_rendimiento": "",
+    "rendimiento_pct": null,
+    "frase_rendimiento": "",
+    "tecnica_identificacion": "",
+    "tecnica_cuantificacion": "",
+    "tecnica_analitica": "",
+    "instrumento": "Agilent 1290 Infinity II UHPLC system coupled to an Agilent 6545 QTOF high-resolution mass spectrometer",
+    "equipo": "Agilent 6545",
+    "frase_equipo": "High-resolution mass spectrometry (HRMS) analyses were performed by direct injection using an Agilent® 1290 Infinity II UHPLC system coupled to an Agilent® 6545 QTOF high-resolution mass spectrometer (QTOF/HRMS) (Agilent Technologies, Palo Alto, CA, USA) at the Natural Products Laboratory of the Federal University of São Carlos (UFSCar).",
+    "compuestos": [
+     {
+      "nombre": "chlorogenic acid",
+      "familia": "compuesto fenólico",
+      "concentracion": 2.03,
+      "unidad": "mg·g-1",
+      "porcentaje": null,
+      "frase": "U. tomentosa root cultures produced 2.03 mg·g-1 dry weight (DW) of chlorogenic acid at 27 days of cultivation and 3.44 mg·g-1 DW of 3,4-di-O-caffeoylquinic acid at day 18.",
+      "terpenoide": false,
+      "origen_dato": "resumen"
+     },
+     {
+      "nombre": "3,4-di-O-caffeoylquinic acid",
+      "familia": "compuesto fenólico",
+      "concentracion": 3.44,
+      "unidad": "mg·g-1",
+      "porcentaje": null,
+      "frase": "U. tomentosa root cultures produced 2.03 mg·g-1 dry weight (DW) of chlorogenic acid at 27 days of cultivation and 3.44 mg·g-1 DW of 3,4-di-O-caffeoylquinic acid at day 18.",
+      "terpenoide": false,
+      "origen_dato": "resumen"
+     }
+    ],
+    "calidad": [],
+    "factores": [],
+    "comparacion_tecnicas": [],
+    "origen_frases": {
+     "frase_lugar": "texto completo",
+     "frase_muestra": "texto completo",
+     "frase_metodo": "resumen",
+     "frase_equipo": "texto completo"
+    },
+    "origen_dato": "resumen"
+   },
+   {
+    "pmid": "39598486",
+    "doi": "10.3390/pharmaceutics16111363",
+    "revista": "Pharmaceutics",
+    "anio": 2024,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.3390/pharmaceutics16111363",
+    "lugar": {
+     "pais": "Peru",
+     "departamento": "",
+     "provincia": "",
+     "distrito": "",
+     "localidad": "",
+     "altitud": ""
+    },
+    "frase_lugar": "The plant material originates from Peru.",
+    "parte_planta": "corteza interna del tallo",
+    "tipo_muestra": "extracto etanólico",
+    "solvente": "",
+    "concentracion_solvente": "90%",
+    "frase_muestra": "A total of 100 mg of lyophilized 90% MeOH extracts of U. tomentosa was in a 10 mL volumetric flask and dissolved in MeOH aided by an ultrasonic bath.",
+    "metodo_extraccion": "ultrasonido",
+    "frase_metodo": "A total of 100 mg of lyophilized 90% MeOH extracts of U. tomentosa was in a 10 mL volumetric flask and dissolved in MeOH aided by an ultrasonic bath.",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": null,
+    "unidad_rendimiento": "",
+    "rendimiento_pct": null,
+    "frase_rendimiento": "",
+    "tecnica_identificacion": "",
+    "tecnica_cuantificacion": "",
+    "tecnica_analitica": "",
+    "instrumento": "Shimadzu system equipped with an LC-20 AD pump, a DGU-20ASR degasser unit, an SPD-M20A Diode Array detector, a CBM-20A Controller, and a SIL-20AHT Autosampler",
+    "equipo": "Shimadzu",
+    "frase_equipo": "Liquid chromatographic analyses of UT extract were performed using a Shimadzu (Shimadzu Corporation, Kyoto, Japan) system equipped with an LC-20 AD pump, a DGU-20ASR degasser unit, an SPD-M20A Diode Array detector, a CBM-20A Controller, and a SIL-20AHT Autosampler.",
+    "compuestos": [
+     {
+      "nombre": "isopteropodine",
+      "familia": "alcaloide",
+      "concentracion": 4.265,
+      "unidad": "mg/g",
+      "porcentaje": null,
+      "frase": "The isopteropodine content in the extract was determined to be 4.265 ± 0.1936 mg/g, and the mitraphylline + uncarine D content to be 9.430 ± 0.6407 mg/g and expressed as mitraphylline.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "mitraphylline + uncarine D",
+      "familia": "alcaloide",
+      "concentracion": 9.43,
+      "unidad": "mg/g",
+      "porcentaje": null,
+      "frase": "The isopteropodine content in the extract was determined to be 4.265 ± 0.1936 mg/g, and the mitraphylline + uncarine D content to be 9.430 ± 0.6407 mg/g and expressed as mitraphylline.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     }
+    ],
+    "calidad": [],
+    "factores": [],
+    "comparacion_tecnicas": [],
+    "origen_frases": {
+     "frase_lugar": "texto completo",
+     "frase_muestra": "texto completo",
+     "frase_metodo": "texto completo",
+     "frase_equipo": "texto completo"
+    },
+    "origen_dato": "texto completo"
+   },
+   {
+    "pmid": "35260150",
+    "doi": "10.1186/s12906-022-03538-9",
+    "revista": "BMC Complement Med Ther",
+    "anio": 2022,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.1186/s12906-022-03538-9",
+    "lugar": {
+     "pais": "",
+     "departamento": "",
+     "provincia": "",
+     "distrito": "",
+     "localidad": "",
+     "altitud": ""
+    },
+    "frase_lugar": "",
+    "parte_planta": "corteza",
+    "tipo_muestra": "extracto hidroalcohólico",
+    "solvente": "ethanol",
+    "concentracion_solvente": "23%",
+    "frase_muestra": "GlucoMedix® hydro-alcoholic extract (23% ethanol in mineral water) of Uncaria Tomentosa (Willd.) DC (pentacyclic chemotype; Samento® brand) and Stevia rebaudiana was obtained from NutraMedix Inc. (Jupiter, FL, USA).",
+    "metodo_extraccion": "",
+    "frase_metodo": "The objective of this in vivo study is to evaluate in five rat models the pharmacologic effects and toxicity of a commercial hydro-alcoholic extract, GlucoMedix®, derived from Stevia rebaudiana and the pentacyclic chemotype of Uncaria Tomentosa (Willd.) DC",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": null,
+    "unidad_rendimiento": "",
+    "rendimiento_pct": null,
+    "frase_rendimiento": "",
+    "tecnica_identificacion": "HPLC",
+    "tecnica_cuantificacion": "HPLC",
+    "tecnica_analitica": "HPLC",
+    "instrumento": "1200 Series HPLC",
+    "equipo": "Agilent Technologies",
+    "frase_equipo": "To demonstrate that GlucoMedix® contained pentacyclic oxindole alkaloids and lacked tetracyclic oxindole alkaloids, HPLC analyses were performed with a 1200 Series HPLC (Agilent Technologies, USA) equipped with a degasser, quaternary pump, automatic sampler, column oven, and photodiode array detector (DAD).",
+    "compuestos": [
+     {
+      "nombre": "isopteropodine",
+      "familia": "alcaloide",
+      "concentracion": 1.698,
+      "unidad": "mg/100 ml",
+      "porcentaje": null,
+      "frase": "The results indicate that the individual content (mg/100 ml) of POAs are speciophylline 0.035 ± 0.011, uncarine F 0.051 ± 0.012, mitraphylline 0.125 ± 0.013, isomitraphylline 0.184 ± 0.016, pteropodine 0.471 ± 0.039 and isopteropodine 1.698 ± 0.051.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "pteropodine",
+      "familia": "alcaloide",
+      "concentracion": 0.471,
+      "unidad": "mg/100 ml",
+      "porcentaje": null,
+      "frase": "The results indicate that the individual content (mg/100 ml) of POAs are speciophylline 0.035 ± 0.011, uncarine F 0.051 ± 0.012, mitraphylline 0.125 ± 0.013, isomitraphylline 0.184 ± 0.016, pteropodine 0.471 ± 0.039 and isopteropodine 1.698 ± 0.051.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "isomitraphylline",
+      "familia": "alcaloide",
+      "concentracion": 0.184,
+      "unidad": "mg/100 ml",
+      "porcentaje": null,
+      "frase": "The results indicate that the individual content (mg/100 ml) of POAs are speciophylline 0.035 ± 0.011, uncarine F 0.051 ± 0.012, mitraphylline 0.125 ± 0.013, isomitraphylline 0.184 ± 0.016, pteropodine 0.471 ± 0.039 and isopteropodine 1.698 ± 0.051.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "mitraphylline",
+      "familia": "alcaloide",
+      "concentracion": 0.125,
+      "unidad": "mg/100 ml",
+      "porcentaje": null,
+      "frase": "The results indicate that the individual content (mg/100 ml) of POAs are speciophylline 0.035 ± 0.011, uncarine F 0.051 ± 0.012, mitraphylline 0.125 ± 0.013, isomitraphylline 0.184 ± 0.016, pteropodine 0.471 ± 0.039 and isopteropodine 1.698 ± 0.051.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "uncarine F",
+      "familia": "alcaloide",
+      "concentracion": 0.051,
+      "unidad": "mg/100 ml",
+      "porcentaje": null,
+      "frase": "The results indicate that the individual content (mg/100 ml) of POAs are speciophylline 0.035 ± 0.011, uncarine F 0.051 ± 0.012, mitraphylline 0.125 ± 0.013, isomitraphylline 0.184 ± 0.016, pteropodine 0.471 ± 0.039 and isopteropodine 1.698 ± 0.051.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     },
+     {
+      "nombre": "speciophylline",
+      "familia": "alcaloide",
+      "concentracion": 0.035,
+      "unidad": "mg/100 ml",
+      "porcentaje": null,
+      "frase": "The results indicate that the individual content (mg/100 ml) of POAs are speciophylline 0.035 ± 0.011, uncarine F 0.051 ± 0.012, mitraphylline 0.125 ± 0.013, isomitraphylline 0.184 ± 0.016, pteropodine 0.471 ± 0.039 and isopteropodine 1.698 ± 0.051.",
+      "terpenoide": false,
+      "origen_dato": "texto completo"
+     }
+    ],
+    "calidad": [],
+    "factores": [],
+    "comparacion_tecnicas": [],
+    "origen_frases": {
+     "frase_muestra": "texto completo",
+     "frase_metodo": "resumen",
+     "frase_equipo": "texto completo"
+    },
+    "origen_dato": "texto completo"
+   }
+  ],
+  "errores": {},
+  "papers_revisados": 6,
   "criterios": {
    "bases": [
     "PubMed"
@@ -2103,116 +3769,70 @@
     "ScienceDirect": "Sin clave",
     "Web of Science": "Sin clave"
    },
-   "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
-   "anio_desde": 2019,
+   "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (\"chemical composition\"[tiab] OR \"phytochemical profile\"[tiab] OR \"major compounds\"[tiab] OR \"bioactive compounds\"[tiab] OR \"terpenes\"[tiab] OR \"terpenoids\"[tiab] OR \"essential oil\"[tiab] OR \"volatile compounds\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2021,
    "anio_hasta": 2026,
    "cuartiles": [
     "Q1",
     "Q2",
     "Q3"
    ],
-   "encontrados": 74,
-   "revisados": 73,
-   "cumplen": 0,
+   "encontrados": 16,
+   "revisados": 16,
+   "cumplen": 13,
    "etapas": [
     [
-     "Coinciden con el nombre de la planta",
-     247
+     "Sección «composicion»",
+     7
     ],
     [
-     "Además con el tema de búsqueda",
-     231
+     "Sección «metodos»",
+     5
     ],
     [
-     "Además en inglés",
-     225
-    ],
-    [
-     "Publicados desde 2019",
-     74
+     "Sección «geografia»",
+     4
     ],
     [
      "Revista Q1-Q3",
-     0
+     13
     ]
    ],
    "errores": {},
-   "sjr_disponible": false
-  }
- },
- "papers_recientes": 0,
- "criterios": {
-  "bases": [
-   "PubMed"
-  ],
-  "estado_bases": {
-   "PubMed": "Activa",
-   "ScienceDirect": "Sin clave",
-   "Web of Science": "Sin clave"
+   "sjr_disponible": true
   },
-  "consulta": "(\"Uncaria tomentosa\"[tiab] OR \"Uncaria tomentosa\"[mh] OR \"Cinchona globifera\"[tiab] OR \"Nauclea aculeata\"[tiab] OR \"Nauclea polycephala\"[tiab] OR \"Nauclea surinamensis\"[tiab] OR \"Nauclea tomentosa\"[tiab] OR \"Ourouparia polycephala\"[tiab] OR \"Ourouparia tomentosa\"[tiab] OR \"Uncaria surinamensis\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
-  "anio_desde": 2019,
-  "anio_hasta": 2026,
-  "cuartiles": [
-   "Q1",
-   "Q2",
-   "Q3"
-  ],
-  "encontrados": 74,
-  "revisados": 73,
-  "cumplen": 0,
-  "etapas": [
-   [
-    "Coinciden con el nombre de la planta",
-    247
-   ],
-   [
-    "Además con el tema de búsqueda",
-    231
-   ],
-   [
-    "Además en inglés",
-    225
-   ],
-   [
-    "Publicados desde 2019",
-    74
-   ],
-   [
-    "Revista Q1-Q3",
-    0
-   ]
-  ],
-  "errores": {},
-  "sjr_disponible": false
+  "version": 2
  },
- "corpus_total": 0,
- "papers_por_anio": {},
- "ia_modelo_real": "gemini-3.5-flash-lite",
- "ia_avisos": [
-  "gemini-3.6-flash: HTTP 429"
- ],
- "referencias": {},
- "sin_evidencia": true,
- "principio": {
-  "nombre": null,
-  "cid": null,
-  "aviso": "Ningún compuesto reportado en LOTUS aparece en los papers de PubMed de esta planta: no se puede elegir un principio activo con respaldo."
+ "resumenes_es": {
+  "42737621": "Se investigó mediante modelado in silico el mecanismo de 14 compuestos de *Uncaria tomentosa* sobre la señalización de insulina y vías proinflamatorias asociadas a la diabetes tipo 2. Los resultados demostraron interacciones estables entre proteínas diana y compuestos como mitrafilina, epicatequina y cinchonain.",
+  "42943177": "Se estableció un cultivo in vitro de raíces de *Uncaria tomentosa* para estudiar la biosíntesis de ácidos cafeoilquínicos mediante marcaje isotópico con glucosa. El estudio confirmó la producción sostenible de ácido clorogénico y ácido 3,4-di-O-cafeoilquínico a través de la vía del shikimato.",
+  "43030342": "Se caracterizó químicamente un extracto acuoso de corteza de tallo de *Uncaria tomentosa*, evaluando su capacidad antioxidante y su efecto en queratinocitos. El extracto mostró compuestos fenólicos y alcaloides, preservó la viabilidad celular y redujo la citoquina IL-1β en ensayos celulares.",
+  "40438596": "Se realizó una revisión sistemática para evaluar los efectos citotóxicos de diversos extractos de *Uncaria tomentosa* en células normales y cancerosas. Los extractos acuosos crudos y ricos en alcaloides mostraron citotoxicidad selectiva en algunas líneas celulares tumorales sin afectar significativamente a las células normales.",
+  "40725012": "Se revisaron los usos etnomedicinales, la fitoquímica y la farmacología de *Uncaria tomentosa*, destacando sus actividades biológicas principales como antioxidante, antiinflamatoria, antiproliferativa y antiviral. El trabajo enfatiza su potencial en el desarrollo de nuevos nutracéuticos preventivos.",
+  "38881881": "Se condujo una revisión sistemática y metaanálisis de estudios in vivo para evaluar la actividad antiinflamatoria e inmunomoduladora de extractos de *Uncaria tomentosa*. Los resultados indicaron una disminución significativa en mediadores inflamatorios como la interleucina-6 y el factor nuclear kappa-B.",
+  "37968654": "Se evaluó el efecto del extracto acuoso de *Uncaria tomentosa* frente a la lipotoxicidad inducida por palmitato en células musculares esqueléticas en cultivo. El tratamiento con el extracto incrementó la viabilidad celular y redujo el daño inducido por estrés oxidativo.",
+  "35174562": "Se evaluó la eficacia y tolerancia de un spray dermo-cosmético con extractos de *Uncaria tomentosa* en pacientes con dolor cutáneo leve a moderado. Tras el uso continuado, una alta proporción de pacientes reportó reducción del dolor y una mejoría general en su calidad de vida.",
+  "37630255": "Se analizaron los compuestos fenólicos y las actividades antioxidantes y enzimáticas de varias plantas adaptógenas, incluyendo a *Uncaria tomentosa*. Se evaluaron su capacidad antioxidante y su inhibición de enzimas relevantes en ensayos in vitro.",
+  "36479862": "Se revisó el potencial antioxidante de numerosas plantas medicinales, destacando el papel de especies como *Uncaria tomentosa* en la disminución del estrés oxidativo celular y en la prevención de enfermedades inflamatorias y crónicas.",
+  "34247854": "Se realizó una revisión sistemática sobre la eficacia de productos naturales para el tratamiento de la estomatitis protésica. Los análisis sugirieron que extractos como el de *Uncaria tomentosa* presentan perfiles comparables a tratamientos convencionales, aunque la certeza de la evidencia sigue siendo baja.",
+  "34174506": "Se revisaron los avances recientes en las actividades biológicas de derivados de oxindol aislados originalmente de plantas como *Uncaria tomentosa*. Los estudios destacan múltiples propiedades farmacológicas prometedoras para el diseño de fármacos.",
+  "39683250": "Se estudiaron las interacciones de nanopartículas de óxido de hierro preparadas con extractos de *Uncaria tomentosa* y albúmina sérica humana mediante espectroscopía. Los análisis termodinámicos confirmaron interacciones espontáneas de tipo estático.",
+  "39598486": "Se determinó el potencial de interacción farmacológica del extracto de *Uncaria tomentosa* y sus alcaloides sobre transportadores multiespecíficos. Los resultados demostraron que los componentes inhiben de manera importante transportadores intestinales, lo que sugiere posibles interacciones fármaco-hierba.",
+  "40286093": "Se revisaron moléculas bioactivas de plantas tropicales americanas con potencial antiinflamatorio para el manejo de la tormenta de citocinas. Entre los compuestos destacados figuran alcaloides como la mitrafilina de *Uncaria tomentosa* por su capacidad para regular respuestas inflamatorias.",
+  "36078953": "Se examinaron las aplicaciones de extractos de *Uncaria tomentosa* en endodoncia y medicina oral mediante una revisión exploratoria. Se documentaron propiedades antibacterianas y antiinflamatorias útiles en la reducción de fallos endodónticos.",
+  "34378668": "Se evaluaron las propiedades fisicoquímicas, antimicrobianas y de citotoxicidad de selladores endodónticos incorporados con *Uncaria tomentosa*. La adición del extracto redujo la citotoxicidad de los selladores y disminuyó la carga bacteriana frente a *Enterococcus faecalis*.",
+  "39430457": "Se evaluó la eficacia in vitro e in vivo de películas orales de rápida disolución con extracto de corteza de *Uncaria tomentosa* en modelos de osteoartritis. Los ensayos demostraron efectos beneficiosos sobre los tejidos articulares afectados.",
+  "36797057": "Se identificaron activadores del receptor pregnano X (PXR) en extractos de *Uncaria tomentosa* mediante técnicas metabolómicas. Se descubrió que varios alcaloides oxindólicos actúan como activadores potentes de PXR, induciendo potencialmente la expresión de enzimas metabolizadas."
  },
- "composicion_origen": {
-  "muestras": [],
-  "errores": {},
-  "papers_revisados": 0
- },
- "resumenes_es": {},
  "kpi": {
-  "papers": 0,
-  "mejor_nivel": "Sin datos",
+  "papers": 55,
+  "mejor_nivel": "Alta",
   "compuestos": 75,
-  "compuestos_confirmados": 0,
+  "compuestos_confirmados": 12,
   "registros_peru": 80,
   "altitud": "26–1 277 m"
  },
+ "version": 2,
  "enlaces_extra": {
   "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Uncaria+tomentosa%22%5Btiab%5D+OR+%22Uncaria+tomentosa%22%5Bmh%5D+OR+%22Cinchona+globifera%22%5Btiab%5D+OR+%22Nauclea+aculeata%22%5Btiab%5D+OR+%22Nauclea+polycephala%22%5Btiab%5D+OR+%22Nauclea+surinamensis%22%5Btiab%5D+OR+%22Nauclea+tomentosa%22%5Btiab%5D+OR+%22Ourouparia+polycephala%22%5Btiab%5D+OR+%22Ourouparia+tomentosa%22%5Btiab%5D+OR+%22Uncaria+surinamensis%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
  },

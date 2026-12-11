@@ -29,7 +29,7 @@ def _pedir(metodo: str, url: str, **kwargs) -> requests.Response:
             r = requests.request(metodo, url, headers=cabeceras, timeout=TIEMPO_LIMITE, **kwargs)
             if r.status_code == 429 or r.status_code >= 500:
                 ultimo_error = ErrorFuente(f"HTTP {r.status_code} en {url}", r.status_code)
-                time.sleep(2**intento)
+                _esperar_antes_de_reintentar(intento)
                 continue
             if r.status_code == 404:
                 raise ErrorFuente(f"No encontrado (404): {url}", 404)
@@ -40,8 +40,14 @@ def _pedir(metodo: str, url: str, **kwargs) -> requests.Response:
         except requests.RequestException as e:
             # Nunca mostrar claves: se ocultan si la URL del error las lleva como parámetro
             ultimo_error = ErrorFuente("Error de red: " + re.sub(r"(?i)(api_?key=)[^&\s)]+", r"\1***", str(e)))
-            time.sleep(2**intento)
+            _esperar_antes_de_reintentar(intento)
     raise ultimo_error or ErrorFuente(f"Fallo desconocido en {url}")
+
+
+def _esperar_antes_de_reintentar(intento: int) -> None:
+    # Espera exponencial (1 s, 2 s…) solo si queda otro intento: tras el último no sirve de nada
+    if intento < REINTENTOS - 1:
+        time.sleep(2**intento)
 
 
 def pedir(metodo: str, url: str, **kwargs) -> requests.Response:

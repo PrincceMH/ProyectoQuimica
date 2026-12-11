@@ -3,16 +3,21 @@
  "nombre_consultado": "Lepidium meyenii",
  "parametros": {
   "n_papers": 8,
-  "anios_recientes": 10
+  "anios_recientes": 7,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ]
  },
- "generado": "2026-12-10T19:44",
+ "generado": "2026-12-11T00:37",
  "catalogo": {
   "nombre_comun": "Maca",
   "nombre_cientifico": "Lepidium meyenii",
   "familia": "Brassicaceae",
   "region_peru": "Sierra (puna)",
   "origen": "Nativa",
-  "enfermedades": "menopausia|impotencia|stress|memoria",
+  "enfermedades": "menopausia|impotencia|stress|memoria|soroche|dolor_menstrual|ansiedad",
   "uso_tradicional": "Raíz energizante y para fertilidad",
   "cita_libro": "",
   "terminos_pubmed": "",
@@ -21,37 +26,40 @@
    "menopausia",
    "impotencia",
    "stress",
-   "memoria"
+   "memoria",
+   "soroche",
+   "dolor_menstrual",
+   "ansiedad"
   ]
  },
  "errores": {},
  "ia_proveedor": "Gemini · gemini-3.6-flash",
  "ia": {
-  "resumen_ejecutivo": "Lepidium meyenii, conocida comúnmente como maca, es una planta herbácea de la familia Brassicaceae nativa de los Andes peruanos. En el Perú se distribuye en la región andina de alta montaña, registrándose principalmente en departamentos como Junín y Lima a altitudes medianas de 4100 msnm. La evidencia científica abarca desde nivel alto (metaanálisis) hasta bajo (estudios animales), mostrando actividad preclínica prometedora en espermatogénesis y neuroprotección, aunque los ensayos clínicos sobre calidad seminal y testosterona muestran resultados mixtos o neutros.",
-  "evaluacion_evidencia": "Existe una notable cantidad de literatura científica en PubMed (341 publicaciones), compuesta por revisiones sistemáticas, metaanálisis, revisiones narrativas y ensayos preclínicos. La evidencia clínica rigurosa en humanos muestra resultados no concluyentes respecto a la calidad seminal y no respalda un incremento de testosterona, mientras que los modelos animales demuestran bioactividad antidepresiva y espermatogénica.",
-  "habitat": "Lepidium meyenii es una especie característica de los ecosistemas altoandinos de la sierra peruana, acumulando 355 registros en el Perú. Presenta un rango altitudinal que va desde los 107 hasta los 4670 msnm, con una mediana de 4100 msnm propia de las zonas de puna. Los departamentos peruanos con mayor número de observaciones son Junín (65) y Lima (18), seguidos por Moquegua (16), Ucayali (9), Puno (2), Cusco (2) y Áncash (1), encabezando Perú la lista de registros a nivel mundial.",
+  "resumen_ejecutivo": "*Lepidium meyenii* Walp., conocida comúnmente como maca, es una especie herbácea de la familia Brassicaceae cuyo uso tradicional en el Perú destaca por el empleo de su raíz como energizante y para mejorar la fertilidad. En el territorio peruano registra presencia principalmente en regiones altoandinas de los departamentos de Junín, Lima y Moquegua, con registros altitudinales cuya mediana se sitúa en los 4100 msnm. La evidencia científica acumulada muestra un nivel alto a medio de respaldo para sus actividades antioxidantes, antiinflamatorias y de mejora del rendimiento físico en modelos preclínicos, aunque los ensayos clínicos en humanos sobre la mejora de parámetros seminales ofrecen aún resultados mixtos o no conclusivos.",
+  "evaluacion_evidencia": "Existe una sólida base de datos científica sobre *Lepidium meyenii*, reflejada en 80 publicaciones registradas en PubMed que incluyen metaanálisis y revisiones sistemáticas. La mayoría de las propiedades biológicas específicas (como efectos antioxidantes, neuroprotectores o antiinflamatorios) han sido demostradas en estudios in vitro y en modelos animales, mientras que los ensayos clínicos en humanos sobre fertilidad masculina muestran resultados incipientes o no significativos.",
+  "habitat": "En el Perú, *Lepidium meyenii* cuenta con 355 registros biológicos concentrados principalmente en los departamentos de Junín (65 registros), Lima (18 registros), Moquegua (16 registros) y Ucayali (9 registros), con presencia menor en Puno, Cusco y Áncash. Su distribución altitudinal en el país abarca desde los 107 msnm hasta los 4670 msnm, situándose la mediana en los 4100 msnm, lo cual corresponde a las zonas de puna y alta montaña del territorio peruano.",
   "grupos_quimicos": [
    {
-    "grupo": "Alcaloides y amidas lipídicas",
+    "grupo": "Alcaloides",
     "compuestos": [
      "macamida 1",
      "N-benzyl-linoleamide",
      "isotiocianato de bencilo",
-     "glucotropeolina",
-     "indol"
+     "indol",
+     "cianuro de bencilo"
     ],
-    "comentario": "Incluye amidas secundarias específicas (macamidas) y glucosinolatos característicos del género.",
+    "comentario": "Incluye macamidas y glucosinolatos característicos asociados a las actividades neuroprotectoras, antiinflamatorias y moduladoras de la planta.",
     "fuente": "LOTUS/Wikidata"
    },
    {
     "grupo": "Ácidos grasos y lípidos",
     "compuestos": [
-     "ácido α-linolénico",
      "ácido linoleico",
+     "ácido palmítico",
      "ácido esteárico",
-     "ácido palmítico"
+     "ácido α-linolénico"
     ],
-    "comentario": "Lípidos y ácidos grasos insaturados precursores de macamidas y macaenos.",
+    "comentario": "Lípidos y liprocarboxamidas que componen la fracción apolar de la raíz.",
     "fuente": "LOTUS/Wikidata"
    },
    {
@@ -61,98 +69,137 @@
      "β-sitosterol",
      "estigmasterol"
     ],
-    "comentario": "Fitoesteroles estructurales identificados en los extractos de la raíz.",
+    "comentario": "Fitoesteroles detectados en la raíz que forman parte del perfil lipídico de la especie.",
+    "fuente": "LOTUS/Wikidata"
+   },
+   {
+    "grupo": "Terpenos y terpenoides",
+    "compuestos": [
+     "fitol",
+     "mirtenal"
+    ],
+    "comentario": "Terpenos minoritarios reportados en análisis fitoquímicos de la especie.",
     "fuente": "LOTUS/Wikidata"
    }
   ],
   "principio_prioritario": {
    "nombre": "macamida 1",
    "nombre_ingles": "macamide 1",
-   "motivo": "Es una amida lipídica única y característica de *Lepidium meyenii*, identificada en múltiples revisiones como uno de los metabolitos secundarios clave responsables de sus propiedades biológicas.",
+   "motivo": "Es una de las amidas de ácidos grasos específicas y representativas de *Lepidium meyenii*, identificada y confirmada en múltiples publicaciones por su vínculo directo con las actividades bioactivas y energizantes de la planta.",
    "pmids": [
-    "38440178",
-    "30902313",
-    "30151716"
+    "41596907",
+    "39334705",
+    "39796542"
    ]
   },
   "propiedades": [
    {
-    "propiedad": "Mitigación de la azoospermia no obstructiva",
-    "descripcion": "La administración del extracto de *Lepidium meyenii* y de su fracción de polisacáridos redujo la vacuolización de los túbulos espermatogénicos y promovió la recuperación del epitelio germinal en ratones con daño testicular inducido.",
-    "tipo_estudio": "animales",
+    "propiedad": "Inhibición de la tirosinasa in vitro",
+    "descripcion": "Ensayos de laboratorio evidenciaron que extractos de fenotipos de maca gris inhiben significativamente la actividad de la enzima tirosinasa, sugiriendo potencial cosmetológico.",
+    "principio_activo": "No reportado en el artículo",
+    "parte_planta": "hipocótilos/raíces",
+    "preparacion": "extracto acuoso y extracto de cloroformo",
+    "metodo": "ensayo in vitro de inhibición enzimática de tirosinasa",
+    "resultados": "Inhibición del 72.86 ± 3.42% de la actividad enzimática para el extracto acuoso y de 75.66 ± 6.21% para el extracto de cloroformo a 1 mg/mL.",
+    "referencias": [
+     {
+      "pmid": "39409148",
+      "fragmento": "Grey maca was the most active tyrosinase inhibitor, with 72.86 ± 3.42% of the enzyme activity calculated for the water extract and 75.66 ± 6.21% for the chloroform extract.",
+      "fragmento_es": "La maca gris fue el inhibidor de tirosinasa más activo, con un 72.86 ± 3.42% de actividad enzimática calculada para el extracto acuoso y 75.66 ± 6.21% para el extracto de cloroformo.",
+      "termino": "tyrosinase inhibitor",
+      "nivel": "In vitro",
+      "en_humanos": false
+     }
+    ],
     "pmids": [
-     "36758913"
-    ]
+     "39409148"
+    ],
+    "nivel": "In vitro",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
    },
    {
-    "propiedad": "Modulación de depresión vía eje intestino-cerebro",
-    "descripcion": "Las vesículas extracelulares derivadas de *Lepidium meyenii* cruzaron la barrera hematoencefálica, modificaron favorablemente la microbiota intestinal y promovieron la síntesis de serotonina (5-HT), reduciendo conductas de tipo depresivo en ratones.",
-    "tipo_estudio": "animales",
+    "propiedad": "Inhibición de la producción de óxido nítrico in vitro",
+    "descripcion": "El isotiocianato de bencilo purificado de glucosinolatos de la raíz mostró una destacada capacidad para inhibir el mediador inflamatorio óxido nítrico en modelos celulares.",
+    "principio_activo": "isotiocianato de bencilo",
+    "parte_planta": "raíz",
+    "preparacion": "isotiocianato de bencilo aislado de productos de enzimólisis",
+    "metodo": "ensayo in vitro de inhibición de la producción de óxido nítrico en líneas celulares",
+    "resultados": "Tasa de inhibición de la producción de NO del 99.26% a una concentración de 50 μg/mL de isotiocianato de bencilo.",
+    "referencias": [
+     {
+      "pmid": "36499083",
+      "fragmento": "The inhibition rate of NO production of 50 μg/mL BITC can reach 99.26% and the cell viability of 100 μg/mL BITC on five tumor cell lines is less than 3%.",
+      "fragmento_es": "La tasa de inhibición de la producción de NO de 50 μg/mL de BITC puede alcanzar el 99.26% y la viabilidad celular de 100 μg/mL de BITC en cinco líneas celulares tumorales es inferior al 3%.",
+      "termino": "inhibition rate of NO production",
+      "nivel": "In vitro",
+      "en_humanos": false
+     }
+    ],
     "pmids": [
-     "38867934"
-    ]
-   },
-   {
-    "propiedad": "Evaluación de la calidad del semen humano",
-    "descripcion": "El análisis metaanalítico de ensayos clínicos controlados indicó que el tratamiento con *Lepidium meyenii* muestra resultados heterogéneos y no evidencia un beneficio estadísticamente significativo sobre la concentración o motilidad espermática comparado con el placebo.",
-    "tipo_estudio": "revisión",
-    "pmids": [
-     "36110519"
-    ]
-   },
-   {
-    "propiedad": "Ausencia de efecto en el aumento de testosterona sérica",
-    "descripcion": "Una revisión sistemática determinó que los ensayos en humanos con *Lepidium meyenii* no demuestran un incremento en los niveles de testosterona sérica total frente al placebo.",
-    "tipo_estudio": "revisión",
-    "pmids": [
-     "37697053"
-    ]
+     "36499083"
+    ],
+    "nivel": "In vitro",
+    "evidencia": "Evidencia preclínica",
+    "aviso": "Actividad observada en laboratorio/modelo animal — no comprobada en humanos"
    }
   ],
   "resumenes": [
    {
-    "pmid": "37697053",
-    "resumen_es": "Revisión sistemática que evaluó la eficacia de 27 productos propuestos como potenciadores de testosterona. Los resultados indicaron que la gran mayoría de los suplementos evaluados, incluyendo *Lepidium meyenii*, no aumentan la testosterona sérica total en humanos en comparación con el placebo."
+    "pmid": "42356395",
+    "resumen_es": "Esta revisión sistemática y metaanálisis examinó 15 estudios en modelos animales para evaluar el efecto de *Lepidium meyenii* sobre los biomarcadores sanguíneos de daño muscular y degradación proteica post-ejercicio. Los trabajos mostraron una calidad metodológica moderada según la escala CAMARADES. Se analizaron los niveles de creatina cinasa, lactato deshidrogenasa y nitrógeno ureico en sangre para determinar su impacto protector."
+   },
+   {
+    "pmid": "41596907",
+    "resumen_es": "Esta revisión narrativa recopila los constituyentes fitoquímicos y los avances analíticos publicados entre 2000 y 2025 sobre *Lepidium meyenii*. Identifica a las macamidas, macaenos, glucosinolatos y alcaloides como los fitoquímicos clave responsables de sus propiedades multifacéticas. Asimismo, resalta el uso de UPLC acoplado a espectrometría de masas y metabolómica para el control de calidad."
+   },
+   {
+    "pmid": "39334705",
+    "resumen_es": "Metaanálisis y revisión sistemática que evaluó la influencia de *Lepidium meyenii* sobre el estrés oxidativo celular en modelos in vitro, animales y humanos. Se incluyeron 11 estudios cualitativos y 8 en el análisis cuantitativo, demostrando aumentos significativos en glutatión reducido, glutatión peroxidasa y superóxido dismutasa, junto con una reducción en los niveles de malondialdehído."
+   },
+   {
+    "pmid": "39796542",
+    "resumen_es": "Revisión sistemática y metaanálisis que evaluó 21 estudios sobre el efecto de *Lepidium meyenii* en el rendimiento físico de animales y humanos. El análisis de 16 estudios mostró efectos de gran magnitud en pruebas de natación forzada, rotarod y fuerza de agarre, así como una disminución del ácido láctico en sangre. Se concluye que metabolitos como las macamidas respaldan el incremento de la capacidad física."
    },
    {
     "pmid": "38440178",
-    "resumen_es": "Revisión narrativa sobre la variabilidad química y farmacológica de *Lepidium meyenii*. Revisa la literatura preclínica y clínica destacando efectos neuroprotectores, antioxidantes, antiinflamatorios y de mejora subjetiva del deseo sexual, señalando una baja toxicidad y buena tolerancia."
-   },
-   {
-    "pmid": "36758913",
-    "resumen_es": "Estudio in vivo en ratones con azoospermia no obstructiva inducida por busulfano. La administración del extracto de *Lepidium meyenii* y su fracción de polisacáridos atenuó las lesiones testiculares, promovió la recuperación del epitelio espermatogénico e incrementó el conteo espermático."
-   },
-   {
-    "pmid": "38867934",
-    "resumen_es": "Estudio experimental que aisló vesículas extracelulares de *Lepidium meyenii* para evaluar su efecto en un modelo murino de depresión. Las vesículas atravesaron la barrera hematoencefálica, restauraron la microbiota intestinal alterada e incrementaron la producción de serotonina."
+    "resumen_es": "Revisión integral sobre la composición química y perfil farmacológico de *Lepidium meyenii*. Resalta sus efectos neuroprotectores, antioxidantes, antiinflamatorios y moduladores de la fertilidad observados en modelos preclínicos. Adicionalmente, resume ensayos clínicos que señalan mejoras en la función eréctil y el deseo sexual en varones, así como alivio de síntomas menopáusicos."
    },
    {
     "pmid": "36110519",
-    "resumen_es": "Revisión sistemática y metaanálisis de cinco ensayos controlados aleatorizados sobre la calidad del semen tras la ingesta de *Lepidium meyenii*. El metaanálisis no encontró diferencias significativas en la concentración ni en la motilidad espermática al comparar la maca con el placebo."
+    "resumen_es": "Metaanálisis de 5 ensayos clínicos controlados y aleatorizados que investigaron el impacto de *Lepidium meyenii* sobre los parámetros de calidad del semen en hombres fértiles e infértiles. Los resultados indicaron efectos mixtos y no concluyentes respecto a la concentración y motilidad espermática frente a placebo. Se concluye que la evidencia clínica disponible es limitada debido al reducido tamaño de la muestra."
    },
    {
-    "pmid": "31951246",
-    "resumen_es": "Revisión de la composición nutricional y bioactiva de *Lepidium meyenii*. Resume las investigaciones recientes sobre sus aplicaciones reportadas en disfunción sexual, neuroprotección, memoria, actividad antidepresiva, antioxidante y fotoprotectora."
+    "pmid": "35009068",
+    "resumen_es": "Revisión sistemática que comparó el perfil fitoquímico de cuatro especies de plantas con propiedades adaptógenas, entre ellas *Lepidium meyenii*. A partir del análisis de 259 artículos, se categorizaron los metabolitos aislados para dilucidar si sus efectos se deben a compuestos aislados o a la sinergia del extracto completo, subrayando su valor en la búsqueda de principios farmacéuticos."
    },
    {
-    "pmid": "30902313",
-    "resumen_es": "Revisión narrativa sobre los componentes mayores y menores de la raíz y partes aéreas de *Lepidium meyenii*. Describe sus propiedades biológicas potenciales como inmunomodulación, antifatiga y salud reproductiva, remarcando la necesidad de más evidencia clínica."
-   },
-   {
-    "pmid": "30151716",
-    "resumen_es": "Revisión enfocada en los metabolitos derivados de glucosinolatos, macamidas y tiohidantoínas aisladas de *Lepidium meyenii*. Describe sus rutas biosintéticas y resalta a las tiohidantoínas como compuestos naturales novedosos con potencial bioactivo."
+    "pmid": "34585449",
+    "resumen_es": "Ensayo clínico aleatorizado y doble ciego de 16 semanas que evaluó la eficacia de la maca amarilla en 50 pacientes masculinos infértiles. Aunque la maca incrementó la concentración espermática en un 40% (frente al 76% observada en el grupo placebo), las diferencias no fueron estadísticamente significativas. No se observaron alteraciones hormonales relevantes, a excepción de un descenso en la testosterona libre."
    }
   ],
   "precauciones": [
    {
-    "texto": "Estudios preclínicos y clínicos indican que *Lepidium meyenii* presenta una baja toxicidad y buena tolerancia general en humanos, siendo raros los efectos adversos reportados.",
+    "texto": "Estudios preclínicos e investigaciones clínicas señalan que *Lepidium meyenii* presenta generalmente una baja toxicidad y buena tolerancia en humanos; no obstante, un ensayo clínico en varones infértiles reportó un descenso en los niveles de testosterona libre tras su consumo continuo.",
     "pmids": [
-     "38440178"
+     "38440178",
+     "34585449"
     ]
    }
   ]
  },
- "ia_descartadas": [],
+ "ia_descartadas": [
+  {
+   "seccion": "propiedades",
+   "texto": "Recuperación de la espermatogénesis en modelo animal",
+   "motivo": "PMID 36758913: la cita no menciona la actividad estudiada"
+  },
+  {
+   "seccion": "propiedades",
+   "texto": "Reducción de la secreción de óxido nítrico in vitro por fermentación",
+   "motivo": "PMID 37107174 no menciona la especie ni sus sinónimos"
+  }
+ ],
  "taxonomia": {
   "clave_gbif": 5377042,
   "clave_coincidencia": 5377042,
@@ -287,569 +334,2535 @@
   },
   "puntos": [
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Marcapomacocha District, 12780, Peru",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2025-02-28",
+    "institucion": "iNaturalist",
+    "altitud": "",
     "lat": -11.340646,
     "lon": -76.41227,
-    "departamento": "Junín"
+    "clave": 6171001061,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Gral Sanchez Cerro, Perú",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2023-11-07",
+    "institucion": "iNaturalist",
+    "altitud": "",
     "lat": -16.402842,
     "lon": -70.401463,
-    "departamento": "Moquegua"
+    "clave": 6398794766,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Gral Sanchez Cerro, Perú",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2022-01-11",
+    "institucion": "iNaturalist",
+    "altitud": "",
     "lat": -16.161666,
     "lon": -70.828114,
-    "departamento": "Moquegua"
+    "clave": 6399637460,
+    "incertidumbre_m": 488.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Cusco",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "San Agustín, Cuzco, PE",
+    "habitat": "",
+    "base_registro": "HUMAN_OBSERVATION",
+    "fecha": "2020-03-03",
+    "institucion": "iNaturalist",
+    "altitud": "",
     "lat": -13.516947,
     "lon": -71.976109,
-    "departamento": "Cusco"
+    "clave": 2596081046,
+    "incertidumbre_m": 30.0,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Observación (iNaturalist: grado de investigación)",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ubinas district, cerca oconal Patune.",
+    "habitat": "Suelos rocosos.",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2011-03-28",
+    "institucion": "",
+    "altitud": "",
     "lat": -16.18333,
     "lon": -70.71667,
-    "departamento": "Moquegua"
+    "clave": 2515948183,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ubinas District, Tassa, Colpamayo.",
+    "habitat": "Rocky slope.",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-03-15",
+    "institucion": "",
+    "altitud": "",
     "lat": -16.18083,
     "lon": -70.69389,
-    "departamento": "Moquegua"
+    "clave": 2516171044,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Alrededor de la laguna Cochapata.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-02",
+    "institucion": "USM",
+    "altitud": "4403 m",
     "lat": -16.138611,
     "lon": -70.721389,
-    "departamento": "Moquegua"
+    "clave": 1257678855,
+    "incertidumbre_m": null,
+    "altitud_m": 4403,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Yaretaj, laguna Pacosani.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-03",
+    "institucion": "USM",
+    "altitud": "4450 m",
     "lat": -16.111944,
     "lon": -70.745833,
-    "departamento": "Moquegua"
+    "clave": 1257678875,
+    "incertidumbre_m": null,
+    "altitud_m": 4450,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ubinas District, Coalaque, Alreded Laguna Cochapata.",
+    "habitat": "Altiplanic grassland near humid bofedales.",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-02",
+    "institucion": "",
+    "altitud": "",
     "lat": -16.13861,
     "lon": -70.72139,
-    "departamento": "Moquegua"
+    "clave": 2517663820,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Ubinas District, Coalaque, Yaretaj, Laguna Pacosani.",
+    "habitat": "Rocky slope.",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-03",
+    "institucion": "",
+    "altitud": "",
     "lat": -16.11194,
     "lon": -70.74583,
-    "departamento": "Moquegua"
+    "clave": 2517847773,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Yaretaj, laguna Pacosani.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-03",
+    "institucion": "MO",
+    "altitud": "4450 m",
     "lat": -16.111944,
     "lon": -70.745833,
-    "departamento": "Moquegua"
+    "clave": 4031696801,
+    "incertidumbre_m": null,
+    "altitud_m": 4450,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Alrededor de la laguna Cochapata.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-02",
+    "institucion": "MO",
+    "altitud": "4403 m",
     "lat": -16.138611,
     "lon": -70.721389,
-    "departamento": "Moquegua"
+    "clave": 4032117938,
+    "incertidumbre_m": null,
+    "altitud_m": 4403,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Alrededor de la laguna Cochapata.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-02",
+    "institucion": "WAG",
+    "altitud": "4403 m",
     "lat": -16.138611,
     "lon": -70.721389,
-    "departamento": "Moquegua"
+    "clave": 4061040892,
+    "incertidumbre_m": null,
+    "altitud_m": 4403,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Alrededor de la laguna Cochapata.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-02",
+    "institucion": "CUZ",
+    "altitud": "4403 m",
     "lat": -16.138611,
     "lon": -70.721389,
-    "departamento": "Moquegua"
+    "clave": 4061069833,
+    "incertidumbre_m": null,
+    "altitud_m": 4403,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Alrededor de la laguna Cochapata.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-02",
+    "institucion": "HUPCH",
+    "altitud": "4403 m",
     "lat": -16.138611,
     "lon": -70.721389,
-    "departamento": "Moquegua"
+    "clave": 4061071460,
+    "incertidumbre_m": null,
+    "altitud_m": 4403,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Yaretaj, laguna Pacosani.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-03",
+    "institucion": "CPUN",
+    "altitud": "4450 m",
     "lat": -16.111944,
     "lon": -70.745833,
-    "departamento": "Moquegua"
+    "clave": 4061078325,
+    "incertidumbre_m": null,
+    "altitud_m": 4450,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Yaretaj, laguna Pacosani.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-03",
+    "institucion": "HUPCH",
+    "altitud": "4450 m",
     "lat": -16.111944,
     "lon": -70.745833,
-    "departamento": "Moquegua"
+    "clave": 4061786840,
+    "incertidumbre_m": null,
+    "altitud_m": 4450,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Moquegua",
+    "provincia": "Gral. Sanchez Cerro",
+    "distrito": "",
+    "localidad": "Distrito Ubinas. Coalaque; Yaretaj, laguna Pacosani.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2009-04-03",
+    "institucion": "WAG",
+    "altitud": "4450 m",
     "lat": -16.111944,
     "lon": -70.745833,
-    "departamento": "Moquegua"
+    "clave": 4061810626,
+    "incertidumbre_m": null,
+    "altitud_m": 4450,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Puno",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Juli. Road from Santa Rosa to Moquegua, near Laguna Loriscota.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "2000-02-27",
+    "institucion": "MO",
+    "altitud": "4670 m",
     "lat": -16.8,
     "lon": -70.016667,
-    "departamento": "Puno"
+    "clave": 1257876303,
+    "incertidumbre_m": null,
+    "altitud_m": 4670,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Pasaje Chupaca, a lo largo de la carretera, ca. 6 km al este de Junín, lote del agricultor Rolando Castillo Huerta, terreno de Cooperación Sashitacana.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1990-01-20",
+    "institucion": "Universidad Nacional de Colombia (UNAL)",
+    "altitud": "4435 m",
     "lat": -11.15,
     "lon": -75.95,
-    "departamento": "Junín"
+    "clave": 1934695753,
+    "incertidumbre_m": null,
+    "altitud_m": 4435,
+    "precision_altitud_m": 0.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Áncash",
+    "provincia": "Recuay",
+    "distrito": "",
+    "localidad": "Huascarán National Park. Quebrada Quenua Ragra. Valley bottoms; gentleslopes, SW-facing; soils of granitic morainal parent materi- al. Boggy areas and moist grassland in- termixed; one small lake.",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1986-03-11",
+    "institucion": "MO",
+    "altitud": "4550 m",
     "lat": -9.96666,
     "lon": -77.21666,
-    "departamento": "Áncash"
+    "clave": 1261297545,
+    "incertidumbre_m": null,
+    "altitud_m": 4550,
+    "precision_altitud_m": 50.0,
+    "estimados": [],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Junin",
+    "localidad": "Huayra",
+    "habitat": "",
+    "base_registro": "LIVING_SPECIMEN",
+    "fecha": "1984-06-26",
+    "institucion": "ITAl001|COL0007|PER0005|USA0024",
+    "altitud": "4100 m",
     "lat": -11.433056,
     "lon": -75.800833,
-    "departamento": "Junín"
+    "clave": 1563487544,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen vivo (cultivado)",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: espécimen vivo (cultivado)"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Junin",
+    "localidad": "Huayra",
+    "habitat": "",
+    "base_registro": "LIVING_SPECIMEN",
+    "fecha": "1984-06-25",
+    "institucion": "ITAl001|COL0007|PER0005|USA0024",
+    "altitud": "4100 m",
     "lat": -11.433056,
     "lon": -75.800833,
-    "departamento": "Junín"
+    "clave": 1563489991,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen vivo (cultivado)",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: espécimen vivo (cultivado)"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Junin",
+    "localidad": "Huayra",
+    "habitat": "",
+    "base_registro": "LIVING_SPECIMEN",
+    "fecha": "1984-06-25",
+    "institucion": "ITAl001|COL0007|PER0005|USA0024",
+    "altitud": "4100 m",
     "lat": -11.433056,
     "lon": -75.800833,
-    "departamento": "Junín"
+    "clave": 1563529904,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen vivo (cultivado)",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: espécimen vivo (cultivado)"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Carhunayo",
+    "localidad": "Caschcusotambo",
+    "habitat": "",
+    "base_registro": "LIVING_SPECIMEN",
+    "fecha": "1984-06-26",
+    "institucion": "ITAl001|COL0007|PER0005|USA0024",
+    "altitud": "4150 m",
     "lat": -11.366389,
     "lon": -75.889722,
-    "departamento": "Junín"
+    "clave": 1563556681,
+    "incertidumbre_m": null,
+    "altitud_m": 4150,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen vivo (cultivado)",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: espécimen vivo (cultivado)"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Carhunayo",
+    "localidad": "Chuyrun",
+    "habitat": "",
+    "base_registro": "LIVING_SPECIMEN",
+    "fecha": "1984-06-26",
+    "institucion": "ITAl001|COL0007|PER0005|USA0024",
+    "altitud": "4100 m",
     "lat": -11.167146,
     "lon": -76.036438,
-    "departamento": "Junín"
+    "clave": 1563568350,
+    "incertidumbre_m": 25743.0,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen vivo (cultivado)",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "incertidumbre de ±26 km"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Junin",
+    "localidad": "Huayra",
+    "habitat": "",
+    "base_registro": "LIVING_SPECIMEN",
+    "fecha": "1984-06-25",
+    "institucion": "ITAl001|COL0007|PER0005|USA0024",
+    "altitud": "4100 m",
     "lat": -11.433056,
     "lon": -75.800833,
-    "departamento": "Junín"
+    "clave": 1563622930,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Espécimen vivo (cultivado)",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: espécimen vivo (cultivado)"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "1984",
+    "institucion": "Bioversity-ECPGR",
+    "altitud": "",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 1301733523,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "1984",
+    "institucion": "Bioversity-ECPGR",
+    "altitud": "",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 1301733537,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "1984",
+    "institucion": "Bioversity-ECPGR",
+    "altitud": "",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 1301733540,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "1984",
+    "institucion": "Bioversity-ECPGR",
+    "altitud": "",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 1301733554,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "1984",
+    "institucion": "Bioversity-ECPGR",
+    "altitud": "",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 1301733556,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Puno",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Peru - In planitie circa Pisacoma. 15000. [plain on ca 3915 m altitude]",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "1831-04",
+    "institucion": "B",
+    "altitud": "3915 m",
     "lat": -16.90611,
     "lon": -69.3675,
-    "departamento": "Puno"
+    "clave": 864901084,
+    "incertidumbre_m": null,
+    "altitud_m": 3915,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Seed purchased in first village along road between Junin and Cerro de Pasco; cultivated near Lake Junin for edible roots. Grown on organic soil.",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "USA020",
+    "altitud": "",
     "lat": -10.9,
     "lon": -76.05,
-    "departamento": "Junín"
+    "clave": 41103360,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.9667,
     "lon": -76.0333,
-    "departamento": "Lima"
+    "clave": 43829605,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.9667,
     "lon": -76.0333,
-    "departamento": "Lima"
+    "clave": 43829609,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.9667,
     "lon": -76.0333,
-    "departamento": "Lima"
+    "clave": 43829611,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.9667,
     "lon": -76.0333,
-    "departamento": "Lima"
+    "clave": 43829616,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Uco (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4200 m",
     "lat": -11.05,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 43829621,
+    "incertidumbre_m": null,
+    "altitud_m": 4200,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Zona Yanaurco (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.05,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 43829625,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Zona Yanaurco (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.05,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 43829630,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Zona Shacayan (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.05,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 43829634,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.0,
     "lon": -76.0667,
-    "departamento": "Junín"
+    "clave": 43829641,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.0,
     "lon": -76.0167,
-    "departamento": "Junín"
+    "clave": 43829646,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.0,
     "lon": -76.0167,
-    "departamento": "Junín"
+    "clave": 43829648,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.0,
     "lon": -76.0167,
-    "departamento": "Junín"
+    "clave": 43829652,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4125 m",
     "lat": -11.0,
     "lon": -76.0167,
-    "departamento": "Junín"
+    "clave": 43829655,
+    "incertidumbre_m": null,
+    "altitud_m": 4125,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4125 m",
     "lat": -11.0,
     "lon": -76.0167,
-    "departamento": "Junín"
+    "clave": 43829660,
+    "incertidumbre_m": null,
+    "altitud_m": 4125,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4125 m",
     "lat": -11.0,
     "lon": -76.0167,
-    "departamento": "Junín"
+    "clave": 43829663,
+    "incertidumbre_m": null,
+    "altitud_m": 4125,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4125 m",
     "lat": -11.0,
     "lon": -76.0167,
-    "departamento": "Junín"
+    "clave": 43829667,
+    "incertidumbre_m": null,
+    "altitud_m": 4125,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Huayre (Junín)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4125 m",
     "lat": -11.0,
     "lon": -76.0167,
-    "departamento": "Junín"
+    "clave": 43829672,
+    "incertidumbre_m": null,
+    "altitud_m": 4125,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Matacancha (Carhuamayo)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4150 m",
     "lat": -10.9667,
     "lon": -76.0333,
-    "departamento": "Junín"
+    "clave": 43829677,
+    "incertidumbre_m": null,
+    "altitud_m": 4150,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Maracancha (Carhuamayo)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4150 m",
     "lat": -10.9667,
     "lon": -76.0333,
-    "departamento": "Junín"
+    "clave": 43829683,
+    "incertidumbre_m": null,
+    "altitud_m": 4150,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Carhuamayo (Carhuamayo)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4125 m",
     "lat": -10.9167,
     "lon": -76.0667,
-    "departamento": "Junín"
+    "clave": 43829693,
+    "incertidumbre_m": null,
+    "altitud_m": 4125,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Zona Quilcacancha (Carhuamayo)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -10.9167,
     "lon": -76.0667,
-    "departamento": "Junín"
+    "clave": 43829696,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Zona Quilcacancha (Carhuamayo)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -10.9167,
     "lon": -76.0667,
-    "departamento": "Junín"
+    "clave": 43829701,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Junín",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.1667,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 43829704,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Junín",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.1667,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 43829707,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Junín Junín",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.1667,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 43829712,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Huancayo Zona Chapata bajo (Yanacancha)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3750 m",
     "lat": -12.1833,
     "lon": -75.35,
-    "departamento": "Junín"
+    "clave": 43829715,
+    "incertidumbre_m": null,
+    "altitud_m": 3750,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Huancayo Zona Hatunchia huata (Yanacancha",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3780 m",
     "lat": -12.1833,
     "lon": -75.35,
-    "departamento": "Junín"
+    "clave": 43829720,
+    "incertidumbre_m": null,
+    "altitud_m": 3780,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín P. Huancayo Achipampa (Yanacancha)",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "3780 m",
     "lat": -12.1833,
     "lon": -75.35,
-    "departamento": "Junín"
+    "clave": 43829723,
+    "incertidumbre_m": null,
+    "altitud_m": 3780,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Junín Junín Huayre",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "PER001",
+    "altitud": "4100 m",
     "lat": -11.0,
     "lon": -76.0167,
-    "departamento": "Junín"
+    "clave": 43829727,
+    "incertidumbre_m": null,
+    "altitud_m": 4100,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.9667,
     "lon": -76.033302,
-    "departamento": "Lima"
+    "clave": 208392080,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.9667,
     "lon": -76.033302,
-    "departamento": "Lima"
+    "clave": 208392081,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.9667,
     "lon": -76.033302,
-    "departamento": "Lima"
+    "clave": 208392082,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.9667,
     "lon": -76.033302,
-    "departamento": "Lima"
+    "clave": 208392083,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.05,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 208392084,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.05,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 208392085,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.05,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 208392086,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.05,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 208392087,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.066704,
-    "departamento": "Junín"
+    "clave": 208392088,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.016701,
-    "departamento": "Junín"
+    "clave": 208392089,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.016701,
-    "departamento": "Junín"
+    "clave": 208392090,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.016701,
-    "departamento": "Junín"
+    "clave": 208392091,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.016701,
-    "departamento": "Junín"
+    "clave": 208392092,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.016701,
-    "departamento": "Junín"
+    "clave": 208392093,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.016701,
-    "departamento": "Junín"
+    "clave": 208392094,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.016701,
-    "departamento": "Junín"
+    "clave": 208392095,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.016701,
-    "departamento": "Junín"
+    "clave": 208392096,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -10.9667,
     "lon": -76.033302,
-    "departamento": "Junín"
+    "clave": 208392097,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -10.9667,
     "lon": -76.033302,
-    "departamento": "Junín"
+    "clave": 208392098,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -10.9167,
     "lon": -76.066704,
-    "departamento": "Junín"
+    "clave": 208392100,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -10.9167,
     "lon": -76.066704,
-    "departamento": "Junín"
+    "clave": 208392101,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -10.9167,
     "lon": -76.066704,
-    "departamento": "Junín"
+    "clave": 208392102,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.1667,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 208392103,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.1667,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 208392104,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.1667,
     "lon": -76.0,
-    "departamento": "Junín"
+    "clave": 208392105,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -12.1833,
     "lon": -75.349998,
-    "departamento": "Junín"
+    "clave": 208392106,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -12.1833,
     "lon": -75.349998,
-    "departamento": "Junín"
+    "clave": 208392107,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -12.1833,
     "lon": -75.349998,
-    "departamento": "Junín"
+    "clave": 208392108,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "ITA303",
+    "altitud": "",
     "lat": -11.0,
     "lon": -76.016701,
-    "departamento": "Junín"
+    "clave": 208392109,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "ESP003",
+    "altitud": "107 m",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 230879148,
+    "incertidumbre_m": null,
+    "altitud_m": 107,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "ESP003",
+    "altitud": "107 m",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 230879149,
+    "incertidumbre_m": null,
+    "altitud_m": 107,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "ESP003",
+    "altitud": "107 m",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 230879150,
+    "incertidumbre_m": null,
+    "altitud_m": 107,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "ESP003",
+    "altitud": "107 m",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 230879151,
+    "incertidumbre_m": null,
+    "altitud_m": 107,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Lima",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Lima, Lima, Lima",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "ESP003",
+    "altitud": "107 m",
     "lat": -12.05,
     "lon": -77.0333,
-    "departamento": "Lima"
+    "clave": 230879152,
+    "incertidumbre_m": null,
+    "altitud_m": 107,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "F",
+    "altitud": "",
     "lat": -9.1839,
     "lon": -74.14,
-    "departamento": "Ucayali"
+    "clave": 1228146450,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "F",
+    "altitud": "",
     "lat": -9.1839,
     "lon": -74.14,
-    "departamento": "Ucayali"
+    "clave": 1228285147,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "F",
+    "altitud": "",
     "lat": -9.1839,
     "lon": -74.14,
-    "departamento": "Ucayali"
+    "clave": 1228293085,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "F",
+    "altitud": "",
     "lat": -9.1839,
     "lon": -74.14,
-    "departamento": "Ucayali"
+    "clave": 1228303739,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "F",
+    "altitud": "",
     "lat": -9.1839,
     "lon": -74.14,
-    "departamento": "Ucayali"
+    "clave": 1228369104,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "F",
+    "altitud": "",
     "lat": -9.1839,
     "lon": -74.14,
-    "departamento": "Ucayali"
+    "clave": 1228457532,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "F",
+    "altitud": "",
     "lat": -9.1839,
     "lon": -74.14,
-    "departamento": "Ucayali"
+    "clave": 1228521689,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "Perú",
+    "habitat": "",
+    "base_registro": "PRESERVED_SPECIMEN",
+    "fecha": "",
+    "institucion": "F",
+    "altitud": "",
     "lat": -9.1839,
     "lon": -74.14,
-    "departamento": "Ucayali"
+    "clave": 1228606086,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Espécimen de herbario",
+    "presencia": "Presencia documentada",
+    "motivo_presencia": ""
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Carhunayo",
+    "localidad": "Chuyrun",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "Bioversity",
+    "altitud": "",
     "lat": -11.16,
     "lon": -76.03,
-    "departamento": "Junín"
+    "clave": 1302314809,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Junin",
+    "localidad": "Huayra",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "Bioversity",
+    "altitud": "",
     "lat": -11.43,
     "lon": -75.8,
-    "departamento": "Junín"
+    "clave": 1302314821,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Carhunayo",
+    "localidad": "Caschcusotambo",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "Bioversity",
+    "altitud": "",
     "lat": -11.36,
     "lon": -75.88,
-    "departamento": "Junín"
+    "clave": 1302314842,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Junin",
+    "localidad": "Huayra",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "Bioversity",
+    "altitud": "",
     "lat": -11.43,
     "lon": -75.8,
-    "departamento": "Junín"
+    "clave": 1302314845,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Junin",
+    "localidad": "Huayra",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "Bioversity",
+    "altitud": "",
     "lat": -11.43,
     "lon": -75.8,
-    "departamento": "Junín"
+    "clave": 1302314852,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Junín",
+    "provincia": "Junin",
+    "distrito": "Junin",
+    "localidad": "Huayra",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "Bioversity",
+    "altitud": "",
     "lat": -11.43,
     "lon": -75.8,
-    "departamento": "Junín"
+    "clave": 1302314875,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: registro sin tipo especificado"
    },
    {
+    "departamento": "Cusco",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "OCCURRENCE",
+    "fecha": "",
+    "institucion": "Bioversity",
+    "altitud": "",
     "lat": -12.5,
     "lon": -72.5,
-    "departamento": "Cusco"
+    "clave": 1302640814,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [],
+    "tipo_registro": "Registro sin tipo especificado",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "coordenadas de baja precisión (un decimal o menos)"
    },
    {
+    "departamento": "Ucayali",
+    "provincia": "",
+    "distrito": "",
+    "localidad": "",
+    "habitat": "",
+    "base_registro": "MATERIAL_SAMPLE",
+    "fecha": "",
+    "institucion": "Mined from GenBank, NCBI",
+    "altitud": "",
     "lat": -8.522718,
     "lon": -74.11416,
-    "departamento": "Ucayali"
+    "clave": 2250638097,
+    "incertidumbre_m": null,
+    "altitud_m": null,
+    "precision_altitud_m": null,
+    "estimados": [
+     "departamento"
+    ],
+    "tipo_registro": "Muestra de material",
+    "presencia": "Presencia estimada",
+    "motivo_presencia": "tipo de registro: muestra de material"
    }
   ],
   "altitud": {
@@ -1032,8 +3045,7 @@
    ],
    "pmids_confirmacion": [
     "34513111",
-    "12130863",
-    "12169308"
+    "40478427"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1053,10 +3065,8 @@
     "Macamide impurity 11",
     "6,8-Octadecadienamide, 5-oxo-N-(phenylmethyl)-, (6E,8E)-"
    ],
-   "pmids_confirmacion": [
-    "11754952"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q104937158",
@@ -1093,8 +3103,7 @@
     "(9Z)-N-[(3-methoxyphenyl)methyl]octadec-9-enamide"
    ],
    "pmids_confirmacion": [
-    "30481640",
-    "29288688"
+    "30481640"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1118,8 +3127,7 @@
     "N-3-methoxybenzyl-linoleamide"
    ],
    "pmids_confirmacion": [
-    "40137459",
-    "23853040"
+    "40137459"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1143,8 +3151,7 @@
     "(9Z)-N-(Phenylmethyl)-9-octadecenamide"
    ],
    "pmids_confirmacion": [
-    "29926378",
-    "16315492"
+    "29926378"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1239,10 +3246,8 @@
     "(1r,3s)-1-methyltetrahydro-beta-carboline-3-carboxylic acid",
     "0QGP5V5JAT"
    ],
-   "pmids_confirmacion": [
-    "12236688"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q105209184",
@@ -1265,8 +3270,7 @@
    ],
    "pmids_confirmacion": [
     "34242970",
-    "31805775",
-    "11754952"
+    "31805775"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1321,15 +3325,10 @@
    "pmids_confirmacion": [
     "39409148",
     "35647470",
-    "33410238",
-    "26508907",
-    "34282687",
-    "27127450",
     "35563248",
-    "33862504",
-    "25667964",
-    "12236688",
-    "17289361"
+    "34282687",
+    "33410238",
+    "33862504"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1366,10 +3365,9 @@
     "Benzene, (isothiocyanatomethyl)-"
    ],
    "pmids_confirmacion": [
-    "36499083",
     "35158642",
-    "29878016",
-    "12236688"
+    "36499083",
+    "39655440"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1392,10 +3390,8 @@
     "alpha-Thiocyanatotoluene",
     "YX8TAO9O90"
    ],
-   "pmids_confirmacion": [
-    "12169308"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q425620",
@@ -1417,7 +3413,8 @@
     "(Cyanomethyl)benzene"
    ],
    "pmids_confirmacion": [
-    "30241071"
+    "39655440",
+    "40478427"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1513,12 +3510,8 @@
    "sinonimos": [
     "Benzyl glucosinolate"
    ],
-   "pmids_confirmacion": [
-    "28635053",
-    "15661081",
-    "17289361"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q319541",
@@ -1540,9 +3533,8 @@
     "Ketole"
    ],
    "pmids_confirmacion": [
-    "33410238",
     "35563248",
-    "16042502"
+    "33410238"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1604,13 +3596,11 @@
    ],
    "pmids_confirmacion": [
     "36844627",
-    "30481640",
     "39144202",
-    "11754952",
-    "30424008",
     "37241805",
-    "16315492",
-    "31163647"
+    "30481640",
+    "31163647",
+    "35190953"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1633,7 +3623,6 @@
    ],
    "pmids_confirmacion": [
     "30768733",
-    "24972328",
     "34606547"
    ],
    "verificacion": "Confirmado en papers"
@@ -1698,7 +3687,6 @@
    ],
    "pmids_confirmacion": [
     "29926378",
-    "24972328",
     "31163647"
    ],
    "verificacion": "Confirmado en papers"
@@ -1777,9 +3765,8 @@
    "pmids_confirmacion": [
     "29926378",
     "35026191",
-    "24972328",
-    "33320645",
-    "31163647"
+    "31163647",
+    "33320645"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1850,8 +3837,7 @@
     "N-octadecanoyl benzylamine"
    ],
    "pmids_confirmacion": [
-    "29926378",
-    "16315492"
+    "29926378"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -1922,10 +3908,8 @@
     "1-beta-D-ribofuranosylpyrimidine-2,4(1H,3H)-dione",
     "Allo-Uridine"
    ],
-   "pmids_confirmacion": [
-    "12236688"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q104253439",
@@ -2223,7 +4207,7 @@
     "Benzene carbaldehyde"
    ],
    "pmids_confirmacion": [
-    "12169308"
+    "39655440"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -2268,11 +4252,8 @@
     "Malic acid L-(-)-form",
     "Hydroxysuccinnic acid (-)"
    ],
-   "pmids_confirmacion": [
-    "25667964",
-    "12236688"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q27254281",
@@ -2295,7 +4276,7 @@
    ],
    "pmids_confirmacion": [
     "33076155",
-    "11754952"
+    "43090365"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -2397,11 +4378,8 @@
    "wikidata": "https://www.wikidata.org/wiki/Q190143",
    "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/20130941",
    "sinonimos": [],
-   "pmids_confirmacion": [
-    "25667964",
-    "12236688"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q415945",
@@ -2501,8 +4479,11 @@
     "9(Z)?,?12(E)?-?Octadecadienoic Acid",
     "9,12-Octadecadienoicacid, (9E,12Z)-"
    ],
-   "pmids_confirmacion": [],
-   "verificacion": "Solo LOTUS (sin confirmar)"
+   "pmids_confirmacion": [
+    "39655440",
+    "40478427"
+   ],
+   "verificacion": "Confirmado en papers"
   },
   {
    "qid": "Q27286664",
@@ -2743,10 +4724,8 @@
     "(9,12,15)-linolenic acid",
     "alpha Linolenic Acid"
    ],
-   "pmids_confirmacion": [
-    "14656398"
-   ],
-   "verificacion": "Confirmado en papers"
+   "pmids_confirmacion": [],
+   "verificacion": "Solo LOTUS (sin confirmar)"
   },
   {
    "qid": "Q209685",
@@ -2783,7 +4762,8 @@
     "cis-9,cis-12-Octadecadienoic acid"
    ],
    "pmids_confirmacion": [
-    "11754952"
+    "39655440",
+    "40478427"
    ],
    "verificacion": "Confirmado en papers"
   },
@@ -2873,7 +4853,8 @@
     "n-Hexadecoic acid"
    ],
    "pmids_confirmacion": [
-    "34136157"
+    "34136157",
+    "40478427"
    ],
    "verificacion": "Confirmado en papers"
   }
@@ -2886,51 +4867,219 @@
   "Lepidium weddellii"
  ],
  "papers": {
-  "total": 341,
+  "total": 80,
   "consulta": "(\"Lepidium meyenii\"[tiab] OR \"Lepidium meyenii\"[mh] OR \"Lepidium affine\"[tiab] OR \"Lepidium gelidum\"[tiab] OR \"Lepidium orbignyanum\"[tiab] OR \"Lepidium peruvianum\"[tiab] OR \"Lepidium weddellii\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
   "articulos": [
    {
-    "pmid": "37697053",
-    "titulo": "Do \"testosterone boosters\" really increase serum total testosterone? A systematic review.",
+    "pmid": "42356395",
+    "titulo": "Lepidium Meyenii Walp. (Maca) and Blood Biomarkers of Muscle Damage and Post-Exertion Protein Degradation: A Systematic Review and Meta-Analysis of Preclinical Studies.",
     "autores": [
-     "Morgado A",
-     "Tsampoukas G",
-     "Sokolakis I",
-     "Schoentgen N",
-     "Urkmez A",
-     "Sarikaya S"
+     "Rodríguez Rojas J",
+     "Huerta Ojeda Á",
+     "Barahona-Fuentes G",
+     "Jorquera-Aguilera C",
+     "Cancino-López J",
+     "Yeomans-Cabrera MM",
+     "Pavez L",
+     "Jara-Gutiérrez C",
+     "Chirosa-Ríos LJ"
     ],
-    "revista": "International journal of impotence research",
-    "revista_abrev": "Int J Impot Res",
-    "volumen": "36",
-    "numero": "4",
-    "paginas": "348-364",
+    "revista": "Nutrients",
+    "revista_abrev": "Nutrients",
+    "volumen": "18",
+    "numero": "12",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Systematic Review",
+     "Meta-Analysis"
+    ],
+    "mesh": [
+     "Animals",
+     "Biomarkers",
+     "Lepidium",
+     "Muscle, Skeletal",
+     "Creatine Kinase",
+     "L-Lactate Dehydrogenase",
+     "Dietary Supplements",
+     "Proteolysis",
+     "Plant Extracts",
+     "Muscular Diseases",
+     "Male"
+    ],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "Background: Lepidium meyenii Walp (L. meyenii), traditionally known as maca, is widely recognized for its health-promoting properties, including potential protection against exercise-induced muscle damage (EIMD). However, its precise effect on post-exercise blood biomarkers remains unclear. Objective: This study aimed to qualitatively review research published until April 2026 examining L. meyenii supplementation to reduce blood markers of muscle damage and protein degradation post-exertion in animal studies. Specifically, the effect size (ES) of L. meyenii supplementation on post-exercise levels of creatine kinase (CK), lactate dehydrogenase (LDH), and blood urea nitrogen (BUN) was estimated. Methods: This systematic review and meta-analysis were conducted in accordance with the PRISMA guidelines. The certainty of the evidence was assessed using the GRADE framework. Relevant studies were identified through Web of Science, Scopus, SPORTDiscus, PubMed, and MEDLINE. Eligible studies included in vivo experiments in animals with controlled designs and pre-/post-intervention assessments. Methodological quality and risk of bias were evaluated using the CAMARADES tool. Statistical analysis involved standardized mean differences (SMD) using Hedges' g with 95% confidence intervals. Results: 15 studies were included in the systematic review, and 14 studies in animals in the meta-analysis. The CAMARADES scores ranged from 5 to 7 points, indicating moderate methodological quality. Supplementation with L. meyenii was not associated with statistically significant changes in LDH (SMD = -1.37; 95% CI -3.34 to 0.59), BUN (SMD = -0.37; 95% CI -2.16 to 1.42) nor CK (SMD = 0.29; 95% CI -5.45 to 6.03), with very high heterogeneity (I2 > 97%). Exploratory subgroup analyses and meta-regression analyses by formulation type and dose did not identify any moderators that could robustly explain this heterogeneity. Conclusions: The available evidence does not support a robust overall effect of L. meyenii supplementation on blood biomarkers of muscle damage or protein catabolism in animals subjected to physical stress. The high degree of heterogeneity could not be robustly explained by either the type of formulation or the dose. These findings, which are exploratory and hypothesis-generating in nature, highlight the need for standardized, well-characterized formulations and trials with adequate statistical power.",
+    "doi": "10.3390/nu18122009",
+    "issn": [
+     "2072-6643"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC13305927",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/42356395/",
+    "url_doi": "https://doi.org/10.3390/nu18122009",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13305927/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/nu18122009",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "41596907",
+    "titulo": "Maca (Lepidium meyenii) as a Functional Food and Dietary Supplement: A Review on Analytical Studies.",
+    "autores": [
+     "Wasilewicz A",
+     "Grienke U"
+    ],
+    "revista": "Foods (Basel, Switzerland)",
+    "revista_abrev": "Foods",
+    "volumen": "15",
+    "numero": "2",
+    "paginas": "",
+    "anio": 2026,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión narrativa",
+    "nivel_evidencia": "Media",
+    "resumen": "Maca (Lepidium meyenii Walp.), a Brassicaceae species native to the high Andes of Peru, has gained global attention as a functional food and herbal medicinal product due to its endocrine-modulating, fertility-enhancing, and neuroprotective properties. Although numerous studies have addressed its biological effects, a systematic and up-to-date summary of its chemical constituents and analytical methodologies is lacking. This review aims to provide a critical overview of the chemical constituents of L. meyenii and to evaluate analytical studies published between 2000 and 2025, focusing on recent advances in extraction strategies and qualitative and quantitative analytical techniques for quality control. Major compound classes include macamides, macaenes, glucosinolates, and alkaloids, each contributing to maca's multifaceted activity. Ultra-(high-)performance liquid chromatography (U(H)PLC), often coupled with ultraviolet, diode array, or mass spectrometric detection, is the primary and most robust analytical platform due to its sensitivity, selectivity, and throughput, while ultrasound-assisted extraction improves efficiency and reproducibility. Emerging techniques such as metabolomics and chemometric approaches enhance quality control by enabling holistic, multivariate assessment of complex systems and early detection of variations not captured by traditional univariate methods. As such, they provide complementary, predictive, and more representative insights into maca's phytochemical complexity. The novelty of this review lies in its integration of conventional targeted analysis with emerging approaches, comprehensive comparison of analytical workflows, and critical discussion of variability related to phenotype, geographic origin, and post-harvest processing. By emphasizing analytical standardization and quality assessment rather than biological activity alone, this review provides a framework for quality control, authentication, and safety evaluation of L. meyenii as a functional food and dietary supplement.",
+    "doi": "10.3390/foods15020306",
+    "issn": [
+     "2304-8158"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC12840177",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/41596907/",
+    "url_doi": "https://doi.org/10.3390/foods15020306",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12840177/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/foods15020306",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Health Professions (miscellaneous) (Q1); Health (social science) (Q1); Plant Science (Q1); Microbiology (Q2)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "39334705",
+    "titulo": "The Effects of Maca (Lepidium meyenii Walp) on Cellular Oxidative Stress: A Systematic Review and Meta-Analysis.",
+    "autores": [
+     "Huerta Ojeda Á",
+     "Rodríguez Rojas J",
+     "Cuevas Guíñez J",
+     "Ciriza Velásquez S",
+     "Cancino-López J",
+     "Barahona-Fuentes G",
+     "Yeomans-Cabrera MM",
+     "Pavez L",
+     "Jorquera-Aguilera C"
+    ],
+    "revista": "Antioxidants (Basel, Switzerland)",
+    "revista_abrev": "Antioxidants (Basel)",
+    "volumen": "13",
+    "numero": "9",
+    "paginas": "",
     "anio": 2024,
     "idioma": "Inglés",
     "tipos_publicacion": [
      "Journal Article",
-     "Systematic Review"
+     "Review"
+    ],
+    "mesh": [],
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "Lepidium meyenii Walp (LmW) or Maca, including its bioactive components such as macamides, among others, has demonstrated antioxidant effects. However, the effect size (ES) of LmW on oxidative stress has not been qualitatively described and calculated. The primary objective of this systematic review and meta-analysis was to review and qualitatively describe the studies published up to 2023 that supplemented LmW to control cellular oxidative stress; the secondary objective was to calculate the ES of the different interventions. The search was designed following the PRISMA® guidelines for systematic reviews and meta-analyses and performed in the Web of Science, Scopus, SPORTDiscus, PubMed, and MEDLINE until 2023. The selection of studies included randomized controlled trials, with tests and post-tests, both in vitro and in vivo in animals and humans. The methodological quality and risk of bias were evaluated with the CAMARADES tool. The main variables were reduced glutathione, glutathione peroxidase, superoxide dismutase, and malondialdehyde. The analysis was conducted with a pooled standardized mean difference (SMD) through Hedges' g test (95% CI). Eleven studies were included in the systematic review and eight in the meta-analysis. They revealed a small effect for reduced glutathione (SMD = 0.89), a large effect for glutathione peroxidase (SMD = 0.96), a moderate effect for superoxide dismutase (SMD = 0.68), and a moderate effect for malondialdehyde (SMD = -0.53). According to the results, the phytochemical compounds of LmW effectively controlled cellular oxidative stress, mainly macamides. It was also determined that a higher dose of LmW generated a greater antioxidant effect. However, information concerning humans is scarce.",
+    "doi": "10.3390/antiox13091046",
+    "issn": [
+     "2076-3921"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC11428906",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39334705/",
+    "url_doi": "https://doi.org/10.3390/antiox13091046",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11428906/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/antiox13091046",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Biochemistry (Q1); Cell Biology (Q1); Clinical Biochemistry (Q1); Food Science (Q1); Molecular Biology (Q1); Physiology (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "39796542",
+    "titulo": "Effects of Maca (Lepidium meyenii Walp.) on Physical Performance in Animals and Humans: A Systematic Review and Meta-Analysis.",
+    "autores": [
+     "Huerta Ojeda Á",
+     "Rodríguez Rojas J",
+     "Cancino-López J",
+     "Barahona-Fuentes G",
+     "Pavez L",
+     "Yeomans-Cabrera MM",
+     "Jorquera-Aguilera C"
+    ],
+    "revista": "Nutrients",
+    "revista_abrev": "Nutrients",
+    "volumen": "17",
+    "numero": "1",
+    "paginas": "",
+    "anio": 2024,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Systematic Review",
+     "Meta-Analysis"
     ],
     "mesh": [
+     "Lepidium",
+     "Animals",
      "Humans",
-     "Male",
-     "Athletes",
-     "Creatine",
+     "Physical Functional Performance",
      "Dietary Supplements",
-     "Hypogonadism",
-     "Infertility, Male",
-     "Plant Extracts",
-     "Testosterone",
-     "Tribulus"
+     "Plant Extracts"
     ],
     "tipo_estudio": "Revisión sistemática / metaanálisis",
     "nivel_evidencia": "Alta",
-    "resumen": "Testosterone boosters are heavily marketed on social media and marketplaces to men with claims to significantly increase testosterone. Lax industry regulation has allowed sales of supplements to thrive in the absence of verification of their purported benefits. Our primary objective was to systematically review all data published in the last two decades on testosterone boosters and determine their efficacy. Our outcome of interest was total testosterone increase versus placebo in four different populations: male athletes, men with late-onset hypogonadism infertile men and healthy men. Following search and screening, 52 studies were included in our review, relating to 27 proposed testosterone boosters: 10 studies of cholecalciferol; 5 zinc/magnesium; 4 Tribulus terrestris and creatine; 3 Eurycoma longifolia and Withania somnifera; 2 betaine, D-aspartic acid, Lepidium meyenii and isoflavones; while the remainder were single reports. Our findings indicate that most fail to increase total testosterone. The exceptions were β-hydroxy β-methylbutyrate and betaine, which can be considered effective for male athletes. Eurycoma longifolia, a blend of Punica granatum fruit rind and Theobroma cacao seed extracts (Tesnor™) and purified Shilajit extract (PrimaVie™) can be considered possibly effective for men with late-onset hypogonadism; Eurycoma longifolia and Withania somnifera possibly effective for healthy men; and a non-hormonal aromatase inhibitor (Novadex XT™) possibly effective for male athletes.",
-    "doi": "10.1038/s41443-023-00763-9",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/37697053/",
-    "url_doi": "https://doi.org/10.1038/s41443-023-00763-9",
-    "url_pmc": "",
+    "resumen": "BACKGROUND: Lepidium meyenii Walp. (LmW), known as maca, has been shown to increase physical performance. However, the effect size (ES) of LmW on the different manifestations of physical performance has not yet been described.\nOBJECTIVES: To examine and qualitatively describe the studies published up to 2024 that employed LmW supplementation to increase physical performance in animal and human experimentation. In addition, the ES associated with the different interventions was calculated.\nMETHODS: The research followed PRISMA® guidelines for systematic reviews and meta-analyses, using Web of Science, Scopus, SPORTDiscus, PubMed, and MEDLINE databases until 2024. Randomized controlled studies with a pre- and post-test design, conducted both in vitro and in vivo in animals and humans, were included. Methodological quality assessment was performed using the CAMARADES tool for animal studies and the Newcastle Ottawa Scale for human studies. The main variables were the forced swimming test (FST), the rota-rod test (RRT), the grip strength test (GST), blood lactic acid (BLA), and lactic acid (LA). The analysis was conducted with a pooled standardized mean difference (SMD) through Hedges' g test (95% CI).\nRESULTS: Twenty-one studies were included in the systematic review and sixteen in the meta-analysis. They revealed a large effect for all outcomes (SMD: FST = 2.26, RRT = 6.26, GST = 5.23, LA = -1.01, and BLA = -1.70).\nCONCLUSIONS: The phytochemical compounds of LmW, mainly macamides, increase physical performance, showing a greater effect at higher doses (dose-response effect).",
+    "doi": "10.3390/nu17010107",
+    "issn": [
+     "2072-6643"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC11723211",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39796542/",
+    "url_doi": "https://doi.org/10.3390/nu17010107",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11723211/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/nu17010107",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Food Science (Q1); Nutrition and Dietetics (Q1)",
     "termino_alternativo": ""
    },
    {
@@ -2962,92 +5111,24 @@
     "nivel_evidencia": "Media",
     "resumen": "Maca (Lepidium meyenii), a biennial herbaceous plant indigenous to the Andes Mountains, has a rich history of traditional use for its purported health benefits. Maca's chemical composition varies due to ecotypes, growth conditions, and post-harvest processing, contributing to its intricate phytochemical profile, including, macamides, macaenes, and glucosinolates, among other components. This review provides an in-depth revision and analysis of Maca's diverse bioactive metabolites, focusing on the pharmacological properties registered in pre-clinical and clinical studies. Maca is generally safe, with rare adverse effects, supported by preclinical studies revealing low toxicity and good human tolerance. Preclinical investigations highlight the benefits attributed to Maca compounds, including neuroprotection, anti-inflammatory properties, immunoregulation, and antioxidant effects. Maca has also shown potential for enhancing fertility, combating fatigue, and exhibiting potential antitumor properties. Maca's versatility extends to metabolic regulation, gastrointestinal health, cardio protection, antihypertensive activity, photoprotection, muscle growth, hepatoprotection, proangiogenic effects, antithrombotic properties, and antiallergic activity. Clinical studies, primarily focused on sexual health, indicate improved sexual desire, erectile function, and subjective wellbeing in men. Maca also shows promise in alleviating menopausal symptoms in women and enhancing physical performance. Further research is essential to uncover the mechanisms and clinical applications of Maca's unique bioactive metabolites, solidifying its place as a subject of growing scientific interest.",
     "doi": "10.3389/fphar.2024.1360422",
+    "issn": [
+     "1663-9812"
+    ],
+    "bases": [
+     "PubMed"
+    ],
     "pmcid": "PMC10910417",
     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38440178/",
     "url_doi": "https://doi.org/10.3389/fphar.2024.1360422",
     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10910417/",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "36758913",
-    "titulo": "Effect of maca (Lepidium meyenii) extract on non-obstructive azoospermia in male mice.",
-    "autores": [
-     "Zhou B",
-     "Chen Y",
-     "Luo H",
-     "Qi J",
-     "Yu B"
-    ],
-    "revista": "Journal of ethnopharmacology",
-    "revista_abrev": "J Ethnopharmacol",
-    "volumen": "307",
-    "numero": "",
-    "paginas": "116228",
-    "anio": 2023,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [
-     "Mice",
-     "Male",
-     "Animals",
-     "Humans",
-     "Azoospermia",
-     "Plant Extracts",
-     "Lepidium",
-     "Sperm Count",
-     "Seeds"
-    ],
-    "tipo_estudio": "Estudio en animales",
-    "nivel_evidencia": "Baja",
-    "resumen": "ETHNOPHARMACOLOGICAL RELEVANCE: Maca (Lepidium meyenii) is a medicinal and edible plant that has a long history attention because of its potential to improve fertility and sexual function.\nAIM OF STUDY: In this study, effects of maca on azoospermia were investigated. The effective components of maca were screened.\nMATERIALS AND METHODS: The therapeutic action of maca were evaluated in a busulfan-induced azoospermic model.\nRESULTS: It was found that maca could alleviate the vacuolation of spermatogenic tubules and testicular lesions, promote the recovery of spermatogenic epithelium, inhibit the proliferation of stromal cells, significantly increase the serum testosterone content, and improve the number and quality of sperm. Maca extract was then divided into polysaccharides, oligosaccharides and small molecules fractions for preliminary screening of efficacy. These results showed that there was no significant difference between the maca polysaccharide fraction and maca extract.\nCONCLUSIONS: The results were shown that maca can improve non-obstructive azoospermia, the polysaccharide fraction was the active components.",
-    "doi": "10.1016/j.jep.2023.116228",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36758913/",
-    "url_doi": "https://doi.org/10.1016/j.jep.2023.116228",
-    "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "38867934",
-    "titulo": "Lepidium meyenii Walp (Maca)-derived extracellular vesicles ameliorate depression by promoting 5-HT synthesis via the modulation of gut-brain axis.",
-    "autores": [
-     "Hong R",
-     "Luo L",
-     "Wang L",
-     "Hu ZL",
-     "Yin QR",
-     "Li M",
-     "Gu B",
-     "Wang B",
-     "Zhuang T",
-     "Zhang XY",
-     "Zhou Y",
-     "Wang W",
-     "Huang LY",
-     "Gu B",
-     "Qi SH"
-    ],
-    "revista": "iMeta",
-    "revista_abrev": "Imeta",
-    "volumen": "2",
-    "numero": "3",
-    "paginas": "e116",
-    "anio": 2023,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article"
-    ],
-    "mesh": [],
-    "tipo_estudio": "Estudio en animales",
-    "nivel_evidencia": "Baja",
-    "resumen": "Depression is a common and debilitating condition for which effective treatments are needed. Lepidium meyenii Walp (Maca) is a plant with potential medicinal effects in treating depression. Recently, there has been growing interest in plant-derived extracellular vesicles (EVs) due to their low toxicity and ability to transport to human cells. Targeting the gut-brain axis, a novel strategy for depression management, may be achieved through the use of Maca-derived EVs (Maca-EVs). In this study, we successfully isolated Maca-EVs using gradient ultracentrifugation and characterized their shape, size, and markers (CD63 and TSG101). The in vivo imaging showed that the Dil-labeled Maca-EVs crossed the brain-blood barrier and accumulated in the brain. The behavioral tests revealed that Maca-EVs dramatically recovered the depression-like behaviors of unpredictable chronic mild stress (UCMS) mice. UCMS mice fecal were characterized by an elevated abundance of g_Enterococcus, g_Lactobacillus, and g_Escherichia_Shigella, which were significantly restored by administration of Maca-EVs. The effects of Maca-EVs on the altered microbial and fecal metabolites in UCMS mice were mapped to biotin, pyrimidine, and amino acid (tyrosine, alanine, aspartate, and glutamate) metabolisms, which were closely associated with the serotonin (5-HT) production. Maca-EVs were able to increase serum monoamine neurotransmitter levels in UCMS mice, with 5-HT showing the most significant changes. We further demonstrated that 5-HT improved the expression of brain-derived neurotrophic factor, a key regulator of neuronal plasticity, and its subsequent activation of TrkB/p-AKT signaling by regulating the GTP-Cdc42/ERK pathway. These findings suggest that Maca-EVs enhance 5-HT release, possibly by modulating the gut-brain axis, to improve depression behavior. Our study sheds light on a novel approach to depression treatment using plant-derived EVs.",
-    "doi": "10.1002/imt2.116",
-    "pmcid": "PMC10989901",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38867934/",
-    "url_doi": "https://doi.org/10.1002/imt2.116",
-    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10989901/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3389/fphar.2024.1360422",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Pharmacology (Q1); Pharmacology (medical) (Q1)",
     "termino_alternativo": ""
    },
    {
@@ -3076,175 +5157,452 @@
     "nivel_evidencia": "Alta",
     "resumen": "Background: This study aimed to examine the evidence for the effect of Lepidium meyenii Walp. [Brassicaceae] (L. meyenii W.), known as maca, on improving semen quality. Methods: Nine databases were searched for randomized controlled trials (RCTs) that examined the parameters for improvements in semen quality, regardless of the type of L. meyenii W. The risk of bias (ROB) among the studies was evaluated according to the Cochrane ROB tool. Results: Five RCTs met all of the inclusion criteria. Three RCTs showed mixed efficacy of maca in improving semen quality parameters, including sperm concentration and sperm motility, in men experiencing infertility. The meta-analysis also failed to show the efficacy of maca in increasing the sperm concentration compared to the placebo (weighted mean difference, 2.22, 95% confidence interval -2.94 to 7.37, p = 0.4). Two other RCTs also showed mixed effects of maca on several semen quality parameters in healthy men. Conclusion: The evidence from the included studies suggests unclear effects of maca on semen quality parameters in both men experiencing infertility and healthy men. However, the total number of RCTs and the total sample size were too small to draw firm conclusions.",
     "doi": "10.3389/fphar.2022.934740",
+    "issn": [
+     "1663-9812"
+    ],
+    "bases": [
+     "PubMed"
+    ],
     "pmcid": "PMC9468664",
     "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36110519/",
     "url_doi": "https://doi.org/10.3389/fphar.2022.934740",
     "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9468664/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3389/fphar.2022.934740",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Pharmacology (Q1); Pharmacology (medical) (Q1)",
     "termino_alternativo": ""
    },
    {
-    "pmid": "31951246",
-    "titulo": "Medicinal effects of Peruvian maca (Lepidium meyenii): a review.",
+    "pmid": "35009068",
+    "titulo": "Comparison between the Biological Active Compounds in Plants with Adaptogenic Properties (Rhaponticum carthamoides, Lepidium meyenii, Eleutherococcus senticosus and Panax ginseng).",
     "autores": [
-     "da Silva Leitão Peres N",
-     "Cabrera Parra Bortoluzzi L",
-     "Medeiros Marques LL",
-     "Formigoni M",
-     "Fuchs RHB",
-     "Droval AA",
-     "Reitz Cardoso FA"
+     "Todorova V",
+     "Ivanov K",
+     "Ivanova S"
     ],
-    "revista": "Food & function",
-    "revista_abrev": "Food Funct",
+    "revista": "Plants (Basel, Switzerland)",
+    "revista_abrev": "Plants (Basel)",
     "volumen": "11",
     "numero": "1",
-    "paginas": "83-92",
-    "anio": 2020,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article",
-     "Review"
-    ],
-    "mesh": [
-     "Animals",
-     "Antioxidants",
-     "Humans",
-     "Hypoglycemia",
-     "Lepidium",
-     "Memory",
-     "Plant Extracts",
-     "Plant Roots",
-     "Polysaccharides"
-    ],
-    "tipo_estudio": "Revisión narrativa",
-    "nivel_evidencia": "Media",
-    "resumen": "Peruvian maca (Lepidium meyenii) is a root native to the Andean region, cultivated for at least 2000 years. Maca is rich in fiber, a large number of essential amino acids, fatty acids, and other nutrients, including vitamin C, copper, iron, and calcium. Besides these essential nutrients, this root contains bioactive compounds responsible for benefits to the human body, which has caused a considerable increase in its consumption in the last 20 years worldwide. This review documents the Peruvian maca composition and the recent findings regarding the medicinal effects of this root in sexual dysfunction regulation, neuroprotective effects, action in memory enhancement, antidepressant, antioxidant, anti-cancer, and anti-inflammatory activities, and skin protection.",
-    "doi": "10.1039/c9fo02732g",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/31951246/",
-    "url_doi": "https://doi.org/10.1039/c9fo02732g",
-    "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "30902313",
-    "titulo": "Chemical composition and health effects of maca (Lepidium meyenii).",
-    "autores": [
-     "Wang S",
-     "Zhu F"
-    ],
-    "revista": "Food chemistry",
-    "revista_abrev": "Food Chem",
-    "volumen": "288",
-    "numero": "",
-    "paginas": "422-443",
-    "anio": 2019,
-    "idioma": "Inglés",
-    "tipos_publicacion": [
-     "Journal Article",
-     "Review"
-    ],
-    "mesh": [
-     "Animals",
-     "Antioxidants",
-     "Humans",
-     "Lepidium",
-     "Plant Components, Aerial",
-     "Plant Extracts",
-     "Plant Proteins",
-     "Plant Roots",
-     "Protective Agents",
-     "Reproduction"
-    ],
-    "tipo_estudio": "Revisión narrativa",
-    "nivel_evidencia": "Media",
-    "resumen": "Maca (Lepidium meyenii Walpers) has emerged as a popular functional plant food due to various claimed health effects. This review details the major (i.e., starch, dietary fiber, and protein) and minor constituents (i.e., minerals, non-starch polysaccharides, polyphenols (flavonolignans), macaenes, macamides, glucosinolates, and alkaloids) of maca (root and aerial parts). Diverse health effects of maca are also summarized. Various bioactivities of maca include enhanced reproductive health, antifatigue, antioxidation, neuroprotection, antimicrobial activity, anticancer, hepatoprotection, immunomodulation, and improving skin health and digestive system's function. Plant genetics, botanical parts, processing, extraction, and experimental protocols represent the major factors affecting the chemical composition, physicochemical attributes, and health effects of maca-based products. However, clinical studies to support the claimed health effects of maca and related mechanisms appear to be lacking. Product innovation and diversification in food and non-food utilization of different parts of maca to maximize the value perceptions are suggested.",
-    "doi": "10.1016/j.foodchem.2019.02.071",
-    "pmcid": "",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30902313/",
-    "url_doi": "https://doi.org/10.1016/j.foodchem.2019.02.071",
-    "url_pmc": "",
-    "termino_alternativo": ""
-   },
-   {
-    "pmid": "30151716",
-    "titulo": "Progress on the Chemical Constituents Derived from Glucosinolates in Maca (Lepidium meyenii).",
-    "autores": [
-     "Huang YJ",
-     "Peng XR",
-     "Qiu MH"
-    ],
-    "revista": "Natural products and bioprospecting",
-    "revista_abrev": "Nat Prod Bioprospect",
-    "volumen": "8",
-    "numero": "6",
-    "paginas": "405-412",
-    "anio": 2018,
+    "paginas": "",
+    "anio": 2021,
     "idioma": "Inglés",
     "tipos_publicacion": [
      "Journal Article",
      "Review"
     ],
     "mesh": [],
-    "tipo_estudio": "Revisión narrativa",
-    "nivel_evidencia": "Media",
-    "resumen": "Maca (Lepidium meyenii Walp.), a famous food supplement, has drawn an unprecedented international interest over the last two decades. It was assumed that glucosinolates, macamides, macaenes, and alkaloids are the main bioactive components of Maca before. Recently, a series of novel thiohydantoins which generally exhibit a variety of activities have been isolated from Maca. This review focuses on the progress on the main bioactive components of Maca and their biosynthetic pathway, which indicates that macamides, thiohydantoins, and some alkaloids may originate from glucosinolates. Interestingly, thiohydantoins from Maca are the first type of thiohydantoin derivatives to be found from a natural source and may contribute to some significant effects of Maca.",
-    "doi": "10.1007/s13659-018-0185-7",
-    "pmcid": "PMC6224809",
-    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/30151716/",
-    "url_doi": "https://doi.org/10.1007/s13659-018-0185-7",
-    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6224809/",
+    "tipo_estudio": "Revisión sistemática / metaanálisis",
+    "nivel_evidencia": "Alta",
+    "resumen": "BACKGROUND: In the 1960s, research into plant adaptogens began. Plants with adaptogenic properties have rich phytochemical compositions and have been used by humanity since ancient times. However, it is not still clear whether the adaptogenic properties are because of specific compounds or because of the whole plant extracts. The aim of this review is to compare the bioactive compounds in the different parts of these plants.\nMETHODS: The search strategy was based on studies related to the isolation of bioactive compounds from Rhaponticum carthamoides, Lepidium meyenii, Eleutherococcus senticosus, and Panax ginseng. The Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) guidelines were followed.\nRESULTS: This review includes data from 259 articles. The phytochemicals isolated from Rhaponticum carthamoides, Lepidium meyenii, Eleutherococcus senticosus, and Panax ginseng were described and classified in several categories.\nCONCLUSIONS: Plant species have always played an important role in drug discovery because their effectiveness is based on the hundreds of years of experience with folk medicine in different nations. In our view, there is great potential in the near future for some of the phytochemicals found in these plants species to become pharmaceutical agents.",
+    "doi": "10.3390/plants11010064",
+    "issn": [
+     "2223-7747"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC8747685",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/35009068/",
+    "url_doi": "https://doi.org/10.3390/plants11010064",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8747685/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.3390/plants11010064",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Ecology (Q1); Ecology, Evolution, Behavior and Systematics (Q1); Plant Science (Q1)",
+    "termino_alternativo": ""
+   },
+   {
+    "pmid": "34585449",
+    "titulo": "Evaluation of the effect of Lepidium meyenii Walpers in infertile patients: A randomized, double-blind, placebo-controlled trial.",
+    "autores": [
+     "Melnikovova I",
+     "Russo D",
+     "Fait T",
+     "Kolarova M",
+     "Tauchen J",
+     "Kushniruk N",
+     "Falabella R",
+     "Milella L",
+     "Fernández Cusimamani E"
+    ],
+    "revista": "Phytotherapy research : PTR",
+    "revista_abrev": "Phytother Res",
+    "volumen": "35",
+    "numero": "11",
+    "paginas": "6359-6368",
+    "anio": 2021,
+    "idioma": "Inglés",
+    "tipos_publicacion": [
+     "Journal Article",
+     "Randomized Controlled Trial"
+    ],
+    "mesh": [
+     "Adult",
+     "Animals",
+     "Humans",
+     "Infertility, Male",
+     "Lepidium",
+     "Plant Extracts",
+     "Semen Analysis",
+     "Sperm Count",
+     "Testosterone"
+    ],
+    "tipo_estudio": "Ensayo clínico (humanos)",
+    "nivel_evidencia": "Alta",
+    "resumen": "Male infertility refers to the inability to conceive a natural pregnancy in a fertile female, and approximately 15% of reproductive-aged couples worldwide face this problem. Several plants were used to treat fertility disorders and, among them, Lepidium meyenii, a folk medicament of Andean regions, is still used to enhance vitality and treat sterility in humans and domestic animals. The aim of the study was to evaluate the effects of L. meyenii Walpers on infertile patients by a randomized, double-blind, placebo-controlled trial. Fifty patients suffering from various reproductive-related problems were enrolled for 16 weeks to evaluate the effect of yellow maca on semen quality and serum hormone levels. Treatment with maca improved the percentage of sperm concentration by 40%, whereas the placebo improved by 76% after 8 and 16 weeks of treatment, but the results were statistically non-significant. No statistically significant change in hormone levels was reported by using maca, except a decrease in the level of free testosterone. Results are not sufficient to assess the efficacy of maca on male fertility. Further investigation and trials are required to obtain conclusive results.",
+    "doi": "10.1002/ptr.7287",
+    "issn": [
+     "1099-1573",
+     "0951-418X"
+    ],
+    "bases": [
+     "PubMed"
+    ],
+    "pmcid": "PMC9293450",
+    "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34585449/",
+    "url_doi": "https://doi.org/10.1002/ptr.7287",
+    "url_pmc": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9293450/",
+    "sciencedirect": "",
+    "wos": "sin verificar",
+    "enlace": "https://doi.org/10.1002/ptr.7287",
+    "origen_dato": "resumen",
+    "cuartil": "Q1",
+    "cuartil_fuente": "SCImago Journal Rank",
+    "cuartil_anio": "No disponible en SJR",
+    "cuartil_categoria": "Pharmacology (Q1)",
     "termino_alternativo": ""
    }
   ],
-  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Lepidium+meyenii%22%5Btiab%5D+OR+%22Lepidium+meyenii%22%5Bmh%5D+OR+%22Lepidium+affine%22%5Btiab%5D+OR+%22Lepidium+gelidum%22%5Btiab%5D+OR+%22Lepidium+orbignyanum%22%5Btiab%5D+OR+%22Lepidium+peruvianum%22%5Btiab%5D+OR+%22Lepidium+weddellii%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
+  "url_busqueda": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Lepidium+meyenii%22%5Btiab%5D+OR+%22Lepidium+meyenii%22%5Bmh%5D+OR+%22Lepidium+affine%22%5Btiab%5D+OR+%22Lepidium+gelidum%22%5Btiab%5D+OR+%22Lepidium+orbignyanum%22%5Btiab%5D+OR+%22Lepidium+peruvianum%22%5Btiab%5D+OR+%22Lepidium+weddellii%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D",
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"Lepidium meyenii\"[tiab] OR \"Lepidium meyenii\"[mh] OR \"Lepidium affine\"[tiab] OR \"Lepidium gelidum\"[tiab] OR \"Lepidium orbignyanum\"[tiab] OR \"Lepidium peruvianum\"[tiab] OR \"Lepidium weddellii\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2021,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "encontrados": 186,
+   "revisados": 99,
+   "cumplen": 80,
+   "etapas": [
+    [
+     "Coinciden con el nombre de la planta",
+     374
+    ],
+    [
+     "Además con el tema de búsqueda",
+     353
+    ],
+    [
+     "Además en inglés",
+     341
+    ],
+    [
+     "Publicados desde 2019",
+     186
+    ],
+    [
+     "Revista Q1-Q3",
+     80
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": true
+  }
  },
- "papers_recientes": 231,
- "corpus_total": 299,
+ "papers_recientes": 80,
+ "criterios": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Lepidium meyenii\"[tiab] OR \"Lepidium meyenii\"[mh] OR \"Lepidium affine\"[tiab] OR \"Lepidium gelidum\"[tiab] OR \"Lepidium orbignyanum\"[tiab] OR \"Lepidium peruvianum\"[tiab] OR \"Lepidium weddellii\"[tiab]) AND (extract*[tiab] OR \"essential oil\"[tiab] OR activit*[tiab] OR effect*[tiab] OR compound*[tiab] OR pharmacolog*[tiab] OR therap*[tiab] OR clinical[tiab] OR medicinal[tiab] OR toxic*[tiab] OR bioactiv*[tiab] OR phytochem*[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2021,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2",
+   "Q3"
+  ],
+  "encontrados": 186,
+  "revisados": 99,
+  "cumplen": 80,
+  "etapas": [
+   [
+    "Coinciden con el nombre de la planta",
+    374
+   ],
+   [
+    "Además con el tema de búsqueda",
+    353
+   ],
+   [
+    "Además en inglés",
+    341
+   ],
+   [
+    "Publicados desde 2019",
+    186
+   ],
+   [
+    "Revista Q1-Q3",
+    80
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
+ },
+ "corpus_total": 171,
  "papers_por_anio": {
-  "2001": 3,
-  "2002": 5,
-  "2003": 5,
-  "2004": 2,
-  "2005": 6,
-  "2006": 10,
-  "2007": 5,
-  "2008": 3,
-  "2009": 3,
-  "2010": 3,
-  "2011": 5,
-  "2012": 4,
-  "2013": 4,
-  "2014": 6,
-  "2015": 9,
-  "2016": 13,
-  "2017": 19,
-  "2018": 23,
-  "2019": 19,
-  "2020": 18,
-  "2021": 36,
-  "2022": 24,
-  "2023": 19,
-  "2024": 26,
-  "2025": 18,
+  "2019": 17,
+  "2020": 19,
+  "2021": 34,
+  "2022": 25,
+  "2023": 18,
+  "2024": 27,
+  "2025": 20,
   "2026": 11
+ },
+ "criterios_propiedades": {
+  "bases": [
+   "PubMed"
+  ],
+  "estado_bases": {
+   "PubMed": "Activa",
+   "ScienceDirect": "Sin clave",
+   "Web of Science": "Sin clave"
+  },
+  "consulta": "(\"Lepidium meyenii\"[tiab] OR \"Lepidium affine\"[tiab] OR \"Lepidium gelidum\"[tiab] OR \"Lepidium orbignyanum\"[tiab] OR \"Lepidium peruvianum\"[tiab] OR \"Lepidium weddellii\"[tiab]) AND (\"pharmacological activity\"[tiab] OR \"biological activity\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+  "anio_desde": 2019,
+  "anio_hasta": 2026,
+  "cuartiles": [
+   "Q1",
+   "Q2"
+  ],
+  "encontrados": 7,
+  "revisados": 7,
+  "cumplen": 6,
+  "etapas": [
+   [
+    "Sección «propiedades»",
+    7
+   ],
+   [
+    "Revista Q1-Q2",
+    6
+   ]
+  ],
+  "errores": {},
+  "sjr_disponible": true
  },
  "ia_modelo_real": "gemini-3.6-flash",
  "ia_avisos": [],
+ "referencias": {
+  "38440178": {
+   "pmid": "38440178",
+   "titulo": "Exploring the chemical and pharmacological variability of Lepidium meyenii: a comprehensive review of the effects of maca.",
+   "autores": [
+    "Ulloa Del Carpio N",
+    "Alvarado-Corella D",
+    "Quiñones-Laveriano DM",
+    "Araya-Sibaja A",
+    "Vega-Baudrit J",
+    "Monagas-Juan M",
+    "Navarro-Hoyos M",
+    "Villar-López M"
+   ],
+   "revista": "Frontiers in pharmacology",
+   "revista_abrev": "Front Pharmacol",
+   "volumen": "15",
+   "numero": "",
+   "paginas": "1360422",
+   "anio": 2024,
+   "doi": "10.3389/fphar.2024.1360422",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Pharmacology (Q1); Pharmacology (medical) (Q1)",
+   "issn": [
+    "1663-9812"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/38440178/",
+   "url_doi": "https://doi.org/10.3389/fphar.2024.1360422",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3389/fphar.2024.1360422",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Revisión narrativa",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Media"
+  },
+  "39409148": {
+   "pmid": "39409148",
+   "titulo": "Lepidium peruvianum as a Source of Compounds with Anticancer and Cosmetic Applications.",
+   "autores": [
+    "Kasprzak D",
+    "Gaweł-Bęben K",
+    "Kukula-Koch W",
+    "Strzępek-Gomółka M",
+    "Wawruszak A",
+    "Woźniak S",
+    "Chrzanowska M",
+    "Czech K",
+    "Borzyszkowska-Bukowska J",
+    "Głowniak K",
+    "Matosiuk D",
+    "Orihuela-Campos RC",
+    "Jodłowska-Jędrych B",
+    "Laskowski T",
+    "Meissner HO"
+   ],
+   "revista": "International journal of molecular sciences",
+   "revista_abrev": "Int J Mol Sci",
+   "volumen": "25",
+   "numero": "19",
+   "paginas": "",
+   "anio": 2024,
+   "doi": "10.3390/ijms251910816",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Catalysis (Q1); Computer Science Applications (Q1); Inorganic Chemistry (Q1); Medicine (miscellaneous) (Q1); Organic Chemistry (Q1); Physical and Theoretical Chemistry (Q1); Spectroscopy (Q1); Molecular Biology (Q2)",
+   "issn": [
+    "1422-0067"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/39409148/",
+   "url_doi": "https://doi.org/10.3390/ijms251910816",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3390/ijms251910816",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "In vitro / in silico",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  },
+  "36499083": {
+   "pmid": "36499083",
+   "titulo": "Evaluation of the Biological Activity of Glucosinolates and Their Enzymolysis Products Obtained from Lepidium meyenii Walp. (Maca).",
+   "autores": [
+    "Yan S",
+    "Wei J",
+    "Chen R"
+   ],
+   "revista": "International journal of molecular sciences",
+   "revista_abrev": "Int J Mol Sci",
+   "volumen": "23",
+   "numero": "23",
+   "paginas": "",
+   "anio": 2022,
+   "doi": "10.3390/ijms232314756",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Catalysis (Q1); Computer Science Applications (Q1); Inorganic Chemistry (Q1); Medicine (miscellaneous) (Q1); Organic Chemistry (Q1); Physical and Theoretical Chemistry (Q1); Spectroscopy (Q1); Molecular Biology (Q2)",
+   "issn": [
+    "1422-0067"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/36499083/",
+   "url_doi": "https://doi.org/10.3390/ijms232314756",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.3390/ijms232314756",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "In vitro / in silico",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Baja"
+  },
+  "34585449": {
+   "pmid": "34585449",
+   "titulo": "Evaluation of the effect of Lepidium meyenii Walpers in infertile patients: A randomized, double-blind, placebo-controlled trial.",
+   "autores": [
+    "Melnikovova I",
+    "Russo D",
+    "Fait T",
+    "Kolarova M",
+    "Tauchen J",
+    "Kushniruk N",
+    "Falabella R",
+    "Milella L",
+    "Fernández Cusimamani E"
+   ],
+   "revista": "Phytotherapy research : PTR",
+   "revista_abrev": "Phytother Res",
+   "volumen": "35",
+   "numero": "11",
+   "paginas": "6359-6368",
+   "anio": 2021,
+   "doi": "10.1002/ptr.7287",
+   "cuartil": "Q1",
+   "cuartil_fuente": "SCImago Journal Rank",
+   "cuartil_anio": "No disponible en SJR",
+   "cuartil_categoria": "Pharmacology (Q1)",
+   "issn": [
+    "1099-1573",
+    "0951-418X"
+   ],
+   "bases": [
+    "PubMed"
+   ],
+   "url_pubmed": "https://pubmed.ncbi.nlm.nih.gov/34585449/",
+   "url_doi": "https://doi.org/10.1002/ptr.7287",
+   "url_sciencedirect": null,
+   "url_wos": null,
+   "enlace": "https://doi.org/10.1002/ptr.7287",
+   "sciencedirect": "",
+   "wos": "sin verificar",
+   "tipo_estudio": "Ensayo clínico (humanos)",
+   "origen_dato": "resumen",
+   "nivel_evidencia": "Alta"
+  }
+ },
  "sin_evidencia": false,
  "principio": {
   "nombre": "macamida 1",
   "nombre_ingles": "macamide 1",
-  "motivo": "Es una amida lipídica única y característica de *Lepidium meyenii*, identificada en múltiples revisiones como uno de los metabolitos secundarios clave responsables de sus propiedades biológicas.",
+  "motivo": "Es una de las amidas de ácidos grasos específicas y representativas de *Lepidium meyenii*, identificada y confirmada en múltiples publicaciones por su vínculo directo con las actividades bioactivas y energizantes de la planta.",
   "pmids": [
    "36844627",
-   "30481640",
    "39144202",
-   "11754952",
-   "30424008",
    "37241805",
-   "16315492",
-   "31163647"
+   "30481640",
+   "31163647",
+   "35190953"
   ],
   "cid": 11198769,
   "en_lotus": true,
@@ -3294,26 +5652,233 @@
   },
   "sdf_3d": null
  },
+ "composicion_origen": {
+  "muestras": [
+   {
+    "pmid": "40478427",
+    "doi": "10.1007/s11356-025-36613-y",
+    "revista": "Environ Sci Pollut Res Int",
+    "anio": 2025,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.1007/s11356-025-36613-y",
+    "lugar": {
+     "pais": "",
+     "departamento": "",
+     "provincia": "",
+     "distrito": "",
+     "localidad": "",
+     "altitud": ""
+    },
+    "frase_lugar": "",
+    "parte_planta": "raíces",
+    "tipo_muestra": "aceite esencial",
+    "solvente": "",
+    "concentracion_solvente": "",
+    "frase_muestra": "The essential oil extracted from Lepidium meyenii roots exhibited notable acaricidal efficacy against Dermatophagoides farinae, D. pteronyssinus, Dermanyssus gallinae, and Tyrophagus putrescentiae.",
+    "metodo_extraccion": "",
+    "frase_metodo": "",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": null,
+    "unidad_rendimiento": "",
+    "rendimiento_pct": null,
+    "frase_rendimiento": "",
+    "tecnica_identificacion": "",
+    "tecnica_cuantificacion": "",
+    "tecnica_analitica": "",
+    "instrumento": "",
+    "equipo": "",
+    "frase_equipo": "",
+    "compuestos": [
+     {
+      "nombre": "Phenylacetonitrile",
+      "familia": "otro",
+      "concentracion": 72.76,
+      "unidad": "%",
+      "porcentaje": 72.76,
+      "frase": "Phenylacetonitrile (72.76%) was identified as the major active component, followed by ethyl linoleic acid (13.52%) and ethyl palmitic acid (7.92%).",
+      "terpenoide": false,
+      "origen_dato": "resumen"
+     },
+     {
+      "nombre": "ethyl linoleic acid",
+      "familia": "otro",
+      "concentracion": 13.52,
+      "unidad": "%",
+      "porcentaje": 13.52,
+      "frase": "Phenylacetonitrile (72.76%) was identified as the major active component, followed by ethyl linoleic acid (13.52%) and ethyl palmitic acid (7.92%).",
+      "terpenoide": false,
+      "origen_dato": "resumen"
+     },
+     {
+      "nombre": "ethyl palmitic acid",
+      "familia": "otro",
+      "concentracion": 7.92,
+      "unidad": "%",
+      "porcentaje": 7.92,
+      "frase": "Phenylacetonitrile (72.76%) was identified as the major active component, followed by ethyl linoleic acid (13.52%) and ethyl palmitic acid (7.92%).",
+      "terpenoide": false,
+      "origen_dato": "resumen"
+     }
+    ],
+    "calidad": [
+     {
+      "dimension": "actividad_biologica",
+      "criterio": "fumigant toxicity relative to diethyltoluamide",
+      "resultado": "166, 132, and 13.4 times greater than that of diethyltoluamide against D. farinae, D. pteronyssinus, and T. putrescentiae",
+      "frase": "The toxicity of the oil, as determined by the fumigant method, was 166, 132, and 13.4 times greater than that of diethyltoluamide against D. farinae, D. pteronyssinus, and T. putrescentiae, respectively.",
+      "origen_dato": "resumen"
+     }
+    ],
+    "factores": [],
+    "comparacion_tecnicas": [],
+    "origen_frases": {
+     "frase_muestra": "resumen"
+    },
+    "origen_dato": "resumen"
+   },
+   {
+    "pmid": "41302419",
+    "doi": "10.3390/molecules30224360",
+    "revista": "Molecules",
+    "anio": 2025,
+    "cuartil": "Q1",
+    "enlace": "https://doi.org/10.3390/molecules30224360",
+    "lugar": {
+     "pais": "Poland",
+     "departamento": "",
+     "provincia": "",
+     "distrito": "",
+     "localidad": "Lublin",
+     "altitud": ""
+    },
+    "frase_lugar": "purchased in a local herbal shop in Lublin, Poland, in 2021",
+    "parte_planta": "raíz",
+    "tipo_muestra": "extracto total/crudo",
+    "solvente": "dichloromethane",
+    "concentracion_solvente": "",
+    "frase_muestra": "Soxhlet extraction with dichloromethane resulted in the highest recovery of lepidilines, with a content of 10.24% expressed as lepidiline A.",
+    "metodo_extraccion": "soxhlet",
+    "frase_metodo": "Soxhlet extraction with dichloromethane resulted in the highest recovery of lepidilines, with a content of 10.24% expressed as lepidiline A.",
+    "equipo_extraccion": "",
+    "temperatura": "",
+    "tiempo": "",
+    "rendimiento": null,
+    "unidad_rendimiento": "",
+    "rendimiento_pct": null,
+    "frase_rendimiento": "",
+    "tecnica_identificacion": "HPLC-ESI-QTOF-MS/MS",
+    "tecnica_cuantificacion": "HPLC",
+    "tecnica_analitica": "HPLC-ESI-QTOF-MS/MS / HPLC",
+    "instrumento": "HPLC-ESI-QTOF-MS/MS platform",
+    "equipo": "Agilent Technologies",
+    "frase_equipo": "The total extract from Lepidium meyenii and the resulting fractions were analyzed using the HPLC-ESI-QTOF-MS/MS platform by Agilent Technologies (Santa Clara, CA, USA)",
+    "compuestos": [
+     {
+      "nombre": "lepidilines",
+      "familia": "alcaloide",
+      "concentracion": 10.24,
+      "unidad": "%",
+      "porcentaje": 10.24,
+      "frase": "Soxhlet extraction with dichloromethane resulted in the highest recovery of lepidilines, with a content of 10.24% expressed as lepidiline A.",
+      "terpenoide": false,
+      "origen_dato": "resumen"
+     }
+    ],
+    "calidad": [
+     {
+      "dimension": "actividad_biologica",
+      "criterio": "IC50 frente a células SK-N-AS",
+      "resultado": "IC50 de 14.85 µg/mL para lepidiline B",
+      "frase": "Notably, lepidiline B exhibited the highest cytotoxic potential, with an IC50 value of 14.85 µg/mL in SK-N-AS cells.",
+      "origen_dato": "resumen"
+     }
+    ],
+    "factores": [],
+    "comparacion_tecnicas": [
+     {
+      "conclusion": "La extracción Soxhlet con diclorometano logró la mayor recuperación de lepidilinas",
+      "frase": "The findings indicate that Soxhlet extraction with dichloromethane resulted in the highest recovery of lepidilines, with a content of 10.24% expressed as lepidiline A.",
+      "origen_dato": "resumen"
+     }
+    ],
+    "origen_frases": {
+     "frase_lugar": "texto completo",
+     "frase_muestra": "resumen",
+     "frase_metodo": "resumen",
+     "frase_equipo": "texto completo"
+    },
+    "origen_dato": "resumen"
+   }
+  ],
+  "errores": {},
+  "papers_revisados": 6,
+  "criterios": {
+   "bases": [
+    "PubMed"
+   ],
+   "estado_bases": {
+    "PubMed": "Activa",
+    "ScienceDirect": "Sin clave",
+    "Web of Science": "Sin clave"
+   },
+   "consulta": "(\"Lepidium meyenii\"[tiab] OR \"Lepidium affine\"[tiab] OR \"Lepidium gelidum\"[tiab] OR \"Lepidium orbignyanum\"[tiab] OR \"Lepidium peruvianum\"[tiab] OR \"Lepidium weddellii\"[tiab]) AND (\"chemical composition\"[tiab] OR \"phytochemical profile\"[tiab] OR \"major compounds\"[tiab] OR \"bioactive compounds\"[tiab] OR \"terpenes\"[tiab] OR \"terpenoids\"[tiab] OR \"essential oil\"[tiab] OR \"volatile compounds\"[tiab]) AND english[Language] NOT \"Published Erratum\"[pt] NOT \"Retracted Publication\"[pt]",
+   "anio_desde": 2021,
+   "anio_hasta": 2026,
+   "cuartiles": [
+    "Q1",
+    "Q2",
+    "Q3"
+   ],
+   "encontrados": 58,
+   "revisados": 58,
+   "cumplen": 40,
+   "etapas": [
+    [
+     "Sección «composicion»",
+     26
+    ],
+    [
+     "Sección «metodos»",
+     21
+    ],
+    [
+     "Sección «geografia»",
+     20
+    ],
+    [
+     "Revista Q1-Q3",
+     40
+    ]
+   ],
+   "errores": {},
+   "sjr_disponible": true
+  },
+  "version": 2
+ },
  "resumenes_es": {
-  "37697053": "Revisión sistemática que evaluó la eficacia de 27 productos propuestos como potenciadores de testosterona. Los resultados indicaron que la gran mayoría de los suplementos evaluados, incluyendo *Lepidium meyenii*, no aumentan la testosterona sérica total en humanos en comparación con el placebo.",
-  "38440178": "Revisión narrativa sobre la variabilidad química y farmacológica de *Lepidium meyenii*. Revisa la literatura preclínica y clínica destacando efectos neuroprotectores, antioxidantes, antiinflamatorios y de mejora subjetiva del deseo sexual, señalando una baja toxicidad y buena tolerancia.",
-  "36758913": "Estudio in vivo en ratones con azoospermia no obstructiva inducida por busulfano. La administración del extracto de *Lepidium meyenii* y su fracción de polisacáridos atenuó las lesiones testiculares, promovió la recuperación del epitelio espermatogénico e incrementó el conteo espermático.",
-  "38867934": "Estudio experimental que aisló vesículas extracelulares de *Lepidium meyenii* para evaluar su efecto en un modelo murino de depresión. Las vesículas atravesaron la barrera hematoencefálica, restauraron la microbiota intestinal alterada e incrementaron la producción de serotonina.",
-  "36110519": "Revisión sistemática y metaanálisis de cinco ensayos controlados aleatorizados sobre la calidad del semen tras la ingesta de *Lepidium meyenii*. El metaanálisis no encontró diferencias significativas en la concentración ni en la motilidad espermática al comparar la maca con el placebo.",
-  "31951246": "Revisión de la composición nutricional y bioactiva de *Lepidium meyenii*. Resume las investigaciones recientes sobre sus aplicaciones reportadas en disfunción sexual, neuroprotección, memoria, actividad antidepresiva, antioxidante y fotoprotectora.",
-  "30902313": "Revisión narrativa sobre los componentes mayores y menores de la raíz y partes aéreas de *Lepidium meyenii*. Describe sus propiedades biológicas potenciales como inmunomodulación, antifatiga y salud reproductiva, remarcando la necesidad de más evidencia clínica.",
-  "30151716": "Revisión enfocada en los metabolitos derivados de glucosinolatos, macamidas y tiohidantoínas aisladas de *Lepidium meyenii*. Describe sus rutas biosintéticas y resalta a las tiohidantoínas como compuestos naturales novedosos con potencial bioactivo."
+  "42356395": "Esta revisión sistemática y metaanálisis examinó 15 estudios en modelos animales para evaluar el efecto de *Lepidium meyenii* sobre los biomarcadores sanguíneos de daño muscular y degradación proteica post-ejercicio. Los trabajos mostraron una calidad metodológica moderada según la escala CAMARADES. Se analizaron los niveles de creatina cinasa, lactato deshidrogenasa y nitrógeno ureico en sangre para determinar su impacto protector.",
+  "41596907": "Esta revisión narrativa recopila los constituyentes fitoquímicos y los avances analíticos publicados entre 2000 y 2025 sobre *Lepidium meyenii*. Identifica a las macamidas, macaenos, glucosinolatos y alcaloides como los fitoquímicos clave responsables de sus propiedades multifacéticas. Asimismo, resalta el uso de UPLC acoplado a espectrometría de masas y metabolómica para el control de calidad.",
+  "39334705": "Metaanálisis y revisión sistemática que evaluó la influencia de *Lepidium meyenii* sobre el estrés oxidativo celular en modelos in vitro, animales y humanos. Se incluyeron 11 estudios cualitativos y 8 en el análisis cuantitativo, demostrando aumentos significativos en glutatión reducido, glutatión peroxidasa y superóxido dismutasa, junto con una reducción en los niveles de malondialdehído.",
+  "39796542": "Revisión sistemática y metaanálisis que evaluó 21 estudios sobre el efecto de *Lepidium meyenii* en el rendimiento físico de animales y humanos. El análisis de 16 estudios mostró efectos de gran magnitud en pruebas de natación forzada, rotarod y fuerza de agarre, así como una disminución del ácido láctico en sangre. Se concluye que metabolitos como las macamidas respaldan el incremento de la capacidad física.",
+  "38440178": "Revisión integral sobre la composición química y perfil farmacológico de *Lepidium meyenii*. Resalta sus efectos neuroprotectores, antioxidantes, antiinflamatorios y moduladores de la fertilidad observados en modelos preclínicos. Adicionalmente, resume ensayos clínicos que señalan mejoras en la función eréctil y el deseo sexual en varones, así como alivio de síntomas menopáusicos.",
+  "36110519": "Metaanálisis de 5 ensayos clínicos controlados y aleatorizados que investigaron el impacto de *Lepidium meyenii* sobre los parámetros de calidad del semen en hombres fértiles e infértiles. Los resultados indicaron efectos mixtos y no concluyentes respecto a la concentración y motilidad espermática frente a placebo. Se concluye que la evidencia clínica disponible es limitada debido al reducido tamaño de la muestra.",
+  "35009068": "Revisión sistemática que comparó el perfil fitoquímico de cuatro especies de plantas con propiedades adaptógenas, entre ellas *Lepidium meyenii*. A partir del análisis de 259 artículos, se categorizaron los metabolitos aislados para dilucidar si sus efectos se deben a compuestos aislados o a la sinergia del extracto completo, subrayando su valor en la búsqueda de principios farmacéuticos.",
+  "34585449": "Ensayo clínico aleatorizado y doble ciego de 16 semanas que evaluó la eficacia de la maca amarilla en 50 pacientes masculinos infértiles. Aunque la maca incrementó la concentración espermática en un 40% (frente al 76% observada en el grupo placebo), las diferencias no fueron estadísticamente significativas. No se observaron alteraciones hormonales relevantes, a excepción de un descenso en la testosterona libre."
  },
  "kpi": {
-  "papers": 341,
+  "papers": 80,
   "mejor_nivel": "Alta",
   "compuestos": 99,
-  "compuestos_confirmados": 30,
+  "compuestos_confirmados": 23,
   "registros_peru": 355,
   "altitud": "107–4 670 m"
  },
+ "version": 2,
  "enlaces_extra": {
   "pubmed": "https://pubmed.ncbi.nlm.nih.gov/?term=%28%22Lepidium+meyenii%22%5Btiab%5D+OR+%22Lepidium+meyenii%22%5Bmh%5D+OR+%22Lepidium+affine%22%5Btiab%5D+OR+%22Lepidium+gelidum%22%5Btiab%5D+OR+%22Lepidium+orbignyanum%22%5Btiab%5D+OR+%22Lepidium+peruvianum%22%5Btiab%5D+OR+%22Lepidium+weddellii%22%5Btiab%5D%29+AND+%28extract%2A%5Btiab%5D+OR+%22essential+oil%22%5Btiab%5D+OR+activit%2A%5Btiab%5D+OR+effect%2A%5Btiab%5D+OR+compound%2A%5Btiab%5D+OR+pharmacolog%2A%5Btiab%5D+OR+therap%2A%5Btiab%5D+OR+clinical%5Btiab%5D+OR+medicinal%5Btiab%5D+OR+toxic%2A%5Btiab%5D+OR+bioactiv%2A%5Btiab%5D+OR+phytochem%2A%5Btiab%5D%29+AND+english%5BLanguage%5D+NOT+%22Published+Erratum%22%5Bpt%5D+NOT+%22Retracted+Publication%22%5Bpt%5D"
  },
+ "incompleto": false,
  "en_cache": true
 }

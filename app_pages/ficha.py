@@ -92,18 +92,24 @@ def buscador() -> None:
 
     if enviar and texto.strip():
         st.session_state.texto_buscado = texto.strip()
-        with st.spinner("Buscando especie…"):
-            candidatos = resolver(texto.strip())
-        if not candidatos:
-            st.warning(f"Sin resultados para «{ui.md(texto)}».", icon=":material/search_off:")
-        elif len(candidatos) == 1:
-            pedir_ficha(candidatos[0]["nombre_cientifico"])
+        try:
+            with st.spinner("Buscando especie…"):
+                candidatos = resolver(texto.strip())
+        except http.ErrorFuente:
+            # La excepción no queda en la caché de «resolver»: al volver la red se consulta otra vez
+            st.error("No se pudo conectar con GBIF ni iNaturalist para buscar la especie. "
+                     "Revisa la conexión a internet e intenta de nuevo.", icon=":material/wifi_off:")
         else:
-            st.session_state.candidatos = candidatos
+            if not candidatos:
+                st.warning(f"Sin resultados para «{ui.md(texto)}».", icon=":material/search_off:")
+            elif len(candidatos) == 1:
+                pedir_ficha(candidatos[0]["nombre_cientifico"])
+            else:
+                st.session_state.candidatos = candidatos
 
     candidatos = st.session_state.get("candidatos")
     if candidatos:
-        with st.container(border=True):
+        with st.container(border=True, key="tarjeta_candidatos"):
             st.markdown(f"Se encontraron **{len(candidatos)} especies** para "
                         f"«{ui.md(st.session_state.get('texto_buscado', ''))}». Elige una:")
             st.caption("Ordenadas por número de registros en el Perú (GBIF).")
@@ -259,7 +265,7 @@ def cabecera(f: dict) -> None:
                 ui.sello("Datos limitados", icono=":material/warning:", color="orange",
                          ayuda=f"Pocos datos para sacar conclusiones: {limitados}.")
 
-        with st.container(border=True):
+        with st.container(border=True, key="tarjeta_resumen"):
             st.caption(config.ETIQUETA_IA)
             if ia.get("resumen_ejecutivo"):
                 st.markdown(texto_ia(ia["resumen_ejecutivo"]))
@@ -275,7 +281,8 @@ def cabecera(f: dict) -> None:
                      alt=f"Fotografía de la planta {f['nombre_cientifico']}")
             st.caption(credito_foto(foto))
         else:
-            with st.container(border=True, height=260, vertical_alignment="center", horizontal_alignment="center"):
+            with st.container(border=True, height=260, vertical_alignment="center", horizontal_alignment="center",
+                              key="tarjeta_sin_foto"):
                 st.caption("Sin fotografías con licencia libre disponibles.")
 
 
@@ -374,8 +381,8 @@ def elegir_registro(clave: str) -> None:
 TOOLTIP_REGISTRO = {
     "html": "<b>{departamento}</b><br>Provincia: {provincia}<br>Localidad: {localidad}<br>"
             "Altitud: {altitud}<br>Fecha: {fecha}<br>{presencia}",
-    "style": {"backgroundColor": "#0F2A3D", "color": "white", "fontSize": "12px"}}
-COLOR_PRESENCIA = {taxonomia.DOCUMENTADA: (14, 110, 110), taxonomia.ESTIMADA: (217, 130, 30)}
+    "style": {"backgroundColor": estilos.VERDE_OSCURO, "color": "white", "fontSize": "12px"}}
+COLOR_PRESENCIA = {taxonomia.DOCUMENTADA: (46, 125, 50), taxonomia.ESTIMADA: (217, 130, 30)}
 COLOR_SELECCION = [190, 30, 45, 245]
 
 
@@ -464,7 +471,7 @@ def mapa_peru(puntos: list[dict], deps_registros: dict, nombre: str) -> None:
                  placeholder="Elija un registro…", on_change=elegir_registro, args=(clave,))
     if sel is not None:
         p = puntos[sel]
-        with st.container(border=True):
+        with st.container(border=True, key="tarjeta_registro"):
             detalle_registro(p)
             with st.container(horizontal=True, gap="small"):
                 st.link_button("Abrir en Google Maps", taxonomia.url_google_maps(p["lat"], p["lon"]),
@@ -559,7 +566,7 @@ def seccion_habitat(f: dict) -> None:
                          f"{paises.iloc[0]['País']} con {paises.iloc[0]['registros']}",
                      column_config={"registros": st.column_config.ProgressColumn(
                          "Registros", format="%d", min_value=0, max_value=int(paises["registros"].max()),
-                         color="#0E6E6E")})
+                         color=estilos.VERDE)})
     if h.get("url"):
         st.link_button("Ver registros del Perú en GBIF", h["url"], icon=":material/open_in_new:")
 
@@ -574,7 +581,7 @@ def mapa_departamentos(valores: dict[str, float], etiqueta: str) -> None:
         t = (v / vmax) if v is not None else None
         ft["properties"].update({
             "nombre": nombre, "valor": f"{v} {etiqueta}" if v is not None else "Sin datos",
-            "color": [int(190 - 176 * t), int(225 - 115 * t), int(215 - 109 * t), 220] if t is not None
+            "color": [int(214 - 168 * t), int(240 - 115 * t), int(196 - 146 * t), 220] if t is not None
             else [225, 229, 233, 150]})
     capa = pdk.Layer("GeoJsonLayer", data=geo, get_fill_color="properties.color", get_line_color=[255, 255, 255],
                      line_width_min_pixels=1, pickable=True)
@@ -605,7 +612,7 @@ def tabla_comp(filas: list[dict], columnas: dict[str, str], alt: str) -> None:
 def grafico_departamentos(entradas: list[dict], titulo: str, unidad: str) -> None:
     df = pd.DataFrame([{"Departamento": e["departamento"], "Valor": e["valor"], "Ref.": e["ref"]} for e in entradas])
     df = df.groupby("Departamento", as_index=False).agg({"Valor": "max", "Ref.": lambda r: " ".join(sorted(set(r)))})
-    graf = alt.Chart(df).mark_bar(color=estilos.PETROLEO).encode(
+    graf = alt.Chart(df).mark_bar(color=estilos.VERDE).encode(
         x=alt.X("Valor:Q", title=f"{titulo} ({unidad})"), y=alt.Y("Departamento:N", sort="-x", title=None),
         tooltip=["Departamento", "Valor", "Ref."])
     st.altair_chart(graf, width="stretch")
@@ -616,7 +623,8 @@ def composicion_por_origen(f: dict) -> None:
     principio = f.get("principio") or {}
     en = principio.get("nombre_ingles") or ""
     st.markdown("#### Composición según el lugar de origen")
-    ui.criterios_busqueda(co.get("criterios") or f.get("criterios"), "Criterios de búsqueda (papers analizados)")
+    ui.criterios_busqueda(co.get("criterios") or f.get("criterios"), "Criterios de búsqueda (papers analizados)",
+                          clave="criterios_composicion")
     if not co.get("muestras"):
         st.info("No se encontraron estudios que reporten la composición por región de origen.",
                 icon=":material/info:")
@@ -757,7 +765,7 @@ def seccion_composicion(f: dict) -> None:
         st.caption("Cada grupo indica su fuente (PMID o LOTUS/Wikidata).")
         columnas = st.columns(min(len(grupos), 3))
         for i, g in enumerate(grupos):
-            with columnas[i % len(columnas)].container(border=True, height="stretch"):
+            with columnas[i % len(columnas)].container(border=True, height="stretch", key=f"tarjeta_grupo_{i}"):
                 st.markdown(f"**{ui.md(g.get('grupo'))}**")
                 if g.get("compuestos"):
                     st.markdown(ui.md(", ".join(formato.lista_compuestos(g["compuestos"]))))
@@ -868,7 +876,7 @@ def seccion_estructura(f: dict) -> None:
     p = f.get("principio") or {}
     pc = p.get("pubchem") or {}
     aviso_fuente(f, "principio", "pubchem")
-    ui.criterios_busqueda(f.get("criterios"))
+    ui.criterios_busqueda(f.get("criterios"), clave="criterios_estructura")
     if not p.get("nombre"):
         st.info(p.get("aviso") or "No se pudo determinar un principio activo prioritario confirmado en "
                 "papers de esta planta.", icon=":material/info:")
@@ -894,7 +902,7 @@ def seccion_estructura(f: dict) -> None:
         st.info("PubChem no devolvió propiedades para este compuesto.", icon=":material/info:")
     else:
         c2d, c3d, ctab = st.columns([1, 1.15, 1], gap="medium")
-        with c2d.container(border=True, height=400):
+        with c2d.container(border=True, height=400, key="tarjeta_2d"):
             st.caption("Estructura 2D (PubChem)")
             datos = imagen_2d(p["cid"])
             if datos:
@@ -902,13 +910,13 @@ def seccion_estructura(f: dict) -> None:
                          alt=f"Estructura química 2D de {nombre}, fórmula {pc.get('formula', '')}")
             else:
                 st.caption("Imagen no disponible en este momento.")
-        with c3d.container(border=True, height=400):
+        with c3d.container(border=True, height=400, key="tarjeta_3d"):
             st.caption("Modelo 3D interactivo (3Dmol.js)")
             if p.get("sdf_3d"):
                 st.iframe(visor_3d(p["sdf_3d"], alto=300), height=330, alt=f"Visor 3D interactivo de la molécula de {nombre}")
             else:
                 st.info("PubChem no tiene conformador 3D para este compuesto.", icon=":material/view_in_ar:")
-        with ctab.container(border=True, height=400):
+        with ctab.container(border=True, height=400, key="tarjeta_propiedades_fq"):
             st.caption("Propiedades fisicoquímicas")
             filas = [
                 ("Fórmula", ui.formula(pc.get("formula"))),
@@ -966,10 +974,10 @@ def seccion_propiedades(f: dict) -> None:
     aviso_fuente(f, "ia")
 
     if ia.get("evaluacion_evidencia"):
-        with st.container(border=True):
+        with st.container(border=True, key="tarjeta_evaluacion"):
             st.caption(config.ETIQUETA_IA)
             st.markdown(texto_ia(ia["evaluacion_evidencia"]))
-    ui.criterios_busqueda(f.get("criterios_propiedades") or f.get("criterios"))
+    ui.criterios_busqueda(f.get("criterios_propiedades") or f.get("criterios"), clave="criterios_propiedades")
     if f.get("sin_evidencia"):
         st.info(composicion.SIN_EVIDENCIA + ".", icon=":material/search_off:")
 
@@ -988,7 +996,7 @@ def seccion_propiedades(f: dict) -> None:
                    "una cita textual verificada en su abstract.")
         columnas = st.columns(2)
         for i, pr in enumerate(propiedades):
-            with columnas[i % 2].container(border=True):
+            with columnas[i % 2].container(border=True, key=f"tarjeta_propiedad_{i}"):
                 st.markdown(f"**{ui.md(pr.get('propiedad'))}**")
                 with st.container(horizontal=True, gap="small"):
                     st.badge(pr["nivel"], color="blue", icon=":material/science:")
@@ -1054,9 +1062,9 @@ def grafico_por_anio(f: dict) -> None:
             "yAxis": {"type": "value", "minInterval": 1},
             "series": [
                 {"type": "bar", "stack": "a", "name": f"Últimos {anios} años",
-                 "encode": {"x": "Año", "y": f"Últimos {anios} años"}, "itemStyle": {"color": "#0E6E6E"}},
+                 "encode": {"x": "Año", "y": f"Últimos {anios} años"}, "itemStyle": {"color": estilos.VERDE}},
                 {"type": "bar", "stack": "a", "name": "Anteriores",
-                 "encode": {"x": "Año", "y": "Anteriores"}, "itemStyle": {"color": "#9FB3BF"}},
+                 "encode": {"x": "Año", "y": "Anteriores"}, "itemStyle": {"color": "#BFD8B4"}},
             ],
         },
         height=280,
@@ -1098,7 +1106,7 @@ def seccion_evidencia(f: dict) -> None:
     else:
         st.markdown("#### Papers seleccionados")
         anios = [a["anio"] for a in articulos if a.get("anio")]
-        with st.container(border=True):
+        with st.container(border=True, key="tarjeta_filtros_papers"):
             fc = st.columns([2, 2, 2, 2])
             if anios and min(anios) < max(anios):
                 rango = fc[0].slider("Años", min(anios), max(anios), (min(anios), max(anios)), key=f"filtro_anios_{f['nombre_cientifico']}")
@@ -1145,8 +1153,10 @@ def seccion_evidencia(f: dict) -> None:
                     "DOI": st.column_config.LinkColumn(display_text="Abrir DOI"),
                 },
             )
-            for a in visibles:
-                ui.tarjeta_paper(a, resumenes.get(a.get("pmid")), clave=a.get("pmid") or a.get("doi") or a["titulo"][:40],
+            for i, a in enumerate(visibles):
+                # El índice garantiza una clave única aunque dos fuentes repitan el mismo artículo
+                ui.tarjeta_paper(a, resumenes.get(a.get("pmid")),
+                                 clave=f"{i}_{a.get('pmid') or a.get('doi') or a['titulo'][:40]}",
                                  binomios=CONTEXTO["binomios"])
 
     st.markdown("#### Búsqueda completa")

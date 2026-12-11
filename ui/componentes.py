@@ -66,13 +66,44 @@ def aplicar_estilos() -> None:
     st.html(estilos.CSS)
 
 
+def marca() -> None:
+    st.logo(estilos.LOGO, size="large", icon_image=estilos.LOGO_ICONO)
+
+
+ETIQUETAS_ENCABEZADO = [("verified", "Taxonomía verificada en GBIF"), ("description", "Evidencia de PubMed"),
+                        ("science", "Química de PubChem y LOTUS")]
+
+
+@st.cache_data(ttl=60, show_spinner=False)
+def _cifras() -> dict | None:
+    try:
+        from servicios import catalogo
+        return {"plantas": len(catalogo.cargar_plantas()), "fichas": len(cache.fichas_disponibles()),
+                "enfermedades": len(catalogo.cargar_enfermedades())}
+    except Exception:
+        return None
+
+
 def encabezado() -> None:
+    etiquetas = "".join(f'<span><span class="pp-icono" aria-hidden="true">{icono}</span>{html.escape(texto)}</span>'
+                        for icono, texto in ETIQUETAS_ENCABEZADO)
+    c = _cifras()
+    cifras = "" if not c else f"""
+  <div class="pp-cifras" aria-label="Resumen del sistema">
+    <div class="pp-cifras-titulo">En cifras</div>
+    <div class="pp-cifras-grilla">
+      <div><span>Catálogo</span><b>{plural(c['plantas'], 'planta')}</b></div>
+      <div><span>Fichas listas</span><b>{plural(c['fichas'], 'ficha')}</b></div>
+    </div>
+    <div class="pp-cifras-pie">{plural(c['enfermedades'], 'enfermedad', 'enfermedades')} del libro</div>
+  </div>"""
     st.html(f"""
 <div class="pp-encabezado" role="banner">
-  <div>
+  <div class="pp-hero">
     <div class="pp-sistema">{html.escape(config.SISTEMA)}</div>
     <div class="pp-subtitulo">{html.escape(config.SUBTITULO)}</div>
-  </div>
+    <div class="pp-etiquetas">{etiquetas}</div>
+  </div>{cifras}
 </div>""")
 
 
@@ -146,12 +177,13 @@ def sellos_origen(a: dict) -> None:
             st.badge(texto, color=color, icon=":material/database:" if color == "blue" else None)
 
 
-def criterios_busqueda(c: dict | None, titulo: str = "Criterios de búsqueda") -> None:
+def criterios_busqueda(c: dict | None, titulo: str = "Criterios de búsqueda", clave: str = "criterios") -> None:
+    # «clave» distingue los bloques cuando la misma página muestra varios (una por pestaña)
     if not c:
         return
     anios = f"{c['anio_desde']}-{c['anio_hasta']}"
     cuartiles = f"{c['cuartiles'][0]}-{c['cuartiles'][-1]}" if c["cuartiles"] else "—"
-    with st.container(border=True):
+    with st.container(border=True, key=f"tarjeta_{clave}"):
         st.markdown(f"**{titulo}**")
         activas = ", ".join(c.get("bases") or ["PubMed"])
         st.markdown(f"- **Bases consultadas:** {activas}\n"
@@ -215,7 +247,7 @@ def estado_ia(proveedor) -> None:
 
 
 def tarjeta_paper(a: dict, resumen_es: str | None, clave: str, binomios=()) -> None:
-    with st.container(border=True):
+    with st.container(border=True, key=f"tarjeta_paper_{clave}"):
         st.markdown(f"**{formato.cursivas(md(a.get('titulo')), binomios)}**")
         autores = a.get("autores") or []
         texto_autores = ", ".join(autores[:4]) + (" et al." if len(autores) > 4 else "")
